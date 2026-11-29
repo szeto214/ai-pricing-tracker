@@ -6,9 +6,9 @@
   "url": "https://www.coderabbit.ai/pricing",
   "final_url": "https://www.coderabbit.ai/pricing",
   "parser_version": 4,
-  "content_hash": "260356082c1421e29015b999378b81ee50baa05840fc89064316992da926c0d8",
-  "raw_hash": "17e7e8c9ceba4a080a647da393f4dd2c83dc65662d71ec907e457e37189c1312",
-  "text_bytes": 15901,
+  "content_hash": "80c1a02c829e1ba8b270b59ce50d8dbce80c929597e9168053e18bd473a9361a",
+  "raw_hash": "c1de8a3814283ec4169a01f325c823a7e6a084bbb2cfeca59ddbe665f7ad5e0c",
+  "text_bytes": 15881,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -83,6 +83,17 @@
       ],
       "slot_prices": [
         72.0
+      ]
+    },
+    {
+      "name": "CodeRabbit Agent",
+      "price_raw": "$1",
+      "amount": 1.0,
+      "currency": "USD",
+      "period": null,
+      "features": [],
+      "slot_prices": [
+        1.0
       ]
     }
   ],

@@ -6,9 +6,9 @@
   "url": "https://deepinfra.com/pricing",
   "final_url": "https://deepinfra.com/pricing",
   "parser_version": 4,
-  "content_hash": "f0d57f6385225949d8c063086c23d913eb94f11c368338bf02749f2334f3c423",
-  "raw_hash": "bfabadfc56a1f58c7a407d5f087b25f95f9b45f0ad7466d4729b3dd93e58e86c",
-  "text_bytes": 18636,
+  "content_hash": "9f60d36f7cd67bce496716405433363cceab642bf5b65a53d17d15eb5ca1d9a1",
+  "raw_hash": "fb1d77125c085a663a064189cc60ff9f7117f960be211ade059e7b1440e616a4",
+  "text_bytes": 18528,
   "currency_hints": [],
   "extractor": "jsonld",
   "confidence": "medium",
@@ -992,22 +992,6 @@
         "$ per 1m output tokens": {
           "raw": "$0.50",
           "amount": 0.5
-        }
-      },
-      "currency": "USD",
-      "unit": "per 1m input tokens"
-    },
-    {
-      "key": "nemotron-content-safety-3.5",
-      "model": "Nemotron-Content-Safety-3.5",
-      "prices": {
-        "$ per 1m input tokens": {
-          "raw": "$0.20",
-          "amount": 0.2
-        },
-        "$ per 1m output tokens": {
-          "raw": "$0.20",
-          "amount": 0.2
         }
       },
       "currency": "USD",
@@ -2192,13 +2176,6 @@
           "View more"
         ],
         [
-          "Nemotron-Content-Safety-3.5",
-          "128k",
-          "$0.20",
-          "$0.20",
-          "View more"
-        ],
-        [
           "NVIDIA-Nemotron-3-Ultra-550B-A55B",
           "256k",
           "$0.50 / $0.10 cached",
@@ -2236,13 +2213,6 @@
           "256k",
           "$0.15 / $0.02 cached",
           "$0.50",
-          "View more"
-        ],
-        [
-          "Nemotron-Content-Safety-3.5",
-          "128k",
-          "$0.20",
-          "$0.20",
           "View more"
         ],
         [

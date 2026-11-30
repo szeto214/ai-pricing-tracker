@@ -6,12 +6,12 @@
   "url": "https://www.porter.run/pricing",
   "final_url": "https://www.porter.run/pricing",
   "parser_version": 4,
-  "content_hash": "8a652ae21579c6d8a1d9ae0caa5f2524633c5476aae92d32e39e20a5d9a70ce5",
-  "raw_hash": "44f301a845c2646f0e8fb9425492c94c1764d8941a6d75378df5ebecbb9f7987",
-  "text_bytes": 4912,
+  "content_hash": "47136957f00fe557a522838a02443826721d98c06d5de0a4ffbb6ca97f001fb4",
+  "raw_hash": "1b36c41dfbbdc585d9785b1d52669cf6c905e198a9d3d0f4a98f356401bc2c71",
+  "text_bytes": 3782,
   "currency_hints": [],
   "extractor": "dom",
-  "confidence": "low",
+  "confidence": "medium",
   "plans": [
     {
       "name": "Standard",
@@ -19,9 +19,42 @@
       "amount": 6.0,
       "currency": "USD",
       "period": "month",
-      "features": [],
+      "features": [
+        "Deploy from GitHub",
+        "Unlimited Applications",
+        "Preview Environments",
+        "Autoscaling",
+        "Jobs & Cron Jobs",
+        "Certificate Management",
+        "Monitoring",
+        "Logging",
+        "Custom Autoscaling",
+        "Alerting"
+      ],
       "slot_prices": [
         6.0
+      ]
+    },
+    {
+      "name": "vCPU 0.1",
+      "price_raw": "$1.3",
+      "amount": 1.3,
+      "currency": "USD",
+      "period": null,
+      "features": [],
+      "slot_prices": [
+        1.3
+      ]
+    },
+    {
+      "name": "GB RAM 0.1",
+      "price_raw": "$0.6",
+      "amount": 0.6,
+      "currency": "USD",
+      "period": null,
+      "features": [],
+      "slot_prices": [
+        0.6
       ]
     }
   ],

@@ -6,55 +6,55 @@
   "url": "https://vast.ai/pricing",
   "final_url": "https://vast.ai/pricing",
   "parser_version": 4,
-  "content_hash": "264f10d459404380bf665c123ab2d2bf0754121040fc346660ee754cd1c104c4",
-  "raw_hash": "5f91f4d4230722adc114efbb11a344fc54d417e57472169d3c8ed6c05b488ab9",
-  "text_bytes": 7579,
+  "content_hash": "afa6182caf0eeafd4b756856f629ebaf1e0404a72d1ec0ad496ac5f8d6234f42",
+  "raw_hash": "57c88095fd6a12cf50d09ae3ba096ad91ed6d59ed413eb12898b373fffc365fe",
+  "text_bytes": 7594,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
   "plans": [
     {
-      "name": "B200",
-      "price_raw": "$6.56",
-      "amount": 6.56,
-      "currency": "USD",
-      "period": "hour",
-      "features": [],
-      "slot_prices": [
-        6.56
-      ]
-    },
-    {
       "name": "H200 NVL",
-      "price_raw": "$3.00",
-      "amount": 3.0,
+      "price_raw": "$3.53",
+      "amount": 3.53,
       "currency": "USD",
       "period": "hour",
       "features": [],
       "slot_prices": [
-        3.0
+        3.53
       ]
     },
     {
-      "name": "H200",
-      "price_raw": "$2.63",
-      "amount": 2.63,
+      "name": "B200",
+      "price_raw": "$7.50",
+      "amount": 7.5,
       "currency": "USD",
       "period": "hour",
       "features": [],
       "slot_prices": [
-        2.63
+        7.5
       ]
     },
     {
       "name": "B300",
-      "price_raw": "$8.75",
-      "amount": 8.75,
+      "price_raw": "$7.50",
+      "amount": 7.5,
       "currency": "USD",
       "period": "hour",
       "features": [],
       "slot_prices": [
-        8.75
+        7.5
+      ]
+    },
+    {
+      "name": "H200",
+      "price_raw": "$1.98",
+      "amount": 1.98,
+      "currency": "USD",
+      "period": "hour",
+      "features": [],
+      "slot_prices": [
+        1.98
       ]
     },
     {
@@ -70,13 +70,13 @@
     },
     {
       "name": "H100 NVL",
-      "price_raw": "$2.76",
-      "amount": 2.76,
+      "price_raw": "$3.40",
+      "amount": 3.4,
       "currency": "USD",
       "period": "hour",
       "features": [],
       "slot_prices": [
-        2.76
+        3.4
       ]
     },
     {
@@ -103,24 +103,24 @@
     },
     {
       "name": "RTX 5090",
-      "price_raw": "$0.21",
-      "amount": 0.21,
+      "price_raw": "$0.31",
+      "amount": 0.31,
       "currency": "USD",
       "period": "hour",
       "features": [],
       "slot_prices": [
-        0.21
+        0.31
       ]
     },
     {
       "name": "RTX 4090",
-      "price_raw": "$0.07",
-      "amount": 0.07,
+      "price_raw": "$0.08",
+      "amount": 0.08,
       "currency": "USD",
       "period": "hour",
       "features": [],
       "slot_prices": [
-        0.07
+        0.08
       ]
     },
     {
@@ -136,24 +136,24 @@
     },
     {
       "name": "RTX 3090 Ti",
-      "price_raw": "$0.17",
-      "amount": 0.17,
+      "price_raw": "$0.22",
+      "amount": 0.22,
       "currency": "USD",
       "period": "hour",
       "features": [],
       "slot_prices": [
-        0.17
+        0.22
       ]
     },
     {
       "name": "RTX 4090D",
-      "price_raw": "$0.09",
-      "amount": 0.09,
+      "price_raw": "$0.11",
+      "amount": 0.11,
       "currency": "USD",
       "period": "hour",
       "features": [],
       "slot_prices": [
-        0.09
+        0.11
       ]
     },
     {
@@ -169,13 +169,13 @@
     },
     {
       "name": "RTX PRO 6000 S",
-      "price_raw": "$1.34",
-      "amount": 1.34,
+      "price_raw": "$1.20",
+      "amount": 1.2,
       "currency": "USD",
       "period": "hour",
       "features": [],
       "slot_prices": [
-        1.34
+        1.2
       ]
     },
     {

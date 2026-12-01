@@ -172,6 +172,117 @@ Flexible, transparent pricing designed to scale with your business
 Multi-Year/Volume discounts available
 Free Trial
 Contact Us
+Apps
+Build internal tools with any AI coding agent, embedded in Datadog.
+Starting At
+$
+20
+per monthly active user
+per month*
+Start Free Trial
+Build with your preferred AI coding agent — Claude, Codex or Cursor — or with Bits Code
+Embed apps anywhere in Datadog, including dashboards, notebooks, developer portal, service catalog, LLM Observability and more
+Give apps native access to your Datadog data, with your existing roles, permissions and audit trail
+Pay only for the people who actually use an app — static apps are never metered
+*Billed on the number of distinct users who execute a function in an app during a calendar month, counted once per organization no matter how many apps they use. Apps that make no backend calls are not metered.
+Monthly rates per active user are $
+20
+with annual billing, $
+24
+month-to-month, or $
+29
+on-demand.
+Start Free Trial
+Multi-Year/Volume discounts available
+Contact Us
+Features
+Build with your preferred AI agent
+— Use Claude Code, Cursor, Codex CLI, Bits Code, or another agent to write React and TypeScript in your own editor.
+Run apps natively in Datadog
+— Keep your custom tools inside Datadog instead of switching to a separate tab or tool.
+Match the Datadog experience
+— Build with Datadog design system components included by default.
+Add secure backend logic
+— Use JavaScript and connect to ServiceNow, PagerDuty, GitLab, or AWS through your team’s existing Action Platform connections.
+Access Datadog data natively
+— Query metrics, logs, traces, reference tables, and app datastores directly.
+Use existing access controls
+— Apps inherit your Datadog roles, permissions, and audit trail.
+Embed apps across Datadog
+— Add apps to dashboards, notebooks, the Developer Homepage, and Self-Service Actions, inheriting each page’s timeframe, variables, and theme.
+Extend existing pages
+— Add custom interfaces to the service catalog and LLM Observability annotation queues.
+Deploy through CI/CD
+— Preview apps locally, deploy with GitHub Actions or the Datadog CLI, and manage app settings as code.
+Support Plans & Post Sales Services
+From basic plans to bespoke offerings, Datadog offers the right level of support & services for any organization.
+Support plans
+Services & enablement
+Common Questions
+How is Apps billed?
+Datadog Apps is billed based on the number of active users per month. An active user is anyone who executes a function in an app, whether they’re an app builder or an app user.
+Someone who builds an app without executing a function, or only views an app, is not counted as an active user.
+Can I try it before committing?
+Yes. Building an app is free. Once someone executes a function in an app, they count as an active user for that month.
+Are static apps billable?
+No. An app that makes no backend calls is never metered, regardless of how many people view it.
+Is a user counted once per month, or per app?
+A user is counted once per organization per month, regardless of how many apps they use.
+What if nobody uses one of my apps?
+You are not billed for it. You can build as many apps as you like for the same set of users.
+Do I need to buy other Datadog products to use Apps?
+No. Apps works without purchasing any other Datadog products.
+Can I add Apps to my existing plan?
+Yes, as a separate SKU. Your per-host billing is unaffected. Contact your Customer Success Manager for details.
+How is Apps different from App Builder?
+App Builder is a low-code solution billed per published app, while Apps is code-first and billed per monthly active user. Both are available today.
+What does this pricing model cover?
+Apps pricing covers apps built with your AI coding agent and published in Datadog. Building an app with Bits Code will incur an additional charge under our AI Credits model.
+Are volume discounts available?
+Yes. Volume discounts are available starting at 100 monthly active users on both annual and month-to-month plans.
+Are there other billing options?
+We can customize billing plans. Contact your Customer Success Manager.
+App Builder
+Custom apps that integrate in your monitoring stack to accelerate remediation tasks and reduce errors
+Starting At
+$
+35
+per published app
+per month*
+Start Free Trial
+Build apps using a low code drag-and-drop interface with blueprints and over 1,750+ out-of-the box actions to handle complex tasks and take action without having to leave Datadog
+*Billed annually or $
+51
+on-demand
+Start Free Trial
+Multi-Year/Volume discounts available
+Contact Us
+Features
+Quickly build production ready internal ops tools without front end code knowledge
+Drag and drop 20+ UI components and customize your logic using custom JavaScript code.
+Integrate with a catalog of 1,750+ out-of-the-box action integration. Maintain the flexibility to interact with any rest API using HTTP requests. Ability to communicate with both cloud and on-prem resources
+Get value instantly with a library of pre-configured blueprints solving common use cases in DevOps, security, software delivery, project management and more
+Consolidate all your company’s monitoring data, tool development, and observability response in one place
+Empower teams with self-serve apps so they can proactively take action before issues arise
+Save time with minimized context switching by troubleshooting all within the same interface
+Embed apps into your existing monitoring stack as widgets to Datadog Dashboards
+Configure viewing and editing permissions of apps with granular role-based access control (RBAC)
+Gain visibility into every app with audit logging and usage tracking
+Support Plans & Post Sales Services
+From basic plans to bespoke offerings, Datadog offers the right level of support & services for any organization.
+Support plans
+Services & enablement
+Common Questions
+Can I use the product before I commit to it?
+Yes, App Builder is already available in your account and it is free to start using. App Builder becomes paid once you publish an app.
+What is a published app?
+When you create a new app it is “unpublished” even after you save it. Once you are ready to distribute your app to your teams or embed it in Datadog (e.g. Dashboards) you will need to publish it. Once your app is in a “published” status, it will become paid.
+Can I unpublish an app?
+Yes, you can easily unpublish an app at any time. Once your app is unpublished it will no longer be paid.
+Do I need to purchase other Datadog products to use App Builder?
+No, you can use App Builder without purchasing any other Datadog products. Having all your monitoring and security alerts and insights in one place is something we encourage for comprehensive visibility.
+I am an existing Infrastructure Monitoring customer. Can I add App Builder to my plan?
+Yes, you can add App Builder to your existing plan and it will show up on your plan as a different SKU. Reach out to your Customer Success Manager for further details.
 AI Credits
 Reduce time to incident resolution and help teams move faster with AI built for your stack.
 Starting At
@@ -199,7 +310,7 @@ Bits Investigation — Automatically investigate alerts, correlate telemetry, id
 How Credits are Consumed by Feature
 Estimated Credits Per Use
 Bits Testing – Autonomous test generation job
-Free of charge through Nov 30
+~7 credits
 Bits Database Optimization — Autonomous Database Optimization
 ~0.3 credits
 Bits Chat — Message
@@ -1444,47 +1555,6 @@ How does Test Impact Analysis identify which tests to skip?
 Datadog automatically collects which files are covered by any given test. Based on the files that have been modified in any given code commit, we skip all irrelevant tests.
 Learn more
 .
-App Builder
-Custom apps that integrate in your monitoring stack to accelerate remediation tasks and reduce errors
-Starting At
-$
-35
-per published app
-per month*
-Start Free Trial
-Build apps using a low code drag-and-drop interface with blueprints and over 1,750+ out-of-the box actions to handle complex tasks and take action without having to leave Datadog
-*Billed annually or $
-51
-on-demand
-Start Free Trial
-Multi-Year/Volume discounts available
-Contact Us
-Features
-Quickly build production ready internal ops tools without front end code knowledge
-Drag and drop 20+ UI components and customize your logic using custom JavaScript code.
-Integrate with a catalog of 1,750+ out-of-the-box action integration. Maintain the flexibility to interact with any rest API using HTTP requests. Ability to communicate with both cloud and on-prem resources
-Get value instantly with a library of pre-configured blueprints solving common use cases in DevOps, security, software delivery, project management and more
-Consolidate all your company’s monitoring data, tool development, and observability response in one place
-Empower teams with self-serve apps so they can proactively take action before issues arise
-Save time with minimized context switching by troubleshooting all within the same interface
-Embed apps into your existing monitoring stack as widgets to Datadog Dashboards
-Configure viewing and editing permissions of apps with granular role-based access control (RBAC)
-Gain visibility into every app with audit logging and usage tracking
-Support Plans & Post Sales Services
-From basic plans to bespoke offerings, Datadog offers the right level of support & services for any organization.
-Support plans
-Services & enablement
-Common Questions
-Can I use the product before I commit to it?
-Yes, App Builder is already available in your account and it is free to start using. App Builder becomes paid once you publish an app.
-What is a published app?
-When you create a new app it is “unpublished” even after you save it. Once you are ready to distribute your app to your teams or embed it in Datadog (e.g. Dashboards) you will need to publish it. Once your app is in a “published” status, it will become paid.
-Can I unpublish an app?
-Yes, you can easily unpublish an app at any time. Once your app is unpublished it will no longer be paid.
-Do I need to purchase other Datadog products to use App Builder?
-No, you can use App Builder without purchasing any other Datadog products. Having all your monitoring and security alerts and insights in one place is something we encourage for comprehensive visibility.
-I am an existing Infrastructure Monitoring customer. Can I add App Builder to my plan?
-Yes, you can add App Builder to your existing plan and it will show up on your plan as a different SKU. Reach out to your Customer Success Manager for further details.
 Incident Response
 Manage alerts and incidents alongside rich, contextual observability data
 On-Call
@@ -1935,37 +2005,6 @@ Should I export RUM data, Product Analytics data, or both to my warehouse?
 It depends on who will use the data and what they need to answer:
 Export Product Analytics data if your product, growth or data teams want to analyze user behavior and business outcomes, such as feature adoption, funnel conversion, retention or engagement by customer segment. It includes server-side events, labeled actions, and user and account profiles, so you can connect user behavior to complete user profiles.
 Export RUM data if your engineering teams want to analyze app performance and reliability in the warehouse, such as page load times, errors, failed requests or crash rates. RUM data is detailed, technical and tied to individual sessions.
-Storage Management
-Eliminate unnecessary costs in your cloud object storage
-Starting At
-$
-0.35
-Per 1M objects monitored,
-per month*
-Start Free Trial
-Pinpoint cost drivers in your storage buckets
-Confidently move cold data to lower-cost storage classes
-Accelerate savings with granular recommendations
-Proactively detect and address anomalies
-*Billed annually or $
-0.50
-on-demand
-Start Free Trial
-Multi-Year/Volume discounts available
-Contact Us
-Support Plans & Post Sales Services
-From basic plans to bespoke offerings, Datadog offers the right level of support & services for any organization.
-Support plans
-Services & enablement
-Common Questions
-How do I start using Storage Management for S3?
-You can start monitoring your S3 buckets by integrating your AWS account through the AWS integration. Once connected, Storage Management automatically displays your bucket-level insights. To unlock prefix-level visibility and recommendations, enable S3 Inventory and S3 Access Logs (
-documentation
-).
-Which cloud providers are supported?
-Storage Management is generally available for Amazon S3 and in preview for Azure Blob Storage and Google Cloud Storage.
-Can I use Storage Management without Cloud Cost Management (CCM)?
-Storage Management complements CCM by offering prefix-level visibility, anomaly detection, and cost-saving recommendations specific to object storage, helping you pinpoint and act on the root causes of storage cost growth. You don’t need CCM to use Storage Management.
 AI Guard
 Runtime guardrails for your custom AI agents
 Starting At

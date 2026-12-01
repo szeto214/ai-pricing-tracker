@@ -6,9 +6,9 @@
   "url": "https://www.honeycomb.io/pricing",
   "final_url": "https://www.honeycomb.io/pricing",
   "parser_version": 4,
-  "content_hash": "5bb938fb7d477a05b0d23af54fcec15aee22d13c5357006d8d839820d0ada108",
-  "raw_hash": "81432a788932da28aea0e77710fd8f07326f27c6f2da55493518f75e3f92bb34",
-  "text_bytes": 4387,
+  "content_hash": "6d1b90435787f88867f2ce3e05a74530b6fa90da0bc3925a91d6f20d405967b9",
+  "raw_hash": "795adcfcb2ea31a42707a49481b0afef032bcf00fd678d4cc700ae1ff9d1fcd4",
+  "text_bytes": 4586,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -85,22 +85,10 @@
           "Enterprise Request a trial"
         ],
         [
-          "Core features"
+          "Core observability features"
         ],
         [
           "Distributed Tracing",
-          "",
-          "",
-          ""
-        ],
-        [
-          "Triggers",
-          "",
-          "",
-          ""
-        ],
-        [
-          "BubbleUp",
           "",
           "",
           ""
@@ -112,19 +100,31 @@
           ""
         ],
         [
-          "Honeycomb Intelligence",
+          "Frontend Observability",
           "",
           "",
           ""
         ],
         [
-          "Canvas AI Copilot",
+          "Triggers",
+          "2",
+          "100",
+          "300+"
+        ],
+        [
+          "BubbleUp",
           "",
           "",
           ""
         ],
         [
-          "Honeycomb MCP",
+          "Team Query History",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Query Result Permalinks",
           "",
           "",
           ""
@@ -136,16 +136,16 @@
           ""
         ],
         [
+          "AI Ecosystem",
+          "",
+          "",
+          ""
+        ],
+        [
           "Service-Level Objectives (SLOs)",
           "-",
           "2",
-          "100"
-        ],
-        [
-          "Service Map",
-          "-",
-          "-",
-          ""
+          "100+"
         ]
       ]
     }

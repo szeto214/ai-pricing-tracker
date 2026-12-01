@@ -67,7 +67,6 @@ Frequently Asked Questions
 Does this price include the cost of the underlying cloud provider?
 No, this pricing does not include the cost of the underlying cloud provider. To estimate the full amount of your bill, please calculate how much the equivalent resources would cost on AWS, Azure, or Google Cloud.
 Porter's pricing model is anchored to the cost of AWS managed services - as a rough example, every additional 2 vCPU and 4GB RAM is $112/mo per month on AWS App Runner. The total cost of running equivalent compute on Porter (including EC2s on AWS) is $80/mo. At greater scale, we offer volume discounts similar to AWS managed compute services like ECS Fargate or App Runner.
-‍
 Why does Porter charge based on the amount of resources if the infrastructure runs in my own cloud account?
 Porter charges for the management of your infrastructure which becomes more complicated as you scale. Infrastructure created by Porter is plugged into our internal system called the Cluster Control Plane that constantly monitors and manages your cluster and is also monitored 24/7 by our SREs.
 If I stop paying for Porter, will my servers shut down?

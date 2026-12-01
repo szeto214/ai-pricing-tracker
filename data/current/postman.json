@@ -6,9 +6,9 @@
   "url": "https://www.postman.com/pricing/",
   "final_url": "https://www.postman.com/pricing/",
   "parser_version": 4,
-  "content_hash": "e88162aefb605db65a32d1b7c2373adeb6a33e6bb3faa717a72bce0d097106c1",
-  "raw_hash": "e7ff5c86754f30c3823adc8c220682c412470cc3bc44cb9a96d5ff6be9b8d810",
-  "text_bytes": 23911,
+  "content_hash": "62988e9c53e8e5a2949e9465df7f599326ed83af42ce7519e0b96476f63c2c25",
+  "raw_hash": "d03bd8fe1c03a780254798a860f13062204b0b03c7a3423328654a64a2d4a601",
+  "text_bytes": 23913,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -172,9 +172,9 @@
           ""
         ],
         [
-          "Postman AI credits 50 / month 400 / month 400 / user / month 800 / user / month (pooled) Postman AI overages (Pay-as-you-go) $0.05 / credit $0.04 / credit $0.03",
+          "Postman AI credits 100 / month 400 / month 400 / user / month 800 / user / month (pooled) Postman AI overages (Pay-as-you-go) $0.05 / credit $0.04 / credit $0.0",
           "Postman AI credits",
-          "50 / month",
+          "100 / month",
           "400 / month",
           "400 / user / month",
           "800 / user / month (pooled)",
@@ -187,7 +187,7 @@
         ],
         [
           "Postman AI credits",
-          "50 / month",
+          "100 / month",
           "400 / month",
           "400 / user / month",
           "800 / user / month (pooled)"
@@ -759,7 +759,7 @@
       "rows": [
         [
           "Postman AI credits",
-          "50 / month",
+          "100 / month",
           "400 / month",
           "400 / user / month",
           "800 / user / month (pooled)"
@@ -1678,7 +1678,7 @@
         ],
         [
           "Postman AI credits",
-          "50 / month"
+          "100 / month"
         ],
         [
           "Postman AI overages (Pay-as-you-go)",

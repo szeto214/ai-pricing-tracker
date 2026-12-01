@@ -346,6 +346,8 @@ Is Weaviate Cloud SOC 2 / HIPAA compliant?
 Yes. Weaviate Cloud is SOC 2 audited, and Enterprise Cloud on AWS is HIPAA compliant. See the
 Trust Portal
 for details.
+Do I need a separate database alongside Weaviate?
+For most AI workloads, no. Weaviate stores your objects, metadata, and vectors together, so you can search them in one place without syncing your source data to a separate database.
 What if my costs aren't what I expected?
 Contact
 support@weaviate.io

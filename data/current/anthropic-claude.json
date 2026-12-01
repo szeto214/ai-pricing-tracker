@@ -6,9 +6,9 @@
   "url": "https://www.anthropic.com/pricing",
   "final_url": "https://claude.com/pricing",
   "parser_version": 4,
-  "content_hash": "2a33d7acb00bbc05243956b086022284579ee7b44bf40258959d89b300f668cf",
-  "raw_hash": "9a51f0d1d077bd2e1d92dcb9eb2c0d87ea975930a335a197e7d71f7b64a6762d",
-  "text_bytes": 7589,
+  "content_hash": "93706e0b06fd6dfa55c5cb60df792b8507e4d1597de52bb039d3e433073089c7",
+  "raw_hash": "37e740cf6e4c924001bfc8a744df3d62df94dc6f2bfddcfcbae7d4e2b0fef03a",
+  "text_bytes": 7646,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -209,6 +209,13 @@
         ],
         [
           "Claude Code",
+          "No",
+          "Yes",
+          "Yes",
+          "Yes"
+        ],
+        [
+          "Claude for Google Workspace (beta)",
           "No",
           "Yes",
           "Yes",

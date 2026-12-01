@@ -6,13 +6,24 @@
   "url": "https://www.assemblyai.com/pricing",
   "final_url": "https://www.assemblyai.com/pricing",
   "parser_version": 4,
-  "content_hash": "30866e8081aca9d2576bc83a01659ac9898eea2f2c1728bbf7a99aa377ecfc36",
-  "raw_hash": "d8106223fe4550fc6426976bb0b11087a40c868212ea460169e7d8315d457af5",
-  "text_bytes": 8561,
+  "content_hash": "084f9bfaf1d298ec7affc8489ea74b67d0450711003d3d5bc51e4bba71b5bcf0",
+  "raw_hash": "6bcb5ff426a77896d78c49ec1530a79c489d9088292c9b1dc19220861f839c94",
+  "text_bytes": 9213,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
   "plans": [
+    {
+      "name": "Startups",
+      "price_raw": "$50",
+      "amount": 50.0,
+      "currency": "USD",
+      "period": null,
+      "features": [],
+      "slot_prices": [
+        50.0
+      ]
+    },
     {
       "name": "AssemblyAI-STT-3.7",
       "price_raw": "$0.21",

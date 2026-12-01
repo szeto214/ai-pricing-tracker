@@ -6,9 +6,9 @@
   "url": "https://huggingface.co/pricing",
   "final_url": "https://huggingface.co/pricing",
   "parser_version": 4,
-  "content_hash": "f70105d8efce1fa61ecb7df7929f7cc6b12e3acea226ce48dfad1cd6c1fc1db9",
-  "raw_hash": "f95ad148d02d0df19f4f41543dd084592e4588a1cdde2a9550d5f259cfeec364",
-  "text_bytes": 22941,
+  "content_hash": "c5ec3e7bd768d0d9bda426a325f64f02d0c60dd1a1fbe9442f4cb44c5bda701e",
+  "raw_hash": "698031f4cb84c8dca294e5a137998ff2c31b1553e4205092e2ef10ddd2344eaa",
+  "text_bytes": 22940,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -110,18 +110,6 @@
       "slot_prices": [
         0.03,
         24.0
-      ]
-    },
-    {
-      "name": "Intel Sapphire Rapids",
-      "price_raw": "$0.05",
-      "amount": 0.05,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": [
-        0.05,
-        36.0
       ]
     },
     {
@@ -653,25 +641,25 @@
           "Intel Sapphire Rapids gcp",
           "1",
           "2GB",
-          "$0.05 $36"
+          "$0.03 $24"
         ],
         [
           "",
           "2",
           "4GB",
-          "$0.10 $72"
+          "$0.07 $48"
         ],
         [
           "",
           "4",
           "8GB",
-          "$0.20 $144"
+          "$0.13 $96"
         ],
         [
           "",
           "8",
           "16GB",
-          "$0.40 $288"
+          "$0.27 $193"
         ]
       ]
     },

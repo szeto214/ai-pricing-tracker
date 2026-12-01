@@ -6,25 +6,13 @@
   "url": "https://openrouter.ai/models",
   "final_url": "https://openrouter.ai/models",
   "parser_version": 4,
-  "content_hash": "eb7156f6baf5b4f353b9c3efc25c7f789efa95873dcbfd2da883e09ffbcfed1c",
-  "raw_hash": "78b046d92c2f4c2310ab5391b8778c0cf3a6107d4208092a1a7043b099dce186",
-  "text_bytes": 10583,
+  "content_hash": "401f72b0bc4a1af251cb493bcdef5000f3d695b005169fd74b28be431d37d766",
+  "raw_hash": "335b1e3755a53ffc0f55517525dc1e4f6cf6766baceb6928cff5b7eb8f020d3f",
+  "text_bytes": 10203,
   "currency_hints": [],
-  "extractor": "dom",
-  "confidence": "low",
-  "plans": [
-    {
-      "name": "Qwen: Qwen3 TTS 1.7B",
-      "price_raw": "$20",
-      "amount": 20.0,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": [
-        20.0
-      ]
-    }
-  ],
+  "extractor": "none",
+  "confidence": "none",
+  "plans": [],
   "models": [],
   "tables": [],
   "extract_errors": []

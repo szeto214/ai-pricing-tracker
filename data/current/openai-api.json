@@ -6,9 +6,9 @@
   "url": "https://platform.openai.com/docs/pricing",
   "final_url": "https://developers.openai.com/api/docs/pricing",
   "parser_version": 4,
-  "content_hash": "5a797fb03f6ad56d4a7c083512c30129d4fa48fb988560d42385994eba9b6d02",
-  "raw_hash": "e67a241c02ac7f523cd95f2cb3ce1d82d52a4a2e01b76d1e31098d7bbf7e23c4",
-  "text_bytes": 6104,
+  "content_hash": "0508ca99a0f3a80f95eccdcae143a2a91061001d00ba55379e6945ac64f313d7",
+  "raw_hash": "902a76c0d3f2d492a24f86bbc6e78bfa3bd4b8e452d639fe9a4c438fbbedc982",
+  "text_bytes": 6000,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -101,17 +101,6 @@
     },
     {
       "name": "gpt-live-1.1",
-      "price_raw": "$0.05",
-      "amount": 0.05,
-      "currency": "USD",
-      "period": "minute",
-      "features": [],
-      "slot_prices": [
-        0.05
-      ]
-    },
-    {
-      "name": "gpt-live-1",
       "price_raw": "$0.05",
       "amount": 0.05,
       "currency": "USD",
@@ -242,6 +231,19 @@
         0.1,
         2.5,
         5.0
+      ]
+    },
+    {
+      "name": "gpt-6-astra-healthcare",
+      "price_raw": "$10.00",
+      "amount": 10.0,
+      "currency": "USD",
+      "period": null,
+      "features": [],
+      "slot_prices": [
+        10.0,
+        50.0,
+        1.0
       ]
     }
   ],
@@ -409,38 +411,6 @@
         "cached input": {
           "raw": "$2.00",
           "amount": 2.0
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "gpt-live-1.1",
-      "model": "gpt-live-1.1",
-      "prices": {
-        "active rate": {
-          "raw": "$0.05",
-          "amount": 0.05
-        },
-        "standby rate": {
-          "raw": "$0.02",
-          "amount": 0.02
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "gpt-live-1",
-      "model": "gpt-live-1",
-      "prices": {
-        "active rate": {
-          "raw": "$0.05",
-          "amount": 0.05
-        },
-        "standby rate": {
-          "raw": "$0.02",
-          "amount": 0.02
         }
       },
       "currency": "USD",
@@ -729,11 +699,6 @@
         ],
         [
           "gpt-live-1.1",
-          "$0.05 / minute",
-          "$0.02 / minute"
-        ],
-        [
-          "gpt-live-1",
           "$0.05 / minute",
           "$0.02 / minute"
         ]

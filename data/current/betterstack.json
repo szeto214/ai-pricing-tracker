@@ -6,241 +6,231 @@
   "url": "https://betterstack.com/pricing",
   "final_url": "https://betterstack.com/pricing",
   "parser_version": 4,
-  "content_hash": "b45f5a65451f44fa285d1a24eec6c95f28ff3669b9068e5dcffd21c5fed0b598",
-  "raw_hash": "9b0d7b4de1c4e611dfde8875fb430fed1a99891fe112d41d95edb77a187ec0f2",
-  "text_bytes": 17173,
+  "content_hash": "fb7b3c0bbe35f281ec3f01b50a1af20a2f0c6a26089c2a5eed05b3c8ce8eb20c",
+  "raw_hash": "6d3e5b38a64c45f9307f4ca2635ab6c73d4be667558c07d1ab223f8cd0e01683",
+  "text_bytes": 27623,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
   "plans": [
     {
-      "name": "Free for personal projects",
-      "price_raw": "$0",
-      "amount": 0.0,
-      "currency": "USD",
-      "period": "month",
-      "features": [
-        "10 monitors & heartbeats, 1 status page",
-        "Slack & e-mail alerts",
-        "100,000 exceptions per month",
-        "5,000 session replays",
-        "3 GB logs retained for 3 days",
-        "3 GB traces retained for 3 days",
-        "30 GB metrics",
-        "3 GB web events retained for 3 days"
-      ],
-      "slot_prices": [
-        0.0
-      ]
-    },
-    {
-      "name": "Unlimited team members",
-      "price_raw": "$0",
-      "amount": 0.0,
-      "currency": "USD",
-      "period": "user",
-      "features": [],
-      "slot_prices": [
-        0.0
-      ]
-    },
-    {
-      "name": "Responder",
-      "price_raw": "$34",
-      "amount": 34.0,
+      "name": "IS1",
+      "price_raw": "$6.05",
+      "amount": 6.05,
       "currency": "USD",
       "period": "month",
       "features": [],
       "slot_prices": [
-        34.0,
-        29.0
+        6.05
       ]
     },
     {
-      "name": "Channel-based & Thread-based workflows",
-      "price_raw": "$9",
-      "amount": 9.0,
+      "name": "AM1",
+      "price_raw": "$6.98",
+      "amount": 6.98,
       "currency": "USD",
       "period": "month",
       "features": [],
       "slot_prices": [
-        9.0
+        6.98
       ]
     },
     {
-      "name": "Additional public status page",
-      "price_raw": "$15",
-      "amount": 15.0,
+      "name": "IS2",
+      "price_raw": "$12.09",
+      "amount": 12.09,
       "currency": "USD",
       "period": "month",
       "features": [],
       "slot_prices": [
-        15.0
+        12.09
       ]
     },
     {
-      "name": "Additional 1,000 subscribers",
-      "price_raw": "$40",
-      "amount": 40.0,
+      "name": "AM2",
+      "price_raw": "$13.49",
+      "amount": 13.49,
       "currency": "USD",
       "period": "month",
       "features": [],
       "slot_prices": [
-        40.0
+        13.49
       ]
     },
     {
-      "name": "Per phone number",
-      "price_raw": "$250",
-      "amount": 250.0,
+      "name": "IS4",
+      "price_raw": "$24.18",
+      "amount": 24.18,
       "currency": "USD",
       "period": "month",
       "features": [],
       "slot_prices": [
-        250.0
+        24.18
       ]
     },
     {
-      "name": "Nano",
-      "price_raw": "$25",
-      "amount": 25.0,
+      "name": "AM4",
+      "price_raw": "$26.97",
+      "amount": 26.97,
       "currency": "USD",
       "period": "month",
       "features": [],
       "slot_prices": [
-        25.0
+        26.97
       ]
     },
     {
-      "name": "Micro",
-      "price_raw": "$100",
-      "amount": 100.0,
+      "name": "IS8",
+      "price_raw": "$48.83",
+      "amount": 48.83,
       "currency": "USD",
       "period": "month",
       "features": [],
       "slot_prices": [
-        100.0
+        48.83
       ]
     },
     {
-      "name": "Mega",
-      "price_raw": "$210",
-      "amount": 210.0,
+      "name": "AM8",
+      "price_raw": "$53.94",
+      "amount": 53.94,
       "currency": "USD",
       "period": "month",
       "features": [],
       "slot_prices": [
-        210.0
+        53.94
       ]
     },
     {
-      "name": "Tera",
-      "price_raw": "$420",
-      "amount": 420.0,
+      "name": "IS12",
+      "price_raw": "$73.47",
+      "amount": 73.47,
       "currency": "USD",
       "period": "month",
       "features": [],
       "slot_prices": [
-        420.0
+        73.47
       ]
     },
     {
-      "name": "Nano",
-      "price_raw": "$38",
-      "amount": 38.0,
+      "name": "AM12",
+      "price_raw": "$81.84",
+      "amount": 81.84,
       "currency": "USD",
       "period": "month",
       "features": [],
       "slot_prices": [
-        38.0
+        81.84
       ]
     },
     {
-      "name": "Micro",
-      "price_raw": "$150",
-      "amount": 150.0,
+      "name": "IS16",
+      "price_raw": "$99.05",
+      "amount": 99.05,
       "currency": "USD",
       "period": "month",
       "features": [],
       "slot_prices": [
-        150.0
+        99.05
       ]
     },
     {
-      "name": "Mega",
-      "price_raw": "$315",
-      "amount": 315.0,
+      "name": "AM16",
+      "price_raw": "$109.74",
+      "amount": 109.74,
       "currency": "USD",
       "period": "month",
       "features": [],
       "slot_prices": [
-        315.0
+        109.74
       ]
     },
     {
-      "name": "Tera",
-      "price_raw": "$630",
-      "amount": 630.0,
+      "name": "IS32",
+      "price_raw": "$199.49",
+      "amount": 199.49,
       "currency": "USD",
       "period": "month",
       "features": [],
       "slot_prices": [
-        630.0
+        199.49
       ]
     },
     {
-      "name": "Nano",
-      "price_raw": "$88",
-      "amount": 88.0,
+      "name": "AM32",
+      "price_raw": "$221.81",
+      "amount": 221.81,
       "currency": "USD",
       "period": "month",
       "features": [],
       "slot_prices": [
-        88.0
+        221.81
       ]
     },
     {
-      "name": "Micro",
-      "price_raw": "$350",
-      "amount": 350.0,
+      "name": "Cloud",
+      "price_raw": "$6.05",
+      "amount": 6.05,
       "currency": "USD",
       "period": "month",
       "features": [],
       "slot_prices": [
-        350.0
+        6.05
       ]
     },
     {
-      "name": "Mega",
-      "price_raw": "$735",
-      "amount": 735.0,
+      "name": "PG1",
+      "price_raw": "$53.23",
+      "amount": 53.23,
       "currency": "USD",
       "period": "month",
       "features": [],
       "slot_prices": [
-        735.0
+        53.23
       ]
     },
     {
-      "name": "Tera",
-      "price_raw": "$1,470",
-      "amount": 1470.0,
+      "name": "PG2",
+      "price_raw": "$107.52",
+      "amount": 107.52,
       "currency": "USD",
       "period": "month",
       "features": [],
       "slot_prices": [
-        1470.0
+        107.52
       ]
     },
     {
-      "name": "Included",
-      "price_raw": "$0.15",
-      "amount": 0.15,
+      "name": "PG3",
+      "price_raw": "$309.91",
+      "amount": 309.91,
       "currency": "USD",
       "period": "month",
       "features": [],
       "slot_prices": [
-        0.15
+        309.91
+      ]
+    },
+    {
+      "name": "PG4",
+      "price_raw": "$613.62",
+      "amount": 613.62,
+      "currency": "USD",
+      "period": "month",
+      "features": [],
+      "slot_prices": [
+        613.62
+      ]
+    },
+    {
+      "name": "PG5",
+      "price_raw": "$1,214.96",
+      "amount": 1214.96,
+      "currency": "USD",
+      "period": "month",
+      "features": [],
+      "slot_prices": [
+        1214.96
       ]
     }
   ],

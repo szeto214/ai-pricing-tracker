@@ -6,9 +6,9 @@
   "url": "https://clerk.com/pricing",
   "final_url": "https://clerk.com/pricing",
   "parser_version": 4,
-  "content_hash": "87319fce771361b63a772e7f0fb1961f1eea873c50bfd5f41b6b4a52ced26ac3",
-  "raw_hash": "83c0fcfb9e953cd1408cc1da982b9df1142f4b0d3114470d6311f59939691c1f",
-  "text_bytes": 14407,
+  "content_hash": "31f8d3a6306e715a211cd0a4a266dd4ce2b08587414b9d89a3485c90b00b1cfa",
+  "raw_hash": "1f8ffa807e372fc0023293aa09878ebf5d2fb4baca0ab8692fb0597dca9d4d19",
+  "text_bytes": 14411,
   "currency_hints": [],
   "extractor": "jsonld",
   "confidence": "medium",
@@ -69,7 +69,7 @@
           "Unlimited"
         ],
         [
-          "Included MRUs A user is counted as retained when they return 24+ hours after signing up.",
+          "Included MRUs A user counts as retained when they return at least 24 hours after signing up.",
           "50,000 per app",
           "50,000 MRUs included per app 50,001 - 100,000 $0.02/mo each 100,001 - 1,000,000 $0.018/mo each 1,000,001 - 10,000,000 $0.015/mo each 10,000,001+ $0.012/mo each",
           "50,000 MRUs included per app 50,001 - 100,000 $0.02/mo each 100,001 - 1,000,000 $0.018/mo each 1,000,001 - 10,000,000 $0.015/mo each 10,000,001+ $0.012/mo each"

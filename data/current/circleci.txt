@@ -261,7 +261,7 @@ Up to
 6,000 build minutes
 Number of build minutes when using a small Docker resource class
 Up to 5 active users/month
-Docker, Windows, Linux, Arm, macOS, self hosted runners
+Docker, Windows, Linux, Arm, macOS, self-hosted runners
 30x concurrency
 Performance
 Our most flexible plan. Pay only for what you use.
@@ -672,7 +672,7 @@ Performance
 Scale
 Self-hosted runner
 ?
-The amount of concurrent tasks per self-hosted runner is restricted by plan.
+The maximum number of tasks that can run at once across all your self-hosted runners. CircleCI doesn’t charge per build minute on self-hosted runners.
 5
 20
 Unlimited
@@ -790,6 +790,11 @@ Concurrent job runs refers to the number of jobs that can run simultaneously wit
 For example, say you have a workflow with 10 jobs that each take 5 minutes to run. If you are limited to 1x concurrency, each of these jobs runs sequentially, and the workflow completes in 50 minutes. With scaling concurrency, you can run all 10 jobs concurrently (at the same time), and the workflow completes in 5 minutes. In both cases, your total usage time is 50 minutes since you used 10 machines for 5 minutes each. With usage-based pricing, that means you pay the same amount either way, but if you maximize your concurrency, you save 45 minutes of time waiting for your workflow to complete.
 What is self-hosted runner concurrency?
 Self-hosted runner concurrency is the amount of runner tasks that can be run at the same time. This applies to both machine and container runner. For example, CircleCI customers on the Free plan have 5 concurrent tasks that can be used for machine and container runner.
+How are self-hosted runners billed?
+Runner compute doesn’t use credits. CircleCI doesn’t charge per build minute on self-hosted runners.
+Jobs on runners can still use storage and network. Restoring caches and workspaces to a runner counts as network egress, and saving caches, workspaces, test results and artifacts counts as storage. Usage above your plan’s monthly allowance is billed at 420 credits per GB.
+Self-hosted runner concurrency depends on your plan. Free runs up to 5 tasks at once, Performance up to 20, and Scale has no limit. Your organization needs at least one credit to use runners.
+Learn more about self-hosted runners
 How is network egress measured?
 Network egress is triggered by restoring caches and workspaces to self-hosted runners.
 Any egress triggered by our cloud executors is not passed on to the customer.

@@ -1,7 +1,50 @@
 Models
+Microsoft: Azure LLM Speech
+Azure LLM Speech
+123K characters
+Microsoft Azure LLM Speech is a multimodal fast transcription model supporting 100+ languages with segment and word-level timestamps, speaker diarization, and custom phrase lists.
+by
+microsoft
+Dec 2, 2026
+$0.36/hour
+Amazon Ergo
+Amazon Ergo
+118B tokens
+Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights are open, so you can download, self-host and fine-tune it.
+by
+amazon
+Dec 1, 2026
+1.05M context
+$1/M input
+tokens
+$3/M output
+tokens
+ScaleDown: Toolcall (free)
+Toolcall (free)
+62.7B tokens
+Toolcall is a Constrained Decoding Model (CDM) from ScaleDown. ScaleDown Toolcall is constrained to the tools you supply, so it never generates text or content: it only returns the tool call to make, with arguments that conform to each tool's JSON Schema, in the standard OpenAI / OpenRouter tool_calls format. It does not run the tools; your application does. Pass tools, and optionally tool_choice (auto, required, or a specific function). It returns exactly one tool call; parallel tool calls are not supported, and tool_choice 'none' is not supported.
+by
+scaledown
+Dec 1, 2026
+1M context
+$0/M input
+tokens
+$0/M output
+tokens
+LiquidAI: d1.3-ultra
+d1.3-ultra
+2.81B tokens
+d1.3-ultra is Liquid AI's most capable omnimodal decision model. It is suited for complex classification, multimodal understanding, information extraction, and high-stakes automated decision-making.
+by
+liquid
+Nov 30, 2026
+$0.042/M input
+tokens
+$0/M output
+tokens
 Google: Gemini Hydrogen Latest
 Gemini Hydrogen Latest
-7.49M tokens
+1.6B tokens
 This model always redirects to the latest model in the Gemini Hydrogen family.
 by
 google
@@ -13,20 +56,19 @@ $7.50/M output
 tokens
 Google: Gemini Carbon Latest
 Gemini Carbon Latest
-50% off
-24M tokens
+1.4B tokens
 This model always redirects to the latest model in the Gemini Carbon family.
 by
 google
 Nov 30, 2026
 1.05M context
-$2/M input
+$4/M input
 tokens
-$10/M output
+$20/M output
 tokens
 Google: Gemini Neon Latest
 Gemini Neon Latest
-96.8M tokens
+5.8B tokens
 This model always redirects to the latest model in the Gemini Neon family.
 by
 google
@@ -38,7 +80,7 @@ $15/M output
 tokens
 MoonshotAI: Kimi Pro Latest
 Kimi Pro Latest
-411M tokens
+3.09B tokens
 This model always redirects to the latest model in the Kimi Pro family.
 by
 moonshotai
@@ -50,7 +92,7 @@ $8.152/M output
 tokens
 StepFun: Step 5
 Step 5
-2.68B tokens
+11.3B tokens
 Step 5 is StepFun’s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B total parameters. Compared with Step 5 Preview, it delivers stronger performance in software engineering and professional knowledge work while using substantially fewer output tokens and reducing task costs. Step 5 also brings improved design capabilities to frontend development and interactive applications, alongside significant advances in scientific reasoning, cybersecurity, and AI research. It is designed for complex, long-running tasks that require reasoning, tool use, and iterative execution.
 by
 stepfun
@@ -62,8 +104,8 @@ $2.70/M output
 tokens
 Ant Digital: LingDT Decision Fast 1.0 (free)
 LingDT Decision Fast 1.0 (free)
-200M tokens
-LingDT Decision Fast 1.0 is a Ling-based decision model from Ant Digital. It is suited for software engineering decision tasks such as classifying, scoring, and yes/no judgments over code and text, and returns calibrated probabilities instead of generated text. It answers choice, score, and yes/no questions, and can also extract text spans with confidence values for up to 96 named fields in a single request.
+281M tokens
+LingDT Decision Fast 1.0 is a Ling-based decision model from Ant Digital. It is suited for software engineering decision tasks such as classifying, scoring, and yes/no judgments over code and text, and returns calibrated probabilities instead of generated text. It answers choice, score, and yes/no questions, and can also extract text spans with confidence values for up to 96 named fields in a single request. Context limits are 32,768 tokens per question and 65,536 tokens total across multiple questions in a single request.
 by
 antdigital
 Nov 26, 2026
@@ -73,7 +115,7 @@ $0/M output
 tokens
 inclusionAI: LingSante 3.1 Air VL
 LingSante 3.1 Air VL
-3.79B tokens
+4B tokens
 LingSante 3.1 Air VL is inclusionAI's medical vision-language model, a 124B total / 5.5B active MoE. It takes text and up to 16 images (scans, skin and meal photos, lab reports) and returns careful, structured answers for imaging report drafts, health questions, clinical Q&A and medical agents with tool calling and JSON output. Thinking is on by default. It is a research model, not a medical device, so qualified professionals should review its output.
 by
 inclusionai
@@ -85,7 +127,7 @@ $0.18/M output
 tokens
 ByteDance Seed: Seed-TTS 3.0
 Seed-TTS 3.0
-1.14M tokens
+1.37M tokens
 Seed-TTS 3.0 is ByteDance Seed's streaming text-to-speech model. It generates natural speech from plain text with support for inline audio tags, delivery instructions, and speed control across MP3, PCM, and WAV output formats. Billed per input character (with Han characters counted as 2 characters).
 by
 bytedance-seed
@@ -93,7 +135,7 @@ Nov 25, 2026
 $20/M characters
 inclusionAI: Ling 3.2 Air
 Ling 3.2 Air
-35.8M tokens
+169M tokens
 Ling-3.2-air is an open-weight, native multimodal model from inclusionAI designed to combine computational efficiency with strong reasoning, workflow automation, and professional document understanding. It employs a hybrid-linear Mixture-of-Experts (MoE) architecture with 124B total parameters and 5.5B activated parameters, supporting a 256K context window alongside text, image, and video inputs. Building on Ling-3.0-flash-VL, the model delivers substantial improvements in agentic capabilities, achieving 61% on AutomationBench-AA, a 1340 Elo rating on AA-Briefcase v1.1, and a 27% pass rate on Terminal-Bench 4.0. It also demonstrates capabilities in quantitative data analysis and legal reasoning, achieving an 87.7% criterion pass rate on Harvey LAB-AA v1.1 and an overall score of 23 on the Artificial Analysis Intelligence Index v5.0.1.
 by
 inclusionai
@@ -106,7 +148,7 @@ tokens
 Upstage: Solar Pro 4 Contributor
 Solar Pro 4 Contributor
 70% off
-5.22B tokens
+6.21B tokens
 Solar Pro 4 Contributor is the same Solar Pro 4 model from Upstage, offered at a lower rate in exchange for allowing Upstage to use interaction data to improve its models. It has a 524K context window and is built for long-horizon tasks and agentic workflows, with strong capabilities in office productivity, document-intensive work, and coding. Prompts and completions sent to this model may be used by Upstage to improve its models. For the standard version that doesn't allow training on your data, see
 Solar Pro 4
 .
@@ -118,11 +160,12 @@ $0.09/M input
 tokens
 $0.36/M output
 tokens
-Upstage: Solar Mini 4.5 (Preview)
-Solar Mini 4.5 (Preview)
+Upstage: Solar Mini 4.5
+Solar Mini 4.5
 90% off
-147B tokens
-Programming (#48)
+198B tokens
+Programming (#45)
+Trivia (#37)
 Solar Mini 4.5 is Upstage's compact language model, built on a proprietary mixture-of-experts architecture with 35B total and 3B active parameters and a 524K context window. It is a step up from Solar Mini 4 in agentic performance, aimed at agentic use cases where response speed and cost matter. When using BYOK with ZDR enforcement, the Console API key must belong to a ZDR-enabled Upstage organization. Contact Upstage to enable ZDR on your org.
 by
 upstage
@@ -134,7 +177,7 @@ $0.04/M output
 tokens
 Xiaomi: MiMo-V2.6-Flash-MOPD
 MiMo-V2.6-Flash-MOPD
-7.18B tokens
+8.24B tokens
 MiMo-V2.6-Flash-MOPD is an updated checkpoint of Xiaomi's MiMo-V2.6-Flash, a Mixture-of-Experts model with 309B total and 15B active parameters, a 1M-token context window, and native multimodal input. It adds a multi-teacher on-policy distillation pass on top of the RL checkpoint that reduces repeated tool calls in agentic workflows, where the earlier checkpoint could reissue the same or near-identical calls without making progress.
 by
 xiaomi
@@ -146,11 +189,11 @@ $1/M output
 tokens
 Thinking Machines: Inkling 2 Mini
 Inkling 2 Mini
-482B tokens
+509B tokens
 Programming (#41)
-Science (#40)
-Technology (#37)
-Trivia (#15)
+Science (#35)
+Technology (#36)
+Trivia (#17)
 Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared weights, so it does more computation per token than its size suggests while staying small enough to run on a laptop or a single workstation GPU. It is the smallest model in the second Inkling generation, below
 Inkling 2 Small
 , and is suited for agentic and tool-use systems, coding assistants, chatbots and retrieval-augmented generation, with English and general multilingual support.
@@ -161,69 +204,6 @@ Nov 21, 2026
 $0.02625/M input
 tokens
 $0.105/M output
-tokens
-RadixArk: DaisyRose 27B
-DaisyRose 27B
-25% off
-4.35B tokens
-DaisyRose 27B is an open-weight multimodal reasoning model from RadixArk, trained from
-Qwen3.8 27B
-using reinforcement learning only on long-horizon agent tasks, with no supervised fine-tuning or distillation. It is aimed at agentic coding, multi-step reasoning, and instruction following. It is a 27.8B-parameter dense model that accepts text and image input, returns text, and has a 262K-token context window. Thinking is on by default and can be disabled. It keeps the base model's architecture, tokenizer, and chat template, and is released under the Apache 2.0 license.
-by
-radixark
-Nov 21, 2026
-262K context
-$0.15/M input
-tokens
-$1.875/M output
-tokens
-Perplexity: Embed V2 Context 0.6B
-Embed V2 Context 0.6B
-4.22B tokens
-pplx-embed-v2-context-0.6b is a compact multimodal contextual embedding model from Perplexity for retrieval over text, images, and visual documents. It is the cost-efficient sibling of
-pplx-embed-v2-context-9b
-and is suited for high-volume RAG and search indexing where chunks of the same document should be embedded with their surrounding context in view: pass a document as an ordered list of chunks and each chunk's embedding reflects the whole document, or embed strings individually for standard dense retrieval. Queries and documents use separate
-input_type
-modes, so send
-query
-for search queries and
-document
-for the content being indexed. It returns 1024-dimensional vectors that share an embedding space with the 9B model's 1024-dimensional prefix, so documents indexed with one model can be queried with the other. Image input is accepted in document mode only.
-by
-perplexity
-Nov 20, 2026
-$0.02/M tokens
-Perplexity: Embed V2 Context 9B
-Embed V2 Context 9B
-847M tokens
-pplx-embed-v2-context-9b is a multimodal contextual embedding model from Perplexity for retrieval over text, images, and visual documents. It is the larger of the two v2 context models and is suited for RAG and search pipelines where chunks of the same document should be embedded with their surrounding context in view: pass a document as an ordered list of chunks and each chunk's embedding reflects the whole document, or embed strings individually for standard dense retrieval. Queries and documents use separate
-input_type
-modes, so send
-query
-for search queries and
-document
-for the content being indexed. It returns 2048-dimensional vectors by default and accepts
-dimensions: 1024
-, whose prefix shares an embedding space with
-pplx-embed-v2-context-0.6b
-, so documents indexed with one model can be queried with the other. Image input is accepted in document mode only.
-by
-perplexity
-Nov 20, 2026
-$0.12/M tokens
-Baseten: Groundhog 1
-Groundhog 1
-2.26B tokens
-Translation (#33)
-Groundhog 1 is a decision model from Base Labs, Baseten's research team, built on Gemma 4 26B A4B, a mixture-of-experts model with 4B active parameters. Given a state (text, JSON, or images) and typed questions (yes/no, multiple choice, or ordinal score), it returns a calibrated probability for every option in a single forward pass, with no text generation. It is TypeSafe System One compatible and suits high-volume classification, routing, and guardrail checks. Its larger sibling is
-Bison 1
-.
-by
-baseten
-Nov 20, 2026
-$0.035/M input
-tokens
-$0/M output
 tokens
 Compare
 Discover Models

@@ -6,9 +6,9 @@
   "url": "https://suno.com/pricing",
   "final_url": "https://suno.com/pricing",
   "parser_version": 4,
-  "content_hash": "0d6c0cb4e1667f1e6804a73345bb3604e16569dd12113c90b2be1073178dd981",
-  "raw_hash": "a51e7823b2edc69b3f4c7e69086a771e24f7bc79c6838cfc631654bbc9f07605",
-  "text_bytes": 6597,
+  "content_hash": "dbe24ffa02d661ed2a7e15dfa7d362a96c867323c9a4e28942f7358a294f2bd7",
+  "raw_hash": "dca423d200e83d34775b4c634313e5825e5a21457a6512ab6f5fc57156bbf8b0",
+  "text_bytes": 6432,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -55,7 +55,7 @@
       ],
       "slot_prices": [
         10.0,
-        5.6
+        8.0
       ]
     },
     {
@@ -82,7 +82,7 @@
       ],
       "slot_prices": [
         30.0,
-        16.8
+        24.0
       ]
     },
     {
@@ -110,7 +110,7 @@
       ],
       "slot_prices": [
         120.0,
-        70.0
+        100.0
       ]
     }
   ],

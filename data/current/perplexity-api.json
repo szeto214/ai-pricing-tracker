@@ -6,13 +6,24 @@
   "url": "https://docs.perplexity.ai/getting-started/pricing",
   "final_url": "https://docs.perplexity.ai/docs/getting-started/pricing",
   "parser_version": 4,
-  "content_hash": "b95e054af5b35dddaaa10a77fa31e1950f61707c15b6ee7f1f274848eabeae07",
-  "raw_hash": "abd1686be2c765a03c6966de559ca049bbd9ece079b7c40590094dee42f563c2",
-  "text_bytes": 12236,
+  "content_hash": "bdcedabec9e8f3b71b08abb636a68cfbd83ae3528d902aab60ede67feec2ea98",
+  "raw_hash": "fd5dec4bb37a4453b005d7ecd91f16f934fa167ec1bf35978fbf07abbca8bd81",
+  "text_bytes": 12270,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
   "plans": [
+    {
+      "name": "For supported OpenAI models,",
+      "price_raw": "$0.00",
+      "amount": 0.0,
+      "currency": "USD",
+      "period": null,
+      "features": [],
+      "slot_prices": [
+        0.0
+      ]
+    },
     {
       "name": "web_search",
       "price_raw": "$0.0025",
@@ -222,17 +233,6 @@
       "slot_prices": [
         0.12,
         0.42
-      ]
-    },
-    {
-      "name": "pplx-embed-v1-0.6b",
-      "price_raw": "$0.004",
-      "amount": 0.004,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": [
-        0.004
       ]
     }
   ],

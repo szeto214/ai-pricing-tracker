@@ -6,13 +6,25 @@
   "url": "https://openrouter.ai/models",
   "final_url": "https://openrouter.ai/models",
   "parser_version": 4,
-  "content_hash": "401f72b0bc4a1af251cb493bcdef5000f3d695b005169fd74b28be431d37d766",
-  "raw_hash": "335b1e3755a53ffc0f55517525dc1e4f6cf6766baceb6928cff5b7eb8f020d3f",
-  "text_bytes": 10203,
+  "content_hash": "5b308dce7f84dae569981ad375de75dc0fadfb4e66d7e1ccff93b1a38c268543",
+  "raw_hash": "56fb2da03ed5e9a890e588d29bf53c94f536144eeb781000e971f8763118eb09",
+  "text_bytes": 8635,
   "currency_hints": [],
-  "extractor": "none",
-  "confidence": "none",
-  "plans": [],
+  "extractor": "dom",
+  "confidence": "low",
+  "plans": [
+    {
+      "name": "Microsoft: Azure LLM Speech",
+      "price_raw": "$0.36",
+      "amount": 0.36,
+      "currency": "USD",
+      "period": "hour",
+      "features": [],
+      "slot_prices": [
+        0.36
+      ]
+    }
+  ],
   "models": [],
   "tables": [],
   "extract_errors": []

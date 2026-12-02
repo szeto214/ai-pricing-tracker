@@ -63,7 +63,7 @@ Notion Agent
 AI agents handle repetitive tasks autonomously, so your team doesn’t have to.
 Custom Agents
 Automate your meeting notes and follow-ups, no bot needed
-AI Meeting Notes
+Notion Notetaker
 Search across connected apps like Slack, Github & more
 Enterprise Search
 Beta
@@ -190,7 +190,7 @@ Custom
 Chat about anything, generate and edit docs, autofill databases, and find answers across your Notion workspace.
 Notion Agent (chat, generate, autofill, translate)
 Automatically transcribes your meetings, along with a helpful summary.
-Meeting notes
+Notetaker
 Reusable instructions for agents, shared with your teams.
 Skills library
 Find quick answers using info across your Notion workspace, and connected tools like Slack, Microsoft Teams, GitHub and more.
@@ -307,7 +307,7 @@ Guest invite requests
 Control over when pages are deleted from Trash, and how long they are retained afterward.
 Custom data retention settings
 Admins can auto-delete AI meeting transcripts on a customizable schedule to meet your data retention policies.
-AI Meeting Notes transcript deletion
+Notetaker transcript deletion
 Support
 We’re always around to help. Just click the ( ? ) button at the bottom left on desktop, or tap “Help & support” if you’re on mobile.
 Priority support
@@ -342,6 +342,12 @@ here →
 What happens when I go over the block storage limit on a Free Plan?
 If you’re using a Free Plan workspace, you’ll be able to add a limited number of blocks before you have to upgrade.
 When you reach the limit, you can still read, edit, and organize existing content blocks as usual, but you won’t be able to add new content blocks.
+How do AI credits work?
+Every Business and Enterprise seat comes with two types of monthly credits for each seat:
+Standard credits cover work where Notion picks the model with “Auto”: Notion Agent, Database Autofill, and AI features like writing and translation
+Select credits cover work where you pick the model, and Custom Agents you own
+Admins can buy Notion credits for the workspace and can be used for shared Custom Agents, Workers, high credit consumption models, and anything beyond the included credits.
+Learn more→
 Do you offer student discounts?
 The Plus Plan (with a 1-member limit) is free for students and educators. Compared to the Free Plan, you’ll be able to add more guests, have access to more version history, and upload larger files.
 Just sign up with your school email address and you’ll immediately gain access to these features. Thousands of school email domains are eligible, not just .edu!

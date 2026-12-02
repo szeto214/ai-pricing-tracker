@@ -58,7 +58,11 @@ priority
 google/gemini-3.7-flash
 and
 google/gemini-3.8-flash
-apply through December 31, 2026.
+apply through December 31, 2026. Through December 15, 2026, the Orchestrator API bills
+perplexity/deepseek-v4.1-flash
+and
+perplexity/glm-5.3-flash
+at $0.00 per million tokens.
 Agent API Pricing
 The Agent API charges for model tokens and tool calls. The catalog includes models from OpenAI, Anthropic, Google, xAI, Z.AI, DeepSeek, Moonshot AI, NVIDIA, and Perplexity.
 Model Pricing
@@ -70,11 +74,7 @@ and
 priority
 service tiers
 scale token rates by 0.5× and 2×, respectively, on models that list those tiers.
-The introductory rates for
-google/gemini-4-argon
-and
-google/gemini-4-carbon
-apply through November 30, 2026. The listed rates for
+The listed rates for
 google/gemini-3.7-flash
 and
 google/gemini-3.8-flash

@@ -6,9 +6,9 @@
   "url": "https://zapier.com/pricing",
   "final_url": "https://zapier.com/pricing",
   "parser_version": 4,
-  "content_hash": "2ad796cd5c48a14e2fd34a80d1b40eda2827f7f6bf7e4ff321d8ae2d36cf5bec",
-  "raw_hash": "ebd4359c85d671f533ba3399487c44b2f2b729d1a428f5e966bc1b50300a01f9",
-  "text_bytes": 18656,
+  "content_hash": "14e2f73f8427e2ecd5dfdb1700914c542aefd9b1efa7f7aa29a6c10021b40785",
+  "raw_hash": "bf9a981d9b29883828925109d3be0acadf5a8f06b26231feca8af61182412a45",
+  "text_bytes": 13716,
   "currency_hints": [
     "AUD",
     "BRL",
@@ -16,20 +16,14 @@
     "CHF",
     "EUR",
     "GBP",
-    "HK$",
     "HKD",
     "INR",
     "JPY",
     "MXN",
     "NZD",
-    "R$",
     "SEK",
     "SGD",
-    "USD",
-    "£",
-    "¥",
-    "€",
-    "₹"
+    "USD"
   ],
   "extractor": "dom",
   "confidence": "medium",
@@ -41,10 +35,10 @@
       "currency": "USD",
       "period": "month",
       "features": [
-        "Zapier automation platform",
-        "Unlimited Zaps, Tables, and Forms",
-        "Two-step Zaps",
-        "Zapier Copilot*"
+        "Next Gen Zaps Beta",
+        "Zapier MCP",
+        "Zapier SDK Beta",
+        "Two-step Zaps"
       ],
       "slot_prices": [
         0.0
@@ -58,11 +52,10 @@
       "period": "month",
       "features": [
         "Multi-step Zaps",
-        "Unlimited premium apps",
+        "Unlimited Premium apps",
         "Webhooks",
-        "Email and live chat** support",
-        "AI fields",
-        "Conditional form logic"
+        "Agentic Management NEW",
+        "Email and live chat* support"
       ],
       "slot_prices": [
         19.99
@@ -83,83 +76,6 @@
       ],
       "slot_prices": [
         69.0
-      ]
-    },
-    {
-      "name": "Agents Free",
-      "price_raw": "Free",
-      "amount": 0.0,
-      "currency": null,
-      "period": "month",
-      "features": [
-        "400 activities per month",
-        "Live data sources",
-        "Web browsing",
-        "Interact with your agents in the Chrome Extension"
-      ],
-      "slot_prices": []
-    },
-    {
-      "name": "Agents Pro",
-      "price_raw": "$400",
-      "amount": 400.0,
-      "currency": "USD",
-      "period": "month",
-      "features": [
-        "1,500 activities per month",
-        "Live data sources",
-        "Web browsing",
-        "Interact with your agents in the Chrome extension"
-      ],
-      "slot_prices": [
-        400.0
-      ]
-    },
-    {
-      "name": "Chatbots Free",
-      "price_raw": "Free",
-      "amount": 0.0,
-      "currency": null,
-      "period": null,
-      "features": [
-        "Build up to 2 chatbots",
-        "Create custom directives",
-        "Leverage OpenAI's GPT-3.5 model",
-        "Share a public link to your chatbot"
-      ],
-      "slot_prices": []
-    },
-    {
-      "name": "Chatbots Pro",
-      "price_raw": "$160",
-      "amount": 160.0,
-      "currency": "USD",
-      "period": "month",
-      "features": [
-        "Build up to 5 chatbots",
-        "Connect your API key to access more AI models",
-        "Upload 1 knowledge source (1MB text file)",
-        "Embed your chatbot on your website"
-      ],
-      "slot_prices": [
-        160.0
-      ]
-    },
-    {
-      "name": "Chatbots Advanced",
-      "price_raw": "$800",
-      "amount": 800.0,
-      "currency": "USD",
-      "period": "month",
-      "features": [
-        "Build up to 20 chatbots",
-        "Remove Zapier logo",
-        "3 knowledge sources",
-        "View past 30 days of conversations",
-        "Contact us to discuss additional functionality"
-      ],
-      "slot_prices": [
-        800.0
       ]
     }
   ],

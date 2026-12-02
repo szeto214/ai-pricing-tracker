@@ -1,4 +1,7 @@
 Skip to content
+Modal has been independently audited for zero data retention (ZDR) compliance
+Modal has been independently audited for zero data retention (ZDR) compliance
+Learn more
 Product
 Inference
 Serve LLMs, image, video, and audio models, from real-time to batch
@@ -46,47 +49,47 @@ Per second
 GPU Tasks
 Nvidia B300
 $
-0.001972
+0.002497
 / sec
 Nvidia B200
 $
-0.001736
+0.002081
 / sec
 Nvidia H200 SXM
 $
-0.001261
+0.001386
 / sec
 Nvidia H100 SXM5
 $
-0.001097
+0.001192
 / sec
 Nvidia RTX PRO 6000
 $
-0.000842
+0.000942
 / sec
 Nvidia A100, 80 GB
 $
-0.000694
+0.000747
 / sec
 Nvidia A100, 40 GB
 $
-0.000583
+0.000608
 / sec
 Nvidia L40S
 $
-0.000542
+0.000553
 / sec
 Nvidia A10
 $
-0.000306
+0.000275
 / sec
 Nvidia L4
 $
-0.000222
+0.000206
 / sec
 Nvidia T4
 $
-0.000164
+0.000150
 / sec
 CPU
 $

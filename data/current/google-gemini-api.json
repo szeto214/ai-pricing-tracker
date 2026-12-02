@@ -6,9 +6,9 @@
   "url": "https://ai.google.dev/pricing",
   "final_url": "https://aistudio.google.com/docs/pricing",
   "parser_version": 4,
-  "content_hash": "47a536a8c987c2e98f472e459b2766265edcc3574f60c1a44415ce63fafce72b",
-  "raw_hash": "1d3e3bfaea16fcf5b71e36458c8d54204f5970da0e1cc230e4b7b76e649cc171",
-  "text_bytes": 42120,
+  "content_hash": "9e22220b419df3e29c24869ebf901ad74d4ed3948eb1f90eba3b747c573bf6b6",
+  "raw_hash": "1882a0ffa07cb7c7382b776a468410e7795b8b310ace44a47996279f78ca57d5",
+  "text_bytes": 39704,
   "currency_hints": [
     "USD"
   ],
@@ -28,6 +28,28 @@
         "Content used to improve our products *"
       ],
       "slot_prices": []
+    },
+    {
+      "name": "Input price",
+      "price_raw": "$4.00",
+      "amount": 4.0,
+      "currency": "USD",
+      "period": "month",
+      "features": [],
+      "slot_prices": [
+        4.0
+      ]
+    },
+    {
+      "name": "Output price (including thinking tokens)",
+      "price_raw": "$20.00",
+      "amount": 20.0,
+      "currency": "USD",
+      "period": null,
+      "features": [],
+      "slot_prices": [
+        20.0
+      ]
     },
     {
       "name": "Input price",
@@ -171,17 +193,6 @@
       "slot_prices": [
         9.0
       ]
-    },
-    {
-      "name": "Output price (including thinking tokens)",
-      "price_raw": "$1.50",
-      "amount": 1.5,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": [
-        1.5
-      ]
     }
   ],
   "models": [],
@@ -197,17 +208,17 @@
         [
           "Input price",
           "Not available",
-          "$2.00 through November 30, 2026. $4.00 starting December 1, 2026."
+          "$4.00"
         ],
         [
           "Output price (including thinking tokens)",
           "Not available",
-          "$10.00 through November 30, 2026. $20.00 starting December 1, 2026."
+          "$20.00"
         ],
         [
           "Context caching price",
           "Not available",
-          "$0.10 through November 30, 2026. $0.20 starting December 1, 2026. Implicit caching only (explicit caching is not supported)."
+          "$0.20 Implicit caching only (explicit caching is not supported)."
         ],
         [
           "Grounding with Google Search *",
@@ -237,17 +248,17 @@
         [
           "Input price",
           "Not available",
-          "$2.00 through November 30, 2026. $4.00 starting December 1, 2026."
+          "$4.00"
         ],
         [
           "Output price (including thinking tokens)",
           "Not available",
-          "$10.00 through November 30, 2026. $20.00 starting December 1, 2026."
+          "$20.00"
         ],
         [
           "Context caching price",
           "Not available",
-          "$0.10 through November 30, 2026. $0.20 starting December 1, 2026. Implicit caching only (explicit caching is not supported)."
+          "$0.20 Implicit caching only (explicit caching is not supported)."
         ],
         [
           "Grounding with Google Search *",

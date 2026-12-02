@@ -659,16 +659,22 @@ Clusters
 support multi-node workloads and reserved capacity.
 Storage and deployment choices affect total cost, so teams should choose the model that matches workload duration, traffic pattern, and control needs.
 GPU prices per hour on Runpod
-How much does an H100 PCIe cost per hour on Runpod?
-Runpod rents the H100 PCIe at $2.89/hr on Secure Cloud, or from $1.99/hr on Community Cloud, billed per second with no commitment.
-How much does an H100 SXM cost per hour on Runpod?
-Runpod rents the H100 SXM at $4.39/hr on Secure Cloud, or from $2.69/hr on Community Cloud, billed per second with no commitment.
-How much does an A100 PCIe cost per hour on Runpod?
-Runpod rents the A100 PCIe at $2.09/hr on Secure Cloud, or from $1.19/hr on Community Cloud, billed per second with no commitment.
-How much does an A100 SXM cost per hour on Runpod?
-Runpod rents the A100 SXM at $2.19/hr on Secure Cloud, or from $1.39/hr on Community Cloud, billed per second with no commitment.
-How much does an H200 cost per hour on Runpod?
-Runpod rents the H200 at $5.29/hr on Secure Cloud, or from $3.59/hr on Community Cloud, billed per second with no commitment.
+Does Runpod offer spot or preemptible instances?
+No. Runpod sells on-demand pods, billed per second. On-demand resources are dedicated to your pod and cannot be displaced by another customer while it runs.
+How much does the B300 cost per hour on Runpod?
+Runpod rents the B300 at $10.49/hr on Secure Cloud, billed per second with no commitment.
+How much does the B200 cost per hour on Runpod?
+Runpod rents the B200 at $8.99/hr on Secure Cloud, billed per second with no commitment.
+How much does the H100 PCIe cost per hour on Runpod?
+Runpod rents the H100 PCIe at $2.89/hr on Secure Cloud, billed per second with no commitment.
+How much does the H100 SXM cost per hour on Runpod?
+Runpod rents the H100 SXM at $4.39/hr on Secure Cloud, billed per second with no commitment.
+How much does the A100 PCIe cost per hour on Runpod?
+Runpod rents the A100 PCIe at $2.09/hr on Secure Cloud, billed per second with no commitment.
+How much does the A100 SXM cost per hour on Runpod?
+Runpod rents the A100 SXM at $2.19/hr on Secure Cloud, billed per second with no commitment.
+How much does the H200 cost per hour on Runpod?
+Runpod rents the H200 at $5.29/hr on Secure Cloud, billed per second with no commitment.
 Enterprise Contracts
 Need support for larger deployments or custom requirements? For reserved capacity and contract pricing, speak to our enterprise sales team.
 Talk to sales

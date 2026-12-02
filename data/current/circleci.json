@@ -6,9 +6,9 @@
   "url": "https://circleci.com/pricing/",
   "final_url": "https://circleci.com/pricing/",
   "parser_version": 4,
-  "content_hash": "17f65fbf85b73b155fb7278f08c916f67ae0c3813f1054dafcd9f87526a7d52e",
-  "raw_hash": "f0492982afc120e51395b1fa167b5263a9ea6f09138fc5b2eafba6d14ad032dd",
-  "text_bytes": 15749,
+  "content_hash": "3b238df60a6d367307b6e4a6759163760c5462569130245175cf8d376eead8b8",
+  "raw_hash": "331f6b019b09cb60bb46782349af1c0507a61bf2573998d19174cee395468768",
+  "text_bytes": 16470,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -651,7 +651,7 @@
           "Scale"
         ],
         [
-          "Self-hosted runner ? The amount of concurrent tasks per self-hosted runner is restricted by plan.",
+          "Self-hosted runner ? The maximum number of tasks that can run at once across all your self-hosted runners. CircleCI doesn’t charge per build minute on self-host",
           "5",
           "20",
           "Unlimited"

@@ -6,9 +6,9 @@
   "url": "https://www.warp.dev/pricing",
   "final_url": "https://www.warp.dev/pricing",
   "parser_version": 4,
-  "content_hash": "744ac365c17037b2f090da5bb0cbcc886fa87d2de813db6a3f278f1e16c3763e",
-  "raw_hash": "576a7e8f80c2e7362e2ab3d8d86887262faf66e5ba057ed7d869a1bd03b3a2ed",
-  "text_bytes": 14193,
+  "content_hash": "6de6664ab7446f99e94b6ba68ed02f9cc6322e1be36b84ca51dbdc39c06b010e",
+  "raw_hash": "762fef84eaf0fffde0dc0b16b9dbfdfff8c00bdf26881ad1264f2a5e9273dc5d",
+  "text_bytes": 14281,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -54,6 +54,7 @@
         "Warp or self-hosted factory definitions",
         "Warp-hosted Linux, Mac, and Windows cloud sandboxes",
         "Team usage metrics and admin-configurable data controls",
+        "Multi-admin support",
         "SAML-based SSO",
         "Bring your own API keys and custom inference endpoints"
       ],
@@ -205,6 +206,12 @@
           "Included"
         ],
         [
+          "Multi-admin controls",
+          "—",
+          "Included",
+          "Included"
+        ],
+        [
           "Bring your own API keys and custom inference endpoints",
           "—",
           "Included",
@@ -310,6 +317,10 @@
         ],
         [
           "Team usage metrics and admin-configurable data controls",
+          "—"
+        ],
+        [
+          "Multi-admin controls",
           "—"
         ],
         [

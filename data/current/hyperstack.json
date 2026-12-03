@@ -6,9 +6,9 @@
   "url": "https://www.hyperstack.cloud/gpu-pricing",
   "final_url": "https://www.hyperstack.cloud/gpu-pricing",
   "parser_version": 4,
-  "content_hash": "67a6ac0585ca8efa78189df548522ec99f50fc8fb41b4fb40954670f5ea9ae47",
-  "raw_hash": "c2d29810715889f2cc55f2d3bd9bebb43c9d7fbb2d1b3d64eac95626042ef2e2",
-  "text_bytes": 7976,
+  "content_hash": "ecf36eaf4e702d41ac1bb0ae233fcb4684970febdbfada823008fa9083fc5420",
+  "raw_hash": "04d795d00f45fb5ad60cb086f4054d651c9c5cd80bcfb3b7a8edc47f7a6c6d6a",
+  "text_bytes": 10521,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -19,11 +19,7 @@
       "amount": 9.6e-05,
       "currency": "USD",
       "period": "hour",
-      "features": [
-        "The size of your virtual machine",
-        "Any attached volumes",
-        "Current Cloud-SSD storage rates"
-      ],
+      "features": [],
       "slot_prices": [
         9.6e-05
       ]
@@ -38,18 +34,149 @@
       "slot_prices": []
     },
     {
-      "name": "Fine-Tuning",
-      "price_raw": "$0.063",
-      "amount": 0.063,
+      "name": "A100-80G-PCIe",
+      "price_raw": "$1.40",
+      "amount": 1.4,
       "currency": "USD",
-      "period": "minute",
-      "features": [],
+      "period": null,
+      "features": [
+        "1× A100 80G",
+        "100 GB  Disk",
+        "28  vCPUs",
+        "750 GB  E. Storage",
+        "120 GB  RAM"
+      ],
       "slot_prices": [
-        0.063
+        1.4
+      ]
+    },
+    {
+      "name": "A100-80G-PCIe-NVLink",
+      "price_raw": "$1.45",
+      "amount": 1.45,
+      "currency": "USD",
+      "period": null,
+      "features": [
+        "8× A100 80G",
+        "100 GB  Disk",
+        "252  vCPUs",
+        "6,500  E. Storage",
+        "1,920 GB  RAM"
+      ],
+      "slot_prices": [
+        1.45
+      ]
+    },
+    {
+      "name": "H100-80G-PCIe",
+      "price_raw": "$2.70",
+      "amount": 2.7,
+      "currency": "USD",
+      "period": null,
+      "features": [
+        "1× H100 80G",
+        "100 GB  Disk",
+        "28  vCPUs",
+        "750 GB  E. Storage",
+        "180 GB  RAM"
+      ],
+      "slot_prices": [
+        2.7
       ]
     }
   ],
   "models": [],
-  "tables": [],
+  "tables": [
+    {
+      "caption": "",
+      "rows": [
+        [
+          "GPU Model",
+          "Pricing Per Hour"
+        ],
+        [
+          "NVIDIA H200 SXM $5.00",
+          "VRAM (GB) 141 Max pCPUs per GPU 22 Max RAM (GB) per GPU 225"
+        ],
+        [
+          "NVIDIA H100 SXM $3.84",
+          "VRAM (GB) 80 Max pCPUs per GPU 24 Max RAM (GB) per GPU 240"
+        ],
+        [
+          "NVIDIA H100 NVLink $2.80",
+          "VRAM (GB) 80 Max pCPUs per GPU 31 Max RAM (GB) per GPU 180"
+        ],
+        [
+          "NVIDIA H100 $2.70",
+          "VRAM (GB) 80 Max pCPUs per GPU 28 Max RAM (GB) per GPU 180"
+        ],
+        [
+          "NVIDIA RTX Pro 6000 SE $2.10",
+          "VRAM (GB) 96 Max pCPUs per GPU 31 Max RAM (GB) per GPU 180"
+        ],
+        [
+          "NVIDIA A100 SXM $1.75",
+          "VRAM (GB) 80 Max pCPUs per GPU 24 Max RAM (GB) per GPU 120"
+        ],
+        [
+          "NVIDIA A100 NVLink $1.45",
+          "VRAM (GB) 80 Max pCPUs per GPU 31 Max RAM (GB) per GPU 240"
+        ],
+        [
+          "NVIDIA A100 $1.40",
+          "VRAM (GB) 80 Max pCPUs per GPU 28 Max RAM (GB) per GPU 120"
+        ],
+        [
+          "NVIDIA L40 $1.00",
+          "VRAM (GB) 48 Max pCPUs per GPU 28 Max RAM (GB) per GPU 120"
+        ],
+        [
+          "NVIDIA A6000 $0.50",
+          "VRAM (GB) 48 Max pCPUs per GPU 28 Max RAM (GB) per GPU 58"
+        ],
+        [
+          "NVIDIA A4000 $0.15",
+          "VRAM (GB) 16 Max pCPUs per GPU 6 Max RAM (GB) per GPU 24"
+        ],
+        [
+          "NVIDIA B200 $7.00",
+          "VRAM (GB) 192 Max pCPUs per GPU 31 Max RAM (GB) per GPU 256"
+        ],
+        [
+          "NVIDIA B300 $10.00",
+          "VRAM (GB) 288 Max pCPUs per GPU 28 Max RAM (GB) per GPU 240"
+        ]
+      ]
+    },
+    {
+      "caption": "",
+      "rows": [
+        [
+          "GPU Model",
+          "Pricing Per Hour"
+        ],
+        [
+          "n1-cpu-small $0.35",
+          "GPU Cores 4 RAM (GB) 4 ROOT Disk (GB) 100"
+        ],
+        [
+          "n1-cpu-medium $0.65",
+          "GPU Cores 8 RAM (GB) 8 ROOT Disk (GB) 100"
+        ],
+        [
+          "n1-cpu-large $1.30",
+          "GPU Cores 16 RAM (GB) 16 ROOT Disk (GB) 200"
+        ],
+        [
+          "n1-cpu-xlarge $1.90",
+          "GPU Cores 16 RAM (GB) 32 ROOT Disk (GB) 100"
+        ],
+        [
+          "n1-cpu-xxlarge $3.74",
+          "GPU Cores 32 RAM (GB) 64 ROOT Disk (GB) 100"
+        ]
+      ]
+    }
+  ],
   "extract_errors": []
 }

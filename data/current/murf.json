@@ -6,9 +6,9 @@
   "url": "https://murf.ai/pricing",
   "final_url": "https://murf.ai/pricing",
   "parser_version": 4,
-  "content_hash": "d9cb16038614c83410d5b0f0a588bdabaead0fcc31456e143e6daebd46daf79e",
-  "raw_hash": "6a426407055b2cda740439256e333d222a681364f2d56fa6aeafddaaa4c358c8",
-  "text_bytes": 4181,
+  "content_hash": "2430e58bbbd75edbf069916f9b437046cda8120bc41a1ba73464b3fcc239ca28",
+  "raw_hash": "a3c1820c076c1b535cb30b8cad771250958c054f3e370628148285bebc84d10b",
+  "text_bytes": 4183,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -47,7 +47,7 @@
       ]
     },
     {
-      "name": "Speech to Text Beta",
+      "name": "Speech to Text",
       "price_raw": "$0.12",
       "amount": 0.12,
       "currency": "USD",

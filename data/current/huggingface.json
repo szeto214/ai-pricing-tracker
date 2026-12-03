@@ -6,9 +6,9 @@
   "url": "https://huggingface.co/pricing",
   "final_url": "https://huggingface.co/pricing",
   "parser_version": 4,
-  "content_hash": "c5ec3e7bd768d0d9bda426a325f64f02d0c60dd1a1fbe9442f4cb44c5bda701e",
-  "raw_hash": "60ad7ba42bc51de07f851e6d2e241e9f2286e25d9af65097dafc57cc4c44e676",
-  "text_bytes": 22940,
+  "content_hash": "8e464a53ffa55989d04bda86e50e712677287c38e10b0d38643dcf3daba80467",
+  "raw_hash": "ed88bd0bee5b2c657482ce08a45cb05f776badd38f4aa845d5d2401714cfd3d2",
+  "text_bytes": 22596,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -114,14 +114,14 @@
     },
     {
       "name": "Inf2 Neuron",
-      "price_raw": "$0.75",
-      "amount": 0.75,
+      "price_raw": "$1.95",
+      "amount": 1.95,
       "currency": "USD",
       "period": null,
       "features": [],
       "slot_prices": [
-        0.75,
-        540.0
+        1.95,
+        1404.0
       ]
     },
     {
@@ -134,18 +134,6 @@
       "slot_prices": [
         0.5,
         360.0
-      ]
-    },
-    {
-      "name": "NVIDIA RTX PRO 6000",
-      "price_raw": "$2.75",
-      "amount": 2.75,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": [
-        2.75,
-        1980.0
       ]
     },
     {
@@ -584,7 +572,7 @@
       "caption": "",
       "rows": [
         [
-          "Intel Sapphire Rapids aws",
+          "Intel Sapphire Rapids",
           "1",
           "2GB",
           "$0.03 $24"
@@ -614,7 +602,7 @@
           "$0.54 $386"
         ],
         [
-          "Intel Xeon azure",
+          "Intel Xeon",
           "1",
           "2GB",
           "$0.06 $43"
@@ -636,30 +624,6 @@
           "8",
           "16GB",
           "$0.48 $346"
-        ],
-        [
-          "Intel Sapphire Rapids gcp",
-          "1",
-          "2GB",
-          "$0.03 $24"
-        ],
-        [
-          "",
-          "2",
-          "4GB",
-          "$0.07 $48"
-        ],
-        [
-          "",
-          "4",
-          "8GB",
-          "$0.13 $96"
-        ],
-        [
-          "",
-          "8",
-          "16GB",
-          "$0.27 $193"
         ]
       ]
     },
@@ -667,40 +631,16 @@
       "caption": "",
       "rows": [
         [
-          "Inf2 Neuron aws",
-          "x1",
-          "14.5GB",
-          "$0.75 $540"
-        ],
-        [
-          "",
-          "x1-large",
-          "124GB",
+          "Inf2 Neuron",
+          "1",
+          "32GB",
           "$1.95 $1,404"
         ],
         [
           "",
-          "x12",
-          "760GB",
+          "12",
+          "384GB",
           "$12.00 $8,640"
-        ],
-        [
-          "TPU v5e gcp",
-          "1x1",
-          "16GB",
-          "$1.20 $864"
-        ],
-        [
-          "",
-          "2x2",
-          "64GB",
-          "$4.75 $3,420"
-        ],
-        [
-          "",
-          "2x4",
-          "128GB",
-          "$9.50 $6,840"
         ]
       ]
     },
@@ -708,19 +648,19 @@
       "caption": "",
       "rows": [
         [
-          "NVIDIA T4 aws",
+          "NVIDIA T4",
           "1",
-          "14GB",
+          "16GB",
           "$0.50 $360"
         ],
         [
           "",
           "4",
-          "56GB",
+          "64GB",
           "$3.00 $2,160"
         ],
         [
-          "NVIDIA L4 aws",
+          "NVIDIA L4",
           "1",
           "24GB",
           "$0.80 $576"
@@ -732,7 +672,7 @@
           "$3.80 $2,736"
         ],
         [
-          "NVIDIA L40S aws",
+          "NVIDIA L40S",
           "1",
           "48GB",
           "$1.80 $1,296"
@@ -750,7 +690,7 @@
           "$23.50 $16,920"
         ],
         [
-          "NVIDIA A100 aws",
+          "NVIDIA A100",
           "1",
           "80GB",
           "$2.50 $1,800"
@@ -774,7 +714,7 @@
           "$20.00 $14,400"
         ],
         [
-          "NVIDIA H200 aws",
+          "NVIDIA H200",
           "1",
           "141GB",
           "$5.00 $3,600"
@@ -798,31 +738,7 @@
           "$40.00 $28,800"
         ],
         [
-          "NVIDIA B200 aws",
-          "1",
-          "179GB",
-          "$9.25 $6,660"
-        ],
-        [
-          "",
-          "2",
-          "358GB",
-          "$18.50 $13,320"
-        ],
-        [
-          "",
-          "4",
-          "716GB",
-          "$37.00 $26,640"
-        ],
-        [
-          "",
-          "8",
-          "1432GB",
-          "$74.00 $53,280"
-        ],
-        [
-          "NVIDIA RTX PRO 6000 aws",
+          "NVIDIA RTX PRO 6000",
           "1",
           "96GB",
           "$2.75 $1,980"

@@ -6,9 +6,9 @@
   "url": "https://www.firecrawl.dev/pricing",
   "final_url": "https://www.firecrawl.dev/pricing",
   "parser_version": 4,
-  "content_hash": "6cad5012e2bb545de408db6c216911b17ca95f7af7ee2e8f5208f7d333714a28",
-  "raw_hash": "597cbfe3e42189c032b6724a50233227ef163f3a890132c771fda6f9e25a57a8",
-  "text_bytes": 15458,
+  "content_hash": "f1ed713eef5ddddb6b29ba99b8d237fd4c23d5bc67a50c8013f0490185c7b7b8",
+  "raw_hash": "671fa63c0f5e1a3509685bebd670272c04b01325750114c578e4b864a0a79bd9",
+  "text_bytes": 15533,
   "currency_hints": [
     "USD"
   ],
@@ -321,7 +321,7 @@
           "Included"
         ],
         [
-          "Zero Data Retention We keep no scraped content after the request, on approved use cases.",
+          "Zero Data Retention On approved use cases, we keep no scrapes. Search ZDR: anonymized (Firecrawl-only) or end-to-end (no upstream retention), excluding Alexandr",
           "Not available",
           "Not available",
           "Not available",

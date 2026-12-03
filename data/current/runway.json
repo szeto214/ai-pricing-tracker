@@ -6,9 +6,9 @@
   "url": "https://runwayml.com/pricing",
   "final_url": "https://runway.com/pricing",
   "parser_version": 4,
-  "content_hash": "15c66a3225ac7690262d8e0f83b8994243acd5a0221fabe9ed27428e8df28000",
-  "raw_hash": "a3f531a17d4c1fe698c59d5dbe94ef2caf3e653ee0b510dab8fea3261d4cf59b",
-  "text_bytes": 5385,
+  "content_hash": "307d7c78d1b1e118b2445a1b7f54795ac02c25f5ff4acf23f80b26d0b1558491",
+  "raw_hash": "dee074741ea3144af2e86b91b8a0f991dbf0f523f280f6d84a1c3ff6ade267f3",
+  "text_bytes": 5281,
   "currency_hints": [],
   "extractor": "jsonld",
   "confidence": "medium",
@@ -84,9 +84,9 @@
       "rows": [
         [
           "Monthly Yearly -20% off Generations per year",
-          "Standard $12 $8.40 /month 7,500 credits/year Get Standard",
-          "Pro $28 $19.60 /month 27,000 credits/year Get Pro",
-          "Max $76 $53.20 /month 114,000 credits/year Get Max"
+          "Standard $12 /month 7,500 credits/year Get Standard",
+          "Pro $28 /month 27,000 credits/year Get Pro",
+          "Max $76 /month 114,000 credits/year Get Max"
         ],
         [
           "AI video"

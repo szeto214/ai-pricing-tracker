@@ -6,9 +6,9 @@
   "url": "https://modal.com/pricing",
   "final_url": "https://modal.com/pricing",
   "parser_version": 4,
-  "content_hash": "e72202a3a717f52494cb7edf14f2ff58edff5b6ea99f1c55beec69b7a9935ebe",
-  "raw_hash": "b77cffa2ba363a02051d57d30c63bf3ddd9cc4c85e11e505d6ae5966e5e21f30",
-  "text_bytes": 7737,
+  "content_hash": "10c1e8eb4613887c65f733a4483e683b038da4208e809a3f12799c8ab177b41d",
+  "raw_hash": "37b089e77a2f43747416f7c55bfc88ce74c3081c4d1238cfc036076d5cd78e90",
+  "text_bytes": 7809,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -301,7 +301,7 @@
         ],
         [
           "RBAC",
-          "Not included",
+          "Included",
           "Included",
           "Included"
         ],

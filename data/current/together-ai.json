@@ -6,9 +6,9 @@
   "url": "https://www.together.ai/pricing",
   "final_url": "https://www.together.ai/pricing",
   "parser_version": 4,
-  "content_hash": "95951beca8a0f54926176fa6c4d5bfb065ce933dabf72ef8a428cdad40a4edaa",
-  "raw_hash": "e79ef406f8523457fa2027e861f02960883571ba0957a665ce8ff896a97c00e7",
-  "text_bytes": 10186,
+  "content_hash": "3de3095f73cd2699306c4f3e4072069a319dab2fbe9ddb94a2ca49e25911daeb",
+  "raw_hash": "3f3b55c253d350c3ee7b48bc62b0c448e2f8eae4ebff41719e6f6702f4fbbada",
+  "text_bytes": 10235,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -514,18 +514,6 @@
         "kolom 2": {
           "raw": "$65.00",
           "amount": 65.0
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "orpheus tts|k2",
-      "model": "Orpheus TTS",
-      "prices": {
-        "kolom 2": {
-          "raw": "$15.00",
-          "amount": 15.0
         }
       },
       "currency": "USD",
@@ -2067,6 +2055,11 @@
           "$2.50"
         ],
         [
+          "Step 5",
+          "$1.00 $0.10 (cached)",
+          "$2.70"
+        ],
+        [
           "GLM-5.3-Flash",
           "$0.15 $0.03 (cached)",
           "$0.50"
@@ -2190,6 +2183,11 @@
           "Tencent Hy4",
           "$0.83 $0.042 (cached)",
           "$2.50"
+        ],
+        [
+          "Step 5",
+          "$1.00 $0.10 (cached)",
+          "$2.70"
         ],
         [
           "GLM-5.3-Flash",
@@ -2414,10 +2412,6 @@
         [
           "Cartesia Sonic-3",
           "$65.00"
-        ],
-        [
-          "Orpheus TTS",
-          "$15.00"
         ],
         [
           "Kokoro-82M TTS",

@@ -1,7 +1,69 @@
 Models
+Recursive: Flint Latest (free)
+Flint Latest (free)
+This model always redirects to the latest model in the Flint family.
+by
+recursive
+Dec 2, 2026
+262K context
+$0/M input
+tokens
+$0/M output
+tokens
+Recursive: Flint 1.1 (free)
+Flint 1.1 (free)
+1.58B tokens
+Flint 1.1 is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 39.8B total, built for coding agents. It improves agentic coding, multi-turn tool use, and cross-harness generalization over Flint 1.0, and is suited for investigating codebases, fixing bugs, implementing features, and writing tests.
+by
+recursive
+Dec 2, 2026
+262K context
+$0/M input
+tokens
+$0/M output
+tokens
+ByteDance Seed: Seed Audio 1.5
+Seed Audio 1.5
+19K tokens
+Seed Audio 1.5 is ByteDance Seed's audio generation model. From a natural-language text prompt it produces speech, sound effects, and background music in a single request, with timestamp-level control over each. Voice and style can be guided by a preset Seed voice, up to three reference audio clips for voice cloning, or a reference image. It supports 33 languages and up to six minutes of audio per request, with MP3 or PCM output. Suited to audiobooks, voiceovers, games, and similar workloads.
+by
+bytedance-seed
+Dec 2, 2026
+$0.15/minute
+Qwen: Qwen-Audio-3.1-TTS Plus
+Qwen-Audio-3.1-TTS Plus
+160K tokens
+Qwen-Audio-3.1-TTS Plus is a higher-quality text-to-speech model from Alibaba's Qwen team. It supports natural-language style instructions, SSML, and emotion tags for expressive voice broadcasting, audiobook narration, and virtual human applications.
+by
+qwen
+Dec 2, 2026
+$30/M characters
+Qwen: Qwen-Audio-3.1-TTS Flash
+Qwen-Audio-3.1-TTS Flash
+1.45M tokens
+Qwen-Audio-3.1-TTS Flash is a fast, cost-efficient text-to-speech model from Alibaba's Qwen team. It supports natural-language style instructions, emotion and nonverbal tags, and a broad multilingual and dialect system voice catalog for voice broadcasting, audiobooks, and virtual assistants.
+by
+qwen
+Dec 2, 2026
+$0.23/M input
+tokens
+$1.87/M output
+tokens
+Z.ai: GLM 5.4
+GLM 5.4
+153B tokens
+GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities.
+by
+z-ai
+Dec 2, 2026
+1.05M context
+$1.20/M input
+tokens
+$4/M output
+tokens
 Microsoft: Azure LLM Speech
 Azure LLM Speech
-123K characters
+2.07M characters
 Microsoft Azure LLM Speech is a multimodal fast transcription model supporting 100+ languages with segment and word-level timestamps, speaker diarization, and custom phrase lists.
 by
 microsoft
@@ -9,19 +71,21 @@ Dec 2, 2026
 $0.36/hour
 Amazon Ergo
 Amazon Ergo
-118B tokens
+415B tokens
+Programming (#40)
+Technology (#50)
 Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights are open, so you can download, self-host and fine-tune it.
 by
 amazon
 Dec 1, 2026
 1.05M context
-$1/M input
+$0.90/M input
 tokens
-$3/M output
+$2.70/M output
 tokens
 ScaleDown: Toolcall (free)
 Toolcall (free)
-62.7B tokens
+157B tokens
 Toolcall is a Constrained Decoding Model (CDM) from ScaleDown. ScaleDown Toolcall is constrained to the tools you supply, so it never generates text or content: it only returns the tool call to make, with arguments that conform to each tool's JSON Schema, in the standard OpenAI / OpenRouter tool_calls format. It does not run the tools; your application does. Pass tools, and optionally tool_choice (auto, required, or a specific function). It returns exactly one tool call; parallel tool calls are not supported, and tool_choice 'none' is not supported.
 by
 scaledown
@@ -31,9 +95,31 @@ $0/M input
 tokens
 $0/M output
 tokens
+Fish Audio: Transcribe 2 Pro (free)
+Transcribe 2 Pro (free)
+1.51M characters
+Transcribe 2 Pro is Fish Audio's next-generation speech-to-text model, with improved accuracy and multilingual support over Transcribe 1 Pro.
+by
+fish-audio
+Dec 1, 2026
+$0/M input
+tokens
+$0/M output
+tokens
+Fish Audio: S3 Pro (free)
+S3 Pro (free)
+229K tokens
+S3 Pro is Fish Audio's flagship text-to-speech model for low-latency voice agents, with improved naturalness, accuracy and multilingual support over S2.1 Pro.
+by
+fish-audio
+Nov 30, 2026
+$0/M input
+tokens
+$0/M output
+tokens
 LiquidAI: d1.3-ultra
 d1.3-ultra
-2.81B tokens
+11.7B tokens
 d1.3-ultra is Liquid AI's most capable omnimodal decision model. It is suited for complex classification, multimodal understanding, information extraction, and high-stakes automated decision-making.
 by
 liquid
@@ -44,7 +130,7 @@ $0/M output
 tokens
 Google: Gemini Hydrogen Latest
 Gemini Hydrogen Latest
-1.6B tokens
+3.71B tokens
 This model always redirects to the latest model in the Gemini Hydrogen family.
 by
 google
@@ -56,7 +142,7 @@ $7.50/M output
 tokens
 Google: Gemini Carbon Latest
 Gemini Carbon Latest
-1.4B tokens
+2.6B tokens
 This model always redirects to the latest model in the Gemini Carbon family.
 by
 google
@@ -68,7 +154,7 @@ $20/M output
 tokens
 Google: Gemini Neon Latest
 Gemini Neon Latest
-5.8B tokens
+13.5B tokens
 This model always redirects to the latest model in the Gemini Neon family.
 by
 google
@@ -80,7 +166,7 @@ $15/M output
 tokens
 MoonshotAI: Kimi Pro Latest
 Kimi Pro Latest
-3.09B tokens
+6.4B tokens
 This model always redirects to the latest model in the Kimi Pro family.
 by
 moonshotai
@@ -92,7 +178,7 @@ $8.152/M output
 tokens
 StepFun: Step 5
 Step 5
-11.3B tokens
+19.6B tokens
 Step 5 is StepFun’s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B total parameters. Compared with Step 5 Preview, it delivers stronger performance in software engineering and professional knowledge work while using substantially fewer output tokens and reducing task costs. Step 5 also brings improved design capabilities to frontend development and interactive applications, alongside significant advances in scientific reasoning, cybersecurity, and AI research. It is designed for complex, long-running tasks that require reasoning, tool use, and iterative execution.
 by
 stepfun
@@ -101,109 +187,6 @@ Nov 30, 2026
 $1/M input
 tokens
 $2.70/M output
-tokens
-Ant Digital: LingDT Decision Fast 1.0 (free)
-LingDT Decision Fast 1.0 (free)
-281M tokens
-LingDT Decision Fast 1.0 is a Ling-based decision model from Ant Digital. It is suited for software engineering decision tasks such as classifying, scoring, and yes/no judgments over code and text, and returns calibrated probabilities instead of generated text. It answers choice, score, and yes/no questions, and can also extract text spans with confidence values for up to 96 named fields in a single request. Context limits are 32,768 tokens per question and 65,536 tokens total across multiple questions in a single request.
-by
-antdigital
-Nov 26, 2026
-$0/M input
-tokens
-$0/M output
-tokens
-inclusionAI: LingSante 3.1 Air VL
-LingSante 3.1 Air VL
-4B tokens
-LingSante 3.1 Air VL is inclusionAI's medical vision-language model, a 124B total / 5.5B active MoE. It takes text and up to 16 images (scans, skin and meal photos, lab reports) and returns careful, structured answers for imaging report drafts, health questions, clinical Q&A and medical agents with tool calling and JSON output. Thinking is on by default. It is a research model, not a medical device, so qualified professionals should review its output.
-by
-inclusionai
-Nov 26, 2026
-131K context
-$0.06/M input
-tokens
-$0.18/M output
-tokens
-ByteDance Seed: Seed-TTS 3.0
-Seed-TTS 3.0
-1.37M tokens
-Seed-TTS 3.0 is ByteDance Seed's streaming text-to-speech model. It generates natural speech from plain text with support for inline audio tags, delivery instructions, and speed control across MP3, PCM, and WAV output formats. Billed per input character (with Han characters counted as 2 characters).
-by
-bytedance-seed
-Nov 25, 2026
-$20/M characters
-inclusionAI: Ling 3.2 Air
-Ling 3.2 Air
-169M tokens
-Ling-3.2-air is an open-weight, native multimodal model from inclusionAI designed to combine computational efficiency with strong reasoning, workflow automation, and professional document understanding. It employs a hybrid-linear Mixture-of-Experts (MoE) architecture with 124B total parameters and 5.5B activated parameters, supporting a 256K context window alongside text, image, and video inputs. Building on Ling-3.0-flash-VL, the model delivers substantial improvements in agentic capabilities, achieving 61% on AutomationBench-AA, a 1340 Elo rating on AA-Briefcase v1.1, and a 27% pass rate on Terminal-Bench 4.0. It also demonstrates capabilities in quantitative data analysis and legal reasoning, achieving an 87.7% criterion pass rate on Harvey LAB-AA v1.1 and an overall score of 23 on the Artificial Analysis Intelligence Index v5.0.1.
-by
-inclusionai
-Nov 25, 2026
-262K context
-$0.50/M input
-tokens
-$1/M output
-tokens
-Upstage: Solar Pro 4 Contributor
-Solar Pro 4 Contributor
-70% off
-6.21B tokens
-Solar Pro 4 Contributor is the same Solar Pro 4 model from Upstage, offered at a lower rate in exchange for allowing Upstage to use interaction data to improve its models. It has a 524K context window and is built for long-horizon tasks and agentic workflows, with strong capabilities in office productivity, document-intensive work, and coding. Prompts and completions sent to this model may be used by Upstage to improve its models. For the standard version that doesn't allow training on your data, see
-Solar Pro 4
-.
-by
-upstage
-Nov 24, 2026
-524K context
-$0.09/M input
-tokens
-$0.36/M output
-tokens
-Upstage: Solar Mini 4.5
-Solar Mini 4.5
-90% off
-198B tokens
-Programming (#45)
-Trivia (#37)
-Solar Mini 4.5 is Upstage's compact language model, built on a proprietary mixture-of-experts architecture with 35B total and 3B active parameters and a 524K context window. It is a step up from Solar Mini 4 in agentic performance, aimed at agentic use cases where response speed and cost matter. When using BYOK with ZDR enforcement, the Console API key must belong to a ZDR-enabled Upstage organization. Contact Upstage to enable ZDR on your org.
-by
-upstage
-Nov 24, 2026
-524K context
-$0.01/M input
-tokens
-$0.04/M output
-tokens
-Xiaomi: MiMo-V2.6-Flash-MOPD
-MiMo-V2.6-Flash-MOPD
-8.24B tokens
-MiMo-V2.6-Flash-MOPD is an updated checkpoint of Xiaomi's MiMo-V2.6-Flash, a Mixture-of-Experts model with 309B total and 15B active parameters, a 1M-token context window, and native multimodal input. It adds a multi-teacher on-policy distillation pass on top of the RL checkpoint that reduces repeated tool calls in agentic workflows, where the earlier checkpoint could reissue the same or near-identical calls without making progress.
-by
-xiaomi
-Nov 23, 2026
-1.05M context
-$0.50/M input
-tokens
-$1/M output
-tokens
-Thinking Machines: Inkling 2 Mini
-Inkling 2 Mini
-509B tokens
-Programming (#41)
-Science (#35)
-Technology (#36)
-Trivia (#17)
-Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared weights, so it does more computation per token than its size suggests while staying small enough to run on a laptop or a single workstation GPU. It is the smallest model in the second Inkling generation, below
-Inkling 2 Small
-, and is suited for agentic and tool-use systems, coding assistants, chatbots and retrieval-augmented generation, with English and general multilingual support.
-by
-thinkingmachines
-Nov 21, 2026
-1.05M context
-$0.02625/M input
-tokens
-$0.105/M output
 tokens
 Compare
 Discover Models

@@ -6,9 +6,9 @@
   "url": "https://www.synthesia.io/pricing",
   "final_url": "https://www.synthesia.io/pricing",
   "parser_version": 4,
-  "content_hash": "afcefd7475e7e2ef2da79a1b418fdad5b41eb23726491c7646f85a1c08869c4f",
-  "raw_hash": "a3a5674c2171362c9444c2d36cb8a3c585fd2b11ffb5af832e2f88cc3c691839",
-  "text_bytes": 26425,
+  "content_hash": "53f7461ed5eb83c30e08e70ce5fcc86ba498569c5e6baebe686ac787622999e2",
+  "raw_hash": "db881d5c0442ce464b95138ff6a9206134cc46016c06a8a01db12bf5ae401e91",
+  "text_bytes": 26885,
   "currency_hints": [
     "€"
   ],
@@ -57,6 +57,17 @@
       "features": [],
       "slot_prices": [
         1000.0
+      ]
+    },
+    {
+      "name": "Each team member added is",
+      "price_raw": "$20",
+      "amount": 20.0,
+      "currency": "USD",
+      "period": "month",
+      "features": [],
+      "slot_prices": [
+        20.0
       ]
     }
   ],

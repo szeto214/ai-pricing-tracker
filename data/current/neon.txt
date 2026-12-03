@@ -1,5 +1,5 @@
 Skip to main content
-Even senior Postgres developers still make these 5 mistakes
+Learn how to build your software factory on Neon
 Neon
 Discord
 23.5k
@@ -203,7 +203,7 @@ Prepaid credits
 Free during beta
 Compute and egress billed as usual
 500 GB per project included
-then $0.10/GB
+then $0.09/GB
 3 days
 Unlimited
 Billing Support
@@ -238,7 +238,7 @@ Prepaid credits
 Free during beta
 Compute and egress billed as usual
 500 GB per project included
-then $0.10/GB
+then $0.09/GB
 $0.01 per GB
 14 days
 Included
@@ -247,7 +247,7 @@ Available
 Unlimited
 Multiple options
 Last updated on
-November 4, 2026
+December 1, 2026
 Included in every Neon project, on every plan, by default.
 Lakebase Postgres and the backend around it, with high availability and compliance built in.
 High availability.
@@ -436,7 +436,7 @@ Learn how prepaid credits work.
 How much network transfer (egress) is included?
 Public network transfer is counted per project, not per account:
 Free plan: 5 GB per project per month, across up to 100 projects
-Launch and Scale: 500 GB per project per month, then $0.10 per GB
+Launch and Scale: 500 GB per project per month, then $0.09 per GB
 Each project's allowance is shared by everything in it: Postgres, Object Storage, and Functions. Eligible startups can apply for up to $100k in credits through the
 Startup Program
 .

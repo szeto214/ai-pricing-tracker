@@ -78,51 +78,6 @@ No
 A customer-submitted request to Gemini may result in one or
 more queries to Google Search. You will be charged for each individual search
 query performed.
-Gemini 4 Argon
-gemini-4-argon
-Try it in Google AI Studio
-Our efficient Gemini 4 frontier reasoning model. It delivers Gemini 4
-intelligence with faster responses and lower token spend per turn compared to
-Gemini 4 Carbon
-across complex coding, agentic,
-math, and science tasks.
-Gemini 4 Argon is not available on the Free tier. Every token the model processes is counted and billed, including thinking tokens and internal tool system instructions and function declarations when using grounding.
-Standard
-Batch
-Flex
-Priority
-Contributor
-Feature
-Free Tier
-Paid Tier, per 1M tokens in USD
-Input price
-Not available
-$4.00
-Output price (including thinking tokens)
-Not available
-$20.00
-Context caching price
-Not available
-$0.20
-Implicit caching only (explicit caching is not supported).
-Grounding with Google Search
-*
-Not available
-5,000 free search requests per month (shared across all Gemini 3 and newer models),
-then $14 per 1,000 requests (subject to a
-daily cap
-of 1,500 requests per day).
-Grounding with Google Maps
-Not available
-5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000
-search queries.
-Used to improve our products
-Not available
-No
-*
-A customer-submitted request to Gemini may result in one or
-more queries to Google Search. You will be charged for each individual search
-query performed.
 Gemini 4 Neon
 gemini-4-neon
 Try it in Google AI Studio
@@ -203,6 +158,128 @@ Not available
 search queries.
 Used to improve our products
 Yes
+No
+*
+A customer-submitted request to Gemini may result in one or
+more queries to Google Search. You will be charged for each individual search
+query performed.
+Gemini 4 Live
+gemini-4-live
+Try it in Google AI Studio
+Real-time multimodal audio model with fast default responses, optional
+configurable thinking levels, over 2,000 preset voices, and Proactive Video.
+Feature
+Free Tier
+Paid Tier, per 1M tokens in USD
+Input price
+Free of charge
+$0.75 (text)
+$3.00 or $0.005/min (audio)
+$1.00 or $0.002/min (image/video)
+Output price (including thinking tokens)
+Free of charge
+$4.50 (text)
+$12.00 or $0.018/min (audio)
+Grounding with Google Search
+*
+Supported
+5,000 free search requests per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 requests (subject to a
+daily cap
+of 1,500 requests per day).
+Used to improve our products
+Yes
+No
+*
+A customer-submitted request to Gemini may result in one or
+more queries to Google Search. You will be charged for each individual search
+query performed.
+Gemini 4 Live Translate
+gemini-4-live-translate
+Try it in Google AI Studio
+Real-time speech-to-speech translation across more than 70 languages with faster
+startup, instant voice replication, and over 2,000 preset voices.
+Standard
+Feature
+Free Tier
+Paid Tier, per 1M tokens in USD
+Input price
+Free of charge
+$3.50 or $0.0053/min
+*
+(audio)
+Output price
+Free of charge
+$21.00 or $0.0315/min
+*
+(audio)
+Used to improve our products
+Yes
+No
+*
+Billing is based on total input and output audio token
+consumption, calculated at a rate of 25 tokens per second of audio, equating to
+an effective price of approximately $0.0368 per minute.
+Gemini 4 Argon
+gemini-4-argon
+Gemini 4 Argon (
+gemini-4-argon
+) is
+deprecated
+. Effective December 15, 2026,
+it will no longer be available to select in Google AI Studio. API requests to
+gemini-4-argon
+will automatically route to
+Gemini 4 Carbon (
+gemini-4-carbon
+)
+at
+Gemini 4 Carbon rates
+. For faster responses and
+lower per-turn token spend, consider
+Gemini 4 Neon (
+gemini-4-neon
+)
+.
+Contributor Tier
+eligibility is managed
+separately and does not transfer automatically through the redirect.
+Gemini 4 Argon is a deprecated Gemini 4 frontier reasoning model. Starting
+December 15, 2026, requests automatically route to
+Gemini 4 Carbon
+.
+Gemini 4 Argon is not available on the Free tier. Every token the model processes is counted and billed, including thinking tokens and internal tool system instructions and function declarations when using grounding.
+Standard
+Batch
+Flex
+Priority
+Contributor
+Feature
+Free Tier
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
+$4.00
+Output price (including thinking tokens)
+Not available
+$20.00
+Context caching price
+Not available
+$0.20
+Implicit caching only (explicit caching is not supported).
+Grounding with Google Search
+*
+Not available
+5,000 free search requests per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 requests (subject to a
+daily cap
+of 1,500 requests per day).
+Grounding with Google Maps
+Not available
+5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000
+search queries.
+Used to improve our products
+Not available
 No
 *
 A customer-submitted request to Gemini may result in one or
@@ -1422,9 +1499,11 @@ Vertex AI
 which provides a default quota of 1,000,000 search queries per day.
 On this page
 Gemini 4 Carbon
-Gemini 4 Argon
 Gemini 4 Neon
 Gemini 4 Hydrogen
+Gemini 4 Live
+Gemini 4 Live Translate
+Gemini 4 Argon
 Gemini 3.8 Flash
 Gemini 3.6 Flash
 Gemini 3.5 Transcribe Live

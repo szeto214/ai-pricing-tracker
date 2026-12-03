@@ -674,7 +674,6 @@ Instances
 Hourly price
 Monthly price
 Intel Sapphire Rapids
-aws
 1
 2GB
 $0.03
@@ -696,7 +695,6 @@ $193
 $0.54
 $386
 Intel Xeon
-azure
 1
 2GB
 $0.06
@@ -713,72 +711,33 @@ $173
 16GB
 $0.48
 $346
-Intel Sapphire Rapids
-gcp
-1
-2GB
-$0.03
-$24
-2
-4GB
-$0.07
-$48
-4
-8GB
-$0.13
-$96
-8
-16GB
-$0.27
-$193
 Accel
 Instances
 Hourly price
 Monthly price
 Inf2 Neuron
-aws
-x1
-14.5GB
-$0.75
-$540
-x1-large
-124GB
+1
+32GB
 $1.95
 $1,404
-x12
-760GB
+12
+384GB
 $12.00
 $8,640
-TPU v5e
-gcp
-1x1
-16GB
-$1.20
-$864
-2x2
-64GB
-$4.75
-$3,420
-2x4
-128GB
-$9.50
-$6,840
 GPU
 Instances
 Hourly price
 Monthly price
 NVIDIA T4
-aws
 1
-14GB
+16GB
 $0.50
 $360
 4
-56GB
+64GB
 $3.00
 $2,160
 NVIDIA L4
-aws
 1
 24GB
 $0.80
@@ -788,7 +747,6 @@ $576
 $3.80
 $2,736
 NVIDIA L40S
-aws
 1
 48GB
 $1.80
@@ -802,7 +760,6 @@ $5,976
 $23.50
 $16,920
 NVIDIA A100
-aws
 1
 80GB
 $2.50
@@ -820,7 +777,6 @@ $7,200
 $20.00
 $14,400
 NVIDIA H200
-aws
 1
 141GB
 $5.00
@@ -837,26 +793,7 @@ $14,400
 1128GB
 $40.00
 $28,800
-NVIDIA B200
-aws
-1
-179GB
-$9.25
-$6,660
-2
-358GB
-$18.50
-$13,320
-4
-716GB
-$37.00
-$26,640
-8
-1432GB
-$74.00
-$53,280
 NVIDIA RTX PRO 6000
-aws
 1
 96GB
 $2.75

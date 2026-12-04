@@ -47,6 +47,31 @@ async def process_target(target, *, client, robots, gate, sem, date, args) -> di
         entry["reason"] = res.reason
         return entry
 
+    # Isi terkompresi yang tidak terurai (grafana, 19 hari sejak 29/09/2026).
+    # Halaman ini TIDAK dibandingkan, TIDAK menimpa rekaman kemarin, dan TIDAK
+    # masuk arsip mentah: membandingkan sampah melahirkan "20 paket hilang"
+    # hari ini dan "20 paket muncul" besok, padahal vendor tidak mengubah apa
+    # pun. Statusnya SENGAJA tetap "ok", alasannya sama dengan halaman tipis
+    # di bawah: permintaannya sudah terkirim dan dijawab, dan janji kita
+    # "satu permintaan per halaman per hari" berlaku untuk permintaan. Hari
+    # itu kosong untuk halaman ini — lebih jujur daripada diisi sampah.
+    if normalize.isi_tak_terbaca(res.html):
+        entry.update({
+            "status": "ok",
+            "unreadable": True,
+            "reason": ("isi tak terbaca (byte terkompresi, bukan HTML); "
+                       f"Content-Encoding: {res.content_encoding or '-'}"),
+            "extractor": "none",
+            "confidence": "none",
+            "plans_count": 0,
+            "models_count": 0,
+            "tables_count": 0,
+            "thin": False,
+            "changed": False,
+            "change_kind": None,
+        })
+        return entry
+
     try:
         proc = normalize.process(res.html)
     except Exception as exc:  # noqa: BLE001

@@ -250,6 +250,32 @@ def petunjuk_mata_uang(text: str) -> list[str]:
                   | set(AWALAN_MATA_UANG.findall(text)))
 
 
+# Ambang "isi tak terbaca". Diukur 04/12/2026 ke SELURUH arsip mentah (2384
+# berkas): 19 berkas grafana yang rusak berisi 42% karakter pengganti U+FFFD;
+# halaman normal paling tinggi 0,004% (weaviate, 1 karakter). Jaraknya
+# ribuan kali lipat, jadi 5% + minimal 100 karakter tidak akan mengenai
+# halaman yang sehat.
+BATAS_RASIO_TAK_TERBACA = 0.05
+BATAS_JUMLAH_TAK_TERBACA = 100
+
+
+def isi_tak_terbaca(raw_html: str) -> bool:
+    """Server menjawab 200, tetapi isinya byte terkompresi, bukan HTML.
+
+    29/09 s/d 02/12/2026: grafana.com 19 kali mengirim isi terkompresi yang
+    tidak terurai (penyebab pastinya belum diketahui — run.py kini mencatat
+    Content-Encoding-nya). httpx membacanya sebagai teks, setiap byte yang
+    bukan UTF-8 menjadi U+FFFD, dan halamannya tetap berstatus "ok" dengan 0
+    paket. Akibatnya setiap kali: 20 paket "hilang" hari itu, 20 paket
+    "muncul" lagi besoknya, dan satu berkas sampah masuk arsip mentah.
+    """
+    if not raw_html:
+        return False
+    n = raw_html.count("�")
+    return (n >= BATAS_JUMLAH_TAK_TERBACA
+            and n / len(raw_html) > BATAS_RASIO_TAK_TERBACA)
+
+
 def process(raw_html: str) -> dict:
     soup, archive_html = clean_html(raw_html)
     text = to_text(soup)

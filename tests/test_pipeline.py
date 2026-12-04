@@ -2443,6 +2443,118 @@ def test_workflow_tarik_sebelum_ambil_26_11() -> None:
           and "push -f" not in wf)
 
 
+class _HandlerBiner(http.server.BaseHTTPRequestHandler):
+    """Menyajikan byte apa adanya — untuk meniru jawaban grafana yang rusak."""
+    isi: bytes = b""
+    hits = 0
+
+    def log_message(self, *a):  # senyapkan
+        pass
+
+    def do_GET(self):  # noqa: N802
+        if self.path == "/robots.txt":
+            body = b"User-agent: *\nAllow: /\n"
+        else:
+            type(self).hits += 1
+            body = type(self).isi
+        self.send_response(200)
+        self.send_header("Content-Type", "text/html; charset=utf-8")
+        self.send_header("Content-Length", str(len(body)))
+        self.end_headers()
+        self.wfile.write(body)
+
+
+def test_isi_tak_terbaca_04_12() -> None:
+    """Isi terkompresi yang tak terurai tidak boleh dibandingkan (04/12/2026).
+
+    29/09 s/d 02/12/2026 grafana.com 19 kali menjawab 200 dengan byte
+    terkompresi. Halaman itu berstatus "ok" dengan 0 paket, sehingga setiap
+    kali tercatat "20 paket hilang", besoknya "20 paket muncul", dan satu
+    berkas sampah masuk arsip mentah — padahal vendor tidak mengubah apa pun.
+    """
+    import asyncio
+    import gzip as _gz
+
+    from collector.run import build_parser, main_async
+
+    print("\n34. isi terkompresi yang tak terurai")
+    sehat = render("cards.html")
+    rusak = _gz.compress(sehat.encode("utf-8"), mtime=0) * 3
+
+    check("penanda: byte terkompresi dikenali",
+          normalize.isi_tak_terbaca(rusak.decode("utf-8", errors="replace")))
+    fix = sorted((TESTS / "fixtures").glob("*.html"))
+    salah = [p.name for p in fix
+             if normalize.isi_tak_terbaca(p.read_text(encoding="utf-8"))]
+    check("penanda: tidak satu pun fixture sehat terkena",
+          bool(fix) and not salah, f"-> {salah}")
+    check("penanda: teks kosong / beberapa U+FFFD bukan 'rusak'",
+          not normalize.isi_tak_terbaca("")
+          and not normalize.isi_tak_terbaca(sehat + "�" * 5))
+
+    socketserver.TCPServer.allow_reuse_address = True
+    srv = socketserver.TCPServer(("127.0.0.1", 0), _HandlerBiner)
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    tf = _TMP / "targets-biner.yaml"
+    tf.write_text(
+        "defaults:\n  render: static\n  currency: USD\n  enabled: true\n"
+        "targets:\n"
+        "  - slug: grafik\n    name: Grafik\n    vendor: Grafik\n"
+        f"    category: observability\n"
+        f"    url: http://127.0.0.1:{srv.server_address[1]}/pricing\n",
+        encoding="utf-8")
+
+    def jalan(tanggal: str, paksa: bool = True) -> dict:
+        argv = ["--targets", str(tf), "--date", tanggal, "--concurrency", "1"]
+        asyncio.run(main_async(build_parser().parse_args(
+            argv + (["--force"] if paksa else []))))
+        log = storage.load_run_log(tanggal) or {}
+        return {e["slug"]: e for e in log.get("targets", [])}.get("grafik", {})
+
+    def peristiwa(tanggal: str) -> list:
+        p = config.CHANGES_DIR / "changes.jsonl"
+        if not p.exists():
+            return []
+        return [c for c in (json.loads(x) for x in
+                            p.read_text(encoding="utf-8").splitlines() if x.strip())
+                if c.get("slug") == "grafik" and c.get("date") == tanggal]
+
+    try:
+        _HandlerBiner.isi = sehat.encode("utf-8")
+        e1 = jalan("2026-12-01")
+        paket = e1.get("plans_count", 0)
+        check("hari 1 (sehat): paket terbaca", paket > 0, f"-> {paket}")
+
+        _HandlerBiner.isi = rusak
+        e2 = jalan("2026-12-02")
+        check("hari 2 (rusak): status tetap ok + ditandai tak terbaca",
+              e2.get("status") == "ok" and e2.get("unreadable") is True,
+              f"-> {e2.get('status')} unreadable={e2.get('unreadable')}")
+        check("hari 2: TIDAK dicatat sebagai perubahan",
+              e2.get("changed") is False and not peristiwa("2026-12-02"),
+              f"-> changed={e2.get('changed')} peristiwa={len(peristiwa('2026-12-02'))}")
+        check("hari 2: sampah TIDAK masuk arsip mentah",
+              not (config.RAW_DIR / "grafik" / "2026-12-02.html.gz").exists())
+        cur = json.loads((config.CURRENT_DIR / "grafik.json").read_text(encoding="utf-8"))
+        check("hari 2: rekaman kemarin tidak tertimpa",
+              len(cur.get("plans") or []) == paket,
+              f"-> {len(cur.get('plans') or [])} paket")
+
+        hits = _HandlerBiner.hits
+        jalan("2026-12-02", paksa=False)
+        check("hari 2: run cadangan TIDAK mengambil ulang (satu permintaan/hari)",
+              _HandlerBiner.hits == hits, f"-> {_HandlerBiner.hits - hits} permintaan tambahan")
+
+        _HandlerBiner.isi = sehat.encode("utf-8")
+        e3 = jalan("2026-12-03")
+        check("hari 3 (pulih): tidak ada 'paket muncul' palsu",
+              e3.get("changed") is False and not peristiwa("2026-12-03"),
+              f"-> changed={e3.get('changed')} kind={e3.get('change_kind')}")
+    finally:
+        srv.shutdown()
+        srv.server_close()
+
+
 def test_audit_cakupan_15_11() -> None:
     """Alat audit cakupan — dibuat 15/11/2026.
 
@@ -2971,6 +3083,7 @@ def main() -> int:
     test_label_kolom_29_10()
     test_audit_cakupan_15_11()
     test_workflow_tarik_sebelum_ambil_26_11()
+    test_isi_tak_terbaca_04_12()
     test_skrip_cadangan()
 
     print("\n" + "=" * 60)

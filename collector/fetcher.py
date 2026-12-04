@@ -36,6 +36,9 @@ class FetchResult:
     reason: str = ""
     elapsed_ms: int = 0
     robots_note: str = ""
+    # Header Content-Encoding jawaban server, hanya untuk diagnosis isi yang
+    # tak terbaca (lihat normalize.isi_tak_terbaca). Tidak memengaruhi apa pun.
+    content_encoding: str = ""
 
 
 class HostGate:
@@ -200,6 +203,7 @@ async def fetch(
         return FetchResult(
             True, "ok", http_status=resp.status_code, html=resp.text,
             final_url=str(resp.url), elapsed_ms=_ms(started), robots_note=note,
+            content_encoding=(resp.headers.get("content-encoding") or "")[:40],
         )
 
     return FetchResult(False, "network_error", reason=last_reason or "tidak diketahui",

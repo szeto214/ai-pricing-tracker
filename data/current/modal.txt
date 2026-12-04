@@ -13,9 +13,9 @@ Model APIs
 Access the latest open weight models, optimized for production performance and security
 Featured models
 Kimi K3.1 Pro
+GLM 5.4
 DeepSeek v4.1 Flash 1017
 GLM 5.3
-Muse Spark Open
 See all models
 Tools
 GPU Glossary
@@ -178,6 +178,14 @@ $0.15
 Completion:
 $4.25
 per 1M tokens.
+DeepSeek V4.1 Flash 1017 Fast
+Prompt:
+$0.50
+Cached prompt:
+$0.01
+Completion:
+$2.00
+per 1M tokens.
 DeepSeek V4.1 Flash 1017 EU
 Prompt:
 $0.375
@@ -254,6 +262,7 @@ Custom domains
 Static IP proxy
 Deployment rollbacks
 Environment-level budgets
+SSO and SCIM
 10 TiB / month free network egress
 Sign in to upgrade
 Enterprise
@@ -449,7 +458,7 @@ Included
 Included
 SSO
 Not included
-Not included
+Included
 Included
 Frequently asked questions
 What counts as billable time?

@@ -6,9 +6,9 @@
   "url": "https://weaviate.io/pricing",
   "final_url": "https://weaviate.io/pricing",
   "parser_version": 4,
-  "content_hash": "8e005bbba77fe0873d5bd0206ca382d47a706e9d13027aff39a5091e8b529d98",
-  "raw_hash": "214d15cf0907ffaef7debd6acd8b1548b29496a2cdbcf8f17683e18e51b29612",
-  "text_bytes": 7339,
+  "content_hash": "d02b58645d81738293ad61435508ac78231f61aeb694f9066a6d69cb64264f06",
+  "raw_hash": "4120ee07c31a83e4263378a83db65178c777187f0aabee5dbac7d52bf26f9214",
+  "text_bytes": 7344,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -20,7 +20,7 @@
       "currency": "USD",
       "period": "month",
       "features": [
-        "✓ Always free — 1 cluster per user, upgrade to paid anytime.",
+        "✓ Always free — 1 database per user, upgrade to paid anytime.",
         "✓ 100,000 objects · 1 GB memory · 10 GB disk.",
         "✓ 1 collection, up to 3 tenants.",
         "✓ Embeddings (2,000 req/day) + Query Agent (1,000 req/mo).",
@@ -38,9 +38,9 @@
       "period": "month",
       "features": [
         "✓ Pay-as-you-go, monthly, no commitment.",
-        "✓ Shared cloud cluster with full core DB toolkit + replication.",
+        "✓ Shared cloud database with full core DB toolkit + replication.",
         "✓ Baseline security with RBAC.",
-        "✓ Highly available clusters — 99.5% uptime.",
+        "✓ Highly available databases — 99.5% uptime.",
         "✓ Query Agent free tier + usage-based; Embeddings usage-based.",
         "✓ Standard support — next-business-day Sev 1"
       ],
@@ -327,7 +327,7 @@
           "Upgrades"
         ],
         [
-          "Cluster upgrades",
+          "Database upgrades",
           "Weaviate-managed",
           "Weaviate-managed",
           "Weaviate-managed",

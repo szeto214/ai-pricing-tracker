@@ -6,9 +6,9 @@
   "url": "https://modal.com/pricing",
   "final_url": "https://modal.com/pricing",
   "parser_version": 4,
-  "content_hash": "10c1e8eb4613887c65f733a4483e683b038da4208e809a3f12799c8ab177b41d",
-  "raw_hash": "37b089e77a2f43747416f7c55bfc88ce74c3081c4d1238cfc036076d5cd78e90",
-  "text_bytes": 7809,
+  "content_hash": "4a9eb67e6114da0b2b3a38768f0669ef3a8bf3b249fb5a722921750e14eb440e",
+  "raw_hash": "77013edcb76f4270479811d19854719324cd21cfbc6e6cf38680f5688935dffc",
+  "text_bytes": 7908,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -47,6 +47,7 @@
         "Static IP proxy",
         "Deployment rollbacks",
         "Environment-level budgets",
+        "SSO and SCIM",
         "10 TiB / month free network egress"
       ],
       "slot_prices": [
@@ -308,7 +309,7 @@
         [
           "SSO",
           "Not included",
-          "Not included",
+          "Included",
           "Included"
         ]
       ]

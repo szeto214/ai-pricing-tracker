@@ -215,7 +215,7 @@ How does usage work?
 We charge for usage in 2 ways: the number of seconds of compute your tasks execute for, and the number of runs you do. The
 compute cost
 depends on the machine you've chosen.
-When triggering and waiting for subtasks, the parent is checkpointed and while waiting does not count towards compute usage. When waiting for a time period (wait.for or wait.until), if the wait is longer than 5 seconds we checkpoint and it does not count towards compute usage.
+When triggering and waiting for subtasks, the parent is checkpointed and while waiting does not count towards compute usage. When waiting for a time period (wait.for or wait.until), a wait longer than 5 seconds does not count towards compute usage at all, and a wait of 5 seconds or less is billed in full.
 Are there rate limits?
 Yes. All plans are limited to 1,500 API requests per minute, and you can request a higher limit on paid plans. If you need to trigger many tasks at once, use
 batchTrigger()

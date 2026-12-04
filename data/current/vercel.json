@@ -6,9 +6,9 @@
   "url": "https://vercel.com/pricing",
   "final_url": "https://vercel.com/pricing",
   "parser_version": 4,
-  "content_hash": "b8e6bc8de615029ac16e4b207cdac2ac7732cf38c2276fc1b50c7bb9624b003c",
-  "raw_hash": "3d58ed0a78a67a4a9575c4577691bebe09399374621b20ce0e86dd3966cee9dd",
-  "text_bytes": 14043,
+  "content_hash": "94dccfd9155d438576a1df959bdbdb8d666edce4a56411053e7027c11d62bd76",
+  "raw_hash": "5a5c1afb6bc05d6b06d2c7cbdc3324d968bebd06a56e66216da4bd7342ecf1ad",
+  "text_bytes": 14362,
   "currency_hints": [
     "USD"
   ],
@@ -57,6 +57,17 @@
       "features": [],
       "slot_prices": [
         1.0
+      ]
+    },
+    {
+      "name": "Priority Projects",
+      "price_raw": "$200",
+      "amount": 200.0,
+      "currency": "USD",
+      "period": "month",
+      "features": [],
+      "slot_prices": [
+        200.0
       ]
     },
     {
@@ -222,17 +233,6 @@
       "features": [],
       "slot_prices": [
         20.0
-      ]
-    },
-    {
-      "name": "Vercel Queues",
-      "price_raw": "$0.60",
-      "amount": 0.6,
-      "currency": "USD",
-      "period": "month",
-      "features": [],
-      "slot_prices": [
-        0.6
       ]
     }
   ],

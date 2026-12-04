@@ -6,13 +6,68 @@
   "url": "https://openrouter.ai/models",
   "final_url": "https://openrouter.ai/models",
   "parser_version": 4,
-  "content_hash": "75c783d2bcda8e2f6bbb803910946e95347df34f0ce1b400bd07175b3ca8b288",
-  "raw_hash": "82de17377e3ed980d95c6dadc95a368519d9d2618cb53b6ef2b523781847f892",
-  "text_bytes": 6238,
+  "content_hash": "7b5c2556f03c185e05bd55c907c2596253d01719ac85edbabf064c3b77127114",
+  "raw_hash": "a49d323668be791d914ad8ff1946a03b96e379bfd26531081e51c65a0998480e",
+  "text_bytes": 8364,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
   "plans": [
+    {
+      "name": "Amazon: Rerank 1.0",
+      "price_raw": "$0.001",
+      "amount": 0.001,
+      "currency": "USD",
+      "period": null,
+      "features": [],
+      "slot_prices": [
+        0.001
+      ]
+    },
+    {
+      "name": "Cohere: Embed Multilingual v3",
+      "price_raw": "$0.10",
+      "amount": 0.1,
+      "currency": "USD",
+      "period": null,
+      "features": [],
+      "slot_prices": [
+        0.1
+      ]
+    },
+    {
+      "name": "Cohere: Embed English v3",
+      "price_raw": "$0.10",
+      "amount": 0.1,
+      "currency": "USD",
+      "period": null,
+      "features": [],
+      "slot_prices": [
+        0.1
+      ]
+    },
+    {
+      "name": "Recraft: Recraft V2",
+      "price_raw": "$0.022",
+      "amount": 0.022,
+      "currency": "USD",
+      "period": "image",
+      "features": [],
+      "slot_prices": [
+        0.022
+      ]
+    },
+    {
+      "name": "Microsoft AI: MAI-Transcribe 2.5",
+      "price_raw": "$0.10",
+      "amount": 0.1,
+      "currency": "USD",
+      "period": "hour",
+      "features": [],
+      "slot_prices": [
+        0.1
+      ]
+    },
     {
       "name": "Qwen: Qwen-Audio-3.1-TTS Plus",
       "price_raw": "$30",

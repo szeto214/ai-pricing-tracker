@@ -130,7 +130,7 @@ Frequently asked questions
 AI CREDITS
 What are AI credits, and what uses them?
 Many of Bubble’s AI features use AI credits, including the AI Agent, page generation, and image generation. The exact number of credits used varies based on the size and complexity of the request.
-Every plan includes a monthly allowance that refreshes on the first of the month. You can purchase additional AI credits at any time if you are on a paid plan. Currently, app generation does not require credits.
+Every plan includes a monthly allowance that refreshes on the first of the month. You can purchase additional AI credits at any time if you are on a paid plan or by turning on auto-reload to automatically refill your credits once you run out. Currently, app generation does not require credits.
 How are AI credits different from workload units?
 AI credits measure AI-powered feature usage specifically, and
 workload units (WU)
@@ -140,14 +140,15 @@ Bubble Manual
 .
 What are my options if I need more AI credits?
 Once you use up all your AI credits, you will have to wait to use AI-powered features until you purchase additional credits or your credits refresh on the first of the month.
-If you are on a paid plan, you can purchase additional AI credits. See
+If you are on a paid plan, you can turn on auto reload to refill automatically or purchase additional AI credits manually. See
 here
 for more details.
 If you use up all your credits on the Free plan, you will need to upgrade to Starter or wait until credits refresh on the first of the month. You can view credit breakdown by plan
 here
 .
 Do AI credits roll over?
-Credits included in each plan’s monthly allowance do not roll over and refresh on the first of each month. Paid credits expire six months from purchase, and do roll over until their expiration date.
+Credits included in each plan’s monthly allowance do not roll over and refresh on the first of each month.
+Purchased credits, including auto reload credits, expire six months from purchase, and will roll over until their expiration date.
 WORKLOAD
 What is workload?
 Bubble has a usage-based pricing model, so users will only pay for the resources their app needs. Our mission is to make software development more accessible — Instead of requiring users to monitor various resources in a traditional tech stack built with code, we introduced a single metric:

@@ -1,4 +1,93 @@
 Models
+Amazon: Rerank 1.0
+Rerank 1.0
+Amazon Rerank 1.0 is a text reranking model from Amazon. Given a query and a list of documents, it scores each document for relevance so search and retrieval-augmented generation pipelines can reorder their results. A request can carry up to 1,000 documents. Documents are processed in chunks of 512 tokens.
+by
+amazon
+Dec 3, 2026
+$0.001/search
+Cohere: Embed Multilingual v3
+Embed Multilingual v3
+453K tokens
+Embed Multilingual v3 is Cohere's text embedding model for more than 100 languages. It returns 1,024-dimension vectors in a shared space across languages, for multilingual and cross-lingual search, retrieval-augmented generation, classification, and clustering. Each input is limited to 512 tokens, and a request can carry up to 96 texts. Image input is not supported on this endpoint.
+by
+cohere
+Dec 3, 2026
+$0.10/M tokens
+Cohere: Embed English v3
+Embed English v3
+180K tokens
+Embed English v3 is Cohere's English-language text embedding model. It returns 1,024-dimension vectors for semantic search, retrieval-augmented generation, classification, and clustering. Each input is limited to 512 tokens, and a request can carry up to 96 texts. Image input is not supported on this endpoint.
+by
+cohere
+Dec 3, 2026
+$0.10/M tokens
+Recraft: Recraft V2
+Recraft V2
+1.01M tokens
+Recraft V2 is an earlier-generation, lower-cost image generation model from Recraft. It takes text input and produces raster image output across multiple aspect ratios. Supports the following
+image_config
+parameters:
+style
+(applies an artistic style),
+rgb_colors
+(sets a color palette), and
+background_rgb_color
+(sets the background color). See the image generation docs for details: https://openrouter.ai/docs/features/multimodal/image-generation Note: text-to-image only; input images are not supported.
+by
+recraft
+Dec 3, 2026
+$0.022/image
+Black Forest Labs: FLUX 3.1 Image
+FLUX 3.1 Image
+20M tokens
+FLUX 3.1 Image is Black Forest Labs' image generation and editing model. It supports text-to-image and multi-reference editing with up to 10 input images, across six resolution tiers from 1K (1MP) to 4K (16MP) with a selectable aspect ratio. It has two modes, chosen with the
+quality
+parameter.
+low
+selects fast mode, which costs less and is built for high volume.
+high
+(the default) selects quality mode, which is better at typography, fine detail and consistency across many reference images. Pricing is a flat per-image rate set by mode and resolution tier, with input images included.
+by
+black-forest-labs
+Dec 3, 2026
+from $0.0075/image
+MiniMax: MiniMax M4
+MiniMax M4
+110B tokens
+MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including complex software engineering, long-horizon autonomous task execution, computer use, and professional knowledge work, and is particularly strong at delivering end-to-end artifacts such as financial models, presentations, interactive websites, 3D scenes, games, and videos. It understands images and video natively. Reasoning is always on and cannot be disabled.
+by
+minimax
+Dec 3, 2026
+1M context
+$0.80/M input
+tokens
+$3.10/M output
+tokens
+Microsoft AI: MAI-Transcribe 2.5
+MAI-Transcribe 2.5
+16.4M characters
+MAI-Transcribe 2.5 is a multilingual speech-to-text model from Microsoft AI and the successor to MAI-Transcribe 2. It supports 60 languages with automatic language identification, code switching for mixed-language speech, speaker diarization, word-level timestamps, keyword biasing with up to 10,000 terms for domain-specific vocabulary, and configurable verbatim or clean transcription styles. It is suited for captions, call transcription, subtitling, accessibility, and other voice-enabled applications. On OpenRouter, set
+response_format
+to
+"verbose_json"
+for segment timestamps, and add
+timestamp_granularities: ["word"]
+for word-level timestamps. Set
+provider.options.azure.diarization.enabled
+to
+true
+for speaker labels, provide keywords through
+provider.options.azure.phraseList.phrases
+, and select a transcription style through
+provider.options.azure.enhancedMode.modelOptions.transcribeStyle
+. See the
+speech-to-text guide
+.
+by
+microsoft
+Dec 3, 2026
+$0.10/hour
 Recursive: Flint Latest (free)
 Flint Latest (free)
 This model always redirects to the latest model in the Flint family.
@@ -12,7 +101,7 @@ $0/M output
 tokens
 Recursive: Flint 1.1 (free)
 Flint 1.1 (free)
-1.58B tokens
+39.2B tokens
 Flint 1.1 is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 39.8B total, built for coding agents. It improves agentic coding, multi-turn tool use, and cross-harness generalization over Flint 1.0, and is suited for investigating codebases, fixing bugs, implementing features, and writing tests.
 by
 recursive
@@ -24,15 +113,15 @@ $0/M output
 tokens
 ByteDance Seed: Seed Audio 1.5
 Seed Audio 1.5
-19K tokens
+309K tokens
 Seed Audio 1.5 is ByteDance Seed's audio generation model. From a natural-language text prompt it produces speech, sound effects, and background music in a single request, with timestamp-level control over each. Voice and style can be guided by a preset Seed voice, up to three reference audio clips for voice cloning, or a reference image. It supports 33 languages and up to six minutes of audio per request, with MP3 or PCM output. Suited to audiobooks, voiceovers, games, and similar workloads.
 by
 bytedance-seed
 Dec 2, 2026
-$0.15/minute
+from $0.15/minute
 Qwen: Qwen-Audio-3.1-TTS Plus
 Qwen-Audio-3.1-TTS Plus
-160K tokens
+778K tokens
 Qwen-Audio-3.1-TTS Plus is a higher-quality text-to-speech model from Alibaba's Qwen team. It supports natural-language style instructions, SSML, and emotion tags for expressive voice broadcasting, audiobook narration, and virtual human applications.
 by
 qwen
@@ -40,7 +129,7 @@ Dec 2, 2026
 $30/M characters
 Qwen: Qwen-Audio-3.1-TTS Flash
 Qwen-Audio-3.1-TTS Flash
-1.45M tokens
+5.14M tokens
 Qwen-Audio-3.1-TTS Flash is a fast, cost-efficient text-to-speech model from Alibaba's Qwen team. It supports natural-language style instructions, emotion and nonverbal tags, and a broad multilingual and dialect system voice catalog for voice broadcasting, audiobooks, and virtual assistants.
 by
 qwen
@@ -51,7 +140,10 @@ $1.87/M output
 tokens
 Z.ai: GLM 5.4
 GLM 5.4
-153B tokens
+372B tokens
+Programming (#32)
+Science (#49)
+Technology (#28)
 GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities.
 by
 z-ai
@@ -63,7 +155,7 @@ $4/M output
 tokens
 Microsoft: Azure LLM Speech
 Azure LLM Speech
-2.07M characters
+200M characters
 Microsoft Azure LLM Speech is a multimodal fast transcription model supporting 100+ languages with segment and word-level timestamps, speaker diarization, and custom phrase lists.
 by
 microsoft
@@ -71,21 +163,23 @@ Dec 2, 2026
 $0.36/hour
 Amazon Ergo
 Amazon Ergo
-415B tokens
-Programming (#40)
-Technology (#50)
+939B tokens
+Finance (#39)
+Programming (#21)
+Science (#50)
+Technology (#36)
 Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights are open, so you can download, self-host and fine-tune it.
 by
 amazon
 Dec 1, 2026
 1.05M context
-$0.90/M input
+$0.85/M input
 tokens
-$2.70/M output
+$2.65/M output
 tokens
 ScaleDown: Toolcall (free)
 Toolcall (free)
-157B tokens
+241B tokens
 Toolcall is a Constrained Decoding Model (CDM) from ScaleDown. ScaleDown Toolcall is constrained to the tools you supply, so it never generates text or content: it only returns the tool call to make, with arguments that conform to each tool's JSON Schema, in the standard OpenAI / OpenRouter tool_calls format. It does not run the tools; your application does. Pass tools, and optionally tool_choice (auto, required, or a specific function). It returns exactly one tool call; parallel tool calls are not supported, and tool_choice 'none' is not supported.
 by
 scaledown
@@ -97,7 +191,7 @@ $0/M output
 tokens
 Fish Audio: Transcribe 2 Pro (free)
 Transcribe 2 Pro (free)
-1.51M characters
+63.8M characters
 Transcribe 2 Pro is Fish Audio's next-generation speech-to-text model, with improved accuracy and multilingual support over Transcribe 1 Pro.
 by
 fish-audio
@@ -105,88 +199,6 @@ Dec 1, 2026
 $0/M input
 tokens
 $0/M output
-tokens
-Fish Audio: S3 Pro (free)
-S3 Pro (free)
-229K tokens
-S3 Pro is Fish Audio's flagship text-to-speech model for low-latency voice agents, with improved naturalness, accuracy and multilingual support over S2.1 Pro.
-by
-fish-audio
-Nov 30, 2026
-$0/M input
-tokens
-$0/M output
-tokens
-LiquidAI: d1.3-ultra
-d1.3-ultra
-11.7B tokens
-d1.3-ultra is Liquid AI's most capable omnimodal decision model. It is suited for complex classification, multimodal understanding, information extraction, and high-stakes automated decision-making.
-by
-liquid
-Nov 30, 2026
-$0.042/M input
-tokens
-$0/M output
-tokens
-Google: Gemini Hydrogen Latest
-Gemini Hydrogen Latest
-3.71B tokens
-This model always redirects to the latest model in the Gemini Hydrogen family.
-by
-google
-Nov 30, 2026
-1.05M context
-$1.50/M input
-tokens
-$7.50/M output
-tokens
-Google: Gemini Carbon Latest
-Gemini Carbon Latest
-2.6B tokens
-This model always redirects to the latest model in the Gemini Carbon family.
-by
-google
-Nov 30, 2026
-1.05M context
-$4/M input
-tokens
-$20/M output
-tokens
-Google: Gemini Neon Latest
-Gemini Neon Latest
-13.5B tokens
-This model always redirects to the latest model in the Gemini Neon family.
-by
-google
-Nov 30, 2026
-1.05M context
-$3/M input
-tokens
-$15/M output
-tokens
-MoonshotAI: Kimi Pro Latest
-Kimi Pro Latest
-6.4B tokens
-This model always redirects to the latest model in the Kimi Pro family.
-by
-moonshotai
-Nov 30, 2026
-1.05M context
-$0.2403/M input
-tokens
-$8.152/M output
-tokens
-StepFun: Step 5
-Step 5
-19.6B tokens
-Step 5 is StepFun’s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B total parameters. Compared with Step 5 Preview, it delivers stronger performance in software engineering and professional knowledge work while using substantially fewer output tokens and reducing task costs. Step 5 also brings improved design capabilities to frontend development and interactive applications, alongside significant advances in scientific reasoning, cybersecurity, and AI research. It is designed for complex, long-running tasks that require reasoning, tool use, and iterative execution.
-by
-stepfun
-Nov 30, 2026
-1M context
-$1/M input
-tokens
-$2.70/M output
 tokens
 Compare
 Discover Models

@@ -3,7 +3,7 @@ Skip to main content
 Questions? Call, text, or connect on WhatsApp.
 GPU Pricing
 GPU Cloud Pricing
-Updated December 1, 2026
+Updated December 3, 2026
 Runpod pricing depends on the GPU workload you run: Pods for dedicated GPU instances, Serverless for API inference, and Clusters for multi-node jobs.
 ‍
 Get Started
@@ -26,7 +26,7 @@ B300
 32
 vCPUs
 $
-10.49
+9.29
 /hr
 288 GB HBM3e
 251 GB RAM
@@ -662,7 +662,7 @@ GPU prices per hour on Runpod
 Does Runpod offer spot or preemptible instances?
 No. Runpod sells on-demand pods, billed per second. On-demand resources are dedicated to your pod and cannot be displaced by another customer while it runs.
 How much does the B300 cost per hour on Runpod?
-Runpod rents the B300 at $10.49/hr on Secure Cloud, billed per second with no commitment.
+Runpod rents the B300 at $9.29/hr on Secure Cloud, billed per second with no commitment.
 How much does the B200 cost per hour on Runpod?
 Runpod rents the B200 at $8.99/hr on Secure Cloud, billed per second with no commitment.
 How much does the H100 PCIe cost per hour on Runpod?

@@ -6,9 +6,9 @@
   "url": "https://www.atlassian.com/software/jira/pricing",
   "final_url": "https://www.atlassian.com/software/jira/pricing",
   "parser_version": 4,
-  "content_hash": "a70803512d5902a13733c63a65dc6e7d24f00b68a1a20a6c65f6d933bd45b151",
-  "raw_hash": "ebeefc4f4284823bf1d1491fe48b1bdcc941a802331730b71e0f4037a54744c4",
-  "text_bytes": 28156,
+  "content_hash": "faa7f8fd70df4a2fec2e9b5847c6db89ac3801d6518f6ae75eda7fdc7f33f869",
+  "raw_hash": "d2192eebb762027d29003d099394dc7158e9d107f8ef6b7e703bdf433c0b273d",
+  "text_bytes": 28133,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -27,7 +27,7 @@
       "price_raw": "$8.48",
       "amount": 8.48,
       "currency": "USD",
-      "period": "user",
+      "period": null,
       "features": [],
       "slot_prices": [
         8.48
@@ -38,7 +38,7 @@
       "price_raw": "$15.56",
       "amount": 15.56,
       "currency": "USD",
-      "period": "user",
+      "period": null,
       "features": [],
       "slot_prices": [
         15.56
@@ -123,6 +123,7 @@
       "caption": "",
       "rows": [
         [
+          "",
           "Free",
           "Standard",
           "Premium",

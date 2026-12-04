@@ -6,9 +6,9 @@
   "url": "https://deepinfra.com/pricing",
   "final_url": "https://deepinfra.com/pricing",
   "parser_version": 4,
-  "content_hash": "59bc5b32d9a4f84926b8cab2c3116eed661ba3cbe59c4578ca90d043298ffcd3",
-  "raw_hash": "cb4346c51530cfd3a672c35fc4bc51f5af01b243a4df5c28b2add105be9cf812",
-  "text_bytes": 18272,
+  "content_hash": "d4ff85b1c5bf47eeee8194ccd7dac2e764d4b8e96d1f6bb3c2ca000109e9b829",
+  "raw_hash": "962acfcf9a70f2c30621b1bb4509a7055bbcc4650c3d1bb8378b8f22e51370a1",
+  "text_bytes": 18190,
   "currency_hints": [],
   "extractor": "jsonld",
   "confidence": "medium",
@@ -310,8 +310,8 @@
       "unit": "per 1m input tokens"
     },
     {
-      "key": "glm-5.3-flash 40% off",
-      "model": "GLM-5.3-Flash 40% off",
+      "key": "glm-5.3-flash",
+      "model": "GLM-5.3-Flash",
       "prices": {
         "$ per 1m input tokens": {
           "raw": "$0.15",
@@ -1437,10 +1437,10 @@
           "View more"
         ],
         [
-          "GLM-5.3-Flash 40% off",
+          "GLM-5.3-Flash",
           "1024k",
-          "$0.15 / $0.03 cached $0.09 / $0.018 cached",
-          "$0.50 $0.30",
+          "$0.15 / $0.03 cached",
+          "$0.50",
           "View more"
         ],
         [
@@ -1484,10 +1484,10 @@
           "View more"
         ],
         [
-          "GLM-5.3-Flash 40% off",
+          "GLM-5.3-Flash",
           "1024k",
-          "$0.15 / $0.03 cached $0.09 / $0.018 cached",
-          "$0.50 $0.30",
+          "$0.15 / $0.03 cached",
+          "$0.50",
           "View more"
         ],
         [

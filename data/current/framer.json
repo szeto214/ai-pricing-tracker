@@ -6,9 +6,9 @@
   "url": "https://www.framer.com/pricing/",
   "final_url": "https://www.framer.com/pricing",
   "parser_version": 4,
-  "content_hash": "bf5fe53713fdc2bb8d01bf260351443f39c2d9c77a79caca4e5248307e911ad4",
-  "raw_hash": "d5fd5e1842ae9d70114e5fe5549de70833dd54221d78ff54f9e9a51f615a31a7",
-  "text_bytes": 9863,
+  "content_hash": "3826518e75e48ea4b95fd268bd544b2935f56ef5668f0218fade85e650581138",
+  "raw_hash": "f0a784da75dcc5c2cdb1ebfa42705b929acc91cab9a0e329b0eba2c91c7c656b",
+  "text_bytes": 10136,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -89,7 +89,18 @@
       ]
     },
     {
-      "name": "Bandwidth usage",
+      "name": "Bandwidth",
+      "price_raw": "$6",
+      "amount": 6.0,
+      "currency": "USD",
+      "period": null,
+      "features": [],
+      "slot_prices": [
+        6.0
+      ]
+    },
+    {
+      "name": "Bandwidth add-on",
       "price_raw": "$50",
       "amount": 50.0,
       "currency": "USD",

@@ -6,9 +6,9 @@
   "url": "https://www.sonarsource.com/plans-and-pricing/",
   "final_url": "https://www.sonarsource.com/plans-and-pricing/",
   "parser_version": 4,
-  "content_hash": "902ced60093cf3fc69c37f668dcf20032be251f91ff2c50be790708f01a9f39d",
-  "raw_hash": "059cf1ef500db2d5a5ba5668b8aa52d7720aefb7aa637df97b9c099e58461165",
-  "text_bytes": 9444,
+  "content_hash": "52988b6552148dfc18de8ed68573444378171fe54668f42a869746d00faac6d6",
+  "raw_hash": "66b548f11a81bf93e266817ccac18f3d4177694d05b80814bf9e30bf69524bf3",
+  "text_bytes": 9477,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -21,7 +21,8 @@
       "period": null,
       "features": [
         "SonarQube Team plan",
-        "SonarQube Advanced Security (included in trial)"
+        "SonarQube Advanced Security (included in trial)",
+        "EU or US data region"
       ],
       "slot_prices": [
         34.0

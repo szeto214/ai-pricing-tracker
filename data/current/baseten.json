@@ -6,8 +6,8 @@
   "url": "https://www.baseten.co/pricing/",
   "final_url": "https://www.baseten.co/pricing/",
   "parser_version": 4,
-  "content_hash": "55273b67ed574cfcc1cc4d8c8d0c09581b982db0e6000c375ac826ea38fc3e8b",
-  "raw_hash": "d6f9ae7358ad7598761fff299add4a109617f1a39273b938ccf3b8e827652f72",
+  "content_hash": "7316864e4201a95908b99ea62fcbe12db2f978b9d820afa9c7edbe22352bfde8",
+  "raw_hash": "89bc3856d9cd8b9d8021aea45e9aa15f4089ce17b29817b5098980a312b50ea1",
   "text_bytes": 4081,
   "currency_hints": [],
   "extractor": "dom",
@@ -135,8 +135,8 @@
           "amount": 1.4
         },
         "cache input": {
-          "raw": "$0.14",
-          "amount": 0.14
+          "raw": "$0.18",
+          "amount": 0.18
         },
         "output": {
           "raw": "$4.40",
@@ -822,7 +822,7 @@
         [
           "GLM-5.4",
           "$1.40",
-          "$0.14",
+          "$0.18",
           "$4.40"
         ],
         [

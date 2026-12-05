@@ -1,4 +1,30 @@
 Models
+Tinsel Alpha
+Tinsel Alpha
+31B tokens
+Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow, let a larger reasoning model make the plan and use Tinsel Alpha to carry out the individual steps. Tinsel Alpha is a stealth model offered free to use to gather feedback. OpenRouter routes requests to it and is not its developer, owner, or provider. Prompts and completions may be retained by the provider but are not used for training; all other use is governed by the
+Stealth Model Terms
+.
+by
+stealth
+Dec 4, 2026
+1.05M context
+$0/M input
+tokens
+$0/M output
+tokens
+Qwen: Qwen4 35B A3B
+Qwen4 35B A3B
+103B tokens
+Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and it reads images and video as well as text. As a sparse mixture-of-experts model with 3B active / 35B total parameters, it is positioned as the efficient, self-hostable member of the Qwen4 family. Reasoning is on by default and can be set to low, high, or xhigh, or turned off.
+by
+qwen
+Dec 4, 2026
+1.05M context
+$0.04/M input
+tokens
+$0.30/M output
+tokens
 Amazon: Rerank 1.0
 Rerank 1.0
 Amazon Rerank 1.0 is a text reranking model from Amazon. Given a query and a list of documents, it scores each document for relevance so search and retrieval-augmented generation pipelines can reorder their results. A request can carry up to 1,000 documents. Documents are processed in chunks of 512 tokens.
@@ -8,7 +34,7 @@ Dec 3, 2026
 $0.001/search
 Cohere: Embed Multilingual v3
 Embed Multilingual v3
-453K tokens
+55.7M tokens
 Embed Multilingual v3 is Cohere's text embedding model for more than 100 languages. It returns 1,024-dimension vectors in a shared space across languages, for multilingual and cross-lingual search, retrieval-augmented generation, classification, and clustering. Each input is limited to 512 tokens, and a request can carry up to 96 texts. Image input is not supported on this endpoint.
 by
 cohere
@@ -16,7 +42,7 @@ Dec 3, 2026
 $0.10/M tokens
 Cohere: Embed English v3
 Embed English v3
-180K tokens
+1.55M tokens
 Embed English v3 is Cohere's English-language text embedding model. It returns 1,024-dimension vectors for semantic search, retrieval-augmented generation, classification, and clustering. Each input is limited to 512 tokens, and a request can carry up to 96 texts. Image input is not supported on this endpoint.
 by
 cohere
@@ -24,7 +50,7 @@ Dec 3, 2026
 $0.10/M tokens
 Recraft: Recraft V2
 Recraft V2
-1.01M tokens
+7.23M tokens
 Recraft V2 is an earlier-generation, lower-cost image generation model from Recraft. It takes text input and produces raster image output across multiple aspect ratios. Supports the following
 image_config
 parameters:
@@ -40,7 +66,7 @@ Dec 3, 2026
 $0.022/image
 Black Forest Labs: FLUX 3.1 Image
 FLUX 3.1 Image
-20M tokens
+135M tokens
 FLUX 3.1 Image is Black Forest Labs' image generation and editing model. It supports text-to-image and multi-reference editing with up to 10 input images, across six resolution tiers from 1K (1MP) to 4K (16MP) with a selectable aspect ratio. It has two modes, chosen with the
 quality
 parameter.
@@ -54,7 +80,8 @@ Dec 3, 2026
 from $0.0075/image
 MiniMax: MiniMax M4
 MiniMax M4
-110B tokens
+459B tokens
+Technology (#50)
 MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including complex software engineering, long-horizon autonomous task execution, computer use, and professional knowledge work, and is particularly strong at delivering end-to-end artifacts such as financial models, presentations, interactive websites, 3D scenes, games, and videos. It understands images and video natively. Reasoning is always on and cannot be disabled.
 by
 minimax
@@ -66,7 +93,7 @@ $3.10/M output
 tokens
 Microsoft AI: MAI-Transcribe 2.5
 MAI-Transcribe 2.5
-16.4M characters
+142M characters
 MAI-Transcribe 2.5 is a multilingual speech-to-text model from Microsoft AI and the successor to MAI-Transcribe 2. It supports 60 languages with automatic language identification, code switching for mixed-language speech, speaker diarization, word-level timestamps, keyword biasing with up to 10,000 terms for domain-specific vocabulary, and configurable verbatim or clean transcription styles. It is suited for captions, call transcription, subtitling, accessibility, and other voice-enabled applications. On OpenRouter, set
 response_format
 to
@@ -101,7 +128,7 @@ $0/M output
 tokens
 Recursive: Flint 1.1 (free)
 Flint 1.1 (free)
-39.2B tokens
+86.2B tokens
 Flint 1.1 is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 39.8B total, built for coding agents. It improves agentic coding, multi-turn tool use, and cross-harness generalization over Flint 1.0, and is suited for investigating codebases, fixing bugs, implementing features, and writing tests.
 by
 recursive
@@ -113,7 +140,7 @@ $0/M output
 tokens
 ByteDance Seed: Seed Audio 1.5
 Seed Audio 1.5
-309K tokens
+643K tokens
 Seed Audio 1.5 is ByteDance Seed's audio generation model. From a natural-language text prompt it produces speech, sound effects, and background music in a single request, with timestamp-level control over each. Voice and style can be guided by a preset Seed voice, up to three reference audio clips for voice cloning, or a reference image. It supports 33 languages and up to six minutes of audio per request, with MP3 or PCM output. Suited to audiobooks, voiceovers, games, and similar workloads.
 by
 bytedance-seed
@@ -121,7 +148,7 @@ Dec 2, 2026
 from $0.15/minute
 Qwen: Qwen-Audio-3.1-TTS Plus
 Qwen-Audio-3.1-TTS Plus
-778K tokens
+1.38M tokens
 Qwen-Audio-3.1-TTS Plus is a higher-quality text-to-speech model from Alibaba's Qwen team. It supports natural-language style instructions, SSML, and emotion tags for expressive voice broadcasting, audiobook narration, and virtual human applications.
 by
 qwen
@@ -129,7 +156,7 @@ Dec 2, 2026
 $30/M characters
 Qwen: Qwen-Audio-3.1-TTS Flash
 Qwen-Audio-3.1-TTS Flash
-5.14M tokens
+10.4M tokens
 Qwen-Audio-3.1-TTS Flash is a fast, cost-efficient text-to-speech model from Alibaba's Qwen team. It supports natural-language style instructions, emotion and nonverbal tags, and a broad multilingual and dialect system voice catalog for voice broadcasting, audiobooks, and virtual assistants.
 by
 qwen
@@ -140,10 +167,12 @@ $1.87/M output
 tokens
 Z.ai: GLM 5.4
 GLM 5.4
-372B tokens
-Programming (#32)
-Science (#49)
-Technology (#28)
+646B tokens
+Academia (#50)
+Programming (#28)
+Roleplay (#42)
+Science (#42)
+Technology (#26)
 GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities.
 by
 z-ai
@@ -155,7 +184,7 @@ $4/M output
 tokens
 Microsoft: Azure LLM Speech
 Azure LLM Speech
-200M characters
+453M characters
 Microsoft Azure LLM Speech is a multimodal fast transcription model supporting 100+ languages with segment and word-level timestamps, speaker diarization, and custom phrase lists.
 by
 microsoft
@@ -163,42 +192,20 @@ Dec 2, 2026
 $0.36/hour
 Amazon Ergo
 Amazon Ergo
-939B tokens
-Finance (#39)
-Programming (#21)
-Science (#50)
-Technology (#36)
+1.65T tokens
+Finance (#31)
+Health (#32)
+Programming (#20)
+Science (#34)
+Technology (#31)
 Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights are open, so you can download, self-host and fine-tune it.
 by
 amazon
 Dec 1, 2026
 1.05M context
-$0.85/M input
+$0.80/M input
 tokens
-$2.65/M output
-tokens
-ScaleDown: Toolcall (free)
-Toolcall (free)
-241B tokens
-Toolcall is a Constrained Decoding Model (CDM) from ScaleDown. ScaleDown Toolcall is constrained to the tools you supply, so it never generates text or content: it only returns the tool call to make, with arguments that conform to each tool's JSON Schema, in the standard OpenAI / OpenRouter tool_calls format. It does not run the tools; your application does. Pass tools, and optionally tool_choice (auto, required, or a specific function). It returns exactly one tool call; parallel tool calls are not supported, and tool_choice 'none' is not supported.
-by
-scaledown
-Dec 1, 2026
-1M context
-$0/M input
-tokens
-$0/M output
-tokens
-Fish Audio: Transcribe 2 Pro (free)
-Transcribe 2 Pro (free)
-63.8M characters
-Transcribe 2 Pro is Fish Audio's next-generation speech-to-text model, with improved accuracy and multilingual support over Transcribe 1 Pro.
-by
-fish-audio
-Dec 1, 2026
-$0/M input
-tokens
-$0/M output
+$2.50/M output
 tokens
 Compare
 Discover Models

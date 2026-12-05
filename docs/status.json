@@ -2,15 +2,15 @@
   "schema_version": 1,
   "_note": "Umur arsip = (tanggal hari ini UTC) - last_snapshot.date. Berkas ini sengaja tidak memuat jam dinding. Field bernilai null berarti bagian itu tidak ada di pesan commit, bukan nol.",
   "last_snapshot": {
-    "date": "2026-12-04",
-    "commit_sha": "ba89ff5285193f1bc3016cc229e345c84ed47f08",
-    "committed_at": "2026-12-04T03:38:38Z",
-    "commit_subject": "data: snapshot 2026-12-04 — 132/132 ok, 2 perubahan harga (12 angka), 5 perubahan katalog, 35 halaman berubah",
+    "date": "2026-12-05",
+    "commit_sha": "b854153824a01b25843e620e38b1fe02ccdcbf5e",
+    "committed_at": "2026-12-05T11:14:44Z",
+    "commit_subject": "data: snapshot 2026-12-05 — 132/132 ok, 2 perubahan harga (16 angka), 0 perubahan katalog, 18 halaman berubah",
     "targets_ok": 132,
     "targets_total": 132,
     "price_change_pages": 2,
-    "price_moves": 12,
-    "catalog_changes": 5,
-    "pages_changed": 35
+    "price_moves": 16,
+    "catalog_changes": 0,
+    "pages_changed": 18
   }
 }

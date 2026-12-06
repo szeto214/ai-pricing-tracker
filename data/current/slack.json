@@ -6,9 +6,9 @@
   "url": "https://slack.com/pricing",
   "final_url": "https://slack.com/pricing",
   "parser_version": 4,
-  "content_hash": "9207cc1513e6f35aaaca139c6d13b30e04d11de830bce3b21c9663b38fbda62f",
-  "raw_hash": "d0e64db921fdf931073f5bdfd4d84cc36e48bc590e798fa6d3db2604e67d8ec1",
-  "text_bytes": 29954,
+  "content_hash": "09ed7bf89d10a91ba8b90cc1a7a1866f7987e6029f9968e51508793386e61f9b",
+  "raw_hash": "eb3c888027ec3491882b64870cb11b54322d932aae7600990ebfca2e519bbb45",
+  "text_bytes": 28578,
   "currency_hints": [
     "USD"
   ],
@@ -256,45 +256,35 @@
           ""
         ],
         [
-          "Slack CRM New"
+          "CRM capabilities New"
         ],
         [
-          "Sales Tracker Use the Sales Tracker in the Slack sidebar to see every lead, deal and contact in one view. Personalize your sales stages to fit how your team sel",
-          "",
-          "",
-          "",
-          "Upon Request"
-        ],
-        [
-          "Pre-built Slackbot Skills Use Slackbot skills like Meeting Prep, Lead or Account Research for more personalized customer interactions. Slackbot’s Pipeline Updat",
-          "",
-          "",
-          "",
-          "Upon Request"
-        ],
-        [
-          "Deal channels Give each deal its own channel, linked to its CRM record, so everyone stays in one conversation.",
-          "",
-          "",
-          "",
-          "Upon Request"
-        ],
-        [
-          "Meeting insights Connect your calendar and Slackbot uses meeting context to capture insights and action items from your customer call notes.",
-          "",
-          "",
-          "",
-          "Upon Request"
-        ],
-        [
-          "Access Salesforce in Slack"
-        ],
-        [
-          "Bring Salesforce data into Slack channels For existing Salesforce customers, connect Salesforce records (such as accounts, cases, opportunities, leads, etc.) to",
+          "Bring Salesforce data into Slack channels Connect Salesforce records (such as accounts, cases, opportunities, leads, etc.) to dedicated Slack channels so custom",
           "",
           "",
           "",
           ""
+        ],
+        [
+          "Track leads & deals Slack CRM: Track deals, log calls, and manage contacts in Slack. Ask Slackbot to surface account details and draft follow-ups.",
+          "",
+          "",
+          "",
+          "Upon Request"
+        ],
+        [
+          "Manage support emails Slack CRM: Turn support emails into cases and manage them in Slack channels. Slackbot summarizes issues and helps draft replies.",
+          "",
+          "",
+          "",
+          "Upon Request"
+        ],
+        [
+          "Prepare for meetings Slack CRM: Ask Slackbot to research accounts, draft emails, and keep customer records up to date.",
+          "",
+          "",
+          "",
+          "Upon Request"
         ],
         [
           "Automation tools"

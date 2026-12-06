@@ -222,7 +222,11 @@ With
 criteria
 , scoring is billed as
 Decisions API input tokens
-on top of the per-URL price: the page text plus your questions, for each scored page. The response reports the count as
+on top of the per-URL price: the page text plus your questions, for each scored page whose
+status.type
+is
+ok
+. The response reports the count as
 usage.criteria.input_tokens
 .
 To estimate your cost, open the
@@ -230,9 +234,11 @@ calculator
 and enter the URLs you expect to fetch per month.
 Each successful response reports the billed URL count in
 usage.fetched_urls
-and its list-price cost in
+and the request’s list-price cost in
 usage.cost.total_cost
-, before any account-specific discounts, credits, or adjustments.
+, before any account-specific discounts, credits, or adjustments. With
+criteria
+, this cost includes the list price of the scoring tokens.
 Embeddings API Pricing
 Generate high-quality text embeddings for semantic search, retrieval-augmented generation (RAG), and other machine learning applications.
 Contextualized Embeddings v2

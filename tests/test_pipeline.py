@@ -2443,6 +2443,49 @@ def test_workflow_tarik_sebelum_ambil_26_11() -> None:
           and "push -f" not in wf)
 
 
+def test_judul_kalkulator_07_12() -> None:
+    """Judul kalkulator biaya bukan nama paket (07/12/2026).
+
+    CockroachDB "Estimate your cost" tercatat $0.023 -> $400 (02/12),
+    $400 -> $0.023 (04/12), $0.023 -> $400 (06/12): halamannya bergantian dua
+    tata letak, dan angka terdekat judul kalkulator ikut berganti. Sapuan
+    changes.jsonl: 6 vendor, 11 peristiwa, 5 catatan price_change palsu yang
+    harus dikoreksi tangan (juga langchain 02/10 dan clickhouse 30/09).
+    """
+    print("\n35. judul kalkulator bukan paket")
+    from collector.extract import _plausible_plan_name as ok
+
+    for bad in ["Estimate your cost", "Estimate your monthly cost",
+                "Estimate your monthly usage", "Estimate your bill",
+                "Calculate your Requirement", "Estimated total"]:
+        check(f"tolak judul kalkulator: {bad!r}", not ok(bad))
+    for good in ["Pro", "Standard", "Mission Critical", "Estimator Pro",
+                 "Enterprise", "Pay as you go"]:
+        check(f"nama paket sah tetap lolos: {good!r}", ok(good))
+
+    def paket(isi_kalkulator: str) -> dict:
+        kartu = ('<div class="plan-card" data-id="x"><h3 class="plan-title">'
+                 'Estimate your cost</h3><p class="plan-note">Usage Calculator</p>'
+                 '<p class="price">' + isi_kalkulator +
+                 '<span>/month</span></p><ul><li>Drag the sliders</li></ul></div>')
+        html = render("cards.html").replace("</section>", kartu + "</section>", 1)
+        p = normalize.process(html)
+        s = extract.extract("acme", p["soup"], html)
+        return {x["name"]: x.get("price") for x in s["plans"]}
+
+    a, b = paket("$0.023"), paket("$400")
+    check("kalkulator tidak terbaca sebagai paket",
+          "Estimate your cost" not in a and "Estimate your cost" not in b,
+          f"-> {sorted(a)}")
+    # Ditolak UTUH: teks lain di kartu kalkulator ("Usage Calculator") tidak
+    # boleh dipungut sebagai nama pengganti — uji ulang arsip 07/12 menemukan
+    # "Copy markdown" (cockroachdb) lahir persis dengan cara itu.
+    check("kartu kalkulator ditolak utuh, tanpa nama pengganti",
+          set(a) == {"Hobby", "Pro", "Business"}, f"-> {sorted(a)}")
+    check("isi kalkulator berganti -> paketnya tidak berubah", a == b,
+          f"-> {a} vs {b}")
+
+
 class _HandlerBiner(http.server.BaseHTTPRequestHandler):
     """Menyajikan byte apa adanya — untuk meniru jawaban grafana yang rusak."""
     isi: bytes = b""
@@ -3084,6 +3127,7 @@ def main() -> int:
     test_audit_cakupan_15_11()
     test_workflow_tarik_sebelum_ambil_26_11()
     test_isi_tak_terbaca_04_12()
+    test_judul_kalkulator_07_12()
     test_skrip_cadangan()
 
     print("\n" + "=" * 60)

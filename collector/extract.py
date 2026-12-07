@@ -122,9 +122,21 @@ _GENERIC_HEADING_RE = re.compile(
     r"contact|contact us|support|sales"
     r")\s*$"
     r"|^\s*(?:let'?s talk|talk to|need more|still have|got questions|"
-    r"ready to|not sure)\b",
+    r"ready to|not sure)\b"
+    # Judul KALKULATOR biaya, bukan paket (07/12/2026). Angka di dekatnya
+    # berasal dari isian contoh kalkulator atau dari bagian sebelahnya, jadi
+    # setiap kali tata letaknya bergeser "harganya" melompat. Sapuan seluruh
+    # changes.jsonl: 6 vendor, 11 peristiwa, 5 di antaranya catatan
+    # price_change palsu yang harus dikoreksi tangan — "Estimate your cost" cockroachdb
+    # $0.023 <-> $400 bolak-balik 02/12, 04/12, 06/12; langchain "Estimate
+    # your monthly usage" 02/10; clickhouse "Estimate your monthly cost"
+    # 30/09; juga northflank, murf, posthog ("Estimated total").
+    # Lihat juga _plan_name: kartu berjudul kalkulator ditolak UTUH.
+    r"|^\s*(?:estimated?|calculate)\b",
     re.I,
 )
+
+_KALKULATOR_RE = re.compile(r"^\s*(?:estimated?|calculate)\b", re.I)
 
 
 # Pecahan kalimat yang sempat tercatat sebagai nama paket (openrouter, 02/09).
@@ -417,6 +429,17 @@ def _card_for(node, max_up: int = 8):
 
 def _plan_name(card) -> str:
     """Kembalikan "" kalau tidak ada kandidat yang meyakinkan — bukan tebakan."""
+    # Kartu yang JUDUL PERTAMANYA judul kalkulator adalah kalkulator, bukan
+    # paket — ditolak utuh. Kalau hanya judulnya yang ditolak, pencarian di
+    # bawah memungut teks lain dari kartu yang sama sebagai nama: uji ulang
+    # seluruh arsip 07/12 menemukan "Copy markdown" (cockroachdb) dan
+    # "LangSmith Usage Calculator" (langchain) dengan angka kalkulator yang
+    # sama — kesalahan yang sama dengan nama yang lain.
+    judul = card.find(["h1", "h2", "h3", "h4", "h5", "h6"])
+    pertama = (judul.get_text(" ", strip=True) if judul is not None
+               else card.get_text("\n", strip=True).split("\n")[0])
+    if _KALKULATOR_RE.match(clean_plan_name(pertama)):
+        return ""
     for tag in card.find_all(["h1", "h2", "h3", "h4", "h5", "h6"], limit=4):
         t = tag.get_text(" ", strip=True)
         if _plausible_plan_name(t):

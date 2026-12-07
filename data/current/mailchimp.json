@@ -6,9 +6,9 @@
   "url": "https://mailchimp.com/pricing/",
   "final_url": "https://mailchimp.com/pricing/marketing/",
   "parser_version": 4,
-  "content_hash": "b8dfe53796e1bb1481e02aea13afb899258f44ce0639ee262c45091409e08a94",
-  "raw_hash": "c52f7d269713c43add135447acc154f51a94b33aed07c0c14d9111480704e008",
-  "text_bytes": 23568,
+  "content_hash": "a42cd6bf28eaf8efae7ff9e5135389d83d6e1e9d210d7a6d9e439f8e56053397",
+  "raw_hash": "0892bdb19082a3dc172850ad1d53e96bd5f2eda658f0972d395921f02498dbc2",
+  "text_bytes": 23570,
   "currency_hints": [
     "AUD",
     "BRL",
@@ -33,6 +33,17 @@
   "extractor": "dom",
   "confidence": "medium",
   "plans": [
+    {
+      "name": "Standard",
+      "price_raw": "$20",
+      "amount": 20.0,
+      "currency": "USD",
+      "period": "month",
+      "features": [],
+      "slot_prices": [
+        20.0
+      ]
+    },
     {
       "name": "Premium",
       "price_raw": "Free",

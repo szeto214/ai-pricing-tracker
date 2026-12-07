@@ -6,24 +6,13 @@
   "url": "https://vast.ai/pricing",
   "final_url": "https://vast.ai/pricing",
   "parser_version": 4,
-  "content_hash": "966ed212dd3339690513f50cf1aedb95fb3d0c4e4390c5bee86ef9be17e14944",
-  "raw_hash": "a867bc338e3c73ce07d66cf401bff541e5d7d27d17d35f42f75f5f40a705c14d",
-  "text_bytes": 7228,
+  "content_hash": "d657c0a68ef0b6ea1e71b341ac44462a255bcc2dc5c89827f27422f699926aff",
+  "raw_hash": "2117ecf2a8dee1d517664b0ec15ecf96a0e89054f8da3ac348e2bbe43c4b10ab",
+  "text_bytes": 7352,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
   "plans": [
-    {
-      "name": "B300",
-      "price_raw": "$9.23",
-      "amount": 9.23,
-      "currency": "USD",
-      "period": "hour",
-      "features": [],
-      "slot_prices": [
-        9.23
-      ]
-    },
     {
       "name": "H200 NVL",
       "price_raw": "$3.00",
@@ -47,14 +36,14 @@
       ]
     },
     {
-      "name": "B200",
-      "price_raw": "$7.50",
-      "amount": 7.5,
+      "name": "B300",
+      "price_raw": "$9.38",
+      "amount": 9.38,
       "currency": "USD",
       "period": "hour",
       "features": [],
       "slot_prices": [
-        7.5
+        9.38
       ]
     },
     {
@@ -69,25 +58,36 @@
       ]
     },
     {
-      "name": "H100 NVL",
-      "price_raw": "$2.92",
-      "amount": 2.92,
+      "name": "B200",
+      "price_raw": "$8.28",
+      "amount": 8.28,
       "currency": "USD",
       "period": "hour",
       "features": [],
       "slot_prices": [
-        2.92
+        8.28
+      ]
+    },
+    {
+      "name": "H100 NVL",
+      "price_raw": "$1.80",
+      "amount": 1.8,
+      "currency": "USD",
+      "period": "hour",
+      "features": [],
+      "slot_prices": [
+        1.8
       ]
     },
     {
       "name": "H100 PCIE",
-      "price_raw": "$1.75",
-      "amount": 1.75,
+      "price_raw": "$1.78",
+      "amount": 1.78,
       "currency": "USD",
       "period": "hour",
       "features": [],
       "slot_prices": [
-        1.75
+        1.78
       ]
     },
     {
@@ -103,13 +103,13 @@
     },
     {
       "name": "RTX 5090",
-      "price_raw": "$0.39",
-      "amount": 0.39,
+      "price_raw": "$0.37",
+      "amount": 0.37,
       "currency": "USD",
       "period": "hour",
       "features": [],
       "slot_prices": [
-        0.39
+        0.37
       ]
     },
     {
@@ -125,24 +125,24 @@
     },
     {
       "name": "RTX 3090",
-      "price_raw": "$0.10",
-      "amount": 0.1,
+      "price_raw": "$0.09",
+      "amount": 0.09,
       "currency": "USD",
       "period": "hour",
       "features": [],
       "slot_prices": [
-        0.1
+        0.09
       ]
     },
     {
       "name": "RTX 3090 Ti",
-      "price_raw": "$0.20",
-      "amount": 0.2,
+      "price_raw": "$0.16",
+      "amount": 0.16,
       "currency": "USD",
       "period": "hour",
       "features": [],
       "slot_prices": [
-        0.2
+        0.16
       ]
     },
     {
@@ -158,13 +158,13 @@
     },
     {
       "name": "GB10",
-      "price_raw": "$0.24",
-      "amount": 0.24,
+      "price_raw": "$0.27",
+      "amount": 0.27,
       "currency": "USD",
       "period": "hour",
       "features": [],
       "slot_prices": [
-        0.24
+        0.27
       ]
     },
     {
@@ -180,13 +180,13 @@
     },
     {
       "name": "RTX PRO 6000 WS",
-      "price_raw": "$0.87",
-      "amount": 0.87,
+      "price_raw": "$1.00",
+      "amount": 1.0,
       "currency": "USD",
       "period": "hour",
       "features": [],
       "slot_prices": [
-        0.87
+        1.0
       ]
     },
     {
@@ -201,17 +201,6 @@
       ]
     },
     {
-      "name": "RTX 5060 Ti",
-      "price_raw": "$0.08",
-      "amount": 0.08,
-      "currency": "USD",
-      "period": "hour",
-      "features": [],
-      "slot_prices": [
-        0.08
-      ]
-    },
-    {
       "name": "RTX PRO 6000 Max-Q",
       "price_raw": "$0.66",
       "amount": 0.66,
@@ -223,14 +212,25 @@
       ]
     },
     {
-      "name": "RTX 5070 Ti",
-      "price_raw": "$0.13",
-      "amount": 0.13,
+      "name": "RTX 5060 Ti",
+      "price_raw": "$0.08",
+      "amount": 0.08,
       "currency": "USD",
       "period": "hour",
       "features": [],
       "slot_prices": [
-        0.13
+        0.08
+      ]
+    },
+    {
+      "name": "RTX 5070 Ti",
+      "price_raw": "$0.15",
+      "amount": 0.15,
+      "currency": "USD",
+      "period": "hour",
+      "features": [],
+      "slot_prices": [
+        0.15
       ]
     }
   ],

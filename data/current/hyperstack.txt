@@ -60,10 +60,6 @@ Hyperstack Platform
 AI Cloud GPU
 Pricing
 Up to 75% more cost-effective than hyperscalers. Transparent, per-minute billing with no hidden fees.
-Hyperstack Platform
-AI Cloud GPU
-Pricing
-Up to 75% more cost-effective than hyperscalers. Transparent, per-minute billing with no hidden fees.
 On-Demand GPU
 Pricing
 Only pay for what you use. Billed per minute.
@@ -475,65 +471,53 @@ Team-ready
 Select Your Ideal
 GPU Configuration
 Compare configurations and pricing. Choose the setup that fits your workload.
-A100-80G-PCIe
-Versatile AI training
-Ideal for mid-scale training runs and data-parallel workloads
-1× A100 80G
-100 GB Disk
-28 vCPUs
-750 GB E. Storage
-120 GB RAM
-$1.40
+NVIDIA H200 SXM
+$5.00 / hour
 Deploy
-A100-80G-PCIe-NVLink
-Scale-out AI training
-Ideal for large-scale distributed training with high-bandwidth GPU interconnect.
-8× A100 80G
-100 GB Disk
-252 vCPUs
-6,500 E. Storage
-1,920 GB RAM
-$1.45
+NVIDIA H100 SXM
+$3.84 / hour
 Deploy
-H100-80G-PCIe
-Next-gen AI training
-H100 PCIe for high-throughput model training with superior memory bandwidth.
-1× H100 80G
-100 GB Disk
-28 vCPUs
-750 GB E. Storage
-180 GB RAM
-$2.70
+NVIDIA H100 NVLink
+$2.80 / hour
 Deploy
-A100-80G-PCIe
-Versatile AI training
-Ideal for mid-scale training runs and data-parallel workloads
-1× A100 80G
-100 GB Disk
-28 vCPUs
-750 GB E. Storage
-120 GB RAM
-$1.40
+NVIDIA H200 SXM
+$5.00 / hour
 Deploy
-A100-80G-PCIe-NVLink
-Scale-out AI training
-Ideal for large-scale distributed training with high-bandwidth GPU interconnect.
-8× A100 80G
-100 GB Disk
-252 vCPUs
-6,500 E. Storage
-1,920 GB RAM
-$1.45
+NVIDIA H100 SXM
+$3.84 / hour
 Deploy
-H100-80G-PCIe
-Next-gen AI training
-H100 PCIe for high-throughput model training with superior memory bandwidth.
-1× H100 80G
-100 GB Disk
-28 vCPUs
-750 GB E. Storage
-180 GB RAM
-$2.70
+NVIDIA H100 NVLink
+$2.80 / hour
+Deploy
+NVIDIA H100
+$2.70 / hour
+Deploy
+NVIDIA RTX Pro 6000 SE
+$2.10 / hour
+Deploy
+NVIDIA A100 SXM
+$1.75 / hour
+Deploy
+NVIDIA A100 NVLink
+$1.45 / hour
+Deploy
+NVIDIA A100
+$1.40 / hour
+Deploy
+NVIDIA L40
+$1.00 / hour
+Deploy
+NVIDIA A6000
+$0.50 / hour
+Deploy
+NVIDIA A4000
+$0.15 / hour
+Deploy
+NVIDIA B200
+$7.00 / hour
+Deploy
+NVIDIA B300
+$10.00 / hour
 Deploy
 Frequently Asked Questions
 01

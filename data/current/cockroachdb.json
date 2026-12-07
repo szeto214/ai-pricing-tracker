@@ -7,7 +7,7 @@
   "final_url": "https://www.cockroachlabs.com/pricing/",
   "parser_version": 4,
   "content_hash": "39fce5303375f859d375fe0ba9ceb6fceede20c4159d25ae25f8f0a8deb51c34",
-  "raw_hash": "3bafdccc1b0160b970e6d5c0bae2826ba43aee53d0884d566d583f30dd224c40",
+  "raw_hash": "4ae7cd3d42cb146537bfe6b3a3cc726af216361b662a42540e98991a3c7c31e2",
   "text_bytes": 6870,
   "currency_hints": [],
   "extractor": "dom",
@@ -19,17 +19,6 @@
       "amount": 400.0,
       "currency": "USD",
       "period": null,
-      "features": [],
-      "slot_prices": [
-        400.0
-      ]
-    },
-    {
-      "name": "Estimate your cost",
-      "price_raw": "$400",
-      "amount": 400.0,
-      "currency": "USD",
-      "period": "vcpu-hour",
       "features": [],
       "slot_prices": [
         400.0

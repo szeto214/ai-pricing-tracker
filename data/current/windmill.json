@@ -6,9 +6,9 @@
   "url": "https://www.windmill.dev/pricing",
   "final_url": "https://www.windmill.dev/pricing",
   "parser_version": 4,
-  "content_hash": "50f9287696fda57be5392fad0edd1ec228ff6ec1584e5ae46d549423452f9e86",
-  "raw_hash": "18364cc0904918f2640d0688ce3dbd8e7c7648728164aab8875a47fb148d9197",
-  "text_bytes": 18082,
+  "content_hash": "cc8ef02dc22811275a135fdc7c87e9b9a759b765d4d80c2ef269f4ccfc5d80d5",
+  "raw_hash": "a78ba49f002f70cfa01087be0aa3df6e8022d9c8c4fcb1bc906fe0e4c88ecd58",
+  "text_bytes": 18469,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -112,7 +112,7 @@
         ],
         [
           "Content search",
-          "No",
+          "Yes",
           "Yes"
         ],
         [
@@ -186,6 +186,11 @@
           "Yes"
         ],
         [
+          "Instance-wide announcement banner",
+          "No",
+          "Yes"
+        ],
+        [
           "Commercial licence",
           "No",
           "Yes"
@@ -211,7 +216,7 @@
           "Yes"
         ],
         [
-          "External secret backends (HashiCorp Vault, Azure Key Vault, AWS Secrets Manager)",
+          "External secret backends (HashiCorp Vault, Azure Key Vault, AWS Secrets Manager, generic HTTP store)",
           "No",
           "Yes"
         ],
@@ -487,6 +492,11 @@
         ],
         [
           "Priority for steps ⓘ Self-hosted only",
+          "No",
+          "Yes"
+        ],
+        [
+          "Low priority for background flows and scripts ⓘ Self-hosted only",
           "No",
           "Yes"
         ],

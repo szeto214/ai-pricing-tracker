@@ -6,9 +6,9 @@
   "url": "https://www.hyperstack.cloud/gpu-pricing",
   "final_url": "https://www.hyperstack.cloud/gpu-pricing",
   "parser_version": 4,
-  "content_hash": "ecf36eaf4e702d41ac1bb0ae233fcb4684970febdbfada823008fa9083fc5420",
-  "raw_hash": "241024fa8612f437765dd934044d88b06754a69e8373bf6b994a6074439459bf",
-  "text_bytes": 10521,
+  "content_hash": "99123403e75fe154f6621712fc7e1bcf40a56741b0660de25b5f5ea5d6e066c5",
+  "raw_hash": "12094f86783bcc081496f3fa64eb3dbe87ee0a5a5856ea988a971672e8232193",
+  "text_bytes": 9816,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -34,54 +34,146 @@
       "slot_prices": []
     },
     {
-      "name": "A100-80G-PCIe",
-      "price_raw": "$1.40",
-      "amount": 1.4,
+      "name": "NVIDIA H200 SXM",
+      "price_raw": "$5.00",
+      "amount": 5.0,
       "currency": "USD",
-      "period": null,
-      "features": [
-        "1× A100 80G",
-        "100 GB  Disk",
-        "28  vCPUs",
-        "750 GB  E. Storage",
-        "120 GB  RAM"
-      ],
+      "period": "hour",
+      "features": [],
       "slot_prices": [
-        1.4
+        5.0
       ]
     },
     {
-      "name": "A100-80G-PCIe-NVLink",
+      "name": "NVIDIA H100 SXM",
+      "price_raw": "$3.84",
+      "amount": 3.84,
+      "currency": "USD",
+      "period": "hour",
+      "features": [],
+      "slot_prices": [
+        3.84
+      ]
+    },
+    {
+      "name": "NVIDIA H100 NVLink",
+      "price_raw": "$2.80",
+      "amount": 2.8,
+      "currency": "USD",
+      "period": "hour",
+      "features": [],
+      "slot_prices": [
+        2.8
+      ]
+    },
+    {
+      "name": "NVIDIA H100",
+      "price_raw": "$2.70",
+      "amount": 2.7,
+      "currency": "USD",
+      "period": "hour",
+      "features": [],
+      "slot_prices": [
+        2.7
+      ]
+    },
+    {
+      "name": "NVIDIA RTX Pro 6000 SE",
+      "price_raw": "$2.10",
+      "amount": 2.1,
+      "currency": "USD",
+      "period": "hour",
+      "features": [],
+      "slot_prices": [
+        2.1
+      ]
+    },
+    {
+      "name": "NVIDIA A100 SXM",
+      "price_raw": "$1.75",
+      "amount": 1.75,
+      "currency": "USD",
+      "period": "hour",
+      "features": [],
+      "slot_prices": [
+        1.75
+      ]
+    },
+    {
+      "name": "NVIDIA A100 NVLink",
       "price_raw": "$1.45",
       "amount": 1.45,
       "currency": "USD",
-      "period": null,
-      "features": [
-        "8× A100 80G",
-        "100 GB  Disk",
-        "252  vCPUs",
-        "6,500  E. Storage",
-        "1,920 GB  RAM"
-      ],
+      "period": "hour",
+      "features": [],
       "slot_prices": [
         1.45
       ]
     },
     {
-      "name": "H100-80G-PCIe",
-      "price_raw": "$2.70",
-      "amount": 2.7,
+      "name": "NVIDIA A100",
+      "price_raw": "$1.40",
+      "amount": 1.4,
       "currency": "USD",
-      "period": null,
-      "features": [
-        "1× H100 80G",
-        "100 GB  Disk",
-        "28  vCPUs",
-        "750 GB  E. Storage",
-        "180 GB  RAM"
-      ],
+      "period": "hour",
+      "features": [],
       "slot_prices": [
-        2.7
+        1.4
+      ]
+    },
+    {
+      "name": "NVIDIA L40",
+      "price_raw": "$1.00",
+      "amount": 1.0,
+      "currency": "USD",
+      "period": "hour",
+      "features": [],
+      "slot_prices": [
+        1.0
+      ]
+    },
+    {
+      "name": "NVIDIA A6000",
+      "price_raw": "$0.50",
+      "amount": 0.5,
+      "currency": "USD",
+      "period": "hour",
+      "features": [],
+      "slot_prices": [
+        0.5
+      ]
+    },
+    {
+      "name": "NVIDIA A4000",
+      "price_raw": "$0.15",
+      "amount": 0.15,
+      "currency": "USD",
+      "period": "hour",
+      "features": [],
+      "slot_prices": [
+        0.15
+      ]
+    },
+    {
+      "name": "NVIDIA B200",
+      "price_raw": "$7.00",
+      "amount": 7.0,
+      "currency": "USD",
+      "period": "hour",
+      "features": [],
+      "slot_prices": [
+        7.0
+      ]
+    },
+    {
+      "name": "NVIDIA B300",
+      "price_raw": "$10.00",
+      "amount": 10.0,
+      "currency": "USD",
+      "period": "hour",
+      "features": [],
+      "slot_prices": [
+        10.0
       ]
     }
   ],

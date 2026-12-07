@@ -189,7 +189,7 @@ No
 Multiplayer on WebIDE
 No
 Content search
-No
+Yes
 Workspace object storage
 10 GiB storage quota
 Write-audit-publish for pipeline data tests (failing tests roll back the write)
@@ -220,6 +220,8 @@ Azure Event Grid triggers
 No
 Private Hub
 No
+Instance-wide announcement banner
+No
 Commercial licence
 No
 Security & Support
@@ -227,7 +229,7 @@ Number of users with SSO
 10
 Workspace secret custom encryption
 Yes
-External secret backends (HashiCorp Vault, Azure Key Vault, AWS Secrets Manager)
+External secret backends (HashiCorp Vault, Azure Key Vault, AWS Secrets Manager, generic HTTP store)
 No
 IAM database authentication for AWS RDS / Aurora
 i
@@ -349,6 +351,10 @@ Priority for steps
 i
 Self-hosted only
 No
+Low priority for background flows and scripts
+i
+Self-hosted only
+No
 Restart deployed flows from any node and version
 No
 Lifetime / Delete after use
@@ -431,6 +437,8 @@ Azure Event Grid triggers
 Yes
 Private Hub
 Yes
+Instance-wide announcement banner
+Yes
 Commercial licence
 Yes
 Security & Support
@@ -438,7 +446,7 @@ Number of users with SSO
 Uncapped (requires seats)
 Workspace secret custom encryption
 Yes
-External secret backends (HashiCorp Vault, Azure Key Vault, AWS Secrets Manager)
+External secret backends (HashiCorp Vault, Azure Key Vault, AWS Secrets Manager, generic HTTP store)
 Yes
 IAM database authentication for AWS RDS / Aurora
 i
@@ -557,6 +565,10 @@ Concurrency limits
 Yes
 Flows
 Priority for steps
+i
+Self-hosted only
+Yes
+Low priority for background flows and scripts
 i
 Self-hosted only
 Yes
@@ -629,7 +641,7 @@ Multiplayer on WebIDE
 No
 Yes
 Content search
-No
+Yes
 Yes
 Workspace object storage
 10 GiB storage quota
@@ -675,6 +687,9 @@ Yes
 Private Hub
 No
 Yes
+Instance-wide announcement banner
+No
+Yes
 Commercial licence
 No
 Yes
@@ -690,7 +705,7 @@ Uncapped (requires seats)
 Workspace secret custom encryption
 Yes
 Yes
-External secret backends (HashiCorp Vault, Azure Key Vault, AWS Secrets Manager)
+External secret backends (HashiCorp Vault, Azure Key Vault, AWS Secrets Manager, generic HTTP store)
 No
 Yes
 IAM database authentication for AWS RDS / Aurora
@@ -876,6 +891,11 @@ tier
 tier-enterprise-selfhost
 tier
 Priority for steps
+i
+Self-hosted only
+No
+Yes
+Low priority for background flows and scripts
 i
 Self-hosted only
 No

@@ -1,258 +1,222 @@
-Skip to main content
-Pricing plans for dev teams of all sizes
+Skip to content
+Get started
+Pricing as
+observable as
+your application
+observable
+as your
+application
+Plans
+Every plan includes a baseline volume of each telemetry type. Extra usage is billed as you go, so pick a plan for its features, not a volume guess.
 Monthly
-Annual
-Save with annual
-developer
-For solo devs working on small projects
+Annually
+Developer
 Free
-$0
-Limited to one user
-One user
-Error Monitoring and Tracing
-Alerts and notifications via email
-10 custom dashboards
-MCP access
-start trial
-team
-Everything to monitor your application as it scales
-$26/mo
-$26/mo
-When billed annually with default pre-paid data
-Developer
-features +
-Unlimited users
-API & third-party integrations
-20 custom dashboards
-Seer: AI debugging agent (subscription required)
-Additional events (
-See pricing
-)
-start trial
-business
-For teams that need more powerful debugging
-$80/mo
-$80/mo
-When billed annually with default pre-paid data
-Team
-features +
-Unlimited custom dashboards
-Advanced quota management
-SAML + SCIM support (
-See pricing
-)
-start trial
-enterprise
-For organizations with advanced needs
-Custom
-$0
-Let's talk and see how we can serve you best.
-Business
-features +
-Technical account manager
-Dedicated customer support
-contact sales
-Get Started
-5,000 Session Replays on us
-New users only: Get 5,000 free replays per month for your first 3 months.
-developer
+Free
 For solo devs working on small projects
-$0
-$0
-Limited to one user
 One user
 Error Monitoring and Tracing
 Alerts and notifications via email
 10 custom dashboards
-MCP access
+CLI and MCP access
 start trial
-team
-Everything to monitor your application as it scales
-$26/mo
-$26/mo
-When billed annually with default pre-paid data
-Developer
-features +
+Team
+$29/mo
+$29/mo
+For teams that need more powerful debugging
 Unlimited users
 API & third-party integrations
 20 custom dashboards
 Seer: AI debugging agent (subscription required)
-Additional events (
-See pricing
-)
+Additional events
 start trial
-business
-For teams that need more powerful debugging
-$80/mo
-$80/mo
-When billed annually with default pre-paid data
-Team
-features +
-Unlimited custom dashboards
-Advanced quota management
-SAML + SCIM support (
-See pricing
-)
-start trial
-enterprise
-For organizations with advanced needs
-$0
-$0
-Let's talk and see how we can serve you best.
 Business
-features +
+$89/mo
+$89/mo
+For teams that need advanced insight and controls
+Insights (90 day lookback)
+Unlimited custom dashboards
+Unlimited metric alerts with anomaly detection
+Advanced quota management
+SAML + SCIM support
+start trial
+Enterprise
+Custom
+Custom
+For organizations with advanced needs
 Technical account manager
 Dedicated customer support
 contact sales
-Get Started
-A closer look at each plan
-developer
-team
-business
-enterprise
-monitoring & troubleshooting
-Users
-1 User
-Unlimited
-Unlimited
-Unlimited
-Projects
-Unlimited
-Unlimited
-Unlimited
-Unlimited
-Error Monitoring
-5k errors
-50k errors
-50k errors
-Custom
+Included volume & per-unit rates
+Each paid plan includes a baseline volume per telemetry type. Going over that amount is fine; Sentry charges for extra volume at the rates below. The free Developer plan does not allow additional volume beyond the included amount.
+Included volume and per-unit rates by plan
+Telemetry type
+Developer
+Team
+Business
+Cost per additional unit
+Errors
+5,000
+50,000
+50,000
+From $0.000363 / error
+Spans
+<count>
+<count>
+<count>
+From $0.0000020 / span
+Session replays
+50
+50
+50
+From $0.0037500 / replay
 Logs
-5GB
-5GB
-+$0.50/GB additional
-5GB
-+$0.50/GB additional
-Custom
-Application Metrics
-5GB
-5GB
-+$0.50/GB additional
-5GB
-+$0.50/GB additional
-Custom
-Tracing
-5M spans
-5M spans
-5M spans
-Custom
-Session Replay
-50 replays
-50 replays
-50 replays
-Custom
-Uptime Monitoring
-1 uptime monitor
-1 uptime monitor
-+$1.00/uptime alert additional
-1 uptime monitor
-+$1.00/uptime alert additional
-Custom
-Cron Monitoring
-1 cron monitor
-1 cron monitor
-+$0.78/monitor additional
-1 cron monitor
-+$0.78/monitor additional
-Custom
-Metric Monitors
-20
-20
-1,000
-Custom
-UI Profiling
-Pay-as-you-go required
-+$0.25/hr
-Pay-as-you-go required
-+$0.25/hr
-Custom
-Continuous Profiling
-Pay-as-you-go required
-+$0.0315/hr
-Pay-as-you-go required
-+$0.0315/hr
-Custom
+5 GB
+5 GB
+5 GB
+From $0.50 / GB
 Attachments
-1GB
-1GB
-1GB
+1 GB
+1 GB
+1 GB
+From $0.3125 / GB
+Uptime monitors
+1
+1
+1
+From $1.00 / monitor
+Cron monitors
+1
+1
+1
+From $0.78 / monitor
+Application
+Metrics
+5 GB
+5 GB
+5 GB
+From $0.50 / GB
+Continuous
+Profiling
+0 hours
+0 hours
+0 hours
+From $0.0315 / hour
+UI Profiling
+0 hours
+0 hours
+0 hours
+From $0.25 / hour
+Telemetry type
+Errors
+Spans
+Session replays
+Logs
+Attachments
+Uptime monitors
+Cron monitors
+Application
+Metrics
+Continuous
+Profiling
+UI Profiling
+Included in
+all plans
+Unlimited projects
+Issue alerts
+PII management
+API access
+Built-in dashboards
+Suspect commits
+Email support
+Inbound filtering
+SOC 2 · ISO 27001 · HIPAA
+Feature differences between plans
+Feature differences between Sentry plans
+Feature
+Developer
+Team
+Business
+Enterprise
+Users
+1
+Unlimited
+Unlimited
+Unlimited
 Custom
-User Feedback
-Size Analysis
-100 builds
-+unlimited build monitors
-100 builds
-+unlimited build monitors
-100 builds
-+unlimited build monitors
-Custom
-+unlimited build monitors
-Seer: AI Debugger (at additional cost)
-Root Cause Analysis
-Fix Generation
-workflow & alerts
-Ownership Rules
-Code Owners
-Suspect Commits
-Alerts and notifications via email
-Alerts and notifications via integrated tools
-Anomaly Detection
-reporting & search
-Release Health
-Custom tags
-Additional Alert Types
-Cross-project issues
-Custom dashboards
+dashboards
 10
 20
 Unlimited
 Unlimited
-Agent tracing
-MCP monitoring
+Third-party
 integrations
-API
-Third-party integrations
-Multi Org for GitHub
-account & data management
-Spend notifications
-Set maximum spend threshold
-Data retention
-30-day lookback
-Up to 90-day lookback
-Up to 90-day lookback & additional sampled retention
-Custom
-Inbound filtering
-Advanced inbound filtering
-admin & compliance
-Authentication
-SSO: Google Apps
-SSO: GitHub Organizations
-SSO: SAML2
-SSO: SCIM
-Manage PII
-BAA
-HIPAA Security
-SOC2
-ISO 27001
-Data Residency
-Relay
+—
+Yes
+Yes
+Yes
+Insights
+lookback
+—
+30 days
+90 days
+90 days
+Metric alerts with
+anomaly detection
+—
+Limited
+Unlimited
+Unlimited
+Advanced quota
+management
+—
+—
+Yes
+Yes
+SAML + SCIM
 support
-Community support via GitHub and Discord
-Email support
-Dedicated technical account manager
-Premium customer success
-Enterprise
-Let's talk and see how we can serve you best.
-Contact Sales
+—
+—
+Yes
+Yes
+Seer: AI
+debugging agent
+—
+Add-on
+Add-on
+Add-on
+Technical
+account manager
+—
+—
+—
+Yes
+Dedicated
+customer support
+—
+—
+—
+Yes
+Feature
+Users
+Custom
+dashboards
+Third-party
+integrations
+Insights
+lookback
+Metric alerts with
+anomaly detection
+Advanced quota
+management
+SAML + SCIM
+support
+Seer: AI
+debugging agent
+Technical
+account manager
+Dedicated
+customer support
 Estimate your monthly cost
 Each plan includes a base quota. Any usage above your quota is billed at pay-as-you-go rates. You only pay for what you use.
 Paid Plan Tier
@@ -262,37 +226,18 @@ Payment Frequency
 Annual
 Monthly
 Plan Base
-$
-26.00
+$26.00
 /mo
-Configure
-Summary ($
-26.00
-/mo)
-Errors
-Logs
-App Metrics
-Replays
-Spans
-Cron
-Uptime
-Attachments
-Cont. profile hrs
-UI profile hrs
-Seer
 Errors
 Errors are sent every time an SDK catches a bug.
 50K/mo included
 <count>
-+$
-0.00
+$0.00
 <count>
 <count>
-Pay-as-you-go rates
-(Team)
+Pay-as-you-go rates (Team)
 Volume
-Price per
-error
+Price per errors
 50K – 100K
 $0.0003625
 100K – 500K
@@ -302,60 +247,38 @@ $0.0001875
 10M – 20M
 $0.0001625
 <count>
-$0.0001500
-←
-Previous
-Logs
-→
-Estimated Monthly Cost
-$
-26.00
+$0.00015
+Spans →
+Estimated monthly cost
+$26.00
 /mo
-Annual total: $
-312.00
-/yr
-Start Trial
-team
-Plan
-$
-26.00
+Annual total: $312.00/yr
+Start trial
+Team Plan
+$26.00
 Errors
-<count>
-$0.00
-Logs
-5 GB
-$0.00
-Application Metrics
-5 GB
-$0.00
-Replays
-50
 $0.00
 Spans
-<count>
 $0.00
-Cron monitors
-1
+Replays
 $0.00
-Uptime monitors
-1
+Logs
+$0.00
+App Metrics
 $0.00
 Attachments
-1 GB
+$0.00
+Cron Monitors
+$0.00
+Uptime Monitors
 $0.00
 Cont. profile hrs
-0 hr
 $0.00
 UI profile hrs
-0 hr
 $0.00
 Total
-$
-26.00
+$26.00
 /mo
 Seer estimates are temporarily unavailable. Calculator totals exclude Seer.
 This calculator provides an estimate only. Your actual bill may differ due to rounding. Volumes above the slider maximums are supported on pay-as-you-go plans. Annual and prepaid billing options with additional discounts are available during checkout.
 Fix It
-Get started with the only application monitoring platform that empowers developers to fix application problems without compromising on velocity.
-Try Sentry for Free
-Get a Demo

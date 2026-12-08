@@ -6,9 +6,9 @@
   "url": "https://openrouter.ai/models",
   "final_url": "https://openrouter.ai/models",
   "parser_version": 4,
-  "content_hash": "14879f601f3be9f6d0881cff76be6684bf76891ffa5746eb40130ca5cc9efb0c",
-  "raw_hash": "0bbb23f092e2edf8e163cbf0bab92164e59822cb90b7b29f4e062e3eea3be9e4",
-  "text_bytes": 8365,
+  "content_hash": "04250d0e8dc411eb6a9622b8bf2c94742b916fa0b0b3839742beea74e4cd1af2",
+  "raw_hash": "d01aeb47e6e95cd70a0a425490b3a8402ab8cece9d38ec8b57b03f58f3311177",
+  "text_bytes": 8991,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -66,28 +66,6 @@
       "features": [],
       "slot_prices": [
         0.1
-      ]
-    },
-    {
-      "name": "Qwen: Qwen-Audio-3.1-TTS Plus",
-      "price_raw": "$30",
-      "amount": 30.0,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": [
-        30.0
-      ]
-    },
-    {
-      "name": "Microsoft: Azure LLM Speech",
-      "price_raw": "$0.36",
-      "amount": 0.36,
-      "currency": "USD",
-      "period": "hour",
-      "features": [],
-      "slot_prices": [
-        0.36
       ]
     }
   ],

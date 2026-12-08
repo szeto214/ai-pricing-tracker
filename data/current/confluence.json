@@ -6,9 +6,9 @@
   "url": "https://www.atlassian.com/software/confluence/pricing",
   "final_url": "https://www.atlassian.com/software/confluence/pricing",
   "parser_version": 4,
-  "content_hash": "dbe3ed8e4a9e731c3a3025f5992ac662f0958fab881a7f72e05c38465e349777",
-  "raw_hash": "964f5758001b50eeb7cf1214849aaa36eb8a1f1a895385a899e226407e775a26",
-  "text_bytes": 25575,
+  "content_hash": "11a70c6061bd7a2a4de8942f92897eaa3d3c455164dcfab84f31763d14d1ceba",
+  "raw_hash": "880f1e296e9c4605b19f3102c27c2e052bfc45704583bd6b8aee4d14edaef292",
+  "text_bytes": 24955,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -27,7 +27,7 @@
       "price_raw": "$5.78",
       "amount": 5.78,
       "currency": "USD",
-      "period": null,
+      "period": "user",
       "features": [],
       "slot_prices": [
         5.78
@@ -38,7 +38,7 @@
       "price_raw": "$11.16",
       "amount": 11.16,
       "currency": "USD",
-      "period": null,
+      "period": "user",
       "features": [],
       "slot_prices": [
         11.16
@@ -105,7 +105,6 @@
       "caption": "",
       "rows": [
         [
-          "",
           "Free",
           "Standard",
           "Premium",
@@ -249,20 +248,6 @@
         ],
         [
           "Inspect permissions Understand all active permissions for a specific user in one place so you can address issues quickly.",
-          "Free",
-          "Standard",
-          "Premium",
-          "Enterprise"
-        ],
-        [
-          "Content manager Space admins can efficiently oversee and manage various types of content, such as pages, blogs, and attachments, from a centralized interface. I",
-          "Free",
-          "Standard",
-          "Premium",
-          "Enterprise"
-        ],
-        [
-          "Team calendars Share and embed team calendars. This can help teams communicate availability and stay organized.",
           "Free",
           "Standard",
           "Premium",

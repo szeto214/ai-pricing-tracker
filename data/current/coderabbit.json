@@ -6,83 +6,22 @@
   "url": "https://www.coderabbit.ai/pricing",
   "final_url": "https://www.coderabbit.ai/pricing",
   "parser_version": 4,
-  "content_hash": "80c1a02c829e1ba8b270b59ce50d8dbce80c929597e9168053e18bd473a9361a",
-  "raw_hash": "c0eef459656e8d05a2a3a78786cdb2e9418085e440f78c349fc4c5a2a13b0faa",
-  "text_bytes": 15881,
+  "content_hash": "56cc679052ac3b7e498c44151a728ec03175668cb3db1ff3da9eb80125f92060",
+  "raw_hash": "76fadc04ec66d95a90dda8dcd83fb065f3b763fb459c92aff910d7938eeee854",
+  "text_bytes": 17287,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
   "plans": [
     {
-      "name": "Essentials",
-      "price_raw": "$24",
-      "amount": 24.0,
+      "name": "CodeRabbit Reviews",
+      "price_raw": "$1",
+      "amount": 1.0,
       "currency": "USD",
-      "period": "user",
-      "features": [
-        "Agentic code reviews in PR, CLI, IDE, and in agent loops",
-        "Agent learns from your feedback",
-        "Chat with CodeRabbit agent",
-        "Pre-merge checks",
-        "Slop detection",
-        "1-click fixes",
-        "CodeRabbit explains and documents every change in detail"
-      ],
+      "period": null,
+      "features": [],
       "slot_prices": [
-        24.0
-      ]
-    },
-    {
-      "name": "Team",
-      "price_raw": "$48",
-      "amount": 48.0,
-      "currency": "USD",
-      "period": "user",
-      "features": [
-        "Agentic code reviews in PR, CLI, IDE, and in agent loops",
-        "Agent learns from your feedback",
-        "Chat with CodeRabbit agent",
-        "Pre-merge checks",
-        "Slop detection",
-        "1-click fixes",
-        "Automated test generation",
-        "Finishing touches",
-        "Post-merge actions",
-        "Prioritized PR queue",
-        "Review guidance: risk, effort, stale PR",
-        "CodeRabbit explains and documents every change in detail"
-      ],
-      "slot_prices": [
-        48.0
-      ]
-    },
-    {
-      "name": "Advanced",
-      "price_raw": "$72",
-      "amount": 72.0,
-      "currency": "USD",
-      "period": "user",
-      "features": [
-        "Agentic code reviews in PR, CLI, IDE, and in agent loops",
-        "Agent learns from your feedback",
-        "Chat with CodeRabbit agent",
-        "Pre-merge checks",
-        "Slop detection",
-        "1-click fixes",
-        "Automated test generation",
-        "Finishing touches",
-        "Post-merge actions",
-        "Prioritized PR queue",
-        "Review guidance: risk, effort, stale PR",
-        "Security-informed prioritization",
-        "CodeRabbit explains and documents every change in detail",
-        "Blast Radius Audit with affected components and dependencies",
-        "Architecture impact review shows systemic consequences of PRs",
-        "Continuous security monitoring of every repo and PR with severity, exploitability, and reachability",
-        "Attack-surface visibility"
-      ],
-      "slot_prices": [
-        72.0
+        1.0
       ]
     },
     {
@@ -95,6 +34,17 @@
       "slot_prices": [
         1.0
       ]
+    },
+    {
+      "name": "CodeRabbit Verify",
+      "price_raw": "$80.00",
+      "amount": 80.0,
+      "currency": "USD",
+      "period": null,
+      "features": [],
+      "slot_prices": [
+        80.0
+      ]
     }
   ],
   "models": [],
@@ -103,36 +53,34 @@
       "caption": "",
       "rows": [
         [
-          "CodeRabbit Review Challenges every change before the merge, ensuring only the best code lands in your codebase.",
-          "Essentials",
-          "Team",
-          "Advanced",
-          "Enterprise"
+          "Feature",
+          "Essentials 1 Carrot per 25 files",
+          "Advanced 3 Carrots per 50 files",
+          "Enterprise Annual Carrot commitment"
         ],
         [
-          "AI Code Review before the PR in CLI, IDE, and coding-agent loops",
-          "Included",
+          "CodeRabbit Review Challenges every change before the merge. Learn More CodeRabbit Review"
+        ],
+        [
+          "Code Review before the PR In the CLI, IDE, and agent loops",
           "Included",
           "Included",
           "Included"
         ],
         [
-          "AI Code Review at the PR Plain language summary & walkthrough with described changes, diagrams, and related/linked issues",
-          "Included",
-          "Included",
-          "Included",
-          "Included"
-        ],
-        [
-          "CodeRabbit Chat ask questions, understand recommendations, and provide feedback to improve future performance",
-          "Included",
+          "Code Review at the PR Inline comments, a plain-language summary and walkthrough, diagrams, and related or linked issues",
           "Included",
           "Included",
           "Included"
         ],
         [
-          "Learnings Context captured from prior PRs, issues, and guidelines. Viewable/editable by you, applied by CodeRabbit in all activities",
+          "CodeRabbit Chat Ask questions, understand recommendations, and give feedback CodeRabbit learns from",
           "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Learnings Editable context from prior PRs, issues, and guidelines, applied by CodeRabbit in all activities",
           "Included",
           "Included",
           "Included"
@@ -141,12 +89,10 @@
           "Fix Comments One-click fixes for unresolved CodeRabbit review comments",
           "Included",
           "Included",
-          "Included",
           "Included"
         ],
         [
           "Slop Detection Flag low-quality AI-generated PRs",
-          "Included",
           "Included",
           "Included",
           "Included"
@@ -155,85 +101,73 @@
           "Pre-Merge Checks Check PR titles, descriptions, and whether changes match linked issues before merge",
           "Included",
           "Included",
+          "Included"
+        ],
+        [
+          "Linter and SAST Integrations Static analysis, secrets, dependency, and infrastructure checks",
+          "Included",
           "Included",
           "Included"
         ],
         [
-          "Unit Tests Generate comprehensive tests automatically for PRs, including edge cases and error conditions",
-          "Not included",
+          "Unit Tests Generate tests automatically for PRs, including edge cases and error conditions",
           "Included",
           "Included",
           "Included"
         ],
         [
           "Finishing Touches Resolve conflicts, fix CI failures, and simplify code with a single click",
-          "Not included",
-          "Included",
-          "Included",
-          "Included"
+          "Uses Carrots",
+          "Uses Carrots",
+          "Uses Carrots"
         ],
         [
           "Post-Merge Actions Run automated follow-up work, including changelog updates, tickets, and notifications",
-          "Not included",
           "Included",
           "Included",
           "Included"
         ],
         [
-          "Linked Repositories How many repos CodeRabbit works across",
-          "1",
+          "Linked Repositories Linked-repository limits are fixed per plan. Linked repositories count when you configure them.",
           "5",
           "10",
           "20"
         ],
         [
-          "Review Velocity Included PR reviews per developer each hour (additional reviews available on consumption with the ability to cap budgets)",
-          "5*",
-          "8*",
-          "10*",
-          "12*"
+          "Coding Agent Make changes or refactor code in the cloud without leaving the PR",
+          "Uses Carrots",
+          "Uses Carrots",
+          "Uses Carrots"
         ],
         [
-          "Coding Agent Execute changes or refactoring in the cloud without leaving the PR",
-          "On-demand",
-          "On-demand",
-          "On-demand",
-          "On-demand"
+          "CodeRabbit Triage Ranks your PR queue by value, impact, and risk, so you spend your time on the right work. Learn More CodeRabbit Triage"
         ],
         [
-          "CodeRabbit Triage Ranks your PR queue by value, impact, and risk, so you spend your time on the right work and ship fast."
-        ],
-        [
-          "Prioritized PR Queue Cross-repository queue of open PRs, organized by value, urgency, and next required action with custom filters and saved views",
-          "Not included",
+          "Prioritized PR Queue Cross-repository queue of open PRs with custom filters and saved views, organized by value, urgency, and next required action",
           "Included",
           "Included",
           "Included"
         ],
         [
-          "Review Guidance identifies risk, effort, impact, and candidates to be closed",
-          "Not included",
+          "Review Guidance Identifies risk, effort, impact, and candidates to be closed",
           "Included",
           "Included",
           "Included"
         ],
         [
           "Actions Review, repair, reassign, merge, close, and follow a pull request from the Triage queue",
-          "Not included",
           "Included",
           "Included",
           "Included"
         ],
         [
-          "Triage Rules Merge ready PRs, close stale ones, and send Slack reminders automatically",
-          "Not included",
+          "Triage Rules Automatically merge ready PRs, close stale ones, and send Slack reminders",
           "Included",
           "Included",
           "Included"
         ],
         [
           "Triage in Slack Get your queue as a scheduled digest, send reviewer requests to others, and approve or close a PR in Slack",
-          "Not included",
           "Included",
           "Included",
           "Included"
@@ -241,16 +175,26 @@
         [
           "Security Risk Security-informed prioritization of PRs",
           "Not included",
-          "Not included",
           "Included",
           "Included"
         ],
         [
-          "CodeRabbit Explain Makes every change understood in extensive detail so you can accurately judge code before it ships."
+          "Auto-fix PRs* Review comments, CI failures, and more",
+          "Included",
+          "Included",
+          "Included"
         ],
         [
-          "Change Stack Review workspace that turns a PR into a structured, navigable artifact you can read, question, and act on",
+          "Auto-merge low-risk PRs*",
           "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "CodeRabbit Explain Makes every change understood, so you can judge code before it ships. Learn More CodeRabbit Explain"
+        ],
+        [
+          "Change Stack A workspace that turns a PR into a structured, navigable artifact you can read, question, and act on",
           "Included",
           "Included",
           "Included"
@@ -259,26 +203,22 @@
           "Semantic Diff Explains the actual structure of code changes, highlighting exact edits, code movement, and functional changes",
           "Included",
           "Included",
-          "Included",
           "Included"
         ],
         [
           "Findings Read what CodeRabbit found in a change, judge how ready it is to merge, and decide what to fix first",
           "Included",
           "Included",
-          "Included",
           "Included"
         ],
         [
           "Change Stack Chat Ask questions about changes, files, or code",
-          "Not included",
           "Included",
           "Included",
           "Included"
         ],
         [
-          "Blast Radius : Opens in a new tab Identifies and maps the downstream reach and impact of a pull request beyond its directly modified lines of code",
-          "Not included",
+          "Blast Radius ( Opens in a new tab ) Identifies and maps the downstream reach and impact of a pull request beyond its directly modified lines of code",
           "Not included",
           "Included",
           "Included"
@@ -286,37 +226,20 @@
         [
           "Architecture Impact Describes which system-level responsibilities and relationships have changed and how",
           "Not included",
-          "Not included",
           "Included",
           "Included"
         ],
         [
-          "Coding Agent Run further analysis or execute changes in the cloud",
-          "Not included",
-          "On-demand",
-          "On-demand",
-          "On-demand"
+          "Coding Agent Make changes in the cloud",
+          "Uses Carrots",
+          "Uses Carrots",
+          "Uses Carrots"
         ],
         [
-          "CodeRabbit Secure Analyzes every line of code and monitors every change, so you understand your risks for total code security."
+          "CodeRabbit Secure Analyzes your code and every change, so you understand your risks. Learn More CodeRabbit Secure"
         ],
         [
-          "Security Code Review Static analysis, secrets, dependency, and infrastructure checks",
-          "Included",
-          "Included",
-          "Included",
-          "Included"
-        ],
-        [
-          "Continuous Security Review with attack-surface visibility",
-          "Not included",
-          "Not included",
-          "Included",
-          "Included"
-        ],
-        [
-          "PR Security Review with status, severity, exploitability, and reachability context",
-          "Not included",
+          "PR Security Review Status, severity, exploitability, and reachability context",
           "Not included",
           "Included",
           "Included"
@@ -324,6 +247,11 @@
         [
           "Security Merge Blocking Block merges on security comments at or above your chosen severity",
           "Not included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Security Blast Radius Map how a PR changes dependencies, downstream consumers, tests, and security-relevant paths",
           "Not included",
           "Included",
           "Included"
@@ -331,30 +259,35 @@
         [
           "Security Architecture Review Assesses the systemic and structural consequences of PRs, tracing changes across trust boundaries, sensitive operations, and downst",
           "Not included",
-          "Not included",
-          "Included",
-          "Included"
-        ],
-        [
-          "Security Blast Radius Map how a PR changes dependencies, downstream consumers, tests, and security-relevant paths",
-          "Not included",
-          "Not included",
           "Included",
           "Included"
         ],
         [
           "Deep Scan Find exploitable vulnerabilities and exposed secrets across committed source code and infrastructure configuration",
-          "On-demand",
-          "On-demand",
-          "On-demand",
-          "On-demand"
+          "Uses Carrots",
+          "Uses Carrots",
+          "Uses Carrots"
         ],
         [
-          "Enterprise Controls Tailor CodeRabbit to fit your organization's specific standards, expectations, and needs so that it performs like your best engineer."
-        ],
-        [
-          "Jira and Linear Integration",
+          "Attack Surface Map Security posture by repository",
+          "Not included",
           "Included",
+          "Included"
+        ],
+        [
+          "CodeRabbit Verify Tests PR changes against your application."
+        ],
+        [
+          "Agentic QA of PR changes*",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Enterprise Controls Covers integrations, usage reports, admin controls, and purchasing options."
+        ],
+        [
+          "Jira and Linear integrations",
           "Included",
           "Included",
           "Included"
@@ -363,19 +296,16 @@
           "Review usage and analytics",
           "Included",
           "Included",
-          "Included",
           "Included"
         ],
         [
           "Scheduled, customizable activity reports",
           "Included",
           "Included",
-          "Included",
           "Included"
         ],
         [
-          "Usage controls and monthly spending caps",
-          "Included",
+          "Usage controls Admins choose what runs automatically and which products are on.",
           "Included",
           "Included",
           "Included"
@@ -384,33 +314,22 @@
           "API and MCP server access",
           "Included",
           "Included",
-          "Included",
           "Included"
         ],
         [
           "MCP connections to external tools and context",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Custom pre-merge checks included per review† A pack of five extra checks for one pull request costs 1 Carrot.",
+          "3",
           "5",
-          "10",
-          "15",
-          "20"
-        ],
-        [
-          "Custom pre-merge checks per organization",
-          "Not included",
-          "10",
-          "20",
-          "20"
-        ],
-        [
-          "Custom finishing recipes per repository",
-          "Not included",
-          "10",
-          "20",
-          "20"
+          "10"
         ],
         [
           "Multi-org administration and enforced workspace policies",
-          "Not included",
           "Not included",
           "Not included",
           "Included"
@@ -419,33 +338,22 @@
           "Custom roles and permissions, SSO, and audit logs",
           "Not included",
           "Not included",
-          "Not included",
           "Included"
         ],
         [
           "Admin APIs and MCP connection usage metrics",
           "Not included",
           "Not included",
+          "Included"
+        ],
+        [
+          "Premium support and technical enablement",
+          "Not included",
           "Not included",
           "Included"
         ],
         [
-          "Support SLA, dedicated customer success, & technical enablement",
-          "Not included",
-          "Not included",
-          "Not included",
-          "Included"
-        ],
-        [
-          "Custom deployment options, including self-hosting and company-selected SaaS regions",
-          "Not included",
-          "Not included",
-          "Not included",
-          "Available"
-        ],
-        [
-          "Custom purchasing options; including marketplaces, vendor security reviews, and negotiated contracts",
-          "Not included",
+          "Custom purchasing options, including marketplaces, vendor security reviews, and negotiated contracts",
           "Not included",
           "Not included",
           "Available"

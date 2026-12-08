@@ -2,146 +2,216 @@ Skip to content
 Log In
 Get a free trial
 CodeRabbit Pricing
-CodeRabbit offers the most comprehensive set of tools to help you ship code you trust, with plans to suit any engineering team.
-Annual Plans
-saves 20%
-Monthly Plans
-Collapse all
+CodeRabbit Reviews
+Code reviews grounded in your codebase, your team’s standards, and feedback from past reviews.
+Catch issues and get actionable fixes before changes merge. One Carrot is $1.
 Essentials
-Complete, self-learning code reviews for
-every developer.
-$24
-/user/mo.
-Review
-Agentic code reviews in PR, CLI, IDE, and in agent loops
-Agent learns from your feedback
-Chat with CodeRabbit agent
-Pre-merge checks
-Slop detection
-1-click fixes
-Triage
-Explain
-CodeRabbit explains and documents every change in detail
-Secure
-Enterprise Controls
+1
+Carrot
+You pay per review in Carrots.
 Start Your 14-Day Trial
-Team
-The core features a team needs to
-merge fast while ensuring code quality
-and standards.
-$48
-/user/mo.
+Essentials
+The core features a team needs to merge fast while ensuring code quality and standards.
 Review
-Agentic code reviews in PR, CLI, IDE, and in agent loops
-Agent learns from your feedback
-Chat with CodeRabbit agent
-Pre-merge checks
+Agentic code reviews in PRs, the CLI, the IDE, and agent loops
+Risk-based approvals
+Learnings from your feedback
+Pre-merge checks & Post-merge actions
 Slop detection
-1-click fixes
-Automated test generation
-Finishing touches
-Post-merge actions
+One-click fixes
 Triage
 Prioritized PR queue
-Review guidance: risk, effort, stale PR
+Review guidance: risk, effort, and stale PRs
+Auto-fix PRs (review comments, CI failures, etc.)*
+Auto-merge low-risk PRs*
 Explain
-CodeRabbit explains and documents every change in detail
+Semantic layering and visualization of the PR changes
 Secure
+Not included
+Verify
+Agentic QA of PR changes*
 Enterprise Controls
+Not included
+Files per increment
+25
+Pre-merge checks per review†
+3
+Linked repositories
+5
+Advanced
+3
+Carrots
+You pay per review in Carrots.
 Start Your 14-Day Trial
 Advanced
-For professional engineering teams looking for
-the most advanced code analysis and continuous monitoring.
-$72
-/user/mo.
+For professional engineering teams looking for the most advanced code analysis and continuous monitoring.
 Review
-Agentic code reviews in PR, CLI, IDE, and in agent loops
-Agent learns from your feedback
-Chat with CodeRabbit agent
-Pre-merge checks
+Agentic code reviews in PRs, the CLI, the IDE, and agent loops
+Risk-based approvals
+Learnings from your feedback
+Pre-merge checks & Post-merge actions
 Slop detection
-1-click fixes
-Automated test generation
-Finishing touches
-Post-merge actions
+One-click fixes
 Triage
 Prioritized PR queue
-Review guidance: risk, effort, stale PR
+Review guidance: risk, effort, and stale PRs
 Security-informed prioritization
+Auto-fix PRs (review comments, CI failures, etc.)*
+Auto-merge low-risk PRs*
 Explain
-CodeRabbit explains and documents every change in detail
-Blast Radius Audit with affected components and dependencies
-Architecture impact review shows systemic consequences of PRs
+Semantic layering and visualization of the PR changes
+Blast Radius: affected components and dependencies
+Architecture impact: how PRs change your system
 Secure
-Continuous security monitoring of every repo and PR with severity, exploitability, and reachability
-Attack-surface visibility
+Continuous PR security review: severity, exploitability, reachability, and merge blocking
+Attack Surface Map
+Verify
+Agentic QA of PR changes*
 Enterprise Controls
-Start Your 14-Day Trial
+Not included
+Files per increment
+50
+Pre-merge checks per review†
+5
+Linked repositories
+10
 Enterprise
-Our
-most comprehensive offering
-—with advanced controls, team management, and dedicated support at scale.
 Contact Us
+Reviews, Deep Scan, and CodeRabbit Agent draw on your commitment.
+Get in Touch
+Enterprise
+Our most comprehensive offering with advanced controls, team management, and dedicated support at scale.
 Review
-Agentic code reviews in PR, CLI, IDE, and in agent loops
-Agent learns from your feedback
-Chat with CodeRabbit agent
-Pre-merge checks
+Agentic code reviews in PRs, the CLI, the IDE, and agent loops
+Risk-based approvals
+Learnings from your feedback
+Pre-merge checks & Post-merge actions
 Slop detection
-1-click fixes
-Automated test generation
-Finishing touches
-Post-merge actions
+One-click fixes
 Triage
 Prioritized PR queue
-Review guidance: risk, effort, stale PR
+Review guidance: risk, effort, and stale PRs
 Security-informed prioritization
+Auto-fix PRs (review comments, CI failures, etc.)*
+Auto-merge low-risk PRs*
 Explain
-CodeRabbit explains and documents every change in detail
-Blast Radius Audit with affected components and dependencies
-Architecture impact review shows systemic consequences of PRs
+Semantic layering and visualization of the PR changes
+Blast Radius: affected components and dependencies
+Architecture impact: how PRs change your system
 Secure
-Continuous security monitoring of every repo and PR with severity, exploitability, and reachability
-Attack-surface visibility
+Continuous PR security review: severity, exploitability, reachability, and merge blocking
+Attack Surface Map
+Verify
+Agentic QA of PR changes*
 Enterprise Controls
-Multi-org administration and enforced workspace policies
-Custom RBAC, SSO, and audit logs
-Admin APIs and usage metrics
-Support SLA, dedicated customer success, and technical enablement
-Custom deployment options
-Purchase via Marketplaces
-Custom agreements
-Get in Touch
-On-Demand Products
+Custom roles and permissions, SSO, and audit logs
+Premium support and technical enablement
+Files per increment
+100
+Pre-merge checks per review†
+10
+Linked repositories
+20
+See all plan features
 CodeRabbit Deep Scan
-An agentic scan that reconnoiters your entire codebase and hunts for vulnerabilities the way a security engineer would. CodeRabbit grades every finding by exploitability and helps you fix them.
-Line-by-line review of entire repos
+Agentic security scan of your codebase that hunts for vulnerabilities, verifies and grades them by exploitability, and drafts fixes for supported findings for your review.
 On-demand or scheduled
 Verifies elimination of issues
-Try it Free
+View estimates
+Run a Scan
+Deep Scan runs on demand and uses variable pricing based on the scan.
+Attack surface map
+web-app
+87
+auth
+78
+api
+93
+workers
+93
 CodeRabbit Agent
-Use CodeRabbit Agent for coding tasks, questions, investigations, and automations. Each credit is $1. Credits used vary by task.
-Diagnose issues & outages
-Turn findings into coding tasks
+General purpose agent for coding tasks, questions, investigations, and automations. Each credit is $1. Credits used vary by task.
+Auto fixes CodeRabbit Review & Security findings
+Diagnoses and remediates production incidents and support tickets
 System-aware research & analysis
-Try it free
-View estimated credits per task
+View estimates
+SN
+Sam N.
+#releases
+@CodeRabbit
+draft notes for v2.14
+Release notes drafted
+LR
+Lena R.
+#platform-eng
+@CodeRabbit
+who still calls billing v1?
+7 services mapped
+AT
+Arjun T.
+#frontend
+@CodeRabbit
+add tests for the cart reducer
+Tests added, PR #491
+JW
+Jo W.
+#data
+@CodeRabbit
+why did the nightly job slow down?
+Cause traced
+PS
+Priya S.
+#security
+@CodeRabbit
+fix last night’s scan findings
+3 fixes opened
+DO
+Dan O.
+#support-escalations
+@CodeRabbit
+look into ticket 4821
+Root cause found
+MK
+Maya K.
+#eng-incidents
+@CodeRabbit
+why is checkout failing?
+Restore checkout pool size
+PR #483
+CodeRabbit Verify
+An agentic QA platform that generates test scenarios from PR changes and user journeys from your codebase for regression testing. It runs them against your application and captures recordings, screenshots, and logs.
+Run a test
+PR test runs and repository journey runs are free for everyone during public beta.
+/checkout/confirmation
+Order confirmed
+Order total
+$80.00
+Simulated charge
+$100.00
+CodeRabbit
+Verify
+Apply the discount at checkout
+Keep the discount after refresh
+Reject an invalid coupon
 Detailed Plan Comparison
+Select a plan
 Essentials
-CodeRabbit
-Review
-Challenges every change before the merge, ensuring only the best code lands in your codebase.
-AI Code Review before the PR
-in CLI, IDE, and coding-agent loops
+CodeRabbit Review
+Challenges every change before the merge.
+Learn More
+CodeRabbit Review
+Challenges every change before the merge.
+Code Review before the PR
+In the CLI, IDE, and agent loops
 Included
-AI Code Review at the PR
-Plain language summary & walkthrough with described changes, diagrams, and related/linked issues
+Code Review at the PR
+Inline comments, a plain-language summary and walkthrough, diagrams, and related or linked issues
 Included
 CodeRabbit Chat
-ask questions, understand recommendations, and provide feedback to improve future performance
+Ask questions, understand recommendations, and give feedback CodeRabbit learns from
 Included
 Learnings
-Context captured from prior PRs, issues, and guidelines. Viewable/editable by you, applied by CodeRabbit in all activities
+Editable context from prior PRs, issues, and guidelines, applied by CodeRabbit in all activities
 Included
 Fix Comments
 One-click fixes for unresolved CodeRabbit review comments
@@ -152,50 +222,59 @@ Included
 Pre-Merge Checks
 Check PR titles, descriptions, and whether changes match linked issues before merge
 Included
+Linter and SAST Integrations
+Static analysis, secrets, dependency, and infrastructure checks
+Included
 Unit Tests
-Generate comprehensive tests automatically for PRs, including edge cases and error conditions
-Not included
+Generate tests automatically for PRs, including edge cases and error conditions
+Included
 Finishing Touches
 Resolve conflicts, fix CI failures, and simplify code with a single click
-Not included
+Uses Carrots
 Post-Merge Actions
 Run automated follow-up work, including changelog updates, tickets, and notifications
-Not included
+Included
 Linked Repositories
-How many repos CodeRabbit works across
-1
-Review Velocity
-Included PR reviews per developer each hour (additional reviews available on consumption with the ability to cap budgets)
-5*
+Linked-repository limits are fixed per plan. Linked repositories count when you configure them.
+5
 Coding Agent
-Execute changes or refactoring in the cloud without leaving the PR
-On-demand
-CodeRabbit
-Triage
-Ranks your PR queue by value, impact, and risk, so you spend your time on the right work and ship fast.
+Make changes or refactor code in the cloud without leaving the PR
+Uses Carrots
+CodeRabbit Triage
+Ranks your PR queue by value, impact, and risk, so you spend your time on the right work.
+Learn More
+CodeRabbit Triage
+Ranks your PR queue by value, impact, and risk, so you spend your time on the right work.
 Prioritized PR Queue
-Cross-repository queue of open PRs, organized by value, urgency, and next required action with custom filters and saved views
-Not included
+Cross-repository queue of open PRs with custom filters and saved views, organized by value, urgency, and next required action
+Included
 Review Guidance
-identifies risk, effort, impact, and candidates to be closed
-Not included
+Identifies risk, effort, impact, and candidates to be closed
+Included
 Actions
 Review, repair, reassign, merge, close, and follow a pull request from the Triage queue
-Not included
+Included
 Triage Rules
-Merge ready PRs, close stale ones, and send Slack reminders automatically
-Not included
+Automatically merge ready PRs, close stale ones, and send Slack reminders
+Included
 Triage in Slack
 Get your queue as a scheduled digest, send reviewer requests to others, and approve or close a PR in Slack
-Not included
+Included
 Security Risk
 Security-informed prioritization of PRs
 Not included
-CodeRabbit
-Explain
-Makes every change understood in extensive detail so you can accurately judge code before it ships.
+Auto-fix PRs*
+Review comments, CI failures, and more
+Included
+Auto-merge low-risk PRs*
+Included
+CodeRabbit Explain
+Makes every change understood, so you can judge code before it ships.
+Learn More
+CodeRabbit Explain
+Makes every change understood, so you can judge code before it ships.
 Change Stack
-Review workspace that turns a PR into a structured, navigable artifact you can read, question, and act on
+A workspace that turns a PR into a structured, navigable artifact you can read, question, and act on
 Included
 Semantic Diff
 Explains the actual structure of code changes, highlighting exact edits, code movement, and functional changes
@@ -205,100 +284,104 @@ Read what CodeRabbit found in a change, judge how ready it is to merge, and deci
 Included
 Change Stack Chat
 Ask questions about changes, files, or code
-Not included
+Included
 Blast Radius
-:
+(
 Opens in a new tab
+)
 Identifies and maps the downstream reach and impact of a pull request beyond its directly modified lines of code
 Not included
 Architecture Impact
 Describes which system-level responsibilities and relationships have changed and how
 Not included
 Coding Agent
-Run further analysis or execute changes in the cloud
-Not included
-CodeRabbit
-Secure
-Analyzes every line of code and monitors every change, so you understand your risks for total code security.
-Security Code Review
-Static analysis, secrets, dependency, and infrastructure checks
-Included
-Continuous Security Review
-with attack-surface visibility
-Not included
+Make changes in the cloud
+Uses Carrots
+CodeRabbit Secure
+Analyzes your code and every change, so you understand your risks.
+Learn More
+CodeRabbit Secure
+Analyzes your code and every change, so you understand your risks.
 PR Security Review
-with status, severity, exploitability, and reachability context
+Status, severity, exploitability, and reachability context
 Not included
 Security Merge Blocking
 Block merges on security comments at or above your chosen severity
 Not included
-Security Architecture Review
-Assesses the systemic and structural consequences of PRs, tracing changes across trust boundaries, sensitive operations, and downstream dependencies
-Not included
 Security Blast Radius
 Map how a PR changes dependencies, downstream consumers, tests, and security-relevant paths
 Not included
+Security Architecture Review
+Assesses the systemic and structural consequences of PRs, tracing changes across trust boundaries, sensitive operations, and downstream dependencies
+Not included
 Deep Scan
 Find exploitable vulnerabilities and exposed secrets across committed source code and infrastructure configuration
-On-demand
+Uses Carrots
+Attack Surface Map
+Security posture by repository
+Not included
+CodeRabbit Verify
+Tests PR changes against your application.
+Tests PR changes against your application.
+Agentic QA of PR changes*
+Included
 Enterprise Controls
-Tailor CodeRabbit to fit your organization's specific standards, expectations, and needs so that it performs like your best engineer.
-Jira and Linear Integration
+Covers integrations, usage reports, admin controls, and purchasing options.
+Covers integrations, usage reports, admin controls, and purchasing options.
+Jira and Linear integrations
 Included
 Review usage and analytics
 Included
 Scheduled, customizable activity reports
 Included
-Usage controls and monthly spending caps
+Usage controls
+Admins choose what runs automatically and which products are on.
 Included
 API and MCP server access
 Included
 MCP connections to external tools and context
-5
-Custom pre-merge checks per organization
-Not included
-Custom finishing recipes per repository
-Not included
+Included
+Custom pre-merge checks included per review†
+A pack of five extra checks for one pull request costs 1 Carrot.
+3
 Multi-org administration and enforced workspace policies
 Not included
 Custom roles and permissions, SSO, and audit logs
 Not included
 Admin APIs and MCP connection usage metrics
 Not included
-Support SLA, dedicated customer success, & technical enablement
+Premium support and technical enablement
 Not included
-Custom deployment options, including self-hosting and company-selected SaaS regions
+Custom purchasing options, including marketplaces, vendor security reviews, and negotiated contracts
 Not included
-Custom purchasing options; including marketplaces, vendor security reviews, and negotiated contracts
-Not included
-CodeRabbit
-Review
-Challenges every change before the merge, ensuring only the best code lands in your codebase.
+Feature
 Essentials
-Team
+1 Carrot per 25 files
 Advanced
+3 Carrots per 50 files
 Enterprise
-AI Code Review before the PR
-in CLI, IDE, and coding-agent loops
+Annual Carrot commitment
+CodeRabbit Review
+Challenges every change before the merge.
+Learn More
+CodeRabbit Review
+Code Review before the PR
+In the CLI, IDE, and agent loops
 Included
 Included
 Included
-Included
-AI Code Review at the PR
-Plain language summary & walkthrough with described changes, diagrams, and related/linked issues
-Included
+Code Review at the PR
+Inline comments, a plain-language summary and walkthrough, diagrams, and related or linked issues
 Included
 Included
 Included
 CodeRabbit Chat
-ask questions, understand recommendations, and provide feedback to improve future performance
-Included
+Ask questions, understand recommendations, and give feedback CodeRabbit learns from
 Included
 Included
 Included
 Learnings
-Context captured from prior PRs, issues, and guidelines. Viewable/editable by you, applied by CodeRabbit in all activities
-Included
+Editable context from prior PRs, issues, and guidelines, applied by CodeRabbit in all activities
 Included
 Included
 Included
@@ -307,10 +390,8 @@ One-click fixes for unresolved CodeRabbit review comments
 Included
 Included
 Included
-Included
 Slop Detection
 Flag low-quality AI-generated PRs
-Included
 Included
 Included
 Included
@@ -319,88 +400,85 @@ Check PR titles, descriptions, and whether changes match linked issues before me
 Included
 Included
 Included
+Linter and SAST Integrations
+Static analysis, secrets, dependency, and infrastructure checks
+Included
+Included
 Included
 Unit Tests
-Generate comprehensive tests automatically for PRs, including edge cases and error conditions
-Not included
+Generate tests automatically for PRs, including edge cases and error conditions
 Included
 Included
 Included
 Finishing Touches
 Resolve conflicts, fix CI failures, and simplify code with a single click
-Not included
-Included
-Included
-Included
+Uses Carrots
+Uses Carrots
+Uses Carrots
 Post-Merge Actions
 Run automated follow-up work, including changelog updates, tickets, and notifications
-Not included
 Included
 Included
 Included
 Linked Repositories
-How many repos CodeRabbit works across
-1
+Linked-repository limits are fixed per plan. Linked repositories count when you configure them.
 5
 10
 20
-Review Velocity
-Included PR reviews per developer each hour (additional reviews available on consumption with the ability to cap budgets)
-5*
-8*
-10*
-12*
 Coding Agent
-Execute changes or refactoring in the cloud without leaving the PR
-On-demand
-On-demand
-On-demand
-On-demand
-CodeRabbit
-Triage
-Ranks your PR queue by value, impact, and risk, so you spend your time on the right work and ship fast.
+Make changes or refactor code in the cloud without leaving the PR
+Uses Carrots
+Uses Carrots
+Uses Carrots
+CodeRabbit Triage
+Ranks your PR queue by value, impact, and risk, so you spend your time on the right work.
+Learn More
+CodeRabbit Triage
 Prioritized PR Queue
-Cross-repository queue of open PRs, organized by value, urgency, and next required action with custom filters and saved views
-Not included
+Cross-repository queue of open PRs with custom filters and saved views, organized by value, urgency, and next required action
 Included
 Included
 Included
 Review Guidance
-identifies risk, effort, impact, and candidates to be closed
-Not included
+Identifies risk, effort, impact, and candidates to be closed
 Included
 Included
 Included
 Actions
 Review, repair, reassign, merge, close, and follow a pull request from the Triage queue
-Not included
 Included
 Included
 Included
 Triage Rules
-Merge ready PRs, close stale ones, and send Slack reminders automatically
-Not included
+Automatically merge ready PRs, close stale ones, and send Slack reminders
 Included
 Included
 Included
 Triage in Slack
 Get your queue as a scheduled digest, send reviewer requests to others, and approve or close a PR in Slack
-Not included
 Included
 Included
 Included
 Security Risk
 Security-informed prioritization of PRs
 Not included
-Not included
 Included
 Included
-CodeRabbit
-Explain
-Makes every change understood in extensive detail so you can accurately judge code before it ships.
+Auto-fix PRs*
+Review comments, CI failures, and more
+Included
+Included
+Included
+Auto-merge low-risk PRs*
+Included
+Included
+Included
+CodeRabbit Explain
+Makes every change understood, so you can judge code before it ships.
+Learn More
+CodeRabbit Explain
 Change Stack
-Review workspace that turns a PR into a structured, navigable artifact you can read, question, and act on
-Included
+A workspace that turns a PR into a structured, navigable artifact you can read, question, and act on
 Included
 Included
 Included
@@ -409,88 +487,77 @@ Explains the actual structure of code changes, highlighting exact edits, code mo
 Included
 Included
 Included
-Included
 Findings
 Read what CodeRabbit found in a change, judge how ready it is to merge, and decide what to fix first
 Included
 Included
 Included
-Included
 Change Stack Chat
 Ask questions about changes, files, or code
-Not included
 Included
 Included
 Included
 Blast Radius
-:
+(
 Opens in a new tab
+)
 Identifies and maps the downstream reach and impact of a pull request beyond its directly modified lines of code
-Not included
 Not included
 Included
 Included
 Architecture Impact
 Describes which system-level responsibilities and relationships have changed and how
 Not included
-Not included
 Included
 Included
 Coding Agent
-Run further analysis or execute changes in the cloud
-Not included
-On-demand
-On-demand
-On-demand
-CodeRabbit
-Secure
-Analyzes every line of code and monitors every change, so you understand your risks for total code security.
-Security Code Review
-Static analysis, secrets, dependency, and infrastructure checks
-Included
-Included
-Included
-Included
-Continuous Security Review
-with attack-surface visibility
-Not included
-Not included
-Included
-Included
+Make changes in the cloud
+Uses Carrots
+Uses Carrots
+Uses Carrots
+CodeRabbit Secure
+Analyzes your code and every change, so you understand your risks.
+Learn More
+CodeRabbit Secure
 PR Security Review
-with status, severity, exploitability, and reachability context
-Not included
+Status, severity, exploitability, and reachability context
 Not included
 Included
 Included
 Security Merge Blocking
 Block merges on security comments at or above your chosen severity
 Not included
+Included
+Included
+Security Blast Radius
+Map how a PR changes dependencies, downstream consumers, tests, and security-relevant paths
 Not included
 Included
 Included
 Security Architecture Review
 Assesses the systemic and structural consequences of PRs, tracing changes across trust boundaries, sensitive operations, and downstream dependencies
 Not included
-Not included
-Included
-Included
-Security Blast Radius
-Map how a PR changes dependencies, downstream consumers, tests, and security-relevant paths
-Not included
-Not included
 Included
 Included
 Deep Scan
 Find exploitable vulnerabilities and exposed secrets across committed source code and infrastructure configuration
-On-demand
-On-demand
-On-demand
-On-demand
-Enterprise Controls
-Tailor CodeRabbit to fit your organization's specific standards, expectations, and needs so that it performs like your best engineer.
-Jira and Linear Integration
+Uses Carrots
+Uses Carrots
+Uses Carrots
+Attack Surface Map
+Security posture by repository
+Not included
 Included
+Included
+CodeRabbit Verify
+Tests PR changes against your application.
+Agentic QA of PR changes*
+Included
+Included
+Included
+Enterprise Controls
+Covers integrations, usage reports, admin controls, and purchasing options.
+Jira and Linear integrations
 Included
 Included
 Included
@@ -498,14 +565,12 @@ Review usage and analytics
 Included
 Included
 Included
-Included
 Scheduled, customizable activity reports
 Included
 Included
 Included
-Included
-Usage controls and monthly spending caps
-Included
+Usage controls
+Admins choose what runs automatically and which products are on.
 Included
 Included
 Included
@@ -513,67 +578,60 @@ API and MCP server access
 Included
 Included
 Included
-Included
 MCP connections to external tools and context
+Included
+Included
+Included
+Custom pre-merge checks included per review†
+A pack of five extra checks for one pull request costs 1 Carrot.
+3
 5
 10
-15
-20
-Custom pre-merge checks per organization
-Not included
-10
-20
-20
-Custom finishing recipes per repository
-Not included
-10
-20
-20
 Multi-org administration and enforced workspace policies
-Not included
 Not included
 Not included
 Included
 Custom roles and permissions, SSO, and audit logs
 Not included
 Not included
-Not included
 Included
 Admin APIs and MCP connection usage metrics
 Not included
 Not included
-Not included
 Included
-Support SLA, dedicated customer success, & technical enablement
-Not included
+Premium support and technical enablement
 Not included
 Not included
 Included
-Custom deployment options, including self-hosting and company-selected SaaS regions
-Not included
-Not included
-Not included
-Available
-Custom purchasing options; including marketplaces, vendor security reviews, and negotiated contracts
-Not included
+Custom purchasing options, including marketplaces, vendor security reviews, and negotiated contracts
 Not included
 Not included
 Available
-* Subject to
-Fair Usage Policy
-:
-Opens in a new tab
+*
+Priced per usage
+. Verify test runs are free for everyone during public beta.
+† Pack of 5 additional pre-merge checks costs 1 Carrot.
 Frequently Asked Questions
-Are Essentials and Team new plans?
-Will the plan renaming change my price?
-What’s the difference between Essentials and Team?
-If reviews are unlimited, why are there hourly review limits?
-How do usage-based reviews work?
-How are on-demand products priced?
-Which plans include CodeRabbit Security?
-Which plans include the CodeRabbit API and MCP server?
+How does pricing work?
+What’s new in the v2 harness?
+What’s the difference between the plans?
+What happened to the Team plan?
+What happens to my seat-based subscription?
+What do existing seat-based subscriptions cost?
+Are there rate limits on reviews?
+Can I still reassign seats on my subscription?
+Why use CodeRabbit if our coding agent reviews its own code?
 Will I be charged for all the developers in my organization?
-Is it possible to reassign seats to other developers?
-Can I switch between Essentials and Team?
+How do I buy Carrots?
+Does CodeRabbit offer a trial?
+How can I predict my bill?
+How are large PRs counted?
+How are IDE and CLI reviews priced?
+Why does every re-review count?
+What happens when my Carrots run out?
+How are Deep Scan and CodeRabbit Agent priced?
+Which plans include CodeRabbit Secure?
+Which plans include the CodeRabbit API and MCP server?
+Can I switch between Essentials and Advanced?
 How do I sign up for the free open-source plan?
 View all questions

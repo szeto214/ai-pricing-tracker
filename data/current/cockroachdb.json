@@ -6,9 +6,9 @@
   "url": "https://www.cockroachlabs.com/pricing/",
   "final_url": "https://www.cockroachlabs.com/pricing/",
   "parser_version": 4,
-  "content_hash": "39fce5303375f859d375fe0ba9ceb6fceede20c4159d25ae25f8f0a8deb51c34",
-  "raw_hash": "4ae7cd3d42cb146537bfe6b3a3cc726af216361b662a42540e98991a3c7c31e2",
-  "text_bytes": 6870,
+  "content_hash": "54ef7f87f4b069b4dc9147cbfb91979e8eca4039e04ead42b7d76a89b6a962a7",
+  "raw_hash": "34838896f22c0a66ec49149ea5df0b6364dae2e264b4dbc9588b8492dda96784",
+  "text_bytes": 9150,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -22,6 +22,83 @@
       "features": [],
       "slot_prices": [
         400.0
+      ]
+    },
+    {
+      "name": "Standard",
+      "price_raw": "$400",
+      "amount": 400.0,
+      "currency": "USD",
+      "period": "vcpu-hour",
+      "features": [],
+      "slot_prices": [
+        400.0
+      ]
+    },
+    {
+      "name": "per vCPU-hour*",
+      "price_raw": "$203",
+      "amount": 203.0,
+      "currency": "USD",
+      "period": "vcpu-hour",
+      "features": [],
+      "slot_prices": [
+        203.0
+      ]
+    },
+    {
+      "name": "Mission Critical",
+      "price_raw": "$400",
+      "amount": 400.0,
+      "currency": "USD",
+      "period": "vcpu-hour",
+      "features": [],
+      "slot_prices": [
+        400.0
+      ]
+    },
+    {
+      "name": "per vCPU-hour*",
+      "price_raw": "$1,528",
+      "amount": 1528.0,
+      "currency": "USD",
+      "period": "vcpu-hour",
+      "features": [],
+      "slot_prices": [
+        1528.0
+      ]
+    },
+    {
+      "name": "Data Synchronization (CDC)",
+      "price_raw": "$0.023",
+      "amount": 0.023,
+      "currency": "USD",
+      "period": "vcpu-hour",
+      "features": [],
+      "slot_prices": [
+        0.023
+      ]
+    },
+    {
+      "name": "Data Replication (PCR)",
+      "price_raw": "$0.023",
+      "amount": 0.023,
+      "currency": "USD",
+      "period": "vcpu-hour",
+      "features": [],
+      "slot_prices": [
+        0.023
+      ]
+    },
+    {
+      "name": "Cluster Virtualization",
+      "price_raw": "$0.023",
+      "amount": 0.023,
+      "currency": "USD",
+      "period": "vcpu-hour",
+      "features": [],
+      "slot_prices": [
+        0.023
       ]
     },
     {
@@ -59,17 +136,6 @@
     },
     {
       "name": "Physical cluster replication",
-      "price_raw": "$0.023",
-      "amount": 0.023,
-      "currency": "USD",
-      "period": "vcpu-hour",
-      "features": [],
-      "slot_prices": [
-        0.023
-      ]
-    },
-    {
-      "name": "Cluster virtualization",
       "price_raw": "$0.023",
       "amount": 0.023,
       "currency": "USD",

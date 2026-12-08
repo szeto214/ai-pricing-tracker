@@ -1,8 +1,72 @@
 Models
+Qwen: Qwen-Audio-3.1-ASR Flash Filetrans
+Qwen-Audio-3.1-ASR Flash Filetrans
+7K characters
+Qwen-Audio-3.1-ASR Flash Filetrans is the file transcription variant of Alibaba's Qwen-Audio-3.1-ASR Flash. It runs as an asynchronous provider job suited to longer recordings, and OpenRouter returns the finished transcript in a single response.
+by
+qwen
+Dec 7, 2026
+$0.15/M input
+tokens
+$0.47/M output
+tokens
+Qwen: Qwen-Audio-3.1-ASR Flash
+Qwen-Audio-3.1-ASR Flash
+88K characters
+Qwen-Audio-3.1-ASR Flash is a fast, low-cost speech recognition model from Alibaba's Qwen team. It transcribes a complete audio file in a single request, with optional language and context hints to bias recognition toward names and domain terms.
+by
+qwen
+Dec 7, 2026
+$0.15/M input
+tokens
+$0.47/M output
+tokens
+Qwen: Qwen-Audio-3.1-TTS Next
+Qwen-Audio-3.1-TTS Next
+2.24M tokens
+Qwen-Audio-3.1-TTS Next is a prompt-driven text-to-speech model from Alibaba's Qwen team. Instead of choosing from a fixed voice catalog, you describe the speaker, tone, and delivery in the input text along with the line to speak, and the model generates matching speech. Suited to narration and to character voices you describe in the input text.
+by
+qwen
+Dec 7, 2026
+$0.93/M input
+tokens
+$1.87/M output
+tokens
+Alibaba: HappyWan Prime
+HappyWan Prime
+<1 hour
+HappyWan Prime is the fast version of
+HappyWan
+from Alibaba. It has the same capabilities and finishes generation tasks faster.
+by
+alibaba
+Dec 7, 2026
+from $0.068/second
+Alibaba: HappyWan
+HappyWan
+<1 hour
+HappyWan is an all-in-one video generation model from Alibaba. It covers text-to-video, image-to-video from a first frame, a last frame, or both, and reference-to-video generation guided by up to 50 images, 10 video clips, and 10 audio clips. It generates clips of up to 45 seconds at 24 fps.
+by
+alibaba
+Dec 7, 2026
+from $0.05/second
+AssemblyAI: TTS 1.1
+TTS 1.1
+2K tokens
+AssemblyAI TTS 1.1 is AssemblyAI's text-to-speech model with improved prosody and naturalness over TTS 1. It supports 25 languages with cross-lingual synthesis (any voice can speak any supported language) and draws on a library of thousands of voices, including ~6,900 newly recorded voices across the 19 newly added languages. Voices are selected by slug or ID, and the spoken language follows the chosen voice or can be set explicitly through the
+language
+provider option.
+by
+assemblyai
+Dec 7, 2026
+$15/M characters
 Tinsel Alpha
 Tinsel Alpha
-486B tokens
-Trivia (#32)
+Going away December 8, 2026
+697B tokens
+SEO (#39)
+Translation (#35)
+Trivia (#29)
 Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow, let a larger reasoning model make the plan and use Tinsel Alpha to carry out the individual steps. Tinsel Alpha is a stealth model offered free to use to gather feedback. OpenRouter routes requests to it and is not its developer, owner, or provider. Prompts and completions may be retained by the provider but are not used for training; all other use is governed by the
 Stealth Model Terms
 .
@@ -16,17 +80,32 @@ $0/M output
 tokens
 Qwen: Qwen4 35B A3B
 Qwen4 35B A3B
-405B tokens
-Finance (#31)
-Programming (#43)
+506B tokens
+Finance (#25)
+Health (#40)
+Programming (#37)
+Technology (#48)
+Trivia (#27)
 Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and it reads images and video as well as text. As a sparse mixture-of-experts model with 3B active / 35B total parameters, it is positioned as the efficient, self-hostable member of the Qwen4 family. Reasoning is on by default and can be set to low, high, or xhigh, or turned off.
 by
 qwen
 Dec 4, 2026
 1.05M context
-$0.04/M input
+$0.039/M input
 tokens
-$0.25/M output
+$0.29/M output
+tokens
+Qwen: Qwen4 35B A3B (TEE)
+Qwen4 35B A3B (TEE)
+91.3M tokens
+Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and it reads images and video as well as text. As a sparse mixture-of-experts model with 3B active / 35B total parameters, it is positioned as the efficient, self-hostable member of the Qwen4 family. Reasoning is on by default and can be set to low, high, or xhigh, or turned off.
+by
+qwen
+Dec 4, 2026
+1.05M context
+$0.039/M input
+tokens
+$0.29/M output
 tokens
 Amazon: Rerank 1.0
 Rerank 1.0
@@ -37,7 +116,7 @@ Dec 3, 2026
 $0.001/search
 Cohere: Embed Multilingual v3
 Embed Multilingual v3
-74.1M tokens
+75.8M tokens
 Embed Multilingual v3 is Cohere's text embedding model for more than 100 languages. It returns 1,024-dimension vectors in a shared space across languages, for multilingual and cross-lingual search, retrieval-augmented generation, classification, and clustering. Each input is limited to 512 tokens, and a request can carry up to 96 texts. Image input is not supported on this endpoint.
 by
 cohere
@@ -45,7 +124,7 @@ Dec 3, 2026
 $0.10/M tokens
 Cohere: Embed English v3
 Embed English v3
-3.5M tokens
+3.74M tokens
 Embed English v3 is Cohere's English-language text embedding model. It returns 1,024-dimension vectors for semantic search, retrieval-augmented generation, classification, and clustering. Each input is limited to 512 tokens, and a request can carry up to 96 texts. Image input is not supported on this endpoint.
 by
 cohere
@@ -53,7 +132,7 @@ Dec 3, 2026
 $0.10/M tokens
 Recraft: Recraft V2
 Recraft V2
-11.6M tokens
+12.6M tokens
 Recraft V2 is an earlier-generation, lower-cost image generation model from Recraft. It takes text input and produces raster image output across multiple aspect ratios. Supports the following
 image_config
 parameters:
@@ -69,7 +148,7 @@ Dec 3, 2026
 $0.022/image
 Black Forest Labs: FLUX 3.1 Image
 FLUX 3.1 Image
-263M tokens
+327M tokens
 FLUX 3.1 Image is Black Forest Labs' image generation and editing model. It supports text-to-image and multi-reference editing with up to 10 input images, across six resolution tiers from 1K (1MP) to 4K (16MP) with a selectable aspect ratio. It has two modes, chosen with the
 quality
 parameter.
@@ -83,10 +162,11 @@ Dec 3, 2026
 from $0.0075/image
 MiniMax: MiniMax M4
 MiniMax M4
-640B tokens
-Programming (#42)
-Science (#37)
-Technology (#41)
+680B tokens
+Marketing (#47)
+Programming (#41)
+Science (#36)
+Technology (#40)
 MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including complex software engineering, long-horizon autonomous task execution, computer use, and professional knowledge work, and is particularly strong at delivering end-to-end artifacts such as financial models, presentations, interactive websites, 3D scenes, games, and videos. It understands images and video natively. Reasoning is always on and cannot be disabled.
 by
 minimax
@@ -98,7 +178,7 @@ $3.10/M output
 tokens
 Microsoft AI: MAI-Transcribe 2.5
 MAI-Transcribe 2.5
-553M characters
+1.37B characters
 MAI-Transcribe 2.5 is a multilingual speech-to-text model from Microsoft AI and the successor to MAI-Transcribe 2. It supports 60 languages with automatic language identification, code switching for mixed-language speech, speaker diarization, word-level timestamps, keyword biasing with up to 10,000 terms for domain-specific vocabulary, and configurable verbatim or clean transcription styles. It is suited for captions, call transcription, subtitling, accessibility, and other voice-enabled applications. On OpenRouter, set
 response_format
 to
@@ -131,69 +211,5 @@ $0/M input
 tokens
 $0/M output
 tokens
-Recursive: Flint 1.1 (free)
-Flint 1.1 (free)
-165B tokens
-Flint 1.1 is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 39.8B total, built for coding agents. It improves agentic coding, multi-turn tool use, and cross-harness generalization over Flint 1.0, and is suited for investigating codebases, fixing bugs, implementing features, and writing tests.
-by
-recursive
-Dec 2, 2026
-262K context
-$0/M input
-tokens
-$0/M output
-tokens
-ByteDance Seed: Seed Audio 1.5
-Seed Audio 1.5
-981K tokens
-Seed Audio 1.5 is ByteDance Seed's audio generation model. From a natural-language text prompt it produces speech, sound effects, and background music in a single request, with timestamp-level control over each. Voice and style can be guided by a preset Seed voice, up to three reference audio clips for voice cloning, or a reference image. It supports 33 languages and up to six minutes of audio per request, with MP3 or PCM output. Suited to audiobooks, voiceovers, games, and similar workloads.
-by
-bytedance-seed
-Dec 2, 2026
-from $0.15/minute
-Qwen: Qwen-Audio-3.1-TTS Plus
-Qwen-Audio-3.1-TTS Plus
-1.93M tokens
-Qwen-Audio-3.1-TTS Plus is a higher-quality text-to-speech model from Alibaba's Qwen team. It supports natural-language style instructions, SSML, and emotion tags for expressive voice broadcasting, audiobook narration, and virtual human applications.
-by
-qwen
-Dec 2, 2026
-$30/M characters
-Qwen: Qwen-Audio-3.1-TTS Flash
-Qwen-Audio-3.1-TTS Flash
-13.6M tokens
-Qwen-Audio-3.1-TTS Flash is a fast, cost-efficient text-to-speech model from Alibaba's Qwen team. It supports natural-language style instructions, emotion and nonverbal tags, and a broad multilingual and dialect system voice catalog for voice broadcasting, audiobooks, and virtual assistants.
-by
-qwen
-Dec 2, 2026
-$0.23/M input
-tokens
-$1.87/M output
-tokens
-Z.ai: GLM 5.4
-GLM 5.4
-1.05T tokens
-Academia (#44)
-Health (#19)
-Programming (#21)
-Roleplay (#36)
-Science (#27)
-GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities.
-by
-z-ai
-Dec 2, 2026
-1.05M context
-$1.20/M input
-tokens
-$4/M output
-tokens
-Microsoft: Azure LLM Speech
-Azure LLM Speech
-455M characters
-Microsoft Azure LLM Speech is a multimodal fast transcription model supporting 100+ languages with segment and word-level timestamps, speaker diarization, and custom phrase lists.
-by
-microsoft
-Dec 2, 2026
-$0.36/hour
 Compare
 Discover Models

@@ -6,9 +6,9 @@
   "url": "https://www.notion.com/pricing",
   "final_url": "https://www.notion.com/pricing",
   "parser_version": 4,
-  "content_hash": "9a1b63bc6f44f8246d2238f59f3626c80be2c1c4ac263220a80078c7b5fb369b",
-  "raw_hash": "9138e1c97f356eae24bc3521963614a42bf1ae98dfdea6c622e155dd5f66b4b8",
-  "text_bytes": 21705,
+  "content_hash": "bb195c9d64940fe8f3bf9af186b8ceec39df66590ee8e4ddeea333146c5fd7c0",
+  "raw_hash": "95b63b66a9834f44725b56b353d52e2a6d332fb37fa681e2317cd57aab87292e",
+  "text_bytes": 21601,
   "currency_hints": [
     "USD"
   ],
@@ -27,7 +27,7 @@
       ]
     },
     {
-      "name": "Plus*",
+      "name": "Plus",
       "price_raw": "$10",
       "amount": 10.0,
       "currency": "USD",
@@ -49,7 +49,7 @@
       ]
     },
     {
-      "name": "Enterprise* Custom pricing Contact us",
+      "name": "Enterprise Custom pricing Contact us",
       "price_raw": "$0",
       "amount": 0.0,
       "currency": "USD",

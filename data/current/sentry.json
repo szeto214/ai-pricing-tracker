@@ -6,34 +6,26 @@
   "url": "https://sentry.io/pricing/",
   "final_url": "https://sentry.io/pricing/",
   "parser_version": 4,
-  "content_hash": "e024dff9d9913a1f1ae8329141f1e8cc409ee6fb2e370195d5b5d016beeb8200",
-  "raw_hash": "50269168b1ba0cbc04f27da7fd9e65865ee96a8cdea87e93f98e1cb1d02c9a63",
-  "text_bytes": 5784,
+  "content_hash": "d46a8f480b7ed998f5348bec4b9ec0227ceb318fd68a452bb03e35033ff839f4",
+  "raw_hash": "63bdd0fb441bfc6b914952431a43ea069ea42dbdd7d93010935814351aef45ba",
+  "text_bytes": 4140,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
   "plans": [
     {
-      "name": "developer",
-      "price_raw": "$0",
+      "name": "Developer",
+      "price_raw": "Free",
       "amount": 0.0,
-      "currency": "USD",
+      "currency": null,
       "period": null,
-      "features": [
-        "One user",
-        "Error Monitoring and Tracing",
-        "Alerts and notifications via email",
-        "10 custom dashboards",
-        "MCP access"
-      ],
-      "slot_prices": [
-        0.0
-      ]
+      "features": [],
+      "slot_prices": []
     },
     {
-      "name": "team",
-      "price_raw": "$26",
-      "amount": 26.0,
+      "name": "Team",
+      "price_raw": "$29",
+      "amount": 29.0,
       "currency": "USD",
       "period": "month",
       "features": [
@@ -41,110 +33,49 @@
         "API & third-party integrations",
         "20 custom dashboards",
         "Seer: AI debugging agent (subscription required)",
-        "Additional events ( See pricing )"
+        "Additional events"
+      ],
+      "slot_prices": [
+        29.0
+      ]
+    },
+    {
+      "name": "Business",
+      "price_raw": "$89",
+      "amount": 89.0,
+      "currency": "USD",
+      "period": "month",
+      "features": [],
+      "slot_prices": [
+        89.0
+      ]
+    },
+    {
+      "name": "Errors",
+      "price_raw": "$26.00",
+      "amount": 26.0,
+      "currency": "USD",
+      "period": "month",
+      "features": [
+        "Team Plan $26.00",
+        "Errors $0.00",
+        "Spans $0.00",
+        "Replays $0.00",
+        "Logs $0.00",
+        "App Metrics $0.00",
+        "Attachments $0.00",
+        "Cron Monitors $0.00",
+        "Uptime Monitors $0.00",
+        "Cont. profile hrs $0.00",
+        "UI profile hrs $0.00"
       ],
       "slot_prices": [
         26.0
       ]
     },
     {
-      "name": "business",
-      "price_raw": "$80",
-      "amount": 80.0,
-      "currency": "USD",
-      "period": "month",
-      "features": [
-        "Unlimited custom dashboards",
-        "Advanced quota management",
-        "SAML + SCIM support ( See pricing )"
-      ],
-      "slot_prices": [
-        80.0
-      ]
-    },
-    {
-      "name": "enterprise",
-      "price_raw": "$0",
-      "amount": 0.0,
-      "currency": "USD",
-      "period": null,
-      "features": [
-        "Technical account manager",
-        "Dedicated customer support"
-      ],
-      "slot_prices": [
-        0.0
-      ]
-    },
-    {
-      "name": "Logs",
-      "price_raw": "$0.50",
-      "amount": 0.5,
-      "currency": "USD",
-      "period": "GB",
-      "features": [],
-      "slot_prices": [
-        0.5
-      ]
-    },
-    {
-      "name": "Application Metrics",
-      "price_raw": "$0.50",
-      "amount": 0.5,
-      "currency": "USD",
-      "period": "GB",
-      "features": [],
-      "slot_prices": [
-        0.5
-      ]
-    },
-    {
-      "name": "Uptime Monitoring",
-      "price_raw": "$1.00",
-      "amount": 1.0,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": [
-        1.0
-      ]
-    },
-    {
-      "name": "Cron Monitoring",
-      "price_raw": "$0.78",
-      "amount": 0.78,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": [
-        0.78
-      ]
-    },
-    {
-      "name": "UI Profiling",
-      "price_raw": "$0.25",
-      "amount": 0.25,
-      "currency": "USD",
-      "period": "hour",
-      "features": [],
-      "slot_prices": [
-        0.25
-      ]
-    },
-    {
-      "name": "Continuous Profiling",
-      "price_raw": "$0.0315",
-      "amount": 0.0315,
-      "currency": "USD",
-      "period": "hour",
-      "features": [],
-      "slot_prices": [
-        0.0315
-      ]
-    },
-    {
       "name": "Errors",
-      "price_raw": "$ 0.00",
+      "price_raw": "$0.00",
       "amount": 0.0,
       "currency": "USD",
       "period": "month",
@@ -155,6 +86,126 @@
     }
   ],
   "models": [
+    {
+      "key": "errors|k5",
+      "model": "Errors",
+      "prices": {
+        "kolom 5": {
+          "raw": "$0.000363",
+          "amount": 0.000363
+        }
+      },
+      "currency": "USD",
+      "unit": ""
+    },
+    {
+      "key": "spans|k5",
+      "model": "Spans",
+      "prices": {
+        "kolom 5": {
+          "raw": "$0.000002",
+          "amount": 2e-06
+        }
+      },
+      "currency": "USD",
+      "unit": ""
+    },
+    {
+      "key": "session replays|k5",
+      "model": "Session replays",
+      "prices": {
+        "kolom 5": {
+          "raw": "$0.003750",
+          "amount": 0.00375
+        }
+      },
+      "currency": "USD",
+      "unit": ""
+    },
+    {
+      "key": "logs|k5",
+      "model": "Logs",
+      "prices": {
+        "kolom 5": {
+          "raw": "$0.50",
+          "amount": 0.5
+        }
+      },
+      "currency": "USD",
+      "unit": ""
+    },
+    {
+      "key": "attachments|k5",
+      "model": "Attachments",
+      "prices": {
+        "kolom 5": {
+          "raw": "$0.3125",
+          "amount": 0.3125
+        }
+      },
+      "currency": "USD",
+      "unit": ""
+    },
+    {
+      "key": "uptime monitors|k5",
+      "model": "Uptime monitors",
+      "prices": {
+        "kolom 5": {
+          "raw": "$1.00",
+          "amount": 1.0
+        }
+      },
+      "currency": "USD",
+      "unit": ""
+    },
+    {
+      "key": "cron monitors|k5",
+      "model": "Cron monitors",
+      "prices": {
+        "kolom 5": {
+          "raw": "$0.78",
+          "amount": 0.78
+        }
+      },
+      "currency": "USD",
+      "unit": ""
+    },
+    {
+      "key": "application metrics|k5",
+      "model": "Application Metrics",
+      "prices": {
+        "kolom 5": {
+          "raw": "$0.50",
+          "amount": 0.5
+        }
+      },
+      "currency": "USD",
+      "unit": ""
+    },
+    {
+      "key": "continuous profiling|k5",
+      "model": "Continuous Profiling",
+      "prices": {
+        "kolom 5": {
+          "raw": "$0.0315",
+          "amount": 0.0315
+        }
+      },
+      "currency": "USD",
+      "unit": ""
+    },
+    {
+      "key": "ui profiling|k5",
+      "model": "UI Profiling",
+      "prices": {
+        "kolom 5": {
+          "raw": "$0.25",
+          "amount": 0.25
+        }
+      },
+      "currency": "USD",
+      "unit": ""
+    },
     {
       "key": "50k – 100k|k2",
       "model": "50K – 100K",
@@ -208,7 +259,7 @@
       "model": "20M+",
       "prices": {
         "kolom 2": {
-          "raw": "$0.000150",
+          "raw": "$0.00015",
           "amount": 0.00015
         }
       },
@@ -218,11 +269,175 @@
   ],
   "tables": [
     {
+      "caption": "Included volume and per-unit rates by plan",
+      "rows": [
+        [
+          "Telemetry type",
+          "Developer",
+          "Team",
+          "Business",
+          "Cost per additional unit"
+        ],
+        [
+          "Errors",
+          "5,000",
+          "50,000",
+          "50,000",
+          "From $0.000363 / error"
+        ],
+        [
+          "Spans",
+          "5M",
+          "5M",
+          "5M",
+          "From $0.0000020 / span"
+        ],
+        [
+          "Session replays",
+          "50",
+          "50",
+          "50",
+          "From $0.0037500 / replay"
+        ],
+        [
+          "Logs",
+          "5 GB",
+          "5 GB",
+          "5 GB",
+          "From $0.50 / GB"
+        ],
+        [
+          "Attachments",
+          "1 GB",
+          "1 GB",
+          "1 GB",
+          "From $0.3125 / GB"
+        ],
+        [
+          "Uptime monitors",
+          "1",
+          "1",
+          "1",
+          "From $1.00 / monitor"
+        ],
+        [
+          "Cron monitors",
+          "1",
+          "1",
+          "1",
+          "From $0.78 / monitor"
+        ],
+        [
+          "Application Metrics",
+          "5 GB",
+          "5 GB",
+          "5 GB",
+          "From $0.50 / GB"
+        ],
+        [
+          "Continuous Profiling",
+          "0 hours",
+          "0 hours",
+          "0 hours",
+          "From $0.0315 / hour"
+        ],
+        [
+          "UI Profiling",
+          "0 hours",
+          "0 hours",
+          "0 hours",
+          "From $0.25 / hour"
+        ]
+      ]
+    },
+    {
+      "caption": "Feature differences between Sentry plans",
+      "rows": [
+        [
+          "Feature",
+          "Developer",
+          "Team",
+          "Business",
+          "Enterprise"
+        ],
+        [
+          "Users",
+          "1",
+          "Unlimited",
+          "Unlimited",
+          "Unlimited"
+        ],
+        [
+          "Custom dashboards",
+          "10",
+          "20",
+          "Unlimited",
+          "Unlimited"
+        ],
+        [
+          "Third-party integrations",
+          "—",
+          "Yes",
+          "Yes",
+          "Yes"
+        ],
+        [
+          "Insights lookback",
+          "—",
+          "30 days",
+          "90 days",
+          "90 days"
+        ],
+        [
+          "Metric alerts with anomaly detection",
+          "—",
+          "Limited",
+          "Unlimited",
+          "Unlimited"
+        ],
+        [
+          "Advanced quota management",
+          "—",
+          "—",
+          "Yes",
+          "Yes"
+        ],
+        [
+          "SAML + SCIM support",
+          "—",
+          "—",
+          "Yes",
+          "Yes"
+        ],
+        [
+          "Seer: AI debugging agent",
+          "—",
+          "Add-on",
+          "Add-on",
+          "Add-on"
+        ],
+        [
+          "Technical account manager",
+          "—",
+          "—",
+          "—",
+          "Yes"
+        ],
+        [
+          "Dedicated customer support",
+          "—",
+          "—",
+          "—",
+          "Yes"
+        ]
+      ]
+    },
+    {
       "caption": "",
       "rows": [
         [
           "Volume",
-          "Price per error"
+          "Price per errors"
         ],
         [
           "50K – 100K",
@@ -242,7 +457,7 @@
         ],
         [
           "20M+",
-          "$0.0001500"
+          "$0.00015"
         ]
       ]
     }

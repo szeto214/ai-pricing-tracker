@@ -1,5 +1,5 @@
 Skip to main content
-Build Durable Streams on Neon: resumable agent streaming that survives refreshes and works across devices
+Build your first software factory on Neon: here's a template
 Neon
 Discord
 23.5k
@@ -16,6 +16,7 @@ Lakebase Postgres
 100 projects
 100 CU-hrs monthly per project
 1 GB of storage per project
+5 GB of egress per project
 Sizes up to 2 CU (8 GB RAM)
 Unlimited team members
 Backend
@@ -40,6 +41,7 @@ Lakebase Postgres
 100 projects
 $0.106 per CU-hr
 $0.35 per GB-month
+500 GB of egress per project
 Sizes up to 16 CU (64 GB RAM)
 3-day metrics/logs in UI
 Backend
@@ -64,6 +66,7 @@ Lakebase Postgres
 1,000+ projects
 $0.222 per CU-hr
 $0.35 per GB-month
+500 GB of egress per project
 Sizes up to 56 CU (224 GB RAM)
 SLAs, HIPAA, private network
 Backend
@@ -247,7 +250,7 @@ Available
 Unlimited
 Multiple options
 Last updated on
-December 1, 2026
+December 7, 2026
 Included in every Neon project, on every plan, by default.
 Lakebase Postgres and the backend around it, with high availability and compliance built in.
 High availability.
@@ -353,7 +356,7 @@ This model is designed to make it practical to have many small or intermittent d
 Learn more about our Free plan philosophy.
 What happens when I hit Free plan limits?
 The Free plan is permanent, not a trial, and doesn't require a credit card. Most limits are per project, and none of them delete your data:
-If a project uses up its 100 CU-hours or 5 GB of network transfer for the month, its compute is suspended until the next billing period
+If a project uses up its 100 CU-hours or 5 GB of network transfer for the month, its compute is suspended until the next billing period. Your other projects keep running, each with its own 100 CU-hours and 5 GB.
 If a project exceeds 1 GB of Postgres storage, or your projects exceed 20 GB in total, operations that increase storage fail until you free space
 Branch creation fails once a project has 10 branches
 Upgrading to a paid plan lifts these limits immediately. If you'd rather not upgrade yet and need more room,
@@ -437,6 +440,7 @@ How much network transfer (egress) is included?
 Public network transfer is counted per project, not per account:
 Free plan: 5 GB per project per month, across up to 100 projects
 Launch and Scale: 500 GB per project per month, then $0.09 per GB
+There's no account-wide egress total. For example, 10 Free projects can each use 5 GB in the same month, and a project that uses up its 5 GB doesn't affect your other projects.
 Each project's allowance is shared by everything in it: Postgres, Object Storage, and Functions. Eligible startups can apply for up to $100k in credits through the
 Startup Program
 .

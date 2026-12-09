@@ -119,7 +119,7 @@ Free forever
 For testing, and prototypes
 Single Node Cluster
 0.5 vCPU / 1GB RAM/ 4 GB Disk.
-Free Cloud Inference With Selected Models
+Free Cloud Inference on All Qdrant-Hosted Models
 Start Free
 Standard Tier
 Usage-based pricing
@@ -128,7 +128,7 @@ Dedicated Resources
 Flexible Vertical and Horizontal Scaling
 Highly Available Setups
 Backup & Disaster Recovery
-Free Tokens for Paid Inference Models
+Free Cloud Inference on All Qdrant-Hosted Models
 99.5% Uptime SLA
 Subscribe on Marketplace.
 Deploy on Cloud
@@ -177,7 +177,6 @@ Standard Tier
 Premium Tier
 Features
 Cloud Inference
-Only free and external models
 Cloud Providers
 Depends on chosen infrastructure
 AWS, Azure, GCP
@@ -280,7 +279,7 @@ The Free Tier is ideal for testing, and prototypes being limited to 1GB RAM and 
 What's the Difference Between Managed, Hybrid, and Private Cloud?
 Managed Cloud is fully managed by Qdrant. Hybrid Cloud lets you bring your own infrastructure while using Qdrant's management plane. Private Cloud gives you complete control with on-premise deployment.
 How Is Billing Calculated Month-to-Month?
-Billing is calculated based on actual resource usage during the billing period. You're charged for compute (vCPU), memory (GB), storage (GB) consumed by your clusters, storage (GB) consumed by backups, and used inference tokens of paid models. Usage is billed hourly, and you can monitor it through the Qdrant Cloud dashboard.
+Billing is calculated based on actual resource usage during the billing period. You're charged for compute (vCPU), memory (GB), storage (GB) consumed by your clusters, and storage (GB) consumed by backups. Usage is billed hourly, and you can monitor it through the Qdrant Cloud dashboard.
 Engines Ready. Awaiting Your Command.
 Cloud Quickstart - spin up a cluster in seconds.
 Start Building for Free

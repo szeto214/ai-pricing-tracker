@@ -746,6 +746,62 @@ more queries to Google Search. You will be charged for each individual search
 query performed.
 **
 Can be tested in Google AI Studio.
+Gemini Nano Banana 3 🍌
+gemini-nano-banana-3
+Try it in Google AI Studio
+An image generation and conversational editing model featuring native alpha
+transparency, layer decomposition, object segmentation, search-grounded
+generation, and configurable thinking across 1K, 2K, 4K, and 8K resolutions.
+Standard
+Batch
+Feature
+Free Tier
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
+$1.50 (text/image/video)
+Output price
+Not available
+$7.50 (text and thinking)
+$30.00 (images)
+Equivalent to $0.0336 per 1K image
+,
+$0.0504 per 2K image
+,
+$0.113 per 4K image
+,
+and $0.3402 per 8K image
+.
+Grounding with Google Web and Image Search
+**
+Not available
+5,000 free search requests per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 requests for text and image-based grounding (subject to a
+daily cap
+of 1,500 requests per day).
+Used to improve our products
+Yes
+No
+*
+Image output is priced at $30 per 1,000,000 tokens
+(Standard) and $15 per 1,000,000 tokens (Batch). Output images at 1K
+(1024x1024px) consume 1,120 tokens ($0.0336 per image for Standard, $0.0168 for
+Batch). Output images at 2K (2048x2048px) consume 1,680 tokens ($0.0504 per
+image for Standard, $0.0252 for Batch). Output images at 4K (4096x4096px)
+consume 3,780 tokens ($0.113 per image for Standard, $0.0567 for Batch). Output
+images at 8K (8192x8192px) consume 11,340 tokens ($0.3402 per image for
+Standard, $0.1701 for Batch). Layered SVG outputs (
+svg_layering
+/
+SVG_LAYERING
+) share the standard text ($7.50 / 1M Standard, $3.75 / 1M Batch)
+and image ($30.00 / 1M Standard, $15.00 / 1M Batch) output token rates rather
+than a separate pricing tier.
+**
+A customer-submitted request to Gemini may result in one
+or more queries to Google Search. You will be charged for each individual search
+query performed. Retrieved context (text or images) provided by Grounding with
+Google Search is not charged as input tokens.
 Gemini Nano Banana 2.1 🍌
 gemini-nano-banana-2.1
 Try it in Google AI Studio
@@ -1516,6 +1572,7 @@ Gemini 3.8 Live, Gemini 3.8 Live Extended Thinking, and Gemini 3.1 Flash Live Pr
 Gemini 3.5 Live Translate
 Gemini 3.1 Flash-Lite
 Gemini 3.1 Pro Preview
+Gemini Nano Banana 3 🍌
 Gemini Nano Banana 2.1 🍌
 Gemini 3.1 Flash Image (Nano Banana 2) 🍌
 Gemini 3.1 Flash Lite Image (Nano Banana 2 Lite) 🍌

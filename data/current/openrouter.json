@@ -6,13 +6,35 @@
   "url": "https://openrouter.ai/models",
   "final_url": "https://openrouter.ai/models",
   "parser_version": 4,
-  "content_hash": "04250d0e8dc411eb6a9622b8bf2c94742b916fa0b0b3839742beea74e4cd1af2",
-  "raw_hash": "d01aeb47e6e95cd70a0a425490b3a8402ab8cece9d38ec8b57b03f58f3311177",
-  "text_bytes": 8991,
+  "content_hash": "109fdc8e5dcf76de5764083675b01ae955c3d74c8f47f635a71c07259df9b943",
+  "raw_hash": "6c63a85548bc138565b3ddc9c88f21b8cfbc35e099d87d5a1499659a12639764",
+  "text_bytes": 8047,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
   "plans": [
+    {
+      "name": "Cohere: Transcribe 2 Nano",
+      "price_raw": "$0.000008",
+      "amount": 8e-06,
+      "currency": "USD",
+      "period": "second",
+      "features": [],
+      "slot_prices": [
+        8e-06
+      ]
+    },
+    {
+      "name": "Cohere: Transcribe 2",
+      "price_raw": "$0.000025",
+      "amount": 2.5e-05,
+      "currency": "USD",
+      "period": "second",
+      "features": [],
+      "slot_prices": [
+        2.5e-05
+      ]
+    },
     {
       "name": "Amazon: Rerank 1.0",
       "price_raw": "$0.001",
@@ -55,17 +77,6 @@
       "features": [],
       "slot_prices": [
         0.022
-      ]
-    },
-    {
-      "name": "Microsoft AI: MAI-Transcribe 2.5",
-      "price_raw": "$0.10",
-      "amount": 0.1,
-      "currency": "USD",
-      "period": "hour",
-      "features": [],
-      "slot_prices": [
-        0.1
       ]
     }
   ],

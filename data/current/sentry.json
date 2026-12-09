@@ -6,9 +6,9 @@
   "url": "https://sentry.io/pricing/",
   "final_url": "https://sentry.io/pricing/",
   "parser_version": 4,
-  "content_hash": "d46a8f480b7ed998f5348bec4b9ec0227ceb318fd68a452bb03e35033ff839f4",
-  "raw_hash": "63bdd0fb441bfc6b914952431a43ea069ea42dbdd7d93010935814351aef45ba",
-  "text_bytes": 4140,
+  "content_hash": "29212c5f7ff392939063187dd06ca737723bac5dfff7adc837e036e73e9960d9",
+  "raw_hash": "c0a94a7d4aec2a3a78366fd639e0dd67e50113004c46337b80762653a983d747",
+  "text_bytes": 4783,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -32,7 +32,7 @@
         "Unlimited users",
         "API & third-party integrations",
         "20 custom dashboards",
-        "Seer: AI debugging agent (subscription required)",
+        "Seer: AI debugging agent ($5 credit included)",
         "Additional events"
       ],
       "slot_prices": [
@@ -48,6 +48,17 @@
       "features": [],
       "slot_prices": [
         89.0
+      ]
+    },
+    {
+      "name": "Seer",
+      "price_raw": "$5",
+      "amount": 5.0,
+      "currency": "USD",
+      "period": null,
+      "features": [],
+      "slot_prices": [
+        5.0
       ]
     },
     {
@@ -207,6 +218,22 @@
       "unit": ""
     },
     {
+      "key": "seer credit|k5",
+      "model": "Seer credit",
+      "prices": {
+        "kolom 3": {
+          "raw": "$5",
+          "amount": 5.0
+        },
+        "kolom 4": {
+          "raw": "$5",
+          "amount": 5.0
+        }
+      },
+      "currency": "USD",
+      "unit": ""
+    },
+    {
       "key": "50k – 100k|k2",
       "model": "50K – 100K",
       "prices": {
@@ -347,6 +374,13 @@
           "0 hours",
           "0 hours",
           "From $0.25 / hour"
+        ],
+        [
+          "Seer credit",
+          "—",
+          "$5",
+          "$5",
+          "—"
         ]
       ]
     },
@@ -408,13 +442,6 @@
           "—",
           "Yes",
           "Yes"
-        ],
-        [
-          "Seer: AI debugging agent",
-          "—",
-          "Add-on",
-          "Add-on",
-          "Add-on"
         ],
         [
           "Technical account manager",

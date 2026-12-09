@@ -6,9 +6,9 @@
   "url": "https://murf.ai/pricing",
   "final_url": "https://murf.ai/pricing",
   "parser_version": 4,
-  "content_hash": "40d908edbd71458f8bc33d8b2b3176a881be7a95ab0118732401b8132dccb123",
-  "raw_hash": "a86eeaa110ea78dbe65cd5dcdf1c935612bbf9b3296c93a2f80ce891044e8898",
-  "text_bytes": 4184,
+  "content_hash": "6a162ddf575b2d0410b0d9a1b5d01b7902e646f6c9674129ea8d97dd90566e4d",
+  "raw_hash": "e3039f19a10be5beb5f49c04849c305ba604402efbed090ac748bb0eec6231a0",
+  "text_bytes": 4477,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -36,17 +36,6 @@
       ]
     },
     {
-      "name": "Text to Speech",
-      "price_raw": "$0.03",
-      "amount": 0.03,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": [
-        0.03
-      ]
-    },
-    {
       "name": "Speech to Text",
       "price_raw": "$0.12",
       "amount": 0.12,
@@ -55,6 +44,17 @@
       "features": [],
       "slot_prices": [
         0.12
+      ]
+    },
+    {
+      "name": "Text to Speech",
+      "price_raw": "$0.03",
+      "amount": 0.03,
+      "currency": "USD",
+      "period": null,
+      "features": [],
+      "slot_prices": [
+        0.03
       ]
     },
     {

@@ -6,21 +6,50 @@
   "url": "https://stripe.com/pricing",
   "final_url": "https://stripe.com/pricing",
   "parser_version": 4,
-  "content_hash": "5d168e404c536fbef9bc0a4399f4226549e3ac1d437d0778efb65e58b14c0aa0",
-  "raw_hash": "e86a08f5deff00268a2dc6144de44e32f9d19eb056a4fe7eea45dc611c6b170e",
-  "text_bytes": 34039,
+  "content_hash": "c4088c1170adb27d1597899af230763e4f7908cb833e56f48154559c78148ce5",
+  "raw_hash": "8c864d576f71e7df095614218e3d4a2890ee1c159626935f01b3a2ff0c8f4880",
+  "text_bytes": 13274,
   "currency_hints": [
-    "AUD",
-    "CAD",
-    "EUR",
-    "USD",
-    "£"
+    "USD"
   ],
   "extractor": "dom",
   "confidence": "medium",
   "plans": [
     {
-      "name": "Bank-based and other payment methods",
+      "name": "Payments",
+      "price_raw": "$0.30",
+      "amount": 0.3,
+      "currency": "USD",
+      "period": null,
+      "features": [],
+      "slot_prices": [
+        0.3
+      ]
+    },
+    {
+      "name": "Connect",
+      "price_raw": "$2.00",
+      "amount": 2.0,
+      "currency": "USD",
+      "period": "month",
+      "features": [],
+      "slot_prices": [
+        2.0
+      ]
+    },
+    {
+      "name": "Cards and wallets",
+      "price_raw": "$0.30",
+      "amount": 0.3,
+      "currency": "USD",
+      "period": null,
+      "features": [],
+      "slot_prices": [
+        0.3
+      ]
+    },
+    {
+      "name": "Payment methods",
       "price_raw": "$5.00",
       "amount": 5.0,
       "currency": "USD",
@@ -31,128 +60,29 @@
       ]
     },
     {
-      "name": "Disputes",
-      "price_raw": "$15.00",
-      "amount": 15.0,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": [
-        15.0
-      ]
-    },
-    {
-      "name": "3D Secure authentication",
-      "price_raw": "$0.03",
-      "amount": 0.03,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": [
-        0.03
-      ]
-    },
-    {
-      "name": "Shared Payment Tokens",
-      "price_raw": "$0.15",
-      "amount": 0.15,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": [
-        0.15
-      ]
-    },
-    {
-      "name": "Custom domain",
-      "price_raw": "$10.00",
-      "amount": 10.0,
-      "currency": "USD",
-      "period": "month",
-      "features": [],
-      "slot_prices": [
-        10.0
-      ]
-    },
-    {
-      "name": "Post-payment invoices",
-      "price_raw": "$2.00",
-      "amount": 2.0,
-      "currency": "USD",
-      "period": "invoice",
-      "features": [],
-      "slot_prices": [
-        2.0
-      ]
-    },
-    {
-      "name": "Cards and wallets",
-      "price_raw": "$0.10",
-      "amount": 0.1,
-      "currency": "USD",
-      "period": "authorization",
-      "features": [],
-      "slot_prices": [
-        0.1
-      ]
-    },
-    {
-      "name": "Cellular",
-      "price_raw": "$10.00",
-      "amount": 10.0,
-      "currency": "USD",
-      "period": "month",
-      "features": [],
-      "slot_prices": [
-        10.0
-      ]
-    },
-    {
-      "name": "Instant bank account verifications",
-      "price_raw": "$1.50",
-      "amount": 1.5,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": [
-        1.5
-      ]
-    },
-    {
-      "name": "Balances",
-      "price_raw": "$0.10",
-      "amount": 0.1,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": [
-        0.1
-      ]
-    },
-    {
-      "name": "Account owners",
-      "price_raw": "$1.50",
-      "amount": 1.5,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": [
-        1.5
-      ]
-    },
-    {
-      "name": "Transactions",
+      "name": "Link",
       "price_raw": "$0.30",
       "amount": 0.3,
       "currency": "USD",
-      "period": "month",
+      "period": null,
       "features": [],
       "slot_prices": [
         0.3
       ]
     },
     {
-      "name": "Debit card payouts",
+      "name": "Terminal",
+      "price_raw": "$0.05",
+      "amount": 0.05,
+      "currency": "USD",
+      "period": null,
+      "features": [],
+      "slot_prices": [
+        0.05
+      ]
+    },
+    {
+      "name": "Financial Connections",
       "price_raw": "$1.50",
       "amount": 1.5,
       "currency": "USD",
@@ -163,7 +93,128 @@
       ]
     },
     {
-      "name": "Stablecoin payouts",
+      "name": "Radar",
+      "price_raw": "$0.05",
+      "amount": 0.05,
+      "currency": "USD",
+      "period": "month",
+      "features": [],
+      "slot_prices": [
+        0.05
+      ]
+    },
+    {
+      "name": "Identity",
+      "price_raw": "$1.50",
+      "amount": 1.5,
+      "currency": "USD",
+      "period": null,
+      "features": [],
+      "slot_prices": [
+        1.5
+      ]
+    },
+    {
+      "name": "Subscriptions",
+      "price_raw": "$620.00",
+      "amount": 620.0,
+      "currency": "USD",
+      "period": "month",
+      "features": [],
+      "slot_prices": [
+        620.0
+      ]
+    },
+    {
+      "name": "Metronome",
+      "price_raw": "$0.04",
+      "amount": 0.04,
+      "currency": "USD",
+      "period": null,
+      "features": [],
+      "slot_prices": [
+        0.04
+      ]
+    },
+    {
+      "name": "Tax",
+      "price_raw": "$90.00",
+      "amount": 90.0,
+      "currency": "USD",
+      "period": "month",
+      "features": [],
+      "slot_prices": [
+        90.0
+      ]
+    },
+    {
+      "name": "Revenue Recognition",
+      "price_raw": "$25.00",
+      "amount": 25.0,
+      "currency": "USD",
+      "period": "month",
+      "features": [],
+      "slot_prices": [
+        25.0
+      ]
+    },
+    {
+      "name": "Data Pipeline",
+      "price_raw": "$0.0025",
+      "amount": 0.0025,
+      "currency": "USD",
+      "period": "month",
+      "features": [],
+      "slot_prices": [
+        0.0025
+      ]
+    },
+    {
+      "name": "Stripe Sigma",
+      "price_raw": "$15.00",
+      "amount": 15.0,
+      "currency": "USD",
+      "period": "month",
+      "features": [],
+      "slot_prices": [
+        15.0
+      ]
+    },
+    {
+      "name": "Global Payouts",
+      "price_raw": "$0.50",
+      "amount": 0.5,
+      "currency": "USD",
+      "period": null,
+      "features": [],
+      "slot_prices": [
+        0.5
+      ]
+    },
+    {
+      "name": "Atlas",
+      "price_raw": "$500.00",
+      "amount": 500.0,
+      "currency": "USD",
+      "period": null,
+      "features": [],
+      "slot_prices": [
+        500.0
+      ]
+    },
+    {
+      "name": "Issuing",
+      "price_raw": "$0.10",
+      "amount": 0.1,
+      "currency": "USD",
+      "period": null,
+      "features": [],
+      "slot_prices": [
+        0.1
+      ]
+    },
+    {
+      "name": "Instant Payouts for platforms",
       "price_raw": "$0.50",
       "amount": 0.5,
       "currency": "USD",

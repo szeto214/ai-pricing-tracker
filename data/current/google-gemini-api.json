@@ -6,9 +6,9 @@
   "url": "https://ai.google.dev/pricing",
   "final_url": "https://aistudio.google.com/docs/pricing",
   "parser_version": 4,
-  "content_hash": "2550a4989c8e3ff95fcb632f4d1a8adda0ecbdce4fb512578ec1d1680bb0ac46",
-  "raw_hash": "80f8f05f3ff4413cb2b1fabf78a333aa1ed22916044ebc67515d8ddb036e33f8",
-  "text_bytes": 41585,
+  "content_hash": "2da97e03c773331e58eabfcfaceef4e4e9e0ca8fa144e4f2cb908aebc0d0f8a3",
+  "raw_hash": "f138cdce544b59720078e9ef718272fcf7c10be1adaf36a3d3b834b124b89da5",
+  "text_bytes": 43523,
   "currency_hints": [
     "USD"
   ],
@@ -834,7 +834,7 @@
         [
           "Output price",
           "Not available",
-          "$7.50 (text and thinking) $30.00 (images) Equivalent to $0.0336 per 1K image , $0.0504 per 2K image , and $0.113 per 4K image * ."
+          "$7.50 (text and thinking) $30.00 (images) Equivalent to $0.0336 per 1K image , $0.0504 per 2K image , $0.113 per 4K image , and $0.3402 per 8K image ."
         ],
         [
           "Grounding with Google Web and Image Search **",
@@ -859,16 +859,16 @@
         [
           "Input price",
           "Not available",
-          "$0.50 (text/image)"
+          "$1.50 (text/image/video)"
         ],
         [
           "Output price",
           "Not available",
-          "$3 (text and thinking) $60.00 (images) Equivalent to $0.045 per 0.5K image $0.067 per 1K image , $0.101 per 2K image , and $0.151 per 4K image ."
+          "$7.50 (text and thinking) $30.00 (images) Equivalent to $0.0336 per 1K image , $0.0504 per 2K image , and $0.113 per 4K image * ."
         ],
         [
           "Grounding with Google Web and Image Search **",
-          "Not available ***",
+          "Not available",
           "5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests for text and image-based grounding (subject to a"
         ],
         [

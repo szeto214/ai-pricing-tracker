@@ -6,9 +6,9 @@
   "url": "https://www.baseten.co/pricing/",
   "final_url": "https://www.baseten.co/pricing/",
   "parser_version": 4,
-  "content_hash": "ce965776f9a69204a87001dda79ceecf2c039eaf3d50e4190e7e0da2945f3231",
-  "raw_hash": "42f25597148a104b5b9a63d1f582eddb32d8dd414991350cf94ccc625673f7f5",
-  "text_bytes": 4013,
+  "content_hash": "7daa077578027a72a69b789c8ef87a5df41a06d0d8505db7affd976a23a433e2",
+  "raw_hash": "859f6e14ffc938b251ddaecb8fc95da04a3709a905fdf400d7903f71611c924f",
+  "text_bytes": 3991,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "low",
@@ -463,22 +463,6 @@
       "unit": ""
     },
     {
-      "key": "t4",
-      "model": "T4",
-      "prices": {
-        "per minute": {
-          "raw": "$0.01052",
-          "amount": 0.01052
-        },
-        "approx / hour": {
-          "raw": "$0.6312",
-          "amount": 0.6312
-        }
-      },
-      "currency": "USD",
-      "unit": "per minute"
-    },
-    {
       "key": "l4",
       "model": "L4",
       "prices": {
@@ -765,6 +749,22 @@
       },
       "currency": "USD",
       "unit": ""
+    },
+    {
+      "key": "t4",
+      "model": "T4",
+      "prices": {
+        "per minute": {
+          "raw": "$0.01052",
+          "amount": 0.01052
+        },
+        "approx / hour": {
+          "raw": "$0.6312",
+          "amount": 0.6312
+        }
+      },
+      "currency": "USD",
+      "unit": "per minute"
     }
   ],
   "tables": [
@@ -931,12 +931,6 @@
           "Memory",
           "Per Minute",
           "Approx / hour"
-        ],
-        [
-          "T4",
-          "16 GiB VM",
-          "$0.01052",
-          "$0.6312"
         ],
         [
           "L4",

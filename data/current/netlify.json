@@ -6,9 +6,9 @@
   "url": "https://www.netlify.com/pricing/",
   "final_url": "https://www.netlify.com/pricing/",
   "parser_version": 4,
-  "content_hash": "d91ecb4e08f1ea6fd2d794dcee9a88eb764d60c556d04e9c51726ce91ca8ef9f",
-  "raw_hash": "203e8580629f44a9ff38c1860ec53981e1c6822ac0fa40315f94faa71364a2c3",
-  "text_bytes": 17421,
+  "content_hash": "ff524f261c1a46e896997b3dfc7c42bf995669cf4964228ce451aabf3df77c6b",
+  "raw_hash": "c17e4f073c7ea42bd18b898094ac9c35eebfaaee5d5cc80458c75b3168d3ac21",
+  "text_bytes": 17950,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -165,6 +165,13 @@
           "Relaxed",
           "Advanced",
           "Custom"
+        ],
+        [
+          "Netlify Server Run your app’s backend as a long-lived Node.js server that keeps state between requests and holds WebSocket connections open. Each plan sets, per",
+          "1 instance 1 GB, 30-min requests",
+          "1 instance 1 GB, 30-min requests",
+          "Up to 3 instances Up to 4 GB, 2-hour requests",
+          "Up to 3 instances Up to 4 GB, 2-hour requests"
         ],
         [
           "Preview Servers Cloud-hosted development environment for instant changes without rebuilds.",

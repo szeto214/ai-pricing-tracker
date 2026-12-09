@@ -7,69 +7,14 @@
   "final_url": "https://www.typeform.com/pricing",
   "parser_version": 4,
   "content_hash": "0f2882579883859129549249a94f482053acd12b010d2b32e9587e1a0dd0d626",
-  "raw_hash": "9d80ee4d0af62f925d1afac8d2baa5abcae3a13b17f6306b32f46b3e329cf88a",
+  "raw_hash": "4f76c838cb393771cc228402b976fba5192177326167e82aca12bc193c58e7b3",
   "text_bytes": 21122,
   "currency_hints": [
     "USD"
   ],
-  "extractor": "jsonld",
-  "confidence": "medium",
-  "plans": [
-    {
-      "name": "Typeform Subscription Plans",
-      "price_raw": "28.00",
-      "amount": 28.0,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
-    {
-      "name": "Basic Plan",
-      "price_raw": "28.00",
-      "amount": 28.0,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
-    {
-      "name": "Plus Plan",
-      "price_raw": "56.00",
-      "amount": 56.0,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
-    {
-      "name": "Business Plan",
-      "price_raw": "91.00",
-      "amount": 91.0,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
-    {
-      "name": "Talent Plan",
-      "price_raw": "119.00",
-      "amount": 119.0,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
-    {
-      "name": "Growth Pro",
-      "price_raw": "266.00",
-      "amount": 266.0,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    }
-  ],
+  "extractor": "none",
+  "confidence": "none",
+  "plans": [],
   "models": [],
   "tables": [],
   "extract_errors": []

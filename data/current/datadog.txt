@@ -389,9 +389,9 @@ Learn more
 about supported report formats.
 Log Management
 Analyze and explore log data in context with flexible retention
+Flex
 Standard
 Flex Starter
-Flex
 Ingest
 Starting At
 $
@@ -399,11 +399,12 @@ $
 Per ingested or scanned GB,
 per month* **
 Ingest, process, enrich, live tail, and archive all your logs
-Out-of-the-box parsing for 200+ log sources
+Out-of-the-box parsing and normalization for 500+ common log sources
+Fully-automatic parsing, normalization, and drift management for custom log sources
 Enrich and tag your logs for RBAC, cost control and usage allocation
-Generate log-based metrics for long term analysis
-Self-hosted archives, with the option to ad-hoc rehydrate back to Datadog
-Dynamic routing to desired retention tier options
+Generate log-based metrics for long-term analysis
+Self-hosted archives, with the option to rehydrate ad-hoc back to Datadog
+Dynamically route structured logs to any archive or indexing destination
 *Per GB of uncompressed data ingested for processing, or compressed data scanned for rehydrating.
 **Billed annually or $
 0.10
@@ -431,6 +432,21 @@ Best suited for frequently accessed logs i.e. infrastructure, application, opera
 on-demand
 Start Free Trial
 Let's Talk
+Flex Storage
+Starting At
+$
+0.05
+Per million events stored,
+per month* **
+Your recommended default destination for indexed logs
+Natively correlated with metrics and traces for deeper analysis
+Retain logs up to 15 months with no need to rehydrate
+No configuration or maintenance required
+*Minimum retention of 1 month
+**Billed annually or $
+0.075
+on-demand
+Start Free Trial
 Ingest
 Starting At
 $
@@ -438,30 +454,15 @@ $
 Per ingested or scanned GB,
 per month* **
 Ingest, process, enrich, live tail, and archive all your logs
-Out-of-the-box parsing for 200+ log sources
+Out-of-the-box parsing and normalization for 500+ common log sources
+Fully-automatic parsing, normalization, and drift management for custom log sources
 Enrich and tag your logs for RBAC, cost control and usage allocation
-Generate log-based metrics for long term analysis
-Self-hosted archives, with the option to ad-hoc rehydrate back to Datadog
-Dynamic routing to desired retention tier options
+Generate log-based metrics for long-term analysis
+Self-hosted archives, with the option to rehydrate ad-hoc back to Datadog
+Dynamically route structured logs to any archive or indexing destination
 *Per GB of uncompressed data ingested for processing, or compressed data scanned for rehydrating.
 **Billed annually or $
 0.10
-on-demand
-Start Free Trial
-Flex Storage
-Starting At
-$
-0.05
-Per million events stored,
-per month* **
-For historical investigations or security, audit, and compliance use cases
-Flexible long-term retention up to 15 months without the need to rehydrate
-Increased ROI on high-volume logs
-Correlate with metrics and traces for deeper analysis
-Best suited for infrequently accessed logs
-*Minimum retention of 1 month up to 15 months
-**Billed annually or $
-0.075
 on-demand
 Start Free Trial
 Flex Compute
@@ -475,10 +476,10 @@ Per instance-hour,
 per month*
 Contact Us for Pricing
 Multiple preconfigured compute options to suit your search and analytics workloads
-Easily search for logs stored in both Standard and Flex Tier
+Readily power log queries, dashboards, and alerts (via conversion of logs to metrics)
 Datadog-managed compute infrastructure
 Scale up or down based on your query use cases
-Customize compute choices based on business priority and environment i.e. staging, production
+Search across logs stored in Standard and Flex Tier simultaneously
 Start Free Trial
 Let's Talk
 Flex Logs Starter
@@ -488,11 +489,11 @@ $
 Per million events stored,
 per month* **
 For historical investigations and long-term retention
-Retention options of 3 months, 6 months, 12 months, and 15 months
-Bundled Starter Compute for log volumes below 2B per month (10B total stored)
+One simple rate for storage and query compute, with nothing to size or manage
+Retention options of 1 month, 3 months, 6 months, 12 months, and 15 months
+For log volumes below 2B per month (10B total stored)
 Easily search for logs stored in both Standard and Flex Tier without the need to rehydrate
-Best suited for infrequently accessed logs that need to be retained for longer periods
-*Minimum retention of 3 months, options for 6, 12, and 15 months
+*Minimum retention of 1 month, options for 3, 6, 12, and 15 months
 **Billed annually or $
 0.90
 on-demand

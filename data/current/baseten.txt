@@ -160,10 +160,6 @@ GPU
 Memory
 Per Minute
 Approx / hour
-T4
-16 GiB VM
-$0.01052
-$0.6312
 L4
 24 GiB VRAM
 $0.01414
@@ -292,7 +288,7 @@ Storage
 Rate
 Snapshots
 $0.20 / GiB / month
-Volumes
+Sandbox Volumes
 $0.16 / GiB / month
 Images
 Rate

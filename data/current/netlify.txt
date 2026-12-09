@@ -64,9 +64,12 @@ Monthly usage
 Production deploys
 10
 15 credits each
-Compute
+Compute (Functions, Agent Runners, Database)
 5 GB-hours
 10 credits per GB-hour
+Server compute
+0 GB-hours
+3 credits per GB-hour
 Bandwidth
 1 GB
 20 credits per GB
@@ -160,6 +163,16 @@ Basic
 Relaxed
 Advanced
 Custom
+Netlify Server
+Run your app’s backend as a long-lived Node.js server that keeps state between requests and holds WebSocket connections open. Each plan sets, per server, how many instances run at once, the memory of each instance, and how long a request can run (Early Access limits).
+1 instance
+1 GB, 30-min requests
+1 instance
+1 GB, 30-min requests
+Up to 3 instances
+Up to 4 GB, 2-hour requests
+Up to 3 instances
+Up to 4 GB, 2-hour requests
 Preview Servers
 Cloud-hosted development environment for instant changes without rebuilds.
 1

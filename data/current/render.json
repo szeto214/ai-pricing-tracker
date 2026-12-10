@@ -6,9 +6,9 @@
   "url": "https://render.com/pricing",
   "final_url": "https://render.com/pricing",
   "parser_version": 4,
-  "content_hash": "d21478dddcfd9dbfba51b455d99ca69f791f0b1ee44870bebf3da485b1544f46",
-  "raw_hash": "33068d3b4f3613752c8ad4247871b523c1d700e1d2d5c096c37cb9ed3798e24f",
-  "text_bytes": 16321,
+  "content_hash": "cb55b79430c13cee6e774b95ce331f0bf8da96ba25e7d0c17f0a6f8d7e8036bb",
+  "raw_hash": "0bdeec1133e8480aea13cc2cd39641e580db948b7a943c4dec7028678de11c27",
+  "text_bytes": 16743,
   "currency_hints": [
     "USD"
   ],
@@ -540,7 +540,7 @@
           "$10/month",
           "256 MB RAM",
           "256 MB storage",
-          "200 connections",
+          "250 connections",
           "256mb"
         ],
         [
@@ -548,7 +548,7 @@
           "$20/month",
           "1 GB RAM",
           "2.5 GB storage",
-          "250 connections",
+          "1,000 connections",
           "1g"
         ],
         [
@@ -677,38 +677,44 @@
       "rows": [
         [
           "Up to 1 CPU",
-          "$0.20 / active CPU hour; $0.05 / active GB hour",
+          "$0.20 / active CPU hour",
           "Up to 4GB RAM",
+          "$0.05 / active GB hour",
           "flex"
         ],
         [
           "2 CPU",
           "$0.40/hour",
           "4 GB RAM",
+          "Included in hourly price",
           "2c-4g"
         ],
         [
           "2 CPU",
           "$0.70/hour",
           "8 GB RAM",
+          "Included in hourly price",
           "2c-8g"
         ],
         [
           "4 CPU",
           "$1.00/hour",
           "8 GB RAM",
+          "Included in hourly price",
           "4c-8g"
         ],
         [
           "4 CPU",
           "$1.50/hour",
           "16 GB RAM",
+          "Included in hourly price",
           "4c-16g"
         ],
         [
           "8 CPU",
           "$2.50/hour",
           "32 GB RAM",
+          "Included in hourly price",
           "8c-32g"
         ]
       ]

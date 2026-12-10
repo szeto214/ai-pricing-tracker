@@ -693,7 +693,8 @@ Enable domain capture to automatically route corporate email logins into your ma
 Detect Postman usage across your company network regardless of the email address used to authenticate (Account Discovery).
 Apply policies to report or block unmanaged users and enforce company-managed Postman experiences (Account Control).
 Advanced Security Controls
-Detect exposed secrets across internal, private, and partner workspaces with Cloud Secret Detection, including an analytics dashboard and alerts.
+Detect exposed secrets across internal, private, and partner workspaces with Cloud Secret Detection.
+Get a unified view of your team's secret exposure and act on detected secrets with the Secrets Management dashboard, including trends over time and actionability features.
 Securely reuse sensitive data with external vault integrations. Supported in Postman Local and Shared Vault.
 Configure and apply custom patterns across all secret scanning capabilities, including local secret protection, cloud secret detection, and Agent Mode guardrails.
 Bring Your Own Key (BYOK) encryption to protect sensitive data in compliance with industry standards.

@@ -6,9 +6,9 @@
   "url": "https://www.zendesk.com/pricing/",
   "final_url": "https://www.zendesk.com/pricing/",
   "parser_version": 4,
-  "content_hash": "2c7b4c6627aef16986f053143e9dc78e9cf2ee4eb26ee489a31392fe7864ba92",
-  "raw_hash": "e7ea79969cd7acd870d67a56c749bcd14597fc836d46e57dd8fe1264cfb86845",
-  "text_bytes": 64992,
+  "content_hash": "bc04766e22eec92aeb576cd8062e6023ec53d2942fda34e53db910955be688c4",
+  "raw_hash": "3b444c1c39bc78a7c395cf54113a8f0ed4e12f67d7e91af227cd03516866d905",
+  "text_bytes": 64519,
   "currency_hints": [
     "BRL",
     "EUR",
@@ -1398,100 +1398,100 @@
       "caption": "",
       "rows": [
         [
-          "Espaço de trabalho unificado do agente O espaço de trabalho unificado do agente prioriza as conversas e ajuda sua equipe a gerenciar interações e status em todo",
-          "—",
-          "—",
-          "—"
-        ],
-        [
-          "Aprovações Faça e gerencie solicitações de aprovação facilmente direto na interface dos tickets, acompanhando automaticamente todas as decisões para garantir co",
-          "—",
-          "—",
-          "—"
-        ],
-        [
-          "Tarefas Capacite as equipes de atendimento a fornecer um atendimento preciso e de alta qualidade com modelos de lista de tarefas fáceis de seguir que as orienta",
-          "—",
-          "—",
-          "—"
-        ],
-        [
-          "Interface traduzida Os agentes podem trabalhar em seu idioma preferido, com uma interface de administração localizada disponível em 28 idiomas, incluindo: alemã",
-          "—",
-          "—",
-          "—"
-        ],
-        [
-          "Cartão de informações fundamentais Com os Cartões, os agentes podem acessar visualizações configuradas de qualquer registro armazenado no Zendesk, oferecendo vi",
-          "—",
-          "—",
-          "—"
-        ],
-        [
-          "Histórico de interação Um histórico de interações mostra uma lista de tickets recentes que foram enviados pelo solicitante (ou outros eventos relacionados). Voc",
-          "—",
-          "—",
-          "—"
-        ],
-        [
-          "Agrupar contatos por organização Adicione um usuário a uma ou várias organizações para aplicar regras com base no grupo ao qual ele pertence. A adição de usuári",
-          "—",
-          "—",
-          "—"
-        ],
-        [
-          "Campos personalizados de usuário e organização Capture informações do cliente nos campos do usuário e da organização. Defina fluxos de trabalho focados no clien",
-          "—",
-          "—",
-          "—"
-        ],
-        [
-          "Visualizações personalizadas e de grupo As visualizações são uma coleção de tickets baseada no status do ticket, responsável, grupo, ou qualquer outra condição ",
-          "—",
-          "—",
-          "—"
-        ],
-        [
-          "Layouts personalizados Organize e redimensione os componentes para criar espaços de trabalho que são atualizados dinamicamente com base no contexto de um ticket",
-          "—",
-          "—",
-          "—"
-        ],
-        [
-          "Conteúdo dinâmico Use o conteúdo dinâmico para criar a versão padrão do texto (no idioma padrão) e criar variantes traduzidas para todos os outros idiomas aos q",
-          "—",
-          "—",
-          "—"
-        ],
-        [
-          "Índices de satisfação do cliente (CSAT) e pesquisa de acompanhamento Colete feedback com pesquisas de índice de satisfação do cliente (CSAT).",
-          "—",
-          "—",
-          "—"
-        ],
-        [
-          "Status do agente personalizado Se o seu fluxo de trabalho exigir mais status do que os quatro padrões (online, ausente, apenas transferência e offline), você po",
-          "—",
-          "—",
-          "—"
-        ],
-        [
-          "Aplicativo móvel de suporte Gerencie todas as conversas facilmente com o aplicativo móvel Zendesk Support para agentes. Disponível para dispositivos iOS e Andro",
-          "—",
-          "—",
-          "—"
-        ],
-        [
-          "Espaços de trabalho dinâmicos e contextuais Os espaços de trabalho contextuais permitem que os administradores apresentem recursos e ferramentas de ticket com b",
-          "—",
-          "—",
-          "—"
-        ],
-        [
+          "Unified agent workspace A unified, conversation-focused agent workspace helps your team manage conversations and their status across all web, mobile and social ",
           "",
+          "",
+          ""
+        ],
+        [
+          "Approvals Easily make and manage approval requests directly from the ticket interface, automatically tracking all decisions for compliance.",
           "—",
           "—",
           ""
+        ],
+        [
+          "Tasks Empower service teams to deliver accurate, high-quality service with easy-to-follow task list templates that guide them through the right steps for common",
+          "—",
+          "—",
+          ""
+        ],
+        [
+          "Translated interface Agents can work in their preferred language, with a localized admin interface, across 28 languages including: German, French, Japanese, Por",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Essentials card With Cards, agents can view configured previews of any record stored in Zendesk, delivering customized views of your customer's data and custom ",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Interaction history Interaction history surfaces a list of recent tickets submitted by the requester (or other related events). You can use this to better under",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Group contacts by organization Add a user to one or many organizations to apply rules based on the group they belong to. Adding to multiple organizations is hel",
+          "Single",
+          "Single",
+          "Multiple"
+        ],
+        [
+          "Custom user and organization fields Capture customer information in user and organization fields. Set customer-centric workflows around these fields.",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Custom & group views Views are a collection of tickets based on ticket status, assignee, group, or any other ticket conditions. Zendesk comes with pre-configure",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Custom Layouts Arrange and resize components to create workspaces that dynamically update based on the context of a ticket so agents can focus on the task at ha",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "Dynamic content Use dynamic content to create your own translations with a default version of the text (set in the same language as your default) and variants f",
+          "—",
+          "—",
+          ""
+        ],
+        [
+          "Customer satisfaction ratings (CSAT) & follow-up survey Capture feedback with customer satisfaction (CSAT) ratings surveys.",
+          "—",
+          "—",
+          ""
+        ],
+        [
+          "Custom agent statuses If your workflow requires more statuses than the default four (online, away, transfer only, and offline), you can create a limited amount ",
+          "—",
+          "—",
+          "Up to 5"
+        ],
+        [
+          "Support mobile app Easily manage all conversations on-the-go with the Zendesk Support mobile app for agents. Available for iOS and Android devices. Learn more a",
+          "—",
+          "",
+          ""
+        ],
+        [
+          "Dynamic, Contextual workspaces Contextual workspaces enable admins to present ticket tools and features based on specific workflows. Combine with Layouts, you c",
+          "—",
+          "—",
+          "—"
+        ],
+        [
+          "App Builder AI-powered App Builder turns ideas into apps using conversational prompts—no technical expertise required. Boost agent productivity with custom apps",
+          "—",
+          "—",
+          "Up to 10 conversations"
         ]
       ]
     },

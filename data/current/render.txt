@@ -333,13 +333,13 @@ Standard CPU
 $10/month
 256 MB RAM
 256 MB storage
-200 connections
+250 connections
 256mb
 Standard CPU
 $20/month
 1 GB RAM
 2.5 GB storage
-250 connections
+1,000 connections
 1g
 Standard CPU
 $60/month
@@ -443,32 +443,42 @@ CPU and
 32
 GB of RAM
 Fully managed durable execution
-Sub-second task spin-up
-Automatic task retries
-Run up to 10,000 CPUs of parallel task compute
+Sub-second spin-up
+Flex plan billed on active CPU and memory
+Run state retention
+for $0.25/GB
+Run up to 10,000 CPUs of parallel compute
+Higher limits
+on request
 Up to 1 CPU
-$0.20 / active CPU hour; $0.05 / active GB hour
+$0.20 / active CPU hour
 Up to 4GB RAM
+$0.05 / active GB hour
 flex
 2 CPU
 $0.40/hour
 4 GB RAM
+Included in hourly price
 2c-4g
 2 CPU
 $0.70/hour
 8 GB RAM
+Included in hourly price
 2c-8g
 4 CPU
 $1.00/hour
 8 GB RAM
+Included in hourly price
 4c-8g
 4 CPU
 $1.50/hour
 16 GB RAM
+Included in hourly price
 4c-16g
 8 CPU
 $2.50/hour
 32 GB RAM
+Included in hourly price
 8c-32g
 Expand
 compute table
@@ -558,7 +568,7 @@ High availability
 Key-value (Redis-compatible)
 Cron jobs
 Workflows
-Parallel task compute
+Parallel compute
 10,000 CPU
 40,000 GB RAM
 10,000 CPU
@@ -566,7 +576,7 @@ Parallel task compute
 10,000 CPU
 40,000 GB RAM
 Custom
-New task compute per minute
+New compute per minute
 16 CPU
 64 GB RAM
 32 CPU
@@ -574,6 +584,11 @@ New task compute per minute
 32 CPU
 128 GB RAM
 Custom
+Run state retention
+$0.25 per GB
+$0.25 per GB
+$0.25 per GB
+$0.25 per GB
 Sandboxes
 Default concurrent sandboxes
 100
@@ -814,12 +829,14 @@ High availability
 Key-value (Redis-compatible)
 Cron jobs
 Workflows
-Parallel task compute
+Parallel compute
 10,000 CPU
 40,000 GB RAM
-New task compute per minute
+New compute per minute
 16 CPU
 64 GB RAM
+Run state retention
+$0.25 per GB
 Sandboxes
 Default concurrent sandboxes
 100
@@ -950,7 +967,7 @@ compute
 for your applications (usage-based).
 How am I billed for compute?
 Compute plans
-are set at a per-service basis, and billing is prorated to the second. If you create a web service on a paid compute plan and turn it off 24 hours later, you are only billed for 24 hours of compute. This also applies to service types that spin up and shut down automatically, like Cron Jobs and Workflows. You are only billed for compute when these services are actively running your workload.
+are set at a per-service basis, and billing is prorated to the second. If you create a web service on a paid compute plan and turn it off 24 hours later, you are only billed for 24 hours of compute. This also applies to service types that spin up and shut down automatically, like Cron Jobs and Workflows. You are only billed for compute when these services are actively running your workload. For Render Sandboxes, you pay for the CPU each sandbox actually uses plus its provisioned memory, and nothing for compute while it's suspended.
 My Pro or Scale workspace did not have any activity or services this month. Will I still be charged for the workspace subscription?
 If a workspace has no services (live or suspended) and no activity during a month, the workspace subscription fee for that month will be waived.
 I run a large agency with developers on multiple teams. What does this mean for us?

@@ -1,4 +1,8 @@
 Skip to content
+Introducing the v2 review harness and usage-based pricing.
+Read the blog
+:
+Introducing the v2 review harness and usage-based pricing.
 Log In
 Get a free trial
 CodeRabbit Pricing
@@ -35,7 +39,7 @@ Files per increment
 25
 Pre-merge checks per review†
 3
-Linked repositories
+Linked repositories included per review
 5
 Advanced
 3
@@ -72,7 +76,7 @@ Files per increment
 50
 Pre-merge checks per review†
 5
-Linked repositories
+Linked repositories included per review
 10
 Enterprise
 Contact Us
@@ -109,7 +113,7 @@ Files per increment
 100
 Pre-merge checks per review†
 10
-Linked repositories
+Linked repositories included per review
 20
 See all plan features
 CodeRabbit Deep Scan
@@ -233,8 +237,8 @@ Uses Carrots
 Post-Merge Actions
 Run automated follow-up work, including changelog updates, tickets, and notifications
 Included
-Linked Repositories
-Linked-repository limits are fixed per plan. Linked repositories count when you configure them.
+Linked repositories included per review
+Review any connected repository. This allowance covers the linked repositories a review can read for cross-repository context. See Plans and pricing for charges when a review reads additional linked repositories.
 5
 Coding Agent
 Make changes or refactor code in the cloud without leaving the PR
@@ -419,8 +423,8 @@ Run automated follow-up work, including changelog updates, tickets, and notifica
 Included
 Included
 Included
-Linked Repositories
-Linked-repository limits are fixed per plan. Linked repositories count when you configure them.
+Linked repositories included per review
+Review any connected repository. This allowance covers the linked repositories a review can read for cross-repository context. See Plans and pricing for charges when a review reads additional linked repositories.
 5
 10
 20
@@ -621,6 +625,7 @@ Are there rate limits on reviews?
 Can I still reassign seats on my subscription?
 Why use CodeRabbit if our coding agent reviews its own code?
 Will I be charged for all the developers in my organization?
+Does a bot need a seat for CodeRabbit to review its pull requests?
 How do I buy Carrots?
 Does CodeRabbit offer a trial?
 How can I predict my bill?
@@ -630,7 +635,9 @@ Why does every re-review count?
 What happens when my Carrots run out?
 How are Deep Scan and CodeRabbit Agent priced?
 Which plans include CodeRabbit Secure?
+Where can I learn about self-hosting?
 Which plans include the CodeRabbit API and MCP server?
 Can I switch between Essentials and Advanced?
 How do I sign up for the free open-source plan?
+What can I review for free?
 View all questions

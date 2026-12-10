@@ -6,9 +6,9 @@
   "url": "https://fly.io/pricing/",
   "final_url": "https://fly.io/pricing/",
   "parser_version": 4,
-  "content_hash": "b7a0550c7e22b939c0fc565bcae9c6cb7467aa1ab0d2474309fa50720c4417a0",
-  "raw_hash": "ac94cc7792d70ffb25f0faa2a81090fa462c2d7eacc4d4d51c9dd3a55b8c1e63",
-  "text_bytes": 4033,
+  "content_hash": "ba07789983b6185e5bf6892f370b0a7b9722cd0f0d51a32866287efb8f9a8761",
+  "raw_hash": "8936125ba1d1bb859d8c640dfe9b46df568e6b9a26fca08f4124ad921d9b6139",
+  "text_bytes": 3876,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -92,17 +92,6 @@
       ],
       "slot_prices": [
         2500.0
-      ]
-    },
-    {
-      "name": "Startup program",
-      "price_raw": "$15,000",
-      "amount": 15000.0,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": [
-        15000.0
       ]
     }
   ],

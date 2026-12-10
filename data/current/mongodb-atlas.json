@@ -6,9 +6,9 @@
   "url": "https://www.mongodb.com/pricing",
   "final_url": "https://www.mongodb.com/pricing",
   "parser_version": 4,
-  "content_hash": "1b6025eacee06ade60b3834d19cafbc6a62dc0ff9fb60d204fa54baa15953f63",
-  "raw_hash": "4e7065db853f47a115411b731e17a375c2793feea3257cf7685befd78d4277ee",
-  "text_bytes": 24435,
+  "content_hash": "4bfcf285211bf40575f906c7a54026636b5341fb6fb288e47d806dbb82d0c1d2",
+  "raw_hash": "30904cf1850808d5e7c7f9adaecf95b0487e184bcb7f4944d531d8b03a8a4574",
+  "text_bytes": 24494,
   "currency_hints": [],
   "extractor": "jsonld",
   "confidence": "medium",
@@ -177,70 +177,70 @@
           "40–512 GB",
           "8 GB",
           "2 vCPUs",
-          "$0.54/hr"
+          "$0.58/hr"
         ],
         [
           "M40",
           "80 GB–1 TB",
           "16 GB",
           "4 vCPUs",
-          "$1.04/hr"
+          "$1.13/hr"
         ],
         [
           "M50",
           "160 GB–4 TB",
           "32 GB",
           "8 vCPUs",
-          "$2.00/hr"
+          "$2.16/hr"
         ],
         [
           "M60",
           "320 GB–4 TB",
           "64 GB",
           "16 vCPUs",
-          "$3.95/hr"
+          "$4.29/hr"
         ],
         [
           "M80",
           "750 GB–4 TB",
           "128 GB",
           "32 vCPUs",
-          "$7.30/hr"
+          "$7.92/hr"
         ],
         [
           "M140",
           "1–4 TB",
           "192 GB",
           "48 vCPUs",
-          "$10.99/hr"
+          "$11.93/hr"
         ],
         [
           "M200",
           "1.5–4 TB",
           "256 GB",
           "64 vCPUs",
-          "$14.59/hr"
+          "$15.83/hr"
         ],
         [
           "M300",
           "2–4 TB",
           "384 GB",
           "96 vCPUs",
-          "$21.85/hr"
+          "$23.71/hr"
         ],
         [
           "M400",
           "3–4 TB",
           "488 GB",
           "64 vCPUs",
-          "$22.40/hr"
+          "$24.30/hr"
         ],
         [
           "M700",
           "4 TB",
           "768 GB",
           "96 vCPUs",
-          "$33.26/hr"
+          "$36.08/hr"
         ],
         [
           "Additional hardware configurations available for specialized workloads including Low-CPU and Local NVMe SSD. Scale beyond 4 TB: Sharded clusters offer additiona"

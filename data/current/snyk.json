@@ -6,9 +6,9 @@
   "url": "https://snyk.io/plans/",
   "final_url": "https://snyk.io/plans/",
   "parser_version": 4,
-  "content_hash": "d8c947bbd11f4f1cdf5ddc2ec2d75e26833a5172e140aa4830bc91467f7617cc",
-  "raw_hash": "0d5fc741b54239d911474976f0cd3a8392d0a259382fe1eaf56c2b91cb2882f7",
-  "text_bytes": 2994,
+  "content_hash": "500ee55779f90d55ac025be77fd260892d6659e5aa52af4b41da16bfb79bb38b",
+  "raw_hash": "d6b56e301a692826b87cb8e6260bb99fe574d3738fcfbe7ff808d17b601208f0",
+  "text_bytes": 2976,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "low",
@@ -18,7 +18,7 @@
       "price_raw": "$1",
       "amount": 1.0,
       "currency": "USD",
-      "period": null,
+      "period": "day",
       "features": [],
       "slot_prices": [
         1.0
@@ -36,47 +36,47 @@
           "Credit rate"
         ],
         [
-          "Code ?",
+          "Code",
           "per Active Contributor / per Day",
           "1.0 credits"
         ],
         [
-          "Open Source ?",
+          "Open Source",
           "per Active Contributor / per Day",
           "1.0 credits"
         ],
         [
-          "IaC ?",
+          "IaC",
           "per Active Contributor / per Day",
           "0.33 credits"
         ],
         [
-          "Secrets ?",
+          "Secrets",
           "per Active Contributor / per Day",
           "0.66 credits"
         ],
         [
-          "Evo AI-SPM ?",
+          "Evo AI-SPM",
           "per Active Contributor / per Day",
           "0.66 credits"
         ],
         [
-          "Container ?",
+          "Container",
           "per Monitored Image / per Day",
           "0.33 credits"
         ],
         [
-          "API and Web ?",
+          "API and Web",
           "per Provisioned Target / per Day",
           "3.0 credits"
         ],
         [
-          "Evo ADS - Coding Agent Security ?",
+          "Evo ADS - Coding Agent Security",
           "per Active Machine / per Day",
           "1.0 credits"
         ],
         [
-          "Evo COS - AI Pentesting ?",
+          "Evo COS - AI Pentesting",
           "per Assessment",
           "4,000 credits"
         ]

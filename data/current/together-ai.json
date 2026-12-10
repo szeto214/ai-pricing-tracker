@@ -6,23 +6,23 @@
   "url": "https://www.together.ai/pricing",
   "final_url": "https://www.together.ai/pricing",
   "parser_version": 4,
-  "content_hash": "3de3095f73cd2699306c4f3e4072069a319dab2fbe9ddb94a2ca49e25911daeb",
-  "raw_hash": "a9c2abdd175976ec93c27476dff4786b2c8c81b5e51d54ad7a631ad49feb21f6",
-  "text_bytes": 10235,
+  "content_hash": "5fc2a0bd41dcf85ef1c6992b9589204c5d0b9244490927fc01d78a2510afbf53",
+  "raw_hash": "4ca71799202686353ce9e7b99877a38fda3a02c5725f26c65ba96d22ffde67c2",
+  "text_bytes": 10129,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
   "plans": [
     {
       "name": "GLM-5.3",
-      "price_raw": "$1.40",
-      "amount": 1.4,
+      "price_raw": "$1.26",
+      "amount": 1.26,
       "currency": "USD",
       "period": null,
       "features": [],
       "slot_prices": [
-        1.4,
-        0.26
+        1.26,
+        0.234
       ]
     },
     {
@@ -143,18 +143,6 @@
       "slot_prices": [
         0.2,
         0.02
-      ]
-    },
-    {
-      "name": "DeepSeek V4 Pro 0813",
-      "price_raw": "$1.32",
-      "amount": 1.32,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": [
-        1.32,
-        0.13
       ]
     },
     {
@@ -2006,8 +1994,8 @@
       "rows": [
         [
           "GLM-5.3",
-          "$1.40 $0.26 (cached)",
-          "$4.40"
+          "$1.26 $0.234 (cached)",
+          "$3.96"
         ],
         [
           "DeepSeek V4.1 Flash 1017",
@@ -2080,16 +2068,6 @@
           "$0.60"
         ],
         [
-          "Tev1 4B Experimental",
-          "$0.042",
-          "$0.00"
-        ],
-        [
-          "DeepSeek V4 Pro 0813",
-          "$1.32 $0.13 (cached)",
-          "$3.96"
-        ],
-        [
           "Qwen3.7-Max",
           "$2.50 $0.50 (cached)",
           "$7.50"
@@ -2123,11 +2101,6 @@
           "DeepSeek V4.1 Flash",
           "$0.30 $0.006 (cached)",
           "$1.20"
-        ],
-        [
-          "gpt-oss-120B",
-          "$0.15",
-          "$0.60"
         ],
         [
           "Qwen3.5 9B",

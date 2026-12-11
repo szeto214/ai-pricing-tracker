@@ -44,12 +44,10 @@ On-Demand GPU
 Reservation
 Spot VM
 On-Demand CPU
-Inference Suite
 Storage
 Other Services
 Hyperstack Platform
-AI Cloud GPU
-Pricing
+AI Cloud GPU Pricing
 Up to 75% more cost-effective than hyperscalers. Transparent, per-minute billing with no hidden fees.
 On-Demand GPU
 Pricing
@@ -64,41 +62,11 @@ Max RAM
 Pricing
 Per Hour
 NVIDIA
-H200 SXM
-141
-22
-225
-$5.00
-NVIDIA
-H100 SXM
-80
-24
-240
-$3.84
-NVIDIA
-H100 NVLink
-80
-31
-180
-$2.80
-NVIDIA
-H100
+A100
 80
 28
-180
-$2.70
-NVIDIA
-RTX Pro 6000 SE
-96
-31
-180
-$2.10
-NVIDIA
-A100 SXM
-80
-24
 120
-$1.75
+$1.40
 NVIDIA
 A100 NVLink
 80
@@ -106,29 +74,23 @@ A100 NVLink
 240
 $1.45
 NVIDIA
-A100
+A100 SXM
 80
-28
+24
 120
-$1.40
-NVIDIA
-L40
-48
-28
-120
-$1.00
-NVIDIA
-A6000
-48
-28
-58
-$0.50
+$1.75
 NVIDIA
 A4000
 16
 6
 24
 $0.15
+NVIDIA
+A6000
+48
+28
+58
+$0.50
 NVIDIA
 B200
 192
@@ -141,61 +103,52 @@ B300
 28
 240
 $10.00
+NVIDIA
+H100
+80
+28
+180
+$2.70
+NVIDIA
+H100 NVLink
+80
+31
+180
+$2.80
+NVIDIA
+H100 SXM
+80
+24
+240
+$3.84
+NVIDIA
+H200 SXM
+141
+22
+225
+$5.00
+NVIDIA
+L40
+48
+28
+120
+$1.00
+NVIDIA
+RTX Pro 6000 SE
+96
+31
+180
+$2.10
 GPU Model
 Pricing
 Per Hour
 NVIDIA
-H200 SXM
-$5.00
-VRAM (GB)
-141
-Max pCPUs per GPU
-22
-Max RAM (GB) per GPU
-225
-NVIDIA
-H100 SXM
-$3.84
-VRAM (GB)
-80
-Max pCPUs per GPU
-24
-Max RAM (GB) per GPU
-240
-NVIDIA
-H100 NVLink
-$2.80
-VRAM (GB)
-80
-Max pCPUs per GPU
-31
-Max RAM (GB) per GPU
-180
-NVIDIA
-H100
-$2.70
+A100
+$1.40
 VRAM (GB)
 80
 Max pCPUs per GPU
 28
-Max RAM (GB) per GPU
-180
-NVIDIA
-RTX Pro 6000 SE
-$2.10
-VRAM (GB)
-96
-Max pCPUs per GPU
-31
-Max RAM (GB) per GPU
-180
-NVIDIA
-A100 SXM
-$1.75
-VRAM (GB)
-80
-Max pCPUs per GPU
-24
 Max RAM (GB) per GPU
 120
 NVIDIA
@@ -208,32 +161,14 @@ Max pCPUs per GPU
 Max RAM (GB) per GPU
 240
 NVIDIA
-A100
-$1.40
+A100 SXM
+$1.75
 VRAM (GB)
 80
 Max pCPUs per GPU
-28
+24
 Max RAM (GB) per GPU
 120
-NVIDIA
-L40
-$1.00
-VRAM (GB)
-48
-Max pCPUs per GPU
-28
-Max RAM (GB) per GPU
-120
-NVIDIA
-A6000
-$0.50
-VRAM (GB)
-48
-Max pCPUs per GPU
-28
-Max RAM (GB) per GPU
-58
 NVIDIA
 A4000
 $0.15
@@ -243,6 +178,15 @@ Max pCPUs per GPU
 6
 Max RAM (GB) per GPU
 24
+NVIDIA
+A6000
+$0.50
+VRAM (GB)
+48
+Max pCPUs per GPU
+28
+Max RAM (GB) per GPU
+58
 NVIDIA
 B200
 $7.00
@@ -261,6 +205,60 @@ Max pCPUs per GPU
 28
 Max RAM (GB) per GPU
 240
+NVIDIA
+H100
+$2.70
+VRAM (GB)
+80
+Max pCPUs per GPU
+28
+Max RAM (GB) per GPU
+180
+NVIDIA
+H100 NVLink
+$2.80
+VRAM (GB)
+80
+Max pCPUs per GPU
+31
+Max RAM (GB) per GPU
+180
+NVIDIA
+H100 SXM
+$3.84
+VRAM (GB)
+80
+Max pCPUs per GPU
+24
+Max RAM (GB) per GPU
+240
+NVIDIA
+H200 SXM
+$5.00
+VRAM (GB)
+141
+Max pCPUs per GPU
+22
+Max RAM (GB) per GPU
+225
+NVIDIA
+L40
+$1.00
+VRAM (GB)
+48
+Max pCPUs per GPU
+28
+Max RAM (GB) per GPU
+120
+NVIDIA
+RTX Pro 6000 SE
+$2.10
+VRAM (GB)
+96
+Max pCPUs per GPU
+31
+Max RAM (GB) per GPU
+180
 On-Demand Accounts:
 On-demand accounts are designed for flexible, pay-as-you-go workloads with immediate access to resources. Billing is per minute of actual usage.
 Reservation
@@ -271,52 +269,52 @@ Starting
 from
 Reserve
 NVIDIA
-H200 SXM
-$2.79
-Reserve
-NVIDIA
-H100 SXM
-$2.72
-Reserve
-NVIDIA
-H100 NVLink
-$1.82
-Reserve
-NVIDIA
-H100
-$1.75
-Reserve
-NVIDIA
-A100 SXM
-$1.36
-Reserve
-NVIDIA
-RTX Pro 6000 SE
-$1.30
+A100
+$0.95
 Reserve
 NVIDIA
 A100 NVLink
 $0.98
 Reserve
 NVIDIA
-A100
-$0.95
-Reserve
-NVIDIA
-L40
-$0.70
-Reserve
-NVIDIA
-A6000
-$0.35
+A100 SXM
+$1.36
 Reserve
 NVIDIA
 A4000
 $0.11
 Reserve
 NVIDIA
+A6000
+$0.35
+Reserve
+NVIDIA
 B200
 $5.10
+Reserve
+NVIDIA
+H100
+$1.75
+Reserve
+NVIDIA
+H100 NVLink
+$1.82
+Reserve
+NVIDIA
+H100 SXM
+$2.72
+Reserve
+NVIDIA
+H200 SXM
+$2.79
+Reserve
+NVIDIA
+L40
+$0.70
+Reserve
+NVIDIA
+RTX Pro 6000 SE
+$1.30
 Reserve
 Contract Accounts:
 Contract accounts are designed for long-term, predictable usage with reserved resources at discounted rates. They operate independently of on-demand accounts. Invoiced monthly.
@@ -327,25 +325,25 @@ GPU MODEL
 Pricing
 Per Hour
 NVIDIA
-H100 PCIe
-$2.00
-NVIDIA
-RTX Pro 6000 SE
-$1.48
-NVIDIA
 A100
 $1.08
+NVIDIA
+A6000
+$0.40
+NVIDIA
+H100 PCIe
+$2.00
 NVIDIA
 L40
 $0.80
 NVIDIA
-A6000
-$0.40
+RTX Pro 6000 SE
+$1.48
 On-Demand CPU
 Pricing
 Billed per minute
 CPU Flavor
-GPU
+CPU
 Cores
 RAM
 (GB)
@@ -426,7 +424,7 @@ Pricing
 Each VM includes root disk storage. Additional options available.
 Service
 Pricing
-SSVs
+Shared Storage Volume
 $0.000096774
 per GB/hr (~$0.10 per TB/hr)
 Object Storage
@@ -462,53 +460,143 @@ Team-ready
 Select Your Ideal
 GPU Configuration
 Compare configurations and pricing. Choose the setup that fits your workload.
-NVIDIA H200 SXM
-$5.00 / hour
-Deploy
-NVIDIA H100 SXM
-$3.84 / hour
-Deploy
-NVIDIA H100 NVLink
-$2.80 / hour
-Deploy
-NVIDIA H200 SXM
-$5.00 / hour
-Deploy
-NVIDIA H100 SXM
-$3.84 / hour
-Deploy
-NVIDIA H100 NVLink
-$2.80 / hour
-Deploy
-NVIDIA H100
-$2.70 / hour
-Deploy
-NVIDIA RTX Pro 6000 SE
-$2.10 / hour
-Deploy
-NVIDIA A100 SXM
-$1.75 / hour
-Deploy
-NVIDIA A100 NVLink
-$1.45 / hour
-Deploy
-NVIDIA A100
+A100-80G-PCIe
+Versatile AI training
+Ideal for mid-scale training runs and data-parallel workloads.
+1× A100 80G
+100 GB Disk
+28 vCPUs
+750 GB E. Storage
+120 GB RAM
 $1.40 / hour
 Deploy
-NVIDIA L40
+A100-80G-SXM4
+Large-scale AI and HPC
+Ideal for large-scale AI training & multi-GPU HPC workloads
+8xA100 80G-SXM4
+100 GB Disk
+192 vCPUs
+16000 GB E. Storage
+960GB RAM
+$1.75 / hour
+Deploy
+A100-80G-PCIe-NVLink
+Scale-out AI training
+Ideal for large-scale distributed training with high-bandwidth GPU interconnect.
+8× A100 80G
+100 GB Disk
+248 vCPUs
+6,500 GB E. Storage
+1,920 GB RAM
+$1.45 / hour
+Deploy
+A100-80G-PCIe
+Versatile AI training
+Ideal for mid-scale training runs and data-parallel workloads.
+1× A100 80G
+100 GB Disk
+28 vCPUs
+750 GB E. Storage
+120 GB RAM
+$1.40 / hour
+Deploy
+A100-80G-SXM4
+Large-scale AI and HPC
+Ideal for large-scale AI training & multi-GPU HPC workloads
+8xA100 80G-SXM4
+100 GB Disk
+192 vCPUs
+16000 GB E. Storage
+960GB RAM
+$1.75 / hour
+Deploy
+A100-80G-PCIe-NVLink
+Scale-out AI training
+Ideal for large-scale distributed training with high-bandwidth GPU interconnect.
+8× A100 80G
+100 GB Disk
+248 vCPUs
+6,500 GB E. Storage
+1,920 GB RAM
+$1.45 / hour
+Deploy
+H100-80G-PCIe
+Next-gen AI training
+NVIDIA H100 PCIe for high-throughput model training with superior memory bandwidth.
+1× H100 80G
+100 GB Disk
+28 vCPUs
+750 GB E. Storage
+180 GB RAM
+$2.70 / hour
+Deploy
+H100-80G-PCIe-NVLink
+High-throughput distributed training
+Ideal for multi-node NVIDIA H100 workloads demanding fast GPU-to-GPU communication.
+8× H100 80G
+100 GB Disk
+248 vCPUs
+6,500 GB E. Storage
+1,440 GB RAM
+$2.80 / hour
+Deploy
+H100-80G-SXM5
+Large-scale model training
+Full 8-GPU SXM5 node for frontier model training with maximum NVLink bandwidth.
+8× H100 80G
+100 GB Disk
+192 vCPUs
+32 TB E. Storage
+1,920 GB RAM
+$3.84 / hour
+Deploy
+L40
+Rendering and inference
+Built for graphics-intensive workloads, video rendering, and real-time inference.
+1× L40
+100 GB Disk
+28 vCPUs
+725 GB E. Storage
+56 GB RAM
 $1.00 / hour
 Deploy
-NVIDIA A6000
-$0.50 / hour
-Deploy
-NVIDIA A4000
+RTX-A4000
+Cost-efficient inference
+Ideal for dev environments, small-batch inference, and experimentation.
+1× RTX A4000
+100 GB Disk
+4 vCPUs
+21 GB RAM
 $0.15 / hour
 Deploy
-NVIDIA B200
-$7.00 / hour
+RTX-A6000
+Balanced GPU workloads
+48 GB GDDR6 for compute-heavy inference, fine-tuning, and mixed workloads.
+1× RTX A6000
+100 GB Disk
+28 vCPUs
+58 GB RAM
+$0.50 / hour
 Deploy
-NVIDIA B300
-$10.00 / hour
+RTX-PRO6000-SE
+High-memory professional GPU
+225 GB RAM with 3.3 TB ephemeral, built for memory-intensive professional pipelines.
+1× RTX PRO6000
+100 GB Disk
+31 vCPUs
+3,300 GB E. Storage
+180 GB RAM
+$2.10 / hour
+Deploy
+H200-141G-SXM5
+Flagship AI infrastructure
+8× NVIDIA H200 SXM5 with 141 GB HBM3e per GPU, for frontier training and trillion-parameter inference.
+8× H200 141G
+100 GB Disk
+176 vCPUs
+48 TB E. Storage
+1,800 GB RAM
+$5.00 / hour
 Deploy
 Frequently Asked Questions
 01

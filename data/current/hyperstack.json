@@ -6,9 +6,9 @@
   "url": "https://www.hyperstack.cloud/gpu-pricing",
   "final_url": "https://www.hyperstack.cloud/gpu-pricing",
   "parser_version": 4,
-  "content_hash": "fa634601aea7c9876790a3516ba7585bfebc98aedf0e97ffa1d436eb33d89388",
-  "raw_hash": "29179a33f8ca4c94a5df1d17615ab0fb0a9f5443a549e4f186af498c67bda46a",
-  "text_bytes": 9584,
+  "content_hash": "d52b2590258f52865ff9d62733f414af2d7df3ed3b27f4246fa818777f1a74a2",
+  "raw_hash": "ba9967189e0b2cd1a9e5e6fc3f51e6c2943b20ad0db7994032243ea84ff6a284",
+  "text_bytes": 11795,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -34,146 +34,188 @@
       "slot_prices": []
     },
     {
-      "name": "NVIDIA H200 SXM",
-      "price_raw": "$5.00",
-      "amount": 5.0,
-      "currency": "USD",
-      "period": "hour",
-      "features": [],
-      "slot_prices": [
-        5.0
-      ]
-    },
-    {
-      "name": "NVIDIA H100 SXM",
-      "price_raw": "$3.84",
-      "amount": 3.84,
-      "currency": "USD",
-      "period": "hour",
-      "features": [],
-      "slot_prices": [
-        3.84
-      ]
-    },
-    {
-      "name": "NVIDIA H100 NVLink",
-      "price_raw": "$2.80",
-      "amount": 2.8,
-      "currency": "USD",
-      "period": "hour",
-      "features": [],
-      "slot_prices": [
-        2.8
-      ]
-    },
-    {
-      "name": "NVIDIA H100",
-      "price_raw": "$2.70",
-      "amount": 2.7,
-      "currency": "USD",
-      "period": "hour",
-      "features": [],
-      "slot_prices": [
-        2.7
-      ]
-    },
-    {
-      "name": "NVIDIA RTX Pro 6000 SE",
-      "price_raw": "$2.10",
-      "amount": 2.1,
-      "currency": "USD",
-      "period": "hour",
-      "features": [],
-      "slot_prices": [
-        2.1
-      ]
-    },
-    {
-      "name": "NVIDIA A100 SXM",
-      "price_raw": "$1.75",
-      "amount": 1.75,
-      "currency": "USD",
-      "period": "hour",
-      "features": [],
-      "slot_prices": [
-        1.75
-      ]
-    },
-    {
-      "name": "NVIDIA A100 NVLink",
-      "price_raw": "$1.45",
-      "amount": 1.45,
-      "currency": "USD",
-      "period": "hour",
-      "features": [],
-      "slot_prices": [
-        1.45
-      ]
-    },
-    {
-      "name": "NVIDIA A100",
+      "name": "A100-80G-PCIe",
       "price_raw": "$1.40",
       "amount": 1.4,
       "currency": "USD",
       "period": "hour",
-      "features": [],
+      "features": [
+        "1× A100 80G",
+        "100 GB Disk",
+        "28 vCPUs",
+        "750 GB E. Storage",
+        "120 GB RAM"
+      ],
       "slot_prices": [
         1.4
       ]
     },
     {
-      "name": "NVIDIA L40",
+      "name": "A100-80G-SXM4",
+      "price_raw": "$1.75",
+      "amount": 1.75,
+      "currency": "USD",
+      "period": "hour",
+      "features": [
+        "8xA100 80G-SXM4",
+        "100 GB Disk",
+        "192 vCPUs",
+        "16000 GB E. Storage",
+        "960GB RAM"
+      ],
+      "slot_prices": [
+        1.75
+      ]
+    },
+    {
+      "name": "A100-80G-PCIe-NVLink",
+      "price_raw": "$1.45",
+      "amount": 1.45,
+      "currency": "USD",
+      "period": "hour",
+      "features": [
+        "8× A100 80G",
+        "100 GB Disk",
+        "248 vCPUs",
+        "6,500 GB E. Storage",
+        "1,920 GB RAM"
+      ],
+      "slot_prices": [
+        1.45
+      ]
+    },
+    {
+      "name": "H100-80G-PCIe",
+      "price_raw": "$2.70",
+      "amount": 2.7,
+      "currency": "USD",
+      "period": "hour",
+      "features": [
+        "1× H100 80G",
+        "100 GB Disk",
+        "28 vCPUs",
+        "750 GB E. Storage",
+        "180 GB RAM"
+      ],
+      "slot_prices": [
+        2.7
+      ]
+    },
+    {
+      "name": "H100-80G-PCIe-NVLink",
+      "price_raw": "$2.80",
+      "amount": 2.8,
+      "currency": "USD",
+      "period": "hour",
+      "features": [
+        "8× H100 80G",
+        "100 GB Disk",
+        "248 vCPUs",
+        "6,500 GB E. Storage",
+        "1,440 GB RAM"
+      ],
+      "slot_prices": [
+        2.8
+      ]
+    },
+    {
+      "name": "H100-80G-SXM5",
+      "price_raw": "$3.84",
+      "amount": 3.84,
+      "currency": "USD",
+      "period": "hour",
+      "features": [
+        "8× H100 80G",
+        "100 GB Disk",
+        "192 vCPUs",
+        "32 TB E. Storage",
+        "1,920 GB RAM"
+      ],
+      "slot_prices": [
+        3.84
+      ]
+    },
+    {
+      "name": "L40",
       "price_raw": "$1.00",
       "amount": 1.0,
       "currency": "USD",
       "period": "hour",
-      "features": [],
+      "features": [
+        "1× L40",
+        "100 GB Disk",
+        "28 vCPUs",
+        "725 GB E. Storage",
+        "56 GB RAM"
+      ],
       "slot_prices": [
         1.0
       ]
     },
     {
-      "name": "NVIDIA A6000",
-      "price_raw": "$0.50",
-      "amount": 0.5,
-      "currency": "USD",
-      "period": "hour",
-      "features": [],
-      "slot_prices": [
-        0.5
-      ]
-    },
-    {
-      "name": "NVIDIA A4000",
+      "name": "RTX-A4000",
       "price_raw": "$0.15",
       "amount": 0.15,
       "currency": "USD",
       "period": "hour",
-      "features": [],
+      "features": [
+        "1× RTX A4000",
+        "100 GB Disk",
+        "4 vCPUs",
+        "21 GB RAM"
+      ],
       "slot_prices": [
         0.15
       ]
     },
     {
-      "name": "NVIDIA B200",
-      "price_raw": "$7.00",
-      "amount": 7.0,
+      "name": "RTX-A6000",
+      "price_raw": "$0.50",
+      "amount": 0.5,
       "currency": "USD",
       "period": "hour",
-      "features": [],
+      "features": [
+        "1× RTX A6000",
+        "100 GB Disk",
+        "28 vCPUs",
+        "58 GB RAM"
+      ],
       "slot_prices": [
-        7.0
+        0.5
       ]
     },
     {
-      "name": "NVIDIA B300",
-      "price_raw": "$10.00",
-      "amount": 10.0,
+      "name": "RTX-PRO6000-SE",
+      "price_raw": "$2.10",
+      "amount": 2.1,
       "currency": "USD",
       "period": "hour",
-      "features": [],
+      "features": [
+        "1× RTX PRO6000",
+        "100 GB Disk",
+        "31 vCPUs",
+        "3,300 GB E. Storage",
+        "180 GB RAM"
+      ],
       "slot_prices": [
-        10.0
+        2.1
+      ]
+    },
+    {
+      "name": "H200-141G-SXM5",
+      "price_raw": "$5.00",
+      "amount": 5.0,
+      "currency": "USD",
+      "period": "hour",
+      "features": [
+        "8× H200 141G",
+        "100 GB Disk",
+        "176 vCPUs",
+        "48 TB E. Storage",
+        "1,800 GB RAM"
+      ],
+      "slot_prices": [
+        5.0
       ]
     }
   ],
@@ -187,48 +229,24 @@
           "Pricing Per Hour"
         ],
         [
-          "NVIDIA H200 SXM $5.00",
-          "VRAM (GB) 141 Max pCPUs per GPU 22 Max RAM (GB) per GPU 225"
-        ],
-        [
-          "NVIDIA H100 SXM $3.84",
-          "VRAM (GB) 80 Max pCPUs per GPU 24 Max RAM (GB) per GPU 240"
-        ],
-        [
-          "NVIDIA H100 NVLink $2.80",
-          "VRAM (GB) 80 Max pCPUs per GPU 31 Max RAM (GB) per GPU 180"
-        ],
-        [
-          "NVIDIA H100 $2.70",
-          "VRAM (GB) 80 Max pCPUs per GPU 28 Max RAM (GB) per GPU 180"
-        ],
-        [
-          "NVIDIA RTX Pro 6000 SE $2.10",
-          "VRAM (GB) 96 Max pCPUs per GPU 31 Max RAM (GB) per GPU 180"
-        ],
-        [
-          "NVIDIA A100 SXM $1.75",
-          "VRAM (GB) 80 Max pCPUs per GPU 24 Max RAM (GB) per GPU 120"
+          "NVIDIA A100 $1.40",
+          "VRAM (GB) 80 Max pCPUs per GPU 28 Max RAM (GB) per GPU 120"
         ],
         [
           "NVIDIA A100 NVLink $1.45",
           "VRAM (GB) 80 Max pCPUs per GPU 31 Max RAM (GB) per GPU 240"
         ],
         [
-          "NVIDIA A100 $1.40",
-          "VRAM (GB) 80 Max pCPUs per GPU 28 Max RAM (GB) per GPU 120"
-        ],
-        [
-          "NVIDIA L40 $1.00",
-          "VRAM (GB) 48 Max pCPUs per GPU 28 Max RAM (GB) per GPU 120"
-        ],
-        [
-          "NVIDIA A6000 $0.50",
-          "VRAM (GB) 48 Max pCPUs per GPU 28 Max RAM (GB) per GPU 58"
+          "NVIDIA A100 SXM $1.75",
+          "VRAM (GB) 80 Max pCPUs per GPU 24 Max RAM (GB) per GPU 120"
         ],
         [
           "NVIDIA A4000 $0.15",
           "VRAM (GB) 16 Max pCPUs per GPU 6 Max RAM (GB) per GPU 24"
+        ],
+        [
+          "NVIDIA A6000 $0.50",
+          "VRAM (GB) 48 Max pCPUs per GPU 28 Max RAM (GB) per GPU 58"
         ],
         [
           "NVIDIA B200 $7.00",
@@ -237,6 +255,30 @@
         [
           "NVIDIA B300 $10.00",
           "VRAM (GB) 288 Max pCPUs per GPU 28 Max RAM (GB) per GPU 240"
+        ],
+        [
+          "NVIDIA H100 $2.70",
+          "VRAM (GB) 80 Max pCPUs per GPU 28 Max RAM (GB) per GPU 180"
+        ],
+        [
+          "NVIDIA H100 NVLink $2.80",
+          "VRAM (GB) 80 Max pCPUs per GPU 31 Max RAM (GB) per GPU 180"
+        ],
+        [
+          "NVIDIA H100 SXM $3.84",
+          "VRAM (GB) 80 Max pCPUs per GPU 24 Max RAM (GB) per GPU 240"
+        ],
+        [
+          "NVIDIA H200 SXM $5.00",
+          "VRAM (GB) 141 Max pCPUs per GPU 22 Max RAM (GB) per GPU 225"
+        ],
+        [
+          "NVIDIA L40 $1.00",
+          "VRAM (GB) 48 Max pCPUs per GPU 28 Max RAM (GB) per GPU 120"
+        ],
+        [
+          "NVIDIA RTX Pro 6000 SE $2.10",
+          "VRAM (GB) 96 Max pCPUs per GPU 31 Max RAM (GB) per GPU 180"
         ]
       ]
     },

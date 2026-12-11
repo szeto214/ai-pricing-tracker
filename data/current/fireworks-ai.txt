@@ -66,7 +66,7 @@ Ultra-fast
 New:
 3-6x the output token speed of Standard, up to 8x on coding. Generally available on DeepSeek V4.1 Flash 1017, with Kimi K3.1 Pro in public preview.
 Spot
-You give up availability, not speed. Spare capacity at 50% off Standard. Under heavy load your requests can return 429s, so use it for evals and data generation that can retry. Available on GLM 5.3, Kimi K3, DeepSeek V4.1 Flash and DeepSeek V4.1 Flash 1017.
+You give up availability, not speed. Spare capacity at 50% off Standard. Under heavy load your requests can return 429s, so use it for evals and data generation that can retry. Available on GLM 5.3, GLM 5.3 Flash, Kimi K3, Kimi K3.1 Pro, DeepSeek V4.1 Flash, DeepSeek V4.1 Flash 1017, HY4 Flash, Inkling 2 Mini, Muse Spark Open, Nemotron 3 Ultra, Nemotron 3.5 Lightning 30B A3B, Qwen 4 Max and Ember-1.
 Flex
 You give up speed, not reliability. 50% off Standard at slower speeds, and your requests aren’t preempted. Built for background agents and jobs that don’t need real-time responses. Available on DeepSeek V4.1 Flash 1017, GLM 5.3 and GLM 5.3 Flash.
 Highlighted Serverless rates: Standard and Priority
@@ -164,6 +164,16 @@ Spot
 $0.13
 $0.70
 $2.20
+GLM 5.3 Flash
+Standard
+$0.03
+$0.15
+$0.50
+GLM 5.3 Flash
+Spot
+$0.015
+$0.075
+$0.25
 Kimi K3
 Standard
 $0.30
@@ -174,6 +184,16 @@ Spot
 $0.15
 $1.50
 $7.50
+Kimi K3.1 Pro
+Standard
+$0.20
+$2.00
+$10.00
+Kimi K3.1 Pro
+Spot
+$0.10
+$1.00
+$5.00
 DeepSeek V4.1 Flash
 Standard
 $0.006
@@ -194,6 +214,76 @@ Spot
 $0.003
 $0.15
 $0.60
+HY4 Flash
+Standard
+$0.003
+$0.07
+$0.281
+HY4 Flash
+Spot
+$0.0015
+$0.035
+$0.1405
+Inkling 2 Mini
+Standard
+$0.015
+$0.15
+$0.50
+Inkling 2 Mini
+Spot
+$0.0075
+$0.075
+$0.25
+Muse Spark Open
+Standard
+$0.15
+$1.25
+$4.25
+Muse Spark Open
+Spot
+$0.075
+$0.625
+$2.125
+Nemotron 3 Ultra
+Standard
+$0.12
+$0.60
+$2.40
+Nemotron 3 Ultra
+Spot
+$0.06
+$0.30
+$1.20
+Nemotron 3.5 Lightning 30B A3B
+Standard
+$0.01
+$0.05
+$0.20
+Nemotron 3.5 Lightning 30B A3B
+Spot
+$0.005
+$0.025
+$0.10
+Qwen 4 Max
+Standard
+$0.075
+$1.50
+$4.50
+Qwen 4 Max
+Spot
+$0.0375
+$0.75
+$2.25
+Ember-1
+Standard
+$0.30
+$3.00
+$15.00
+Ember-1
+Spot
+$0.15
+$1.50
+$7.50
 Flex rates
 USD per 1M tokens.
 Flex rates (USD per 1M tokens)

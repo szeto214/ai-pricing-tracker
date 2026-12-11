@@ -6,33 +6,22 @@
   "url": "https://vast.ai/pricing",
   "final_url": "https://vast.ai/pricing",
   "parser_version": 4,
-  "content_hash": "6d3862d2c439781e5ef55464c09cd8b0ff0a46760081570f748da923d816833e",
-  "raw_hash": "e9c2ff77b9bb913194feeac990b5747d72c589af177b31b6987a6fb7e8554342",
-  "text_bytes": 7531,
+  "content_hash": "c814f4fbc93444b6a22b038631179767b41d4aa3b31d109cf8a88fcd1d2ba914",
+  "raw_hash": "50bbb278971a237cddabf1909f675afdee70136a8acb52bcee7aac94ecf9e5b0",
+  "text_bytes": 7588,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
   "plans": [
     {
       "name": "B300",
-      "price_raw": "$9.94",
-      "amount": 9.94,
+      "price_raw": "$10.61",
+      "amount": 10.61,
       "currency": "USD",
       "period": "hour",
       "features": [],
       "slot_prices": [
-        9.94
-      ]
-    },
-    {
-      "name": "B200",
-      "price_raw": "$8.13",
-      "amount": 8.13,
-      "currency": "USD",
-      "period": "hour",
-      "features": [],
-      "slot_prices": [
-        8.13
+        10.61
       ]
     },
     {
@@ -58,6 +47,17 @@
       ]
     },
     {
+      "name": "B200",
+      "price_raw": "$7.36",
+      "amount": 7.36,
+      "currency": "USD",
+      "period": "hour",
+      "features": [],
+      "slot_prices": [
+        7.36
+      ]
+    },
+    {
       "name": "H200",
       "price_raw": "$3.29",
       "amount": 3.29,
@@ -70,24 +70,24 @@
     },
     {
       "name": "H100 NVL",
-      "price_raw": "$1.93",
-      "amount": 1.93,
+      "price_raw": "$3.00",
+      "amount": 3.0,
       "currency": "USD",
       "period": "hour",
       "features": [],
       "slot_prices": [
-        1.93
+        3.0
       ]
     },
     {
       "name": "H100 PCIE",
-      "price_raw": "$1.85",
-      "amount": 1.85,
+      "price_raw": "$1.78",
+      "amount": 1.78,
       "currency": "USD",
       "period": "hour",
       "features": [],
       "slot_prices": [
-        1.85
+        1.78
       ]
     },
     {
@@ -125,24 +125,24 @@
     },
     {
       "name": "RTX 3090",
-      "price_raw": "$0.12",
-      "amount": 0.12,
+      "price_raw": "$0.13",
+      "amount": 0.13,
       "currency": "USD",
       "period": "hour",
       "features": [],
       "slot_prices": [
-        0.12
+        0.13
       ]
     },
     {
       "name": "RTX 3090 Ti",
-      "price_raw": "$0.15",
-      "amount": 0.15,
+      "price_raw": "$0.16",
+      "amount": 0.16,
       "currency": "USD",
       "period": "hour",
       "features": [],
       "slot_prices": [
-        0.15
+        0.16
       ]
     },
     {
@@ -157,25 +157,36 @@
       ]
     },
     {
-      "name": "GB10",
-      "price_raw": "$0.27",
-      "amount": 0.27,
+      "name": "RTX 5090D",
+      "price_raw": "$0.52",
+      "amount": 0.52,
       "currency": "USD",
       "period": "hour",
       "features": [],
       "slot_prices": [
-        0.27
+        0.52
+      ]
+    },
+    {
+      "name": "GB10",
+      "price_raw": "$0.28",
+      "amount": 0.28,
+      "currency": "USD",
+      "period": "hour",
+      "features": [],
+      "slot_prices": [
+        0.28
       ]
     },
     {
       "name": "RTX PRO 6000 S",
-      "price_raw": "$1.07",
-      "amount": 1.07,
+      "price_raw": "$0.93",
+      "amount": 0.93,
       "currency": "USD",
       "period": "hour",
       "features": [],
       "slot_prices": [
-        1.07
+        0.93
       ]
     },
     {
@@ -191,13 +202,13 @@
     },
     {
       "name": "RTX PRO 6000 WS",
-      "price_raw": "$1.00",
-      "amount": 1.0,
+      "price_raw": "$0.80",
+      "amount": 0.8,
       "currency": "USD",
       "period": "hour",
       "features": [],
       "slot_prices": [
-        1.0
+        0.8
       ]
     },
     {
@@ -220,17 +231,6 @@
       "features": [],
       "slot_prices": [
         0.07
-      ]
-    },
-    {
-      "name": "RTX 5070 Ti",
-      "price_raw": "$0.11",
-      "amount": 0.11,
-      "currency": "USD",
-      "period": "hour",
-      "features": [],
-      "slot_prices": [
-        0.11
       ]
     }
   ],

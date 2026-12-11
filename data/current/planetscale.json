@@ -6,17 +6,17 @@
   "url": "https://planetscale.com/pricing",
   "final_url": "https://planetscale.com/pricing",
   "parser_version": 4,
-  "content_hash": "b7f79200e0898e62cadb4e78efbd7906211763c7e2ca40fd95888100e5630892",
-  "raw_hash": "559fecea5840dcbaa485017cc3f840c8de96a3ccf78684627e621d1b50c8c24b",
-  "text_bytes": 5689,
+  "content_hash": "571cd0b354f208cbe4bb30143abc50676d7d7fc543a5262bd544c084ccb62054",
+  "raw_hash": "cb87a6c7ca45f757218f8fd38353fb30448e9e5091108e3799deca4101c5218a",
+  "text_bytes": 5785,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
   "plans": [
     {
       "name": "Vitess",
-      "price_raw": "$5",
-      "amount": 5.0,
+      "price_raw": "$39",
+      "amount": 39.0,
       "currency": "USD",
       "period": "month",
       "features": [
@@ -24,19 +24,19 @@
         "Enterprise ↓"
       ],
       "slot_prices": [
-        5.0
+        39.0
       ]
     },
     {
       "name": "Base Plan",
-      "price_raw": "$5",
-      "amount": 5.0,
+      "price_raw": "$39",
+      "amount": 39.0,
       "currency": "USD",
       "period": "month",
       "features": [
         "Single node — Starting at $5/month for development and low-traffic workloads",
         "Metal — Starting at $50/month with local NVMe storage for high-performance needs",
-        "High Availability — 1 primary + 2 replicas across 3 availability zones",
+        "High Availability — Starting at $15/month with 1 primary + 2 replicas across 3 availability zones",
         "Compute — Database instances, Neki routers, and Vitess VTGates",
         "Topology — The number of shards and replicas",
         "Storage — Storage capacity and, where configurable, provisioned IOPS and throughput. Storage is included for Metal databases.",
@@ -44,7 +44,7 @@
         "Add-ons — Additional development branch hours, SSO, upgraded support"
       ],
       "slot_prices": [
-        5.0
+        39.0
       ]
     }
   ],

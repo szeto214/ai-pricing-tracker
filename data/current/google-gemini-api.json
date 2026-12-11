@@ -6,9 +6,9 @@
   "url": "https://ai.google.dev/pricing",
   "final_url": "https://aistudio.google.com/docs/pricing",
   "parser_version": 4,
-  "content_hash": "2da97e03c773331e58eabfcfaceef4e4e9e0ca8fa144e4f2cb908aebc0d0f8a3",
-  "raw_hash": "e9e22dbc67e872b51e74b41ec3de1897c42eedda080e30bd5930f4789c801980",
-  "text_bytes": 43523,
+  "content_hash": "95a6a3018ac824b6a991fa15ac001ea2af3b3ce14af596be837203fd4bfb9c72",
+  "raw_hash": "b4c18470e97649ab5b0895f29b7a060f781a9b1fb92fd3e788e5831fd9fb376c",
+  "text_bytes": 44127,
   "currency_hints": [
     "USD"
   ],
@@ -118,14 +118,47 @@
       ]
     },
     {
-      "name": "Output price (including thinking tokens)",
-      "price_raw": "$21.00",
-      "amount": 21.0,
+      "name": "Input price",
+      "price_raw": "$1.25",
+      "amount": 1.25,
       "currency": "USD",
       "period": "minute",
       "features": [],
       "slot_prices": [
-        21.0
+        1.25
+      ]
+    },
+    {
+      "name": "Output price",
+      "price_raw": "$7.50",
+      "amount": 7.5,
+      "currency": "USD",
+      "period": "minute",
+      "features": [],
+      "slot_prices": [
+        7.5
+      ]
+    },
+    {
+      "name": "Input price",
+      "price_raw": "$2.50",
+      "amount": 2.5,
+      "currency": "USD",
+      "period": "minute",
+      "features": [],
+      "slot_prices": [
+        2.5
+      ]
+    },
+    {
+      "name": "Output price",
+      "price_raw": "$15.00",
+      "amount": 15.0,
+      "currency": "USD",
+      "period": "minute",
+      "features": [],
+      "slot_prices": [
+        15.0
       ]
     },
     {
@@ -151,6 +184,17 @@
       ]
     },
     {
+      "name": "Output price (including thinking tokens)",
+      "price_raw": "$21.00",
+      "amount": 21.0,
+      "currency": "USD",
+      "period": "minute",
+      "features": [],
+      "slot_prices": [
+        21.0
+      ]
+    },
+    {
       "name": "Input price",
       "price_raw": "$0.30",
       "amount": 0.3,
@@ -159,50 +203,6 @@
       "features": [],
       "slot_prices": [
         0.3
-      ]
-    },
-    {
-      "name": "Output price (including thinking tokens)",
-      "price_raw": "$2.50",
-      "amount": 2.5,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": [
-        2.5
-      ]
-    },
-    {
-      "name": "Input price",
-      "price_raw": "$1.50",
-      "amount": 1.5,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": [
-        1.5
-      ]
-    },
-    {
-      "name": "Input price",
-      "price_raw": "$1.50",
-      "amount": 1.5,
-      "currency": "USD",
-      "period": "image",
-      "features": [],
-      "slot_prices": [
-        1.5
-      ]
-    },
-    {
-      "name": "Output price (including thinking tokens)",
-      "price_raw": "$9.00",
-      "amount": 9.0,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": [
-        9.0
       ]
     }
   ],
@@ -393,6 +393,56 @@
         ],
         [
           "Input price",
+          "Free of charge",
+          "$1.25 or $0.0019/min * (audio)"
+        ],
+        [
+          "Output price",
+          "Free of charge",
+          "$7.50 or $0.0013/min * (text)"
+        ],
+        [
+          "Used to improve our products",
+          "Yes",
+          "No"
+        ]
+      ]
+    },
+    {
+      "caption": "",
+      "rows": [
+        [
+          "Feature",
+          "Free Tier",
+          "Paid Tier, per 1M tokens in USD"
+        ],
+        [
+          "Input price",
+          "Free of charge",
+          "$2.50 or $0.0038/min * (audio)"
+        ],
+        [
+          "Output price",
+          "Free of charge",
+          "$15.00 or $0.0026/min * (text)"
+        ],
+        [
+          "Used to improve our products",
+          "Yes",
+          "No"
+        ]
+      ]
+    },
+    {
+      "caption": "",
+      "rows": [
+        [
+          "Feature",
+          "Free Tier",
+          "Paid Tier, per 1M tokens in USD"
+        ],
+        [
+          "Input price",
           "Not available",
           "$4.00"
         ],
@@ -514,12 +564,12 @@
         [
           "Input price",
           "Free of charge",
-          "$3.50 or $0.005/min * (audio)"
+          "$2.00 or $0.003/min * (audio)"
         ],
         [
           "Output price (including thinking tokens)",
           "Free of charge",
-          "$21.00 or $0.004/min * (text)"
+          "$12.00 or $0.002/min * (text)"
         ],
         [
           "Grounding with Google Search",
@@ -544,12 +594,12 @@
         [
           "Input price",
           "Free of charge",
-          "$2.00 or $0.003/min * (audio)"
+          "$3.50 or $0.005/min * (audio)"
         ],
         [
           "Output price (including thinking tokens)",
           "Free of charge",
-          "$12.00 or $0.002/min * (text)"
+          "$21.00 or $0.004/min * (text)"
         ],
         [
           "Grounding with Google Search",
@@ -650,31 +700,6 @@
           "Output price (including thinking tokens)",
           "Not available",
           "$9.00 (text) $12.00 (video) *"
-        ],
-        [
-          "Used to improve our products",
-          "Yes",
-          "No"
-        ]
-      ]
-    },
-    {
-      "caption": "",
-      "rows": [
-        [
-          "Feature",
-          "Free Tier",
-          "Paid Tier, per 1M tokens in USD"
-        ],
-        [
-          "Input price",
-          "Not available",
-          "$1.50 (text / image / video)"
-        ],
-        [
-          "Output price (including thinking tokens)",
-          "Not available",
-          "$9.00 (text) $17.50 (video) *"
         ],
         [
           "Used to improve our products",
@@ -835,36 +860,6 @@
           "Output price",
           "Not available",
           "$7.50 (text and thinking) $30.00 (images) Equivalent to $0.0336 per 1K image , $0.0504 per 2K image , $0.113 per 4K image , and $0.3402 per 8K image ."
-        ],
-        [
-          "Grounding with Google Web and Image Search **",
-          "Not available",
-          "5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests for text and image-based grounding (subject to a"
-        ],
-        [
-          "Used to improve our products",
-          "Yes",
-          "No"
-        ]
-      ]
-    },
-    {
-      "caption": "",
-      "rows": [
-        [
-          "Feature",
-          "Free Tier",
-          "Paid Tier, per 1M tokens in USD"
-        ],
-        [
-          "Input price",
-          "Not available",
-          "$1.50 (text/image/video)"
-        ],
-        [
-          "Output price",
-          "Not available",
-          "$7.50 (text and thinking) $30.00 (images) Equivalent to $0.0336 per 1K image , $0.0504 per 2K image , and $0.113 per 4K image * ."
         ],
         [
           "Grounding with Google Web and Image Search **",

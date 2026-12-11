@@ -20,14 +20,14 @@ Example queries and the available catalog are in
 pricing.md
 .
 Vitess
-MySQL-compatible with horizontal sharding for massive scale. Runs on network-attached storage or PlanetScale Metal.
+MySQL-compatible with horizontal sharding for massive scale. Runs on network-attached storage or PlanetScale Metal. Starting at $39/month.
 Neki
 Postgres with horizontal sharding for massive scale. Runs on network-attached storage or PlanetScale Metal.
 PlanetScale Postgres
 Single node
 Development and low-traffic production workloads. Starting at $5/month.
 High Availability
-1 primary + 2 replicas across 3 availability zones.
+1 primary + 2 replicas across 3 availability zones. Starting at $15/month.
 Metal
 High-performance local NVMe storage. Starting at $50/month.
 Plans
@@ -64,7 +64,7 @@ The Base plan is what you get when you
 sign up at PlanetScale
 . No contract or sales interaction required. Pricing is resource-based, so you can upsize and downsize your instances as needed.
 Vitess
-MySQL-compatible databases with horizontal sharding. Pricing based on cluster size, VTGate configuration, and storage. Metal also available.
+MySQL-compatible databases with horizontal sharding. Starting at $39/month. Pricing based on cluster size, VTGate configuration, and storage. Metal also available.
 Neki
 Postgres databases with horizontal sharding. Pricing is based on shard size and count, router configuration, replicas, storage, backup storage, and network usage. Metal also available.
 PlanetScale Postgres
@@ -73,7 +73,7 @@ Single node
 Metal
 — Starting at $50/month with local NVMe storage for high-performance needs
 High Availability
-— 1 primary + 2 replicas across 3 availability zones
+— Starting at $15/month with 1 primary + 2 replicas across 3 availability zones
 Pricing factors
 Pay as you go
 — Pay month to month based on the price in the calculator above.

@@ -7,14 +7,105 @@
   "final_url": "https://www.typeform.com/pricing",
   "parser_version": 4,
   "content_hash": "0f2882579883859129549249a94f482053acd12b010d2b32e9587e1a0dd0d626",
-  "raw_hash": "4f76c838cb393771cc228402b976fba5192177326167e82aca12bc193c58e7b3",
+  "raw_hash": "089635c89e336eac08dbe77318e88d062bcb7fb5d8c29fdcc45b47507e7edc80",
   "text_bytes": 21122,
   "currency_hints": [
     "USD"
   ],
-  "extractor": "none",
-  "confidence": "none",
-  "plans": [],
+  "extractor": "jsonld",
+  "confidence": "medium",
+  "plans": [
+    {
+      "name": "Basic - monthly billing",
+      "price_raw": "39.00",
+      "amount": 39.0,
+      "currency": "USD",
+      "period": "p1m",
+      "features": [],
+      "slot_prices": []
+    },
+    {
+      "name": "Basic - annual billing",
+      "price_raw": "28.00",
+      "amount": 28.0,
+      "currency": "USD",
+      "period": "p1y",
+      "features": [],
+      "slot_prices": []
+    },
+    {
+      "name": "Plus - monthly billing",
+      "price_raw": "79.00",
+      "amount": 79.0,
+      "currency": "USD",
+      "period": "p1m",
+      "features": [],
+      "slot_prices": []
+    },
+    {
+      "name": "Plus - annual billing",
+      "price_raw": "56.00",
+      "amount": 56.0,
+      "currency": "USD",
+      "period": "p1y",
+      "features": [],
+      "slot_prices": []
+    },
+    {
+      "name": "Business - monthly billing",
+      "price_raw": "129.00",
+      "amount": 129.0,
+      "currency": "USD",
+      "period": "p1m",
+      "features": [],
+      "slot_prices": []
+    },
+    {
+      "name": "Business - annual billing",
+      "price_raw": "91.00",
+      "amount": 91.0,
+      "currency": "USD",
+      "period": "p1y",
+      "features": [],
+      "slot_prices": []
+    },
+    {
+      "name": "Talent - monthly billing",
+      "price_raw": "169.00",
+      "amount": 169.0,
+      "currency": "USD",
+      "period": "p1m",
+      "features": [],
+      "slot_prices": []
+    },
+    {
+      "name": "Talent - annual billing",
+      "price_raw": "119.00",
+      "amount": 119.0,
+      "currency": "USD",
+      "period": "p1y",
+      "features": [],
+      "slot_prices": []
+    },
+    {
+      "name": "Growth Flow - monthly billing",
+      "price_raw": "379.00",
+      "amount": 379.0,
+      "currency": "USD",
+      "period": "p1m",
+      "features": [],
+      "slot_prices": []
+    },
+    {
+      "name": "Growth Flow - annual billing",
+      "price_raw": "266.00",
+      "amount": 266.0,
+      "currency": "USD",
+      "period": "p1y",
+      "features": [],
+      "slot_prices": []
+    }
+  ],
   "models": [],
   "tables": [],
   "extract_errors": []

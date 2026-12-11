@@ -63,7 +63,7 @@ Global coverage on AWS, GCP & Azure.
 ✓
 Query Agent free tier + usage-based; Embeddings usage-based.
 ✓
-Enterprise support — as fast as 1-hour Sev 1 + dedicated Technical Account Team
+Enterprise support — as fast as 1-hour Sev 1 + Technical Account Team as an add-on
 Estimate costs with Pricing Calculator
 Plans
 Pay-as-you-go with flexible scaling
@@ -310,7 +310,7 @@ from $0.12 / GiB
 from $0.10 / GiB
 from $0.33 / GiB
 Backup
-Free
+No backups
 from $0.03036/ GiB
 from $0.021 / GiB
 from $0.014 / GiB
@@ -330,12 +330,12 @@ Independently audited via Drata. See our
 Trust Portal.
 HIPAA
 HIPAA compliant
-Available on Enterprise Cloud (AWS) for regulated healthcare workloads.
+Available on Dedicated Cloud (AWS) for regulated healthcare workloads.
 Database pricing FAQ
 Why is pricing based on the total number of vector dimensions?
 The total count of vector dimensions is a good indicator of the resources required — a simple number you can calculate, rather than abstract Read/Write units or CPU cycles. You are also billed for persistent and backup storage of objects and their embeddings.
 What is the minimum monthly amount?
-The minimum covers the baseline database cost and includes charges for Vector Dimensions and Storage: $45/month on Flex and from $400/month on Premium. Backups are charged on top, based on data volume and retention.
+The minimum covers the baseline database cost and includes charges for Vector Dimensions and Storage: $45/month on Flex. Contact sales for Premium pricing. Backups are charged on top, based on data volume and retention.
 Does compression change the cost?
 Compression does not change the number of vector dimensions stored, but it reduces the memory and compute required for search. More aggressive compression yields greater efficiency, reflected in discounted list prices for vector dimensions.
 Does the cloud provider and region affect what I pay?
@@ -343,7 +343,7 @@ Yes — list prices for all vector-dimension rates vary by cloud provider and re
 Is open-source Weaviate the same as Weaviate Cloud?
 Weaviate Cloud uses the Weaviate open-source project, wrapped in a managed service that removes administration overhead and adds features like the Embedding Service, Query Agent, and Data Import.
 Is Weaviate Cloud SOC 2 / HIPAA compliant?
-Yes. Weaviate Cloud is SOC 2 audited, and Enterprise Cloud on AWS is HIPAA compliant. See the
+Yes. Weaviate Cloud is SOC 2 audited, and Dedicated Cloud on AWS is HIPAA compliant. See the
 Trust Portal
 for details.
 Do I need a separate database alongside Weaviate?

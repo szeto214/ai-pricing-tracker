@@ -6,9 +6,9 @@
   "url": "https://www.baseten.co/pricing/",
   "final_url": "https://www.baseten.co/pricing/",
   "parser_version": 4,
-  "content_hash": "7daa077578027a72a69b789c8ef87a5df41a06d0d8505db7affd976a23a433e2",
-  "raw_hash": "447df2bbced89cb1c47aa2fa62a1a1470a6321f0ed4b4e982f2c074b3e6fa553",
-  "text_bytes": 3991,
+  "content_hash": "04ed4076415eab5974cd009e401f549b374d11f923678da01f3c138052c1a830",
+  "raw_hash": "80f6e598b9aec337d605d43beb4e0d3022f82ebd3e64351bb6d5ae09fe272950",
+  "text_bytes": 4035,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "low",
@@ -543,6 +543,22 @@
       "unit": "per minute"
     },
     {
+      "key": "rtx-pro-6000",
+      "model": "RTX-PRO-6000",
+      "prices": {
+        "per minute": {
+          "raw": "$0.06667",
+          "amount": 0.06667
+        },
+        "approx / hour": {
+          "raw": "$4.00",
+          "amount": 4.0
+        }
+      },
+      "currency": "USD",
+      "unit": "per minute"
+    },
+    {
       "key": "b200",
       "model": "B200",
       "prices": {
@@ -940,7 +956,7 @@
         ],
         [
           "A10G",
-          "24 GiB VM",
+          "24 GiB VRAM",
           "$0.02012",
           "$1.2072"
         ],
@@ -963,8 +979,14 @@
           "$6.50"
         ],
         [
+          "RTX-PRO-6000",
+          "96 GiB VRAM",
+          "$0.06667",
+          "$4.00"
+        ],
+        [
           "B200",
-          "180 GiB VRAM",
+          "192 GiB VRAM",
           "$0.16633",
           "$9.98"
         ],
@@ -1069,7 +1091,7 @@
         ],
         [
           "A10G",
-          "24 GiB VM",
+          "24 GiB VRAM",
           "$0.02012",
           "$1.2072"
         ],
@@ -1093,7 +1115,7 @@
         ],
         [
           "B200",
-          "180 GiB VRAM",
+          "192 GiB VRAM",
           "$0.16633",
           "$9.98"
         ]

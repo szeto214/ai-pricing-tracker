@@ -1,3 +1,4 @@
+Fluid Services, now in public preview: high-performance databases with branching.
 Product
 Product
 Tiger Cloud
@@ -43,118 +44,169 @@ Discover the perfect plan to fuel your projects. Whether you're an early-stage s
 Try free with AWS
 Also available on Azure
 Trusted by
+Plans
+Every plan includes two types of service: Standard, our established platform, and Fluid, our next-generation platform with fast branching, now in Public Preview. Prices for Standard are below, and Fluid prices are
+further down
+.
+How Standard and Fluid differ
 Performance
+Standard services
 Compute starts at
 $
 30
 / month
 Storage priced at
-$0.177 / GB-month
-Effective storage price is
-based on 5x compression
-(average customer savings).
-For new applications and internal tools that need strong performance without complexity. Hourly billing with zero friction to get started.
+$0.177 / GiB-month
+Effective storage price is based on 5x compression (average customer savings).
+For new apps and internal tools.
 30-day free trial
 View
 Performance
 pricing
-Solid Performance
-4 database services
-Up to 8 CPU and 32 GB memory per service
-Up to 16 TB disk storage per service
-Up to 5K IOPS, 250 MB/s throughput
-Basic Security
-1 VPC
-1 IP Allow-list
-Reliability and monitoring
-Single-node high-availability replicas
-Point-in-time-recovery to 3 days
-Performance Insights
-Basic support (9-5 ET)
-See full feature list
+Scales up to
+4 services
+8 CPU, 32 GB memory
+16 TB storage, 5K IOPS
+Security
+1 VPC, 1 IP allow-list, Private endpoints
+Reliability & support
+1 HA replica
+3-day point-in-time recovery
+Email support (9–5 ET)
+Fluid services on
+Performance
+Compare all features
 Scale
 Most popular
+Standard services
 Compute starts at
 $
 36
 / month
 Storage priced at
-$0.212 / GB-month
-Effective storage price is
-based on 5x compression
-(average customer savings).
-For high-volume, resource-intensive applications that demand production-grade performance and scalability. Pay-as-you-go flexibility.
+$0.212 / GiB-month
+Effective storage price is based on 5x compression (average customer savings).
+For production workloads at scale.
 30-day free trial
 View
 Scale
 pricing
 Everything in Performance, plus:
-High Performance and Scalability
-Unlimited database services
-Up to 32 CPU and 128 GB memory per service
-Up to 64 TB disk storage per service
-Up to 40K IOPS, 1,500 MB/s throughput
-Unlimited Tiered Storage
-Horizontal read scaling with read replicas
-Security and Compliance
-AWS Transit Gateway
-Private endpoints
-Unlimited VPC
-Unlimited IP Allow lists
+Scales up to
+Unlimited services
+32 CPU, 128 GB memory
+64 TB storage, 40K IOPS
+Read replicas and unlimited tiered storage
+Security
+Unlimited VPCs, Transit Gateway
 SOC 2 report
-Advanced Reliability and Monitoring
-Multi-node high-availability replicas
-Point-in-time-recovery to 14 days
-Integrations with observability tools
-See full feature list
+Reliability & support
+Multi-node HA replicas
+14-day point-in-time recovery
+Observability integrations
+Fluid services on
+Scale
+Compare all features
 Enterprise
+Standard services
+Custom pricing and terms
 Talk to us
-For mission-critical applications that require 24/7 business continuity, advanced security and full compliance. Customized for your exacting standards.
-Have pricing questions? Let’s chat
+For mission-critical, regulated workloads.
+Contact sales
 Everything in Scale, plus:
-Higher Performance and Scalability
-Up to 64 CPU and 256 GB memory per service
-Up to 64 TB disk storage per service
-Up to 80K IOPS, 2,000 MB/s throughput
-Advanced Security and Compliance
-SAML Single-sign-on (SSO)
-HIPAA compliance
-Security questionnaire
-Mission-Critical Reliability and Monitoring
-Cross-region backups for disaster recovery
+Scales up to
+64 CPU, 256 GB memory
+64 TB storage, 80K IOPS
+Security
+SAML SSO, HIPAA
+Security review
+Reliability & support
+Cross-region backups
 Enterprise SLAs
-Production support (24x7, 1 hour response time for Sev 1 issues)
-Enterprise Expert Services
-Integration and migration services
-See full feature list
+24x7 support, 1h for Sev 1
+Migration services
+Fluid services on
+Enterprise
+Compare all features
+Included in every plan
+Fluid services
+Public Preview
+Our next-generation platform: branch production in minutes for every developer, CI run and AI agent, with higher IOPS, more memory per CPU, and per-minute billing. Run Fluid services alongside the Standard services priced above, on the same plan.
+AWS us-east-1 only, 3-day point-in-time recovery and no uptime SLA during Public Preview.
+On
+Performance
+Compute starts at
+$
+39
+/ month
+Storage priced at
+$0.16 / GiB-month
+List price per GiB-month, not adjusted for compression. Standard prices are effective rates at 5x compression.
+Branches priced at
+compute + changed data
+A branch shares storage with its parent. You pay per minute for its compute and only the data it changes.
+Up to 8 CPU, 64 GB memory
+16 TB storage, 6K IOPS
+4 branches per service
+View Fluid
+Performance
+pricing
+On
+Scale
+Compute starts at
+$
+47
+/ month
+Storage priced at
+$0.19 / GiB-month
+List price per GiB-month, not adjusted for compression. Standard prices are effective rates at 5x compression.
+Branches priced at
+compute + changed data
+A branch shares storage with its parent. You pay per minute for its compute and only the data it changes.
+Up to 32 CPU, 256 GB memory
+128 TB storage, 192K IOPS
+10 branches per service
+View Fluid
+Scale
+pricing
+On
+Enterprise
+Custom pricing and terms
+Talk to us
+Branches priced at
+compute + changed data
+A branch shares storage with its parent. You pay per minute for its compute and only the data it changes.
+Up to 32 CPU, 256 GB memory
+128 TB storage, 192K IOPS
+10 branches per service
 // Built to scale
 Our view on pricing
 Fair, flexible pricing that adapts as your data grows. No surprises, no over-provisioning, no lock-in.
 For details on how billing works, check out our
 Pricing FAQ
 Prefer to self-host?
-Use our open-source
+Run mission-critical workloads on
+TimescaleDB Enterprise
+. Or use
+open-source
 TimescaleDB
-—free.
+for free.
 Only pay for what you use
-Hourly billing for your configured compute and actual storage used, no hidden fees. Cancel anytime.
+Usage-based billing for the compute and storage you actually use: hourly for Standard, per minute for Fluid. No hidden fees. Cancel anytime.
 High performance, low overhead
 Millisecond query response times on terabytes of data with hybrid row-columnar engine, automatic partitioning and incremental materialized views. Reduce storage costs with columnar compression and tiered storage.
 Fast start, full control
 Spin up services in minutes (no credit card needed), track usage and billing in real time, and tune your stack as your workloads evolve.
 Features
+For Standard services. Fluid limits are in the Fluid services section above.
 Performance
-Pay as you go hourly
-Compute starts at $30/month
-Storage priced at $0.177/GB-month
+Starts at $30 / month
 Start a free trial
 Scale
-Pay as you go hourly
-Compute starts at $36/month
-Storage priced at $0.212/GB-month
+Starts at $36 / month
 Start a free trial
 Enterprise
-Contact us
+Custom pricing
 Contact sales
 Most popular
 Number of database services
@@ -175,9 +227,9 @@ Up to 64TB
 Up to 64TB
 Tiered storage
 Unlimited
-$0.021/GB-month
+$0.021/GiB-month
 Unlimited
-$0.021/GB-month
+$0.021/GiB-month
 Independently scale compute and storage
 Data services and workloads
 View
@@ -263,6 +315,7 @@ JOIN services (Jumpstart Onboarding and Integration)
 Available at minimum
 spend
 Features
+For Standard services. Fluid limits are in the Fluid services section above.
 Performance
 Number of database services
 Up to 4
@@ -330,16 +383,14 @@ Get started in seconds with our free trial
 Start a free trial
 Frequently Asked Questions
 How does billing work?
-Tiger Cloud charges based on consumption. Compute is metered on an hourly basis, and you can scale it up or down at any time. Storage is metered based on your average GB consumption per hour; it grows and shrinks automatically with your data.
+Tiger Cloud charges based on consumption. Compute is metered hourly for Standard services and per minute for Fluid services, and you can scale it up or down at any time. Storage is metered on your average GiB stored; it grows and shrinks automatically with your data.
 So if at the end of the month, your database service has been running for 500 hours, of which 375 are with 2 CPU and 125 with 4 CPU, then your compute cost is (375 x hourly price for 2 CPU) + (125 * hourly price for 4 CPU). Your monthly price for storage is computed similarly. Certain add-on features may incur additional charges to increase functionality – such as HA replicas, IO boost, tiered storage and production support.
 When will I be billed?
 You’ll be billed at the end of each month in arrears, based on your actual usage that month. Your monthly invoice will include an itemized cost accounting for each database service (compute and storage) and any additional charges (e.g., VPC peering, tiered storage, production support).
 Can I upgrade or downgrade my plan at any time?
 You can easily upgrade or downgrade between the Performance and Scale plans whenever you want. If you switch your plan mid-month, your prices are pro-rated to when you switch. And your services won’t be interrupted if you switch, so you can keep working without any hassle.
 Is there a free trial of Tiger Cloud and its different tiers?
-Yes! We offer new users a free, 30-day trial period (no credit card required) of our Performance plan. During your trial, you can
-contact us
-request more information about, and access to, our Scale plan to determine how it fits your needs. And once you become a paying user, we can make certain features of higher plans available to you for testing without upgrading your entire plan.
+Yes! We offer new users a free, 30-day trial period (no credit card required) of our Performance plan, and you can upgrade your trial to the Scale plan at any time from the console. You can try both Standard and Fluid services during your trial. And once you become a paying user, we can make certain features of higher plans available to you for testing without upgrading your entire plan.
 How do I monitor my usage and costs?
 Your account console shows your resource usage and dashboards with performance insights, which allows you to closely monitor your services’ performance and any need to scale your services or upgrade your plan.
 Your console also shows your month-to-date accrued charges, as well as a forecast of your expected month-end bill. Your previous invoices are also available as PDFs for download in the console.
@@ -347,7 +398,7 @@ How should I size my services?
 Compute requirements are highly dependent on the workload. Tiger Cloud is very efficient and generally needs less compute than other databases to deliver the same performance (check out RTA Bench for performance comparisons). The best way to size your needs is to sign-up for a free trial and to test with a realistic workload.
 You don’t need to worry about sizing storage. Tiger Cloud just charges by the actual storage used, unlike Amazon RDS or self-managed infrastructure where you pre-provision disk and pay for its allocation. As your data volume grows, we also autoscale IOPS and storage bandwidth to meet those needs (at no additional cost within your plan’s range).
 Is there a limit on how much I can store?
-We make it easy for you to store unlimited amounts of data using tiered storage composed of a high-performance storage tier and a low-cost bottomless storage tier. You can keep up to 64 TB compressed in the high-performance storage tier, and configure less-frequently accessed data to be moved to our low-cost storage tier built on object storage.
+We make it easy for you to store unlimited amounts of data using tiered storage composed of a high-performance storage tier and a low-cost bottomless storage tier. You can keep up to 64 TB on Standard (128 TB on Fluid Scale and Enterprise) compressed in the high-performance storage tier, and configure less-frequently accessed data to be moved to our low-cost storage tier built on object storage.
 Do you charge differently between regions?
 Storage is priced the same across all regions, but compute prices will vary depending on the region. We do so because our cloud providers price infrastructure differently based on region.
 How much more does it cost to add database replicas?

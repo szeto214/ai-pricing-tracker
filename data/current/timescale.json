@@ -6,9 +6,9 @@
   "url": "https://www.timescale.com/pricing",
   "final_url": "https://www.tigerdata.com/pricing",
   "parser_version": 4,
-  "content_hash": "5f835f6f4628767d76ec4401e0467ec7569ee4298a17fa7d925caf847f662e5d",
-  "raw_hash": "8ff0cf46274b45e778b82dfc15ea4c1a80880b61bc7ee4c758942baa2794c8ee",
-  "text_bytes": 11523,
+  "content_hash": "490dcedb449bb8de32bac0bed3f90d43e4b84175e004f89b2e63c9b660c9fdfa",
+  "raw_hash": "bb634e1ed642e1517184d50d31c6a606bf9259fdd399d97a932a01043bf09d88",
+  "text_bytes": 12831,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -20,16 +20,13 @@
       "currency": "USD",
       "period": "month",
       "features": [
-        "4 database services",
-        "Up to 8 CPU and 32 GB memory per service",
-        "Up to 16 TB disk storage per service",
-        "Up to 5K IOPS, 250 MB/s throughput",
-        "1 VPC",
-        "1 IP Allow-list",
-        "Single-node high-availability replicas",
-        "Point-in-time-recovery to 3 days",
-        "Performance Insights",
-        "Basic support (9-5 ET)"
+        "4 services",
+        "8 CPU, 32 GB memory",
+        "16 TB storage, 5K IOPS",
+        "1 VPC, 1 IP allow-list, Private endpoints",
+        "1 HA replica",
+        "3-day point-in-time recovery",
+        "Email support (9–5 ET)"
       ],
       "slot_prices": [
         30.0
@@ -42,23 +39,39 @@
       "currency": "USD",
       "period": "month",
       "features": [
-        "Unlimited database services",
-        "Up to 32 CPU and 128 GB memory per service",
-        "Up to 64 TB disk storage per service",
-        "Up to 40K IOPS, 1,500 MB/s throughput",
-        "Unlimited Tiered Storage",
-        "Horizontal read scaling with read replicas",
-        "AWS Transit Gateway",
-        "Private endpoints",
-        "Unlimited VPC",
-        "Unlimited IP Allow lists",
+        "Unlimited services",
+        "32 CPU, 128 GB memory",
+        "64 TB storage, 40K IOPS",
+        "Read replicas and unlimited tiered storage",
+        "Unlimited VPCs, Transit Gateway",
         "SOC 2 report",
-        "Multi-node high-availability replicas",
-        "Point-in-time-recovery to 14 days",
-        "Integrations with observability tools"
+        "Multi-node HA replicas",
+        "14-day point-in-time recovery",
+        "Observability integrations"
       ],
       "slot_prices": [
         36.0
+      ]
+    },
+    {
+      "name": "Fluid services",
+      "price_raw": "$ 39",
+      "amount": 39.0,
+      "currency": "USD",
+      "period": "month",
+      "features": [
+        "Up to 8 CPU, 64 GB memory",
+        "16 TB storage, 6K IOPS",
+        "4 branches per service",
+        "Up to 32 CPU, 256 GB memory",
+        "128 TB storage, 192K IOPS",
+        "10 branches per service",
+        "Up to 32 CPU, 256 GB memory",
+        "128 TB storage, 192K IOPS",
+        "10 branches per service"
+      ],
+      "slot_prices": [
+        39.0
       ]
     }
   ],

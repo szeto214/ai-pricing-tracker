@@ -6,9 +6,9 @@
   "url": "https://www.together.ai/pricing",
   "final_url": "https://www.together.ai/pricing",
   "parser_version": 4,
-  "content_hash": "5fc2a0bd41dcf85ef1c6992b9589204c5d0b9244490927fc01d78a2510afbf53",
-  "raw_hash": "4ca71799202686353ce9e7b99877a38fda3a02c5725f26c65ba96d22ffde67c2",
-  "text_bytes": 10129,
+  "content_hash": "d3cfed0e2b2fe81ed22c6df6b3136c87b5c922593132c57b2cac719f68a19387",
+  "raw_hash": "307d715006486d117d8ed5070fb50e30264951d698e6957597e48a1b06496fd7",
+  "text_bytes": 10208,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -1044,26 +1044,6 @@
       "unit": ""
     },
     {
-      "key": "qwen3.5 0.8b",
-      "model": "Qwen3.5 0.8B",
-      "prices": {
-        "supervised fine-tuning": {
-          "raw": "$0.34",
-          "amount": 0.34
-        },
-        "direct preference optimization": {
-          "raw": "$0.84",
-          "amount": 0.84
-        },
-        "minimum charge": {
-          "raw": "$4.00",
-          "amount": 4.0
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
       "key": "qwen3.5 122b a10b",
       "model": "Qwen3.5 122B A10B",
       "prices": {
@@ -1094,26 +1074,6 @@
         "direct preference optimization": {
           "raw": "$2.62",
           "amount": 2.62
-        },
-        "minimum charge": {
-          "raw": "$4.00",
-          "amount": 4.0
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "qwen3.5 2b",
-      "model": "Qwen3.5 2B",
-      "prices": {
-        "supervised fine-tuning": {
-          "raw": "$0.34",
-          "amount": 0.34
-        },
-        "direct preference optimization": {
-          "raw": "$0.84",
-          "amount": 0.84
         },
         "minimum charge": {
           "raw": "$4.00",
@@ -1278,6 +1238,26 @@
         "minimum charge": {
           "raw": "$20.00",
           "amount": 20.0
+        }
+      },
+      "currency": "USD",
+      "unit": ""
+    },
+    {
+      "key": "deepseek v4 flash",
+      "model": "DeepSeek V4 Flash",
+      "prices": {
+        "supervised fine-tuning": {
+          "raw": "$6.00",
+          "amount": 6.0
+        },
+        "direct preference optimization": {
+          "raw": "$15.00",
+          "amount": 15.0
+        },
+        "minimum charge": {
+          "raw": "$12.00",
+          "amount": 12.0
         }
       },
       "currency": "USD",
@@ -1624,16 +1604,56 @@
       "unit": ""
     },
     {
-      "key": "qwen3.5 0.8b#2",
-      "model": "Qwen3.5 0.8B",
+      "key": "glm-5.3",
+      "model": "GLM-5.3",
       "prices": {
         "supervised fine-tuning": {
-          "raw": "$0.38",
-          "amount": 0.38
+          "raw": "$40.00",
+          "amount": 40.0
         },
         "direct preference optimization": {
-          "raw": "$0.94",
-          "amount": 0.94
+          "raw": "$100.00",
+          "amount": 100.0
+        },
+        "minimum charge": {
+          "raw": "$60.00",
+          "amount": 60.0
+        }
+      },
+      "currency": "USD",
+      "unit": ""
+    },
+    {
+      "key": "nemotron 3.5 super vl 120b a12b",
+      "model": "Nemotron 3.5 Super VL 120B A12B",
+      "prices": {
+        "supervised fine-tuning": {
+          "raw": "$4.00",
+          "amount": 4.0
+        },
+        "direct preference optimization": {
+          "raw": "$10.00",
+          "amount": 10.0
+        },
+        "minimum charge": {
+          "raw": "$10.00",
+          "amount": 10.0
+        }
+      },
+      "currency": "USD",
+      "unit": ""
+    },
+    {
+      "key": "nemotron 3.5 lightning 30b a3b",
+      "model": "Nemotron 3.5 Lightning 30B A3B",
+      "prices": {
+        "supervised fine-tuning": {
+          "raw": "$1.05",
+          "amount": 1.05
+        },
+        "direct preference optimization": {
+          "raw": "$2.62",
+          "amount": 2.62
         },
         "minimum charge": {
           "raw": "$4.00",
@@ -1654,26 +1674,6 @@
         "direct preference optimization": {
           "raw": "$2.88",
           "amount": 2.88
-        },
-        "minimum charge": {
-          "raw": "$4.00",
-          "amount": 4.0
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "qwen3.5 2b#2",
-      "model": "Qwen3.5 2B",
-      "prices": {
-        "supervised fine-tuning": {
-          "raw": "$0.38",
-          "amount": 0.38
-        },
-        "direct preference optimization": {
-          "raw": "$0.94",
-          "amount": 0.94
         },
         "minimum charge": {
           "raw": "$4.00",
@@ -1726,6 +1726,26 @@
     {
       "key": "qwen3.6 27b#2",
       "model": "Qwen3.6 27B",
+      "prices": {
+        "supervised fine-tuning": {
+          "raw": "$1.16",
+          "amount": 1.16
+        },
+        "direct preference optimization": {
+          "raw": "$2.88",
+          "amount": 2.88
+        },
+        "minimum charge": {
+          "raw": "$4.00",
+          "amount": 4.0
+        }
+      },
+      "currency": "USD",
+      "unit": ""
+    },
+    {
+      "key": "qwen3.8 27b#2",
+      "model": "Qwen3.8 27B",
       "prices": {
         "supervised fine-tuning": {
           "raw": "$1.16",
@@ -2650,12 +2670,6 @@
           "Minimum charge"
         ],
         [
-          "Qwen3.5 0.8B",
-          "$0.34",
-          "$0.84",
-          "$4.00"
-        ],
-        [
           "Qwen3.5 122B A10B",
           "$4.20",
           "$10.50",
@@ -2665,12 +2679,6 @@
           "Qwen3.5 27B",
           "$1.05",
           "$2.62",
-          "$4.00"
-        ],
-        [
-          "Qwen3.5 2B",
-          "$0.34",
-          "$0.84",
           "$4.00"
         ],
         [
@@ -2720,6 +2728,12 @@
           "$7.00",
           "$17.50",
           "$20.00"
+        ],
+        [
+          "DeepSeek V4 Flash",
+          "$6.00",
+          "$15.00",
+          "$12.00"
         ],
         [
           "DeepSeek V4 Flash 0731",
@@ -2822,6 +2836,24 @@
           "$40.00",
           "$100.00",
           "$60.00"
+        ],
+        [
+          "GLM-5.3",
+          "$40.00",
+          "$100.00",
+          "$60.00"
+        ],
+        [
+          "Nemotron 3.5 Super VL 120B A12B",
+          "$4.00",
+          "$10.00",
+          "$10.00"
+        ],
+        [
+          "Nemotron 3.5 Lightning 30B A3B",
+          "$1.05",
+          "$2.62",
+          "$4.00"
         ]
       ]
     },
@@ -2835,21 +2867,9 @@
           "Minimum charge"
         ],
         [
-          "Qwen3.5 0.8B",
-          "$0.38",
-          "$0.94",
-          "$4.00"
-        ],
-        [
           "Qwen3.5 27B",
           "$1.16",
           "$2.88",
-          "$4.00"
-        ],
-        [
-          "Qwen3.5 2B",
-          "$0.38",
-          "$0.94",
           "$4.00"
         ],
         [
@@ -2866,6 +2886,12 @@
         ],
         [
           "Qwen3.6 27B",
+          "$1.16",
+          "$2.88",
+          "$4.00"
+        ],
+        [
+          "Qwen3.8 27B",
           "$1.16",
           "$2.88",
           "$4.00"

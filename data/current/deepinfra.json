@@ -6,9 +6,9 @@
   "url": "https://deepinfra.com/pricing",
   "final_url": "https://deepinfra.com/pricing",
   "parser_version": 4,
-  "content_hash": "ba094b79e5320d84dceedeba8c541dc99a0f1b36d5acf6211d4f6038b06e283c",
-  "raw_hash": "ed1450b30b55aed13549e10e914ac07ab8b3ece92a9caa2beaddc963c5f6c955",
-  "text_bytes": 18232,
+  "content_hash": "0fd3b688c9557dabd118620b92f45279696f741f555c7597d635a6af48e228fb",
+  "raw_hash": "7a64e029b653385a3dc4453a7cb17e86cca3461cca36591fd5a18143213e9ca1",
+  "text_bytes": 18250,
   "currency_hints": [],
   "extractor": "jsonld",
   "confidence": "medium",
@@ -368,6 +368,22 @@
         "$ per 1m output tokens": {
           "raw": "$2.00",
           "amount": 2.0
+        }
+      },
+      "currency": "USD",
+      "unit": "per 1m input tokens"
+    },
+    {
+      "key": "qwen4-35b-a3b",
+      "model": "Qwen4-35B-A3B",
+      "prices": {
+        "$ per 1m input tokens": {
+          "raw": "$0.06",
+          "amount": 0.06
+        },
+        "$ per 1m output tokens": {
+          "raw": "$0.36",
+          "amount": 0.36
         }
       },
       "currency": "USD",
@@ -1524,6 +1540,13 @@
           "Actions"
         ],
         [
+          "Qwen4-35B-A3B",
+          "1024k",
+          "$0.06 / $0.003 cached",
+          "$0.36",
+          "View more"
+        ],
+        [
           "Qwen4-Max",
           "976k",
           "$1.413 / $0.071 cached",
@@ -1674,6 +1697,13 @@
           "$ per 1M input tokens",
           "$ per 1M output tokens",
           "Actions"
+        ],
+        [
+          "Qwen4-35B-A3B",
+          "1024k",
+          "$0.06 / $0.003 cached",
+          "$0.36",
+          "View more"
         ],
         [
           "Qwen4-Max",

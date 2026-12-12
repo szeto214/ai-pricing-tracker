@@ -36,6 +36,9 @@ Provisioned throughput
 Volume-based discounts (based on usage)
 ML ops, model garden and more
 Contact Sales
+Starting January 12, 2027, cache writes on all Gemini 4 models cost 1.25x your service tier's base input rate. In exchange, prompt caching becomes more predictable with a default minimum 5-minute TTL for the 95% read discount (0.05x). You can opt out of cache writes ahead of time. See
+Upcoming Gemini 4 caching and pricing changes
+.
 Gemini 4 Carbon
 gemini-4-carbon
 Try it in Google AI Studio
@@ -1624,6 +1627,16 @@ Gemma 4
 Pricing for tools
 Pricing for agents
 Notes
+Chat with Gemini developers on
+Google AI Forum
+Check out our
+changelog
+LLM? Read
+llms.txt
+View page in
+Markdown
+Was this helpful?
+Send feedback
 Press / to filter
 Enable Build notifications
 Disable Build notifications

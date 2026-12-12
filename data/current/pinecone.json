@@ -6,9 +6,9 @@
   "url": "https://www.pinecone.io/pricing/",
   "final_url": "https://www.pinecone.io/pricing/",
   "parser_version": 4,
-  "content_hash": "45580bc2088736f224f9154ba4fc704ae8c55469c0409b0c3d334294217c2af1",
-  "raw_hash": "c343143c574afe76b3b4876fef93ab20b945352b53e82c4e13f69aa117e03df6",
-  "text_bytes": 15164,
+  "content_hash": "4e22ef2cacaa68e9719d3acd8b06d4847d4612d4945e643b6bd7f6000b032fe0",
+  "raw_hash": "7e208397adb06cf2186c96d6a91cc368c0accd0f174866dbcaaca04928b1d0b8",
+  "text_bytes": 14758,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -31,17 +31,6 @@
       "features": [],
       "slot_prices": [
         50.0
-      ]
-    },
-    {
-      "name": "Enterprise",
-      "price_raw": "$ 500",
-      "amount": 500.0,
-      "currency": "USD",
-      "period": "month",
-      "features": [],
-      "slot_prices": [
-        500.0
       ]
     },
     {
@@ -197,6 +186,28 @@
       "slot_prices": [
         0.08
       ]
+    },
+    {
+      "name": "bge-reranker-v2-m3",
+      "price_raw": "$2",
+      "amount": 2.0,
+      "currency": "USD",
+      "period": "month",
+      "features": [],
+      "slot_prices": [
+        2.0
+      ]
+    },
+    {
+      "name": "pinecone-rerank-v0",
+      "price_raw": "$2",
+      "amount": 2.0,
+      "currency": "USD",
+      "period": null,
+      "features": [],
+      "slot_prices": [
+        2.0
+      ]
     }
   ],
   "models": [],
@@ -207,8 +218,8 @@
         [
           "Starter For trying out and for small applications. Start for free Free View included usage Pinecone Database On-Demand Integrated Embedding Integrated Reranking",
           "Builder NEW For solo developers and small teams. Get started $ 20 /month flat Everything in Starter Increased usage limits Choose your cloud and region Multiple",
-          "Standard POPULAR For production applications at any scale. Start free trial $ 50 /month min. usage You'll be charged a minimum of $50/month. Once your usage exc",
-          "Enterprise For mission-critical production applications. Get started Request trial $ 500 /month min. usage You'll be charged a minimum of $500/month. Once your "
+          "Standard POPULAR For production applications at any scale. Start free trial $ 50 /month min. usage 3 week trial includes $300 credits Everything in Builder Pay-",
+          "Enterprise For mission-critical production applications. Get started Request trial $ 500 /month min. usage Everything in Standard 99.95% Uptime SLA with annual "
         ],
         [
           "Starter For trying out and for small applications. Start for free Free View included usage Pinecone Database On-Demand Integrated Embedding Integrated Reranking"
@@ -217,10 +228,10 @@
           "Builder NEW For solo developers and small teams. Get started $ 20 /month flat Everything in Starter Increased usage limits Choose your cloud and region Multiple"
         ],
         [
-          "Standard POPULAR For production applications at any scale. Start free trial $ 50 /month min. usage You'll be charged a minimum of $50/month. Once your usage exc"
+          "Standard POPULAR For production applications at any scale. Start free trial $ 50 /month min. usage 3 week trial includes $300 credits Everything in Builder Pay-"
         ],
         [
-          "Enterprise For mission-critical production applications. Get started Request trial $ 500 /month min. usage You'll be charged a minimum of $500/month. Once your "
+          "Enterprise For mission-critical production applications. Get started Request trial $ 500 /month min. usage Everything in Standard 99.95% Uptime SLA with annual "
         ],
         [
           "Estimate your costs with our pricing calculator Compare Plans"

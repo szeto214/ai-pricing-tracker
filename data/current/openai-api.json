@@ -6,15 +6,15 @@
   "url": "https://platform.openai.com/docs/pricing",
   "final_url": "https://developers.openai.com/api/docs/pricing",
   "parser_version": 4,
-  "content_hash": "f781a8b39368e7473ac8f31484da2118895cd8c57fe00e0c33dd6e968d474db6",
-  "raw_hash": "e997fb05f66ca73ee4e54b8874f3faa7f5e451cdc9199c271d8486c81b1249c0",
-  "text_bytes": 6155,
+  "content_hash": "9197af504f1bd9f9338df157c45e9227985f9c0ac199268bf31ca3c9f6784958",
+  "raw_hash": "89bc80514ce28cb4e8d056b6aa4e8ce4d375cfb4936e40e1bfa8e035ec5628fa",
+  "text_bytes": 6805,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
   "plans": [
     {
-      "name": "gpt-6.2-astra",
+      "name": "gpt-6.3-astra",
       "price_raw": "$8.00",
       "amount": 8.0,
       "currency": "USD",
@@ -44,33 +44,33 @@
       ]
     },
     {
-      "name": "gpt-6-astra",
-      "price_raw": "$10.00",
-      "amount": 10.0,
+      "name": "gpt-6.1-terra",
+      "price_raw": "$1.00",
+      "amount": 1.0,
       "currency": "USD",
       "period": null,
       "features": [],
       "slot_prices": [
-        10.0,
-        50.0,
         1.0,
-        12.5,
-        25.0
+        5.0,
+        0.05,
+        1.25,
+        2.5
       ]
     },
     {
-      "name": "gpt-6.1-sol",
-      "price_raw": "$2.00",
-      "amount": 2.0,
+      "name": "gpt-6-luna",
+      "price_raw": "$0.10",
+      "amount": 0.1,
       "currency": "USD",
       "period": null,
       "features": [],
       "slot_prices": [
-        2.0,
-        10.0,
         0.1,
-        2.5,
-        5.0
+        0.5,
+        0.01,
+        0.125,
+        0.25
       ]
     },
     {
@@ -159,6 +159,18 @@
       ]
     },
     {
+      "name": "Model",
+      "price_raw": "$8.00",
+      "amount": 8.0,
+      "currency": "USD",
+      "period": null,
+      "features": [],
+      "slot_prices": [
+        8.0,
+        0.4
+      ]
+    },
+    {
       "name": "Trusted Access: Daybreak",
       "price_raw": "$20.00",
       "amount": 20.0,
@@ -219,38 +231,25 @@
       ]
     },
     {
-      "name": "gpt-6.2-sol-healthcare",
-      "price_raw": "$2.00",
-      "amount": 2.0,
+      "name": "gpt-6.2-astra-healthcare",
+      "price_raw": "$8.00",
+      "amount": 8.0,
       "currency": "USD",
       "period": null,
       "features": [],
       "slot_prices": [
-        2.0,
+        8.0,
+        40.0,
+        0.4,
         10.0,
-        0.1,
-        2.5,
-        5.0
-      ]
-    },
-    {
-      "name": "gpt-6-astra-healthcare",
-      "price_raw": "$10.00",
-      "amount": 10.0,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": [
-        10.0,
-        50.0,
-        1.0
+        20.0
       ]
     }
   ],
   "models": [
     {
-      "key": "gpt-6.2-astra",
-      "model": "gpt-6.2-astra",
+      "key": "gpt-6.3-astra",
+      "model": "gpt-6.3-astra",
       "prices": {
         "input": {
           "raw": "$8.00",
@@ -305,56 +304,56 @@
       "unit": ""
     },
     {
-      "key": "gpt-6-astra",
-      "model": "gpt-6-astra",
+      "key": "gpt-6.1-terra",
+      "model": "gpt-6.1-terra",
       "prices": {
         "input": {
-          "raw": "$10.00",
-          "amount": 10.0
-        },
-        "output": {
-          "raw": "$50.00",
-          "amount": 50.0
-        },
-        "cached input": {
           "raw": "$1.00",
           "amount": 1.0
         },
+        "output": {
+          "raw": "$5.00",
+          "amount": 5.0
+        },
+        "cached input": {
+          "raw": "$0.05",
+          "amount": 0.05
+        },
         "30m write": {
-          "raw": "$12.50",
-          "amount": 12.5
+          "raw": "$1.25",
+          "amount": 1.25
         },
         "12h write": {
-          "raw": "$25.00",
-          "amount": 25.0
+          "raw": "$2.50",
+          "amount": 2.5
         }
       },
       "currency": "USD",
       "unit": ""
     },
     {
-      "key": "gpt-6.1-sol",
-      "model": "gpt-6.1-sol",
+      "key": "gpt-6-luna",
+      "model": "gpt-6-luna",
       "prices": {
         "input": {
-          "raw": "$2.00",
-          "amount": 2.0
-        },
-        "output": {
-          "raw": "$10.00",
-          "amount": 10.0
-        },
-        "cached input": {
           "raw": "$0.10",
           "amount": 0.1
         },
+        "output": {
+          "raw": "$0.50",
+          "amount": 0.5
+        },
+        "cached input": {
+          "raw": "$0.01",
+          "amount": 0.01
+        },
         "30m write": {
-          "raw": "$2.50",
-          "amount": 2.5
+          "raw": "$0.125",
+          "amount": 0.125
         },
         "12h write": {
-          "raw": "$5.00",
-          "amount": 5.0
+          "raw": "$0.25",
+          "amount": 0.25
         }
       },
       "currency": "USD",
@@ -553,6 +552,38 @@
       "unit": ""
     },
     {
+      "key": "gpt-audio-1.5",
+      "model": "gpt-audio-1.5",
+      "prices": {
+        "input": {
+          "raw": "$32.00",
+          "amount": 32.0
+        },
+        "output": {
+          "raw": "$64.00",
+          "amount": 64.0
+        }
+      },
+      "currency": "USD",
+      "unit": ""
+    },
+    {
+      "key": "text#4",
+      "model": "Text",
+      "prices": {
+        "details": {
+          "raw": "$2.50",
+          "amount": 2.5
+        },
+        "input": {
+          "raw": "$10.00",
+          "amount": 10.0
+        }
+      },
+      "currency": "USD",
+      "unit": ""
+    },
+    {
       "key": "gpt-4.1-2025-04-14 deprecated",
       "model": "gpt-4.1-2025-04-14 Deprecated",
       "prices": {
@@ -618,7 +649,7 @@
           "12h write"
         ],
         [
-          "gpt-6.2-astra",
+          "gpt-6.3-astra",
           "$8.00",
           "$40.00",
           "$0.40",
@@ -634,20 +665,20 @@
           "$5.00"
         ],
         [
-          "gpt-6-astra",
-          "$10.00",
-          "$50.00",
+          "gpt-6.1-terra",
           "$1.00",
-          "$12.50",
-          "$25.00"
+          "$5.00",
+          "$0.05",
+          "$1.25",
+          "$2.50"
         ],
         [
-          "gpt-6.1-sol",
-          "$2.00",
-          "$10.00",
+          "gpt-6-luna",
           "$0.10",
-          "$2.50",
-          "$5.00"
+          "$0.50",
+          "$0.01",
+          "$0.125",
+          "$0.25"
         ]
       ]
     },
@@ -759,7 +790,7 @@
       "rows": [
         [
           "Model",
-          "Use case",
+          "Details",
           "Input",
           "Output",
           "Estimated cost"
@@ -777,6 +808,36 @@
           "-",
           "-",
           "$0.017 / minute"
+        ],
+        [
+          "gpt-audio-1.5",
+          "Audio",
+          "$32.00",
+          "$64.00",
+          "-"
+        ],
+        [
+          "Text",
+          "$2.50",
+          "$10.00",
+          "-"
+        ]
+      ]
+    },
+    {
+      "caption": "",
+      "rows": [
+        [
+          "Model",
+          "Modality",
+          "Input",
+          "Cached input"
+        ],
+        [
+          "gpt-6.3-astra",
+          "Audio",
+          "$8.00",
+          "$0.40"
         ]
       ]
     },
@@ -824,16 +885,8 @@
           "$20.00"
         ],
         [
-          "gpt-6-astra-law",
-          "$10.00",
-          "$50.00",
-          "$1.00",
-          "-",
-          "-"
-        ],
-        [
           "Healthcare model configurations",
-          "gpt-6.2-astra-healthcare",
+          "gpt-6.3-astra-healthcare",
           "$8.00",
           "$40.00",
           "$0.40",
@@ -841,28 +894,12 @@
           "$20.00"
         ],
         [
-          "gpt-6.2-sol-healthcare",
-          "$2.00",
+          "gpt-6.2-astra-healthcare",
+          "$8.00",
+          "$40.00",
+          "$0.40",
           "$10.00",
-          "$0.10",
-          "$2.50",
-          "$5.00"
-        ],
-        [
-          "gpt-6-astra-healthcare",
-          "$10.00",
-          "$50.00",
-          "$1.00",
-          "-",
-          "-"
-        ],
-        [
-          "gpt-6.1-sol-healthcare",
-          "$2.00",
-          "$10.00",
-          "$0.10",
-          "-",
-          "-"
+          "$20.00"
         ],
         [
           "ChatGPT",
@@ -900,6 +937,11 @@
           "Containers",
           "Hosted Shell and Code Interpreter",
           "1 GB $0.03, 4 GB $0.12, 16 GB $0.48, 64 GB $1.92 per 20-minute session per container"
+        ],
+        [
+          "Video understanding",
+          "Frames and audio",
+          "Model input rates No additional fee per call"
         ],
         [
           "File search",

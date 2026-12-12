@@ -6,9 +6,9 @@
   "url": "https://openrouter.ai/models",
   "final_url": "https://openrouter.ai/models",
   "parser_version": 4,
-  "content_hash": "7ea987e06f8b7bd809c05643ce72e4a9ecc53944da2c175fe1b701b1b1558750",
-  "raw_hash": "22d66cd54adc7ac314495e3666d7df33b488554d3eb9db7f79fc507195bf7c5a",
-  "text_bytes": 8073,
+  "content_hash": "281a73178c61e00400b6f699a13a7eb1b47d6f6bd1f37dc09f229fd005453083",
+  "raw_hash": "b823c75d9b96f7eaeb637792c84d1f3f04212c18abbdb8351d37d5c01bba4d79",
+  "text_bytes": 8234,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -44,39 +44,6 @@
       "features": [],
       "slot_prices": [
         0.001
-      ]
-    },
-    {
-      "name": "Cohere: Embed Multilingual v3",
-      "price_raw": "$0.10",
-      "amount": 0.1,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": [
-        0.1
-      ]
-    },
-    {
-      "name": "Cohere: Embed English v3",
-      "price_raw": "$0.10",
-      "amount": 0.1,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": [
-        0.1
-      ]
-    },
-    {
-      "name": "Recraft: Recraft V2",
-      "price_raw": "$0.022",
-      "amount": 0.022,
-      "currency": "USD",
-      "period": "image",
-      "features": [],
-      "slot_prices": [
-        0.022
       ]
     }
   ],

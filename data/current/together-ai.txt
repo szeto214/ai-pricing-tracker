@@ -238,54 +238,106 @@ Default steps
 GPT Image 2
 -
 $0.053
++
+(
+varies
+)
 -
 Gemini 3.1 Flash Image (Nano Banana 2)
 -
 $0.04657
+at 512×512
+(
+varies
+)
 -
 Nano Banana Pro (Gemini 3 Pro Image)
 -
 $0.134
+at 1K or 2K
+(
+varies
+)
 -
 FLUX.2 [pro]
 -
 $0.03
++
+(
+varies
+)
 -
 Seedream 5.0 Lite
 -
 $0.035
++
+(
+varies
+)
 -
 Qwen Image 2.0 Pro
 -
 $0.075
++
+(
+varies
+)
 -
 Qwen Image 2.0
 -
 $0.035
++
+(
+varies
+)
 -
 Ideogram 4.0
 -
 $0.06
++
+(
+varies
+)
 -
 Gemini 3.1 Flash-Lite Image (Nano Banana 2 Lite)
 -
 $0.069
++
+(
+varies
+)
 0
 P-Image-Ideogram
 -
 $0.00225
++
+(
+varies
+)
 0
 Wan 2.6 Image
 -
 $0.03
++
+(
+varies
+)
 -
 FLUX.2 [dev]
 -
 $0.0154
++
+(
+varies
+)
 -
 FLUX.2 [flex]
 -
 $0.03
++
+(
+varies
+)
 -
 FLUX.2 [max]
 $0.070
@@ -302,10 +354,18 @@ $0.04
 Juggernaut Pro Flux
 -
 $0.0049
++
+(
+varies
+)
 -
 GPT Image 1.5
 -
 $0.034
++
+(
+varies
+)
 -
 FLUX.1 Kontext [max]
 $0.08
@@ -314,30 +374,58 @@ $0.08
 SD XL
 -
 $0.0019
++
+(
+varies
+)
 -
 Ideogram 3.0
 -
 $0.06
++
+(
+varies
+)
 -
 Juggernaut Lightning Flux
 -
 $0.0017
++
+(
+varies
+)
 -
 Qwen Image
 -
 $0.0058
++
+(
+varies
+)
 -
 ByteDance Seedream 4.0
 -
 $0.03
++
+(
+varies
+)
 -
 Gemini Flash Image 2.5 (Nano Banana)
 -
 $0.039
++
+(
+varies
+)
 -
 ByteDance Seedream 3.0
 -
 $0.018
++
+(
+varies
+)
 -
 Prices include default steps shown above. Additional costs apply only when exceeding default steps.
 See full pricing details →
@@ -501,6 +589,10 @@ GB300 NVL72
 $15.79
 Contact sales
 GPU Clusters
+Limited offer
+Save 5% on H100 reservations
+Reserve for 31–90 days at $3.28 per GPU-hour (normally $3.45) for clusters starting by December 19.*
+Reserve now
 On-demand hourly rates and reserved capacity
 All prices are per GPU per hour.
 Hardware
@@ -563,6 +655,7 @@ Checking...
 Checking...
 Request Capacity
 Capacity is checked live and refreshes every minute.
+*Promotion valid for new 31–90 day H100 reservations starting 12/10–12/19/2026 (PT). The promo rate applies for the full reservation and cannot be combined with custom or contract pricing.
 Need more GPU capacity?
 Reserve a dedicated cluster for 3–90 days, or talk to our team about GB200 and GB300 NVL72, larger clusters and longer terms.
 Contact Us

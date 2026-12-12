@@ -431,11 +431,6 @@ Get started
 GPU
 Per hour
 Per second
-B200
-$
-9.59
-/GPU/hr
-B200
 H200 SXM
 $
 6.35
@@ -443,19 +438,24 @@ $
 H200 SXM
 H100 SXM
 $
-4.79
+5.27
 /GPU/hr
 H100 SXM
 A100 SXM
 $
-2.15
+2.63
 /GPU/hr
 A100 SXM
 B300
 $
-10.79
+11.15
 /GPU/hr
 B300
+B200
+$
+10.79
+/GPU/hr
+B200
 Thank you! Your submission has been received!
 Oops! Something went wrong while submitting the form.
 Reserved Clusters
@@ -467,9 +467,6 @@ GPU
 6mo
 12mo
 12mo+
-B200
-Contact sales
-B200
 H200 SXM
 Contact sales
 H200 SXM
@@ -482,6 +479,9 @@ A100 SXM
 B300
 Contact sales
 B300
+B200
+Contact sales
+B200
 L40S
 Contact sales
 L40S

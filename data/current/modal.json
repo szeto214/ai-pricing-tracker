@@ -6,9 +6,9 @@
   "url": "https://modal.com/pricing",
   "final_url": "https://modal.com/pricing",
   "parser_version": 4,
-  "content_hash": "2936398ef7e2e0dcd41b39bcdf53a4bab309e6cac0cd3ffdb064fda1d74f949d",
-  "raw_hash": "1413aaa0663e1f9dfce4fdb121e2476ee455020eff0250df619aa38e86ff55c3",
-  "text_bytes": 7993,
+  "content_hash": "0da52c074ce9c34a119473a4e19526b1866fc379b95f8976689efefd75a04791",
+  "raw_hash": "05a9a48c3db272575f0a62a718c4e33dc43ea119a8e74369b7b661401879f4bf",
+  "text_bytes": 8132,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -63,6 +63,17 @@
       "features": [],
       "slot_prices": [
         10.0
+      ]
+    },
+    {
+      "name": "Compute costs",
+      "price_raw": "$0.000039",
+      "amount": 3.9e-05,
+      "currency": "USD",
+      "period": "hour",
+      "features": [],
+      "slot_prices": [
+        3.9e-05
       ]
     },
     {

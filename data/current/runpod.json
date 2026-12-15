@@ -6,31 +6,13 @@
   "url": "https://www.runpod.io/pricing",
   "final_url": "https://www.runpod.io/pricing",
   "parser_version": 4,
-  "content_hash": "7cec5afe17dcf7a8c33dc5e41de2204b8587dad122c93f3abb84a3cc196371f3",
-  "raw_hash": "7f3cb013c2112ca8d32da1c324d3735a7e6b798cd9a3b1939d7e5864ba3176b3",
-  "text_bytes": 11058,
+  "content_hash": "1b9c88fd65be382b15ddfb1c176bf81cd2c567959f42fcfad997badaf26525b8",
+  "raw_hash": "1d10280a03b15c4dd64fa8b832a9eceebc343c3679af13e110fb35adcf070d9b",
+  "text_bytes": 10994,
   "currency_hints": [],
   "extractor": "jsonld",
   "confidence": "medium",
   "plans": [
-    {
-      "name": "Pro 6000 MIG 24GB GPU on Runpod",
-      "price_raw": "0.50",
-      "amount": 0.5,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
-    {
-      "name": "Community Cloud",
-      "price_raw": "0.50",
-      "amount": 0.5,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
     {
       "name": "Secure Cloud",
       "price_raw": "0.69",
@@ -41,45 +23,9 @@
       "slot_prices": []
     },
     {
-      "name": "Pro 6000 MIG 48GB GPU on Runpod",
-      "price_raw": "1.00",
-      "amount": 1.0,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
-    {
-      "name": "Community Cloud",
-      "price_raw": "1.00",
-      "amount": 1.0,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
-    {
       "name": "Secure Cloud",
       "price_raw": "1.39",
       "amount": 1.39,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
-    {
-      "name": "RTX A5000 GPU on Runpod",
-      "price_raw": "0.16",
-      "amount": 0.16,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
-    {
-      "name": "Community Cloud",
-      "price_raw": "0.16",
-      "amount": 0.16,
       "currency": "USD",
       "period": null,
       "features": [],
@@ -95,45 +41,9 @@
       "slot_prices": []
     },
     {
-      "name": "RTX 4090 GPU on Runpod",
-      "price_raw": "0.34",
-      "amount": 0.34,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
-    {
-      "name": "Community Cloud",
-      "price_raw": "0.34",
-      "amount": 0.34,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
-    {
       "name": "Secure Cloud",
       "price_raw": "0.89",
       "amount": 0.89,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
-    {
-      "name": "RTX 3090 GPU on Runpod",
-      "price_raw": "0.22",
-      "amount": 0.22,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
-    {
-      "name": "Community Cloud",
-      "price_raw": "0.22",
-      "amount": 0.22,
       "currency": "USD",
       "period": null,
       "features": [],
@@ -149,90 +59,9 @@
       "slot_prices": []
     },
     {
-      "name": "L4 GPU on Runpod",
-      "price_raw": "0.44",
-      "amount": 0.44,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
-    {
-      "name": "Community Cloud",
-      "price_raw": "0.44",
-      "amount": 0.44,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
-    {
-      "name": "RTX 5090 GPU on Runpod",
-      "price_raw": "0.69",
-      "amount": 0.69,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
-    {
-      "name": "Community Cloud",
-      "price_raw": "0.69",
-      "amount": 0.69,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
-    {
-      "name": "RTX A6000 GPU on Runpod",
-      "price_raw": "0.33",
-      "amount": 0.33,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
-    {
-      "name": "Community Cloud",
-      "price_raw": "0.33",
-      "amount": 0.33,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
-    {
-      "name": "L40 GPU on Runpod",
-      "price_raw": "0.69",
-      "amount": 0.69,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
-    {
       "name": "Secure Cloud",
       "price_raw": "0.82",
       "amount": 0.82,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
-    {
-      "name": "A40 GPU on Runpod",
-      "price_raw": "0.35",
-      "amount": 0.35,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
-    {
-      "name": "Community Cloud",
-      "price_raw": "0.35",
-      "amount": 0.35,
       "currency": "USD",
       "period": null,
       "features": [],
@@ -248,63 +77,9 @@
       "slot_prices": []
     },
     {
-      "name": "RTX 6000 Ada GPU on Runpod",
-      "price_raw": "0.74",
-      "amount": 0.74,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
-    {
-      "name": "Community Cloud",
-      "price_raw": "0.74",
-      "amount": 0.74,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
-    {
       "name": "Secure Cloud",
       "price_raw": "1.09",
       "amount": 1.09,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
-    {
-      "name": "L40S GPU on Runpod",
-      "price_raw": "0.79",
-      "amount": 0.79,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
-    {
-      "name": "Community Cloud",
-      "price_raw": "0.79",
-      "amount": 0.79,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
-    {
-      "name": "A100 SXM GPU on Runpod",
-      "price_raw": "1.39",
-      "amount": 1.39,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
-    {
-      "name": "Community Cloud",
-      "price_raw": "1.39",
-      "amount": 1.39,
       "currency": "USD",
       "period": null,
       "features": [],
@@ -320,45 +95,9 @@
       "slot_prices": []
     },
     {
-      "name": "A100 PCIe GPU on Runpod",
-      "price_raw": "1.19",
-      "amount": 1.19,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
-    {
-      "name": "Community Cloud",
-      "price_raw": "1.19",
-      "amount": 1.19,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
-    {
       "name": "Secure Cloud",
       "price_raw": "2.09",
       "amount": 2.09,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
-    {
-      "name": "H100 SXM GPU on Runpod",
-      "price_raw": "2.69",
-      "amount": 2.69,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
-    {
-      "name": "Community Cloud",
-      "price_raw": "2.69",
-      "amount": 2.69,
       "currency": "USD",
       "period": null,
       "features": [],
@@ -374,45 +113,9 @@
       "slot_prices": []
     },
     {
-      "name": "H100 PCIe GPU on Runpod",
-      "price_raw": "1.99",
-      "amount": 1.99,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
-    {
-      "name": "Community Cloud",
-      "price_raw": "1.99",
-      "amount": 1.99,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
-    {
       "name": "Secure Cloud",
       "price_raw": "2.89",
       "amount": 2.89,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
-    {
-      "name": "H100 NVL GPU on Runpod",
-      "price_raw": "2.59",
-      "amount": 2.59,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
-    {
-      "name": "Community Cloud",
-      "price_raw": "2.59",
-      "amount": 2.59,
       "currency": "USD",
       "period": null,
       "features": [],
@@ -428,45 +131,9 @@
       "slot_prices": []
     },
     {
-      "name": "RTX Pro 6000 GPU on Runpod",
-      "price_raw": "1.69",
-      "amount": 1.69,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
-    {
-      "name": "Community Cloud",
-      "price_raw": "1.69",
-      "amount": 1.69,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
-    {
       "name": "Secure Cloud",
       "price_raw": "2.69",
       "amount": 2.69,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
-    {
-      "name": "B200 GPU on Runpod",
-      "price_raw": "5.98",
-      "amount": 5.98,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
-    {
-      "name": "Community Cloud",
-      "price_raw": "5.98",
-      "amount": 5.98,
       "currency": "USD",
       "period": null,
       "features": [],
@@ -482,45 +149,9 @@
       "slot_prices": []
     },
     {
-      "name": "H200 GPU on Runpod",
-      "price_raw": "3.59",
-      "amount": 3.59,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
-    {
-      "name": "Community Cloud",
-      "price_raw": "3.59",
-      "amount": 3.59,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
-    {
       "name": "Secure Cloud",
       "price_raw": "5.29",
       "amount": 5.29,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
-    {
-      "name": "B300 GPU on Runpod",
-      "price_raw": "6.94",
-      "amount": 6.94,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
-    {
-      "name": "Community Cloud",
-      "price_raw": "6.94",
-      "amount": 6.94,
       "currency": "USD",
       "period": null,
       "features": [],

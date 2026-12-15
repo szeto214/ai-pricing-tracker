@@ -204,12 +204,14 @@ $0.08
 All models
 Speech and transcription
 Model
-Details
-Input
-Output
+Use case
+Audio input
+Text input
+Text output
 Estimated cost
 gpt-realtime-translate
 Live translation
+-
 -
 -
 $0.034 / minute
@@ -217,7 +219,14 @@ gpt-live-transcribe
 Live transcription
 -
 -
+-
 $0.017 / minute
+All models
+Model
+Modality
+Input
+Output
+Estimated cost
 gpt-audio-1.5
 Audio
 $32.00
@@ -371,8 +380,8 @@ Google Vertex pricing
 Microsoft Azure pricing
 Fine-tuning
 Prices per 1M tokens.
-Fine-tuning is closed to new users. Existing users can continue training for the coming months.
-Fine-tuned models remain available for inference until their base models are deprecated.
+Fine-tuning is closed to new users. Starting December 15, 2026, you can’t submit new self-serve fine-tuning jobs.
+Fine-tuned models remain available for inference until their base models shut down.
 Deprecation timeline
 .
 Speed

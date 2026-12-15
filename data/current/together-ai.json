@@ -6,8 +6,8 @@
   "url": "https://www.together.ai/pricing",
   "final_url": "https://www.together.ai/pricing",
   "parser_version": 4,
-  "content_hash": "0a14cd4c4680791501952670ca7843114b50a36c185edc8189140ef70aa23f69",
-  "raw_hash": "82cf36fa5f4236d35ddc1e58b75b7d49f671707e71e428e016309179a9d67e1d",
+  "content_hash": "430ef37690e1ee142375e5ea418898e0591cd61ced7b4ad5d92b819389072612",
+  "raw_hash": "0804d6e0c13fd560d6516fcfd6ddd2c4218b2c985c581745f6168e36a6b9ac39",
   "text_bytes": 10865,
   "currency_hints": [],
   "extractor": "dom",
@@ -23,18 +23,6 @@
       "slot_prices": [
         1.26,
         0.234
-      ]
-    },
-    {
-      "name": "DeepSeek V4.1 Flash 1017",
-      "price_raw": "$0.30",
-      "amount": 0.3,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": [
-        0.3,
-        0.006
       ]
     },
     {
@@ -95,6 +83,18 @@
       "slot_prices": [
         0.15,
         0.015
+      ]
+    },
+    {
+      "name": "DeepSeek V4.1 Flash 1017",
+      "price_raw": "$0.30",
+      "amount": 0.3,
+      "currency": "USD",
+      "period": null,
+      "features": [],
+      "slot_prices": [
+        0.3,
+        0.006
       ]
     },
     {
@@ -2018,11 +2018,6 @@
           "$3.96"
         ],
         [
-          "DeepSeek V4.1 Flash 1017",
-          "$0.30 $0.006 (cached)",
-          "$1.20"
-        ],
-        [
           "Kimi K3.1 Pro",
           "$2.00 $0.20 (cached)",
           "$10.00"
@@ -2051,6 +2046,11 @@
           "MiniMax M3.1 Flash",
           "$0.15 $0.015 (cached)",
           "$0.60"
+        ],
+        [
+          "DeepSeek V4.1 Flash 1017",
+          "$0.30 $0.006 (cached)",
+          "$1.20"
         ],
         [
           "Qwen4 Max",
@@ -2118,14 +2118,14 @@
           "$1.50"
         ],
         [
-          "DeepSeek V4.1 Flash",
-          "$0.30 $0.006 (cached)",
-          "$1.20"
-        ],
-        [
           "Qwen3.5 9B",
           "$0.17",
           "$0.25"
+        ],
+        [
+          "DeepSeek V4.1 Flash",
+          "$0.30 $0.006 (cached)",
+          "$1.20"
         ],
         [
           "Qwen3.6-Plus",
@@ -2137,11 +2137,6 @@
     {
       "caption": "",
       "rows": [
-        [
-          "DeepSeek V4.1 Flash 1017",
-          "$0.30 $0.006 (cached)",
-          "$1.20"
-        ],
         [
           "Kimi K3.1 Pro",
           "$2.00 $0.20 (cached)",
@@ -2166,6 +2161,11 @@
           "MiniMax M3.1 Flash",
           "$0.15 $0.015 (cached)",
           "$0.60"
+        ],
+        [
+          "DeepSeek V4.1 Flash 1017",
+          "$0.30 $0.006 (cached)",
+          "$1.20"
         ],
         [
           "Qwen4 Max",
@@ -2218,14 +2218,14 @@
           "$1.50"
         ],
         [
-          "DeepSeek V4.1 Flash",
-          "$0.30 $0.006 (cached)",
-          "$1.20"
-        ],
-        [
           "Qwen3.5 9B",
           "$0.17",
           "$0.25"
+        ],
+        [
+          "DeepSeek V4.1 Flash",
+          "$0.30 $0.006 (cached)",
+          "$1.20"
         ],
         [
           "Qwen3.6-Plus",

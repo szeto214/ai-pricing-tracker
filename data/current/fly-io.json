@@ -6,9 +6,9 @@
   "url": "https://fly.io/pricing/",
   "final_url": "https://fly.io/pricing/",
   "parser_version": 4,
-  "content_hash": "ba07789983b6185e5bf6892f370b0a7b9722cd0f0d51a32866287efb8f9a8761",
-  "raw_hash": "905d19033c8d0a6c0df272d570eb19b3bbd0eabe0095ac616b864c6f2e712087",
-  "text_bytes": 3876,
+  "content_hash": "4ffc57c57eeb33cc6bb5ec0ebb3033f3a949e8278361f1830d3b16da2d422133",
+  "raw_hash": "9df6eb37df6146684e5b20b8cec8e4cb57968c76f726603344657c5df56ac7ac",
+  "text_bytes": 4170,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -33,6 +33,17 @@
       "features": [],
       "slot_prices": [
         0.0
+      ]
+    },
+    {
+      "name": "Team",
+      "price_raw": "$250",
+      "amount": 250.0,
+      "currency": "USD",
+      "period": "month",
+      "features": [],
+      "slot_prices": [
+        250.0
       ]
     },
     {

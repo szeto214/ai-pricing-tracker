@@ -6,9 +6,9 @@
   "url": "https://www.baseten.co/pricing/",
   "final_url": "https://www.baseten.co/pricing/",
   "parser_version": 4,
-  "content_hash": "04ed4076415eab5974cd009e401f549b374d11f923678da01f3c138052c1a830",
-  "raw_hash": "74acd97990fc4e29352cbc0942de5d349fbeb485748d441ad51f05b300ca452b",
-  "text_bytes": 4035,
+  "content_hash": "14925a99415aa0cd26896713749c9759fe8c9a7d0aa3fba7a851f9031403de85",
+  "raw_hash": "f1bca7fb1bb415ee25002d92a26bfc56b044bc2fe7da56a2726185165c17f6dd",
+  "text_bytes": 4044,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "low",
@@ -267,8 +267,8 @@
       "unit": ""
     },
     {
-      "key": "deepseek v4.1 flash 1017",
-      "model": "DeepSeek V4.1 Flash 1017",
+      "key": "deepseek-v4.1-flash-1214",
+      "model": "DeepSeek-V4.1-Flash-1214",
       "prices": {
         "input": {
           "raw": "$0.30",
@@ -671,8 +671,8 @@
       "unit": "per minute"
     },
     {
-      "key": "deepseek v4.1 flash 1017 20% off for limited time",
-      "model": "DeepSeek V4.1 Flash 1017 20% off for limited time",
+      "key": "deepseek-v4.1-flash-1214 20% off for limited time",
+      "model": "DeepSeek-V4.1-Flash-1214 20% off for limited time",
       "prices": {
         "prefill": {
           "raw": "$0.48",
@@ -689,6 +689,30 @@
         "train": {
           "raw": "$3.98",
           "amount": 3.98
+        }
+      },
+      "currency": "USD",
+      "unit": ""
+    },
+    {
+      "key": "qwen4-35b-a3b",
+      "model": "Qwen4-35B-A3B",
+      "prices": {
+        "prefill": {
+          "raw": "$0.12",
+          "amount": 0.12
+        },
+        "prefill cached": {
+          "raw": "$0.012",
+          "amount": 0.012
+        },
+        "sample": {
+          "raw": "$0.96",
+          "amount": 0.96
+        },
+        "train": {
+          "raw": "$0.65",
+          "amount": 0.65
         }
       },
       "currency": "USD",
@@ -765,22 +789,6 @@
       },
       "currency": "USD",
       "unit": ""
-    },
-    {
-      "key": "t4",
-      "model": "T4",
-      "prices": {
-        "per minute": {
-          "raw": "$0.01052",
-          "amount": 0.01052
-        },
-        "approx / hour": {
-          "raw": "$0.6312",
-          "amount": 0.6312
-        }
-      },
-      "currency": "USD",
-      "unit": "per minute"
     }
   ],
   "tables": [
@@ -878,7 +886,7 @@
           "$2.40"
         ],
         [
-          "DeepSeek V4.1 Flash 1017",
+          "DeepSeek-V4.1-Flash-1214",
           "$0.30",
           "$0.007",
           "$1.20"
@@ -1039,11 +1047,18 @@
           "Train"
         ],
         [
-          "DeepSeek V4.1 Flash 1017 20% off for limited time",
+          "DeepSeek-V4.1-Flash-1214 20% off for limited time",
           "$0.48",
           "$0.10",
           "$2.88",
           "$3.98"
+        ],
+        [
+          "Qwen4-35B-A3B",
+          "$0.12",
+          "$0.012",
+          "$0.96",
+          "$0.65"
         ],
         [
           "GLM-5.3-Flash 20% off for limited time",
@@ -1076,12 +1091,6 @@
           "Memory",
           "Per Minute",
           "Approx / hour"
-        ],
-        [
-          "T4",
-          "16 GiB VM",
-          "$0.01052",
-          "$0.6312"
         ],
         [
           "L4",

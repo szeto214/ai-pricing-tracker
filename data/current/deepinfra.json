@@ -6,9 +6,9 @@
   "url": "https://deepinfra.com/pricing",
   "final_url": "https://deepinfra.com/pricing",
   "parser_version": 4,
-  "content_hash": "e88ea8fe7474d894ec4ead7bbe26c9dff4d367c389b326d9b1ddae8984323d66",
-  "raw_hash": "cd341dee133fd8186b12191272121e263ffd992342b0ea4598b2e35226ff3877",
-  "text_bytes": 18253,
+  "content_hash": "6923aab9df0cb1599612319766bf9c1826111c9b2ee3b5c4fd517482ed8416cc",
+  "raw_hash": "c3b31b056b2d945f3ad7628854b08e7aa26006381b3b54a57b66edc8a3a554df",
+  "text_bytes": 17967,
   "currency_hints": [],
   "extractor": "jsonld",
   "confidence": "medium",
@@ -69,6 +69,22 @@
     }
   ],
   "models": [
+    {
+      "key": "deepseek-v4.1-flash-1214 51% off",
+      "model": "DeepSeek-V4.1-Flash-1214 51% off",
+      "prices": {
+        "$ per 1m input tokens": {
+          "raw": "$0.20",
+          "amount": 0.2
+        },
+        "$ per 1m output tokens": {
+          "raw": "$0.60",
+          "amount": 0.6
+        }
+      },
+      "currency": "USD",
+      "unit": "per 1m input tokens"
+    },
     {
       "key": "deepseek-v4.1-flash-1017 51% off",
       "model": "DeepSeek-V4.1-Flash-1017 51% off",
@@ -1202,6 +1218,13 @@
           "Actions"
         ],
         [
+          "DeepSeek-V4.1-Flash-1214 51% off",
+          "1024k",
+          "$0.20 / $0.006 cached $0.098 / $0.0029 cached",
+          "$0.60 $0.294",
+          "View more"
+        ],
+        [
           "DeepSeek-V4.1-Flash-1017 51% off",
           "1024k",
           "$0.20 / $0.006 cached $0.098 / $0.0029 cached",
@@ -1289,6 +1312,13 @@
           "$ per 1M input tokens",
           "$ per 1M output tokens",
           "Actions"
+        ],
+        [
+          "DeepSeek-V4.1-Flash-1214 51% off",
+          "1024k",
+          "$0.20 / $0.006 cached $0.098 / $0.0029 cached",
+          "$0.60 $0.294",
+          "View more"
         ],
         [
           "DeepSeek-V4.1-Flash-1017 51% off",

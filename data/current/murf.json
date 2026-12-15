@@ -6,81 +6,521 @@
   "url": "https://murf.ai/pricing",
   "final_url": "https://murf.ai/pricing",
   "parser_version": 4,
-  "content_hash": "6a162ddf575b2d0410b0d9a1b5d01b7902e646f6c9674129ea8d97dd90566e4d",
-  "raw_hash": "119938d05d1055dc07c9c80315f71590237d1a9be2b7d84176355612fe6397d4",
-  "text_bytes": 4477,
+  "content_hash": "a741be3fee3081cb84e342ee9c65054694c7a249312a7979dc59b525abcfd81c",
+  "raw_hash": "669c6cd4274d9513151647194f9a4744e1e8061f74f2207aa06361f24c4765c9",
+  "text_bytes": 22320,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
   "plans": [
     {
-      "name": "No credit card required",
-      "price_raw": "$10",
-      "amount": 10.0,
+      "name": "Free",
+      "price_raw": "$0",
+      "amount": 0.0,
       "currency": "USD",
-      "period": null,
-      "features": [],
+      "period": "month",
+      "features": [
+        "10 Projects",
+        "10 minutes of Voice Generation",
+        "1 Editor",
+        "10 mins of Voice Generation",
+        "Everything in Business Plan (No Downloads)",
+        "No Commercial Rights"
+      ],
       "slot_prices": [
-        10.0
+        0.0
       ]
     },
     {
-      "name": "Text to Speech",
+      "name": "Creator",
+      "price_raw": "$19",
+      "amount": 19.0,
+      "currency": "USD",
+      "period": "month",
+      "features": [
+        "100 Projects",
+        "24 hrs/Year of Voice Generation",
+        "1 Editor",
+        "All 200+ Voices, Styles & Tonalities",
+        "Multi-Native Voices",
+        "Unlimited Downloads",
+        "Canva Integration",
+        "Commercial Rights"
+      ],
+      "slot_prices": [
+        19.0
+      ]
+    },
+    {
+      "name": "Business",
+      "price_raw": "$66",
+      "amount": 66.0,
+      "currency": "USD",
+      "period": "month",
+      "features": [
+        "500 Projects",
+        "96 hrs/Year of Voice Generation",
+        "1 Editor",
+        "Business License",
+        "Emphasis",
+        "Variability",
+        "Say It My Way",
+        "Powerpoint Integration",
+        "Audio to Text",
+        "Murf voices for windows apps"
+      ],
+      "slot_prices": [
+        66.0
+      ]
+    },
+    {
+      "name": "Free",
+      "price_raw": "Free",
+      "amount": 0.0,
+      "currency": null,
+      "period": "minute",
+      "features": [
+        "Automated dubbing",
+        "2 credits per minute per dub",
+        "Standard support",
+        "2 projects at a time"
+      ],
+      "slot_prices": []
+    },
+    {
+      "name": "Pay as you go",
       "price_raw": "$0.01",
       "amount": 0.01,
       "currency": "USD",
-      "period": null,
-      "features": [],
+      "period": "hour",
+      "features": [
+        "$0.01/1000 characters for TTS, $0.12/hour for STT",
+        "3 Instant voice clones",
+        "Buy what you need, when you need it",
+        "Purchased credit never expires",
+        "Up to 10 concurrent requests for TTS, Up to 150 concurrent requests for STT",
+        "Priority Support"
+      ],
       "slot_prices": [
         0.01
-      ]
-    },
-    {
-      "name": "Speech to Text",
-      "price_raw": "$0.12",
-      "amount": 0.12,
-      "currency": "USD",
-      "period": "hour",
-      "features": [],
-      "slot_prices": [
-        0.12
-      ]
-    },
-    {
-      "name": "Text to Speech",
-      "price_raw": "$0.03",
-      "amount": 0.03,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": [
-        0.03
-      ]
-    },
-    {
-      "name": "Voice Changer",
-      "price_raw": "$0.10",
-      "amount": 0.1,
-      "currency": "USD",
-      "period": "minute",
-      "features": [],
-      "slot_prices": [
-        0.1
-      ]
-    },
-    {
-      "name": "Translation",
-      "price_raw": "$0.02",
-      "amount": 0.02,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": [
-        0.02
       ]
     }
   ],
   "models": [],
-  "tables": [],
+  "tables": [
+    {
+      "caption": "Voices & Voice Controls: feature availability per plan",
+      "rows": [
+        [
+          "Feature",
+          "Creator",
+          "Business",
+          "Enterprise"
+        ],
+        [
+          "Projects",
+          "100",
+          "500",
+          "Custom"
+        ],
+        [
+          "No. of AI Voices",
+          "200+",
+          "200+",
+          "200+ & custom"
+        ],
+        [
+          "No. of Languages & Accents",
+          "30+",
+          "30+",
+          "30+ & custom"
+        ],
+        [
+          "Voice Styles & Tonalities About Voice Styles & Tonalities Find the right voice style and tonality for every project from our selection.",
+          "Unlimited",
+          "Unlimited",
+          "Custom"
+        ],
+        [
+          "Core Features & Functionalities About Core Features & Functionalities All Import Formats, Export Formats, Pause, Speed, Volume, Auto-ducking etc.,",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Change Pronunciations About Change Pronunciations Easily adjust pronunciations for precision and clarity.",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Emphasis About Emphasis Guide attention with emphasis by highlighting key terms.",
+          "—",
+          "",
+          ""
+        ],
+        [
+          "Variability About Variability Control expressiveness in the voiceover by generating multiple variations.",
+          "—",
+          "",
+          ""
+        ],
+        [
+          "Say It My Way About Say It My Way Make the voice speak exactly the way you want to.",
+          "—",
+          "",
+          ""
+        ],
+        [
+          "MultiNative Voices About MultiNative Voices Multi-native voices speak multiple languages natively, ensuring your content sounds authentic and natural across dif",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "caption": "Business Hub: feature availability per plan",
+      "rows": [
+        [
+          "Feature",
+          "Creator",
+          "Business",
+          "Enterprise"
+        ],
+        [
+          "Folders About Folders Stay organized with Folders. Group your projects together for a neat workspace.",
+          "Unlimited",
+          "Unlimited",
+          "Unlimited"
+        ],
+        [
+          "Sub-folders About Sub-folders Organize your work at a more granular level. Create a folder inside a folder at multiple levels.",
+          "Unlimited",
+          "Unlimited",
+          "Unlimited"
+        ],
+        [
+          "Pronunciation Library About Pronunciation Library Save, access and share custom pronunciations instantly.",
+          "Yes, only personal",
+          "Yes, only personal",
+          ""
+        ],
+        [
+          "Audio to Text About Audio to Text Quickly change Voiceover of your existing video or audio with ease.",
+          "—",
+          "",
+          ""
+        ],
+        [
+          "Deletion Recovery About Deletion Recovery Retrieve your deleted projects within 60 days",
+          "—",
+          "—",
+          "Yes (60 days)"
+        ],
+        [
+          "AI Translation About AI Translation Convert your scripts and voiceovers into multiple languages in minutes.",
+          "—",
+          "—",
+          ""
+        ],
+        [
+          "Custom Models About Custom Models Train our model with your Brand keywords, Technical terms, Pronunciations and Tonalities.",
+          "—",
+          "—",
+          "Add-on"
+        ],
+        [
+          "Custom Integrations About Custom Integrations Connect Murf seamlessly with your favorite tools and softwares. Contact us.",
+          "—",
+          "—",
+          "Add-on"
+        ],
+        [
+          "High-speed Renders",
+          "—",
+          "—",
+          ""
+        ]
+      ]
+    },
+    {
+      "caption": "Usage Limits: feature availability per plan",
+      "rows": [
+        [
+          "Feature",
+          "Creator",
+          "Business",
+          "Enterprise"
+        ],
+        [
+          "Maximum no. of Editor Seats About Maximum no. of Editor Seats Editors are paid roles linked to a workspace plan. Editors can create, edit, view, share & comment",
+          "1",
+          "1",
+          "Custom (5+)"
+        ],
+        [
+          "Maximum no. of Viewer Seats About Maximum no. of Viewer Seats Viewers are free users who can view, share & comment on the contents of workspace.",
+          "—",
+          "—",
+          "Unlimited"
+        ],
+        [
+          "No. of Downloads About No. of Downloads Download all your files, anytime, in all available formats without restrictions.",
+          "Unlimited",
+          "Unlimited",
+          "Unlimited"
+        ],
+        [
+          "Voice Generation Time About Voice Generation Time Voice generation time (VGT) is consumed whenever you convert a new text into a voiceover.",
+          "2 hours 24 hours",
+          "8 hours 96 hours",
+          "Unlimited"
+        ],
+        [
+          "Transcription Time About Transcription Time The credits used by Voice Changer tool to transcribe and convert pre-recorded audio files into any of Murf's voices.",
+          "—",
+          "4 hours 48 hours",
+          "Unlimited"
+        ],
+        [
+          "AI Translation Credits",
+          "—",
+          "—",
+          "Unlimited"
+        ],
+        [
+          "Export Formats",
+          "All",
+          "All",
+          "Custom"
+        ],
+        [
+          "Export Quality",
+          "Full HD",
+          "Full HD",
+          "Full HD, higher bitrate (Quality)"
+        ],
+        [
+          "Commercial Rights About Commercial Rights All paid plans offer commercial rights over the voiceovers generated in the Studio. Does not include broadcast rights.",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Business License About Business License Recommended for registered business for internal use or commercial purposes.",
+          "—",
+          "",
+          ""
+        ],
+        [
+          "Full Broadcasting Rights About Full Broadcasting Rights Broadcast rights grants permission to use the Murf's voiceovers in broadcasting channels like radio, tel",
+          "—",
+          "—",
+          "Add-on"
+        ]
+      ]
+    },
+    {
+      "caption": "Add-Ons & Integrations: feature availability per plan",
+      "rows": [
+        [
+          "Feature",
+          "Creator",
+          "Business",
+          "Enterprise"
+        ],
+        [
+          "Royalty free Stock Media About Royalty free Stock Media 8000+ Licensed/Royalty-free Soundtracks.",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Embed Code About Embed Code Publish your video and audio content created on Murf directly onto your website in just a few simple steps.",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Canva About Canva Create Murf's AI voiceovers on Canva, in just few clicks. Requires canva paid subscription",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Powerpoint Plugin",
+          "—",
+          "",
+          ""
+        ],
+        [
+          "Google-Slides About Google-Slides Create AI voiceovers for your presentation on Google slides.",
+          "—",
+          "",
+          ""
+        ],
+        [
+          "Murf Voices for Windows Apps About Murf Voices for Windows Apps Access Murf voices on a plethora of Windows applications in just a few steps.",
+          "—",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "caption": "Account Management: feature availability per plan",
+      "rows": [
+        [
+          "Feature",
+          "Creator",
+          "Business",
+          "Enterprise"
+        ],
+        [
+          "Shareable link About Shareable link Share access to your projects instantly with a simple link",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Share Projects About Share Projects Invite your team into your project to collaborate and get feedback.",
+          "—",
+          "—",
+          ""
+        ],
+        [
+          "Access Control About Access Control Control editing and viewing permissions at a workspace level.",
+          "—",
+          "—",
+          "Advanced"
+        ],
+        [
+          "Unlimited Viewers About Unlimited Viewers Bring everyone on board, from internal teams to external clients.",
+          "—",
+          "—",
+          ""
+        ],
+        [
+          "Private Folders & Projects About Private Folders & Projects Keep sensitive projects under wraps with private folders.",
+          "—",
+          "—",
+          ""
+        ]
+      ]
+    },
+    {
+      "caption": "Security & Compliance: feature availability per plan",
+      "rows": [
+        [
+          "Feature",
+          "Creator",
+          "Business",
+          "Enterprise"
+        ],
+        [
+          "Data Privacy",
+          "",
+          "",
+          ""
+        ],
+        [
+          "GDPR/SOC2",
+          "",
+          "",
+          ""
+        ],
+        [
+          "EU Compliance About EU Compliance Fully compliant for European companies without extra paperwork.",
+          "",
+          "",
+          ""
+        ],
+        [
+          "SSO",
+          "—",
+          "—",
+          ""
+        ],
+        [
+          "Access Logs About Access Logs Transparent and detailed logs on request.",
+          "—",
+          "—",
+          ""
+        ],
+        [
+          "Custom Contract/MSA",
+          "—",
+          "—",
+          ""
+        ],
+        [
+          "Security Review",
+          "—",
+          "—",
+          ""
+        ]
+      ]
+    },
+    {
+      "caption": "Support: feature availability per plan",
+      "rows": [
+        [
+          "Feature",
+          "Creator",
+          "Business",
+          "Enterprise"
+        ],
+        [
+          "Email & Chat Support",
+          "",
+          "Priority Support",
+          "Priority Support"
+        ],
+        [
+          "Access to AI Voice Specialist About Access to AI Voice Specialist Personalized assistance from our AI voice specialists for your unique use cases.",
+          "—",
+          "—",
+          ""
+        ],
+        [
+          "Dedicated Customer Success Manager About Dedicated Customer Success Manager Dedicated customer success manager to guide you every step of the way.",
+          "—",
+          "—",
+          ""
+        ],
+        [
+          "Dedicated Account Manager",
+          "—",
+          "—",
+          ""
+        ],
+        [
+          "Tailored Onboarding About Tailored Onboarding Personalized onboarding to get you up and running effortlessly.",
+          "—",
+          "—",
+          ""
+        ],
+        [
+          "Success Planning About Success Planning Create a success plan with your CSM so that Murf can help achieve your business goals.",
+          "—",
+          "—",
+          "Twice a year"
+        ],
+        [
+          "Value Reviews About Value Reviews Periodic review of success plan to maximize the value that you are getting from Murf.",
+          "—",
+          "—",
+          "Four Times a year"
+        ],
+        [
+          "Murf Academy & Help centre",
+          "",
+          "",
+          ""
+        ]
+      ]
+    }
+  ],
   "extract_errors": []
 }

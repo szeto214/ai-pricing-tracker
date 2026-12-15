@@ -6,9 +6,9 @@
   "url": "https://platform.openai.com/docs/pricing",
   "final_url": "https://developers.openai.com/api/docs/pricing",
   "parser_version": 4,
-  "content_hash": "61cf2640dae50cd74b9107943dfaedba98ab7a0ae69080e8fcc0e0d2a5cc03d4",
-  "raw_hash": "a114737789a34e2a72035de4a0c20ce2fb63bdd736d5615c79fe07e713f5580d",
-  "text_bytes": 6885,
+  "content_hash": "ad882830db54b9ab22741732e72293d76654e353e1314433bb3686b5dcdc6a80",
+  "raw_hash": "c942cad697170b0351d4b1448a0852bc46217dc7da94755a142f827665e9ac99",
+  "text_bytes": 6981,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -156,6 +156,18 @@
       "features": [],
       "slot_prices": [
         0.017
+      ]
+    },
+    {
+      "name": "gpt-audio-1.5",
+      "price_raw": "$32.00",
+      "amount": 32.0,
+      "currency": "USD",
+      "period": null,
+      "features": [],
+      "slot_prices": [
+        32.0,
+        64.0
       ]
     },
     {
@@ -571,7 +583,7 @@
       "key": "text#4",
       "model": "Text",
       "prices": {
-        "details": {
+        "modality": {
           "raw": "$2.50",
           "amount": 2.5
         },
@@ -790,14 +802,16 @@
       "rows": [
         [
           "Model",
-          "Details",
-          "Input",
-          "Output",
+          "Use case",
+          "Audio input",
+          "Text input",
+          "Text output",
           "Estimated cost"
         ],
         [
           "gpt-realtime-translate",
           "Live translation",
+          "-",
           "-",
           "-",
           "$0.034 / minute"
@@ -807,7 +821,20 @@
           "Live transcription",
           "-",
           "-",
+          "-",
           "$0.017 / minute"
+        ]
+      ]
+    },
+    {
+      "caption": "",
+      "rows": [
+        [
+          "Model",
+          "Modality",
+          "Input",
+          "Output",
+          "Estimated cost"
         ],
         [
           "gpt-audio-1.5",

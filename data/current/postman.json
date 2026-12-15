@@ -6,9 +6,9 @@
   "url": "https://www.postman.com/pricing/",
   "final_url": "https://www.postman.com/pricing/",
   "parser_version": 4,
-  "content_hash": "0e4526b651f8199a118333ac31a340f4df1a42d11a2a51c58500d2828acc1574",
-  "raw_hash": "191cf2879f23d3edf267f354c4d2d4ddb1495ab26084ce17a26eacbfd1250a49",
-  "text_bytes": 23934,
+  "content_hash": "e98b8e781520cd3e1dc2d21e8a3624d2faeb5ace9073fe6e0b613282c94fd152",
+  "raw_hash": "0114bc3d8ebe92edfccd9537a966293513f4c0a18803c3a2afe80965f6fafe84",
+  "text_bytes": 24988,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -126,17 +126,6 @@
       ]
     },
     {
-      "name": "Postman AI",
-      "price_raw": "$0.035",
-      "amount": 0.035,
-      "currency": "USD",
-      "period": "user",
-      "features": [],
-      "slot_prices": [
-        0.035
-      ]
-    },
-    {
       "name": "Simple Security",
       "price_raw": "$6",
       "amount": 6.0,
@@ -149,6 +138,22 @@
       ],
       "slot_prices": [
         6.0
+      ]
+    },
+    {
+      "name": "Postman Credit Units (PCU)",
+      "price_raw": "$1",
+      "amount": 1.0,
+      "currency": "USD",
+      "period": null,
+      "features": [
+        "1 PCU = $1, the same price for people and agents",
+        "Local work is always free",
+        "Bought ad hoc, as you need them, with no subscription",
+        "PCU expire after 1 year"
+      ],
+      "slot_prices": [
+        1.0
       ]
     }
   ],
@@ -310,6 +315,20 @@
           "",
           "",
           ""
+        ],
+        [
+          "Hosted mock servers New",
+          "0.0002 PCU / call",
+          "0.0002 PCU / call",
+          "0.0002 PCU / call",
+          "0.0002 PCU / call"
+        ],
+        [
+          "Deployed Simulations New",
+          "0.0005 PCU / call",
+          "0.0005 PCU / call",
+          "0.0005 PCU / call",
+          "0.0005 PCU / call"
         ],
         [
           "Unlimited manual Flows",
@@ -737,20 +756,6 @@
           "",
           "",
           ""
-        ],
-        [
-          "Data residency (EU-only)",
-          "",
-          "",
-          "",
-          ""
-        ],
-        [
-          "Domain Verification",
-          "",
-          "",
-          "",
-          ""
         ]
       ]
     },
@@ -866,6 +871,20 @@
           "",
           "",
           ""
+        ],
+        [
+          "Hosted mock servers New",
+          "0.0002 PCU / call",
+          "0.0002 PCU / call",
+          "0.0002 PCU / call",
+          "0.0002 PCU / call"
+        ],
+        [
+          "Deployed Simulations New",
+          "0.0005 PCU / call",
+          "0.0005 PCU / call",
+          "0.0005 PCU / call",
+          "0.0005 PCU / call"
         ],
         [
           "Unlimited manual Flows",
@@ -1740,6 +1759,14 @@
           ""
         ],
         [
+          "Hosted mock servers New",
+          "0.0002 PCU / call"
+        ],
+        [
+          "Deployed Simulations New",
+          "0.0005 PCU / call"
+        ],
+        [
           "Unlimited manual Flows",
           ""
         ],
@@ -1977,12 +2004,6 @@
         ],
         [
           "Manage roles"
-        ],
-        [
-          "Team-level roles"
-        ],
-        [
-          "Workspace-level roles"
         ]
       ]
     },
@@ -2054,6 +2075,14 @@
         [
           "Mock Servers",
           ""
+        ],
+        [
+          "Hosted mock servers New",
+          "0.0002 PCU / call"
+        ],
+        [
+          "Deployed Simulations New",
+          "0.0005 PCU / call"
         ],
         [
           "Unlimited manual Flows",
@@ -2293,12 +2322,6 @@
         ],
         [
           "Manage roles"
-        ],
-        [
-          "Team-level roles"
-        ],
-        [
-          "Workspace-level roles"
         ]
       ]
     },
@@ -2370,6 +2393,14 @@
         [
           "Mock Servers",
           ""
+        ],
+        [
+          "Hosted mock servers New",
+          "0.0002 PCU / call"
+        ],
+        [
+          "Deployed Simulations New",
+          "0.0005 PCU / call"
         ],
         [
           "Unlimited manual Flows",
@@ -2609,12 +2640,6 @@
         ],
         [
           "Manage roles"
-        ],
-        [
-          "Team-level roles"
-        ],
-        [
-          "Workspace-level roles"
         ]
       ]
     },
@@ -2686,6 +2711,14 @@
         [
           "Mock Servers",
           ""
+        ],
+        [
+          "Hosted mock servers New",
+          "0.0002 PCU / call"
+        ],
+        [
+          "Deployed Simulations New",
+          "0.0005 PCU / call"
         ],
         [
           "Unlimited manual Flows",
@@ -2925,12 +2958,6 @@
         ],
         [
           "Manage roles"
-        ],
-        [
-          "Team-level roles"
-        ],
-        [
-          "Workspace-level roles"
         ]
       ]
     }

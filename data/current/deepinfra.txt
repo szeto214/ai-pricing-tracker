@@ -32,6 +32,14 @@ Context
 $ per 1M input tokens
 $ per 1M output tokens
 Actions
+DeepSeek-V4.1-Flash-1214
+51% off
+1024k
+$0.20 / $0.006 cached
+$0.098 / $0.0029 cached
+$0.60
+$0.294
+View more
 DeepSeek-V4.1-Flash-1017
 51% off
 1024k
@@ -101,6 +109,14 @@ Context
 $ per 1M input tokens
 $ per 1M output tokens
 Actions
+DeepSeek-V4.1-Flash-1214
+51% off
+1024k
+$0.20 / $0.006 cached
+$0.098 / $0.0029 cached
+$0.60
+$0.294
+View more
 DeepSeek-V4.1-Flash-1017
 51% off
 1024k
@@ -1028,26 +1044,14 @@ Developed by Black Forest Labs, Flux is a family of state-of-the-art image gener
 Model
 $ per image
 Actions
-FLUX-2-dev
-$0.01 x (w / 1024) x (h / 1024) x (iters / 28)
-View more
 FLUX-2-klein-9b
 $0.015 x (w / 1024) x (h / 1024)
-View more
-FLUX-2-klein-4b
-$0.014 x (w / 1024) x (h / 1024)
 View more
 FLUX-2-max
 $0.07
 View more
 FLUX-2-pro
 $0.015
-View more
-FLUX-1-dev
-$0.009 x (w / 1024) x (h / 1024) x (iters / 25)
-View more
-FLUX-1-schnell
-$0.0005 x (w / 1024) x (h / 1024) x iters
 View more
 FLUX-1.1-pro
 $0.04
@@ -1055,26 +1059,14 @@ View more
 Model
 $ per image
 Actions
-FLUX-2-dev
-$0.01 x (w / 1024) x (h / 1024) x (iters / 28)
-View more
 FLUX-2-klein-9b
 $0.015 x (w / 1024) x (h / 1024)
-View more
-FLUX-2-klein-4b
-$0.014 x (w / 1024) x (h / 1024)
 View more
 FLUX-2-max
 $0.07
 View more
 FLUX-2-pro
 $0.015
-View more
-FLUX-1-dev
-$0.009 x (w / 1024) x (h / 1024) x (iters / 25)
-View more
-FLUX-1-schnell
-$0.0005 x (w / 1024) x (h / 1024) x iters
 View more
 FLUX-1.1-pro
 $0.04
@@ -1230,6 +1222,9 @@ Trust Center
 Status
 DeepGPT
 Latest Models
+deepseek-ai
+/
+DeepSeek-V4.1-Flash-1214
 nace-ai
 /
 drex-max-v2
@@ -1242,25 +1237,22 @@ Qwen4-35B-A3B
 inclusionAI
 /
 Ming-Image-0.2-Design
-Lightricks
-/
-LTX-Shot-Edit
 Featured Models
-deepseek-ai
-/
-DeepSeek-V4-Pro
-moonshotai
-/
-Kimi-K2.6
-nvidia
-/
-NVIDIA-Nemotron-3-Super-120B-A12B
 google
 /
 gemma-4-31B-it
-tencent
+nvidia
 /
-Hy4-flash
+NVIDIA-Nemotron-3-Super-120B-A12B
+deepseek-ai
+/
+DeepSeek-V3.2
+deepseek-ai
+/
+DeepSeek-V4.1-Flash
+Qwen
+/
+Qwen3.6-35B-A3B
 © 2026 DeepInfra. All rights reserved.
 Privacy Policy
 Terms of Service

@@ -6,9 +6,9 @@
   "url": "https://neon.com/pricing",
   "final_url": "https://neon.com/pricing",
   "parser_version": 4,
-  "content_hash": "dd22556a3268665f47a5595a3fd9c8119088cd0ed6ac3bcacf136fee7ab1a62c",
-  "raw_hash": "b96c243374ccff774d4c81dcf5ecc53c915327c13ff10af0e94531a005f071d1",
-  "text_bytes": 24602,
+  "content_hash": "4d00d78f2e4ddb083e74e23053b63fd11ce25bc866ef6d07eb2c6ebecd873a22",
+  "raw_hash": "22aceb6860513195fd3f52426697776fbec6400dd068d999988253809f157494",
+  "text_bytes": 36109,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -26,8 +26,8 @@
     },
     {
       "name": "Launch",
-      "price_raw": "$ 15",
-      "amount": 15.0,
+      "price_raw": "$ 16",
+      "amount": 16.0,
       "currency": "USD",
       "period": "month",
       "features": [
@@ -44,13 +44,13 @@
         "Realtime (Beta)"
       ],
       "slot_prices": [
-        15.0
+        16.0
       ]
     },
     {
       "name": "Scale",
-      "price_raw": "$ 701",
-      "amount": 701.0,
+      "price_raw": "$ 932",
+      "amount": 932.0,
       "currency": "USD",
       "period": "month",
       "features": [
@@ -67,7 +67,7 @@
         "Realtime (Beta)"
       ],
       "slot_prices": [
-        701.0
+        932.0
       ]
     },
     {
@@ -79,6 +79,156 @@
       "features": [],
       "slot_prices": [
         100.0
+      ]
+    },
+    {
+      "name": "Side project or MVP",
+      "price_raw": "$16",
+      "amount": 16.0,
+      "currency": "USD",
+      "period": "month",
+      "features": [],
+      "slot_prices": [
+        16.0
+      ]
+    },
+    {
+      "name": "SaaS with paying users",
+      "price_raw": "$26",
+      "amount": 26.0,
+      "currency": "USD",
+      "period": "month",
+      "features": [],
+      "slot_prices": [
+        26.0
+      ]
+    },
+    {
+      "name": "Medium load",
+      "price_raw": "$94",
+      "amount": 94.0,
+      "currency": "USD",
+      "period": "user",
+      "features": [],
+      "slot_prices": [
+        94.0
+      ]
+    },
+    {
+      "name": "Production SaaS at scale",
+      "price_raw": "$577",
+      "amount": 577.0,
+      "currency": "USD",
+      "period": "month",
+      "features": [],
+      "slot_prices": [
+        577.0
+      ]
+    },
+    {
+      "name": "High-traffic platform",
+      "price_raw": "$2,024",
+      "amount": 2024.0,
+      "currency": "USD",
+      "period": "month",
+      "features": [],
+      "slot_prices": [
+        2024.0
+      ]
+    },
+    {
+      "name": "Lakebase Postgres",
+      "price_raw": "$15.19",
+      "amount": 15.19,
+      "currency": "USD",
+      "period": null,
+      "features": [],
+      "slot_prices": [
+        15.19,
+        21.89,
+        79.82,
+        493.0,
+        1682.0
+      ]
+    },
+    {
+      "name": "Lakebase Postgres",
+      "price_raw": "$15.19",
+      "amount": 15.19,
+      "currency": "USD",
+      "period": "month",
+      "features": [],
+      "slot_prices": [
+        15.19,
+        21.89,
+        79.82,
+        493.0,
+        1682.0
+      ]
+    },
+    {
+      "name": "Object Storage",
+      "price_raw": "$0.05",
+      "amount": 0.05,
+      "currency": "USD",
+      "period": null,
+      "features": [],
+      "slot_prices": [
+        0.05,
+        0.58,
+        1.15,
+        23.0,
+        69.0
+      ]
+    },
+    {
+      "name": "Functions",
+      "price_raw": "$0.39",
+      "amount": 0.39,
+      "currency": "USD",
+      "period": null,
+      "features": [],
+      "slot_prices": [
+        0.39,
+        3.9,
+        12.96,
+        38.99,
+        227.92
+      ]
+    },
+    {
+      "name": "Egress beyond 500 GB",
+      "price_raw": "$0",
+      "amount": 0.0,
+      "currency": "USD",
+      "period": null,
+      "features": [],
+      "slot_prices": [
+        0.0,
+        22.5,
+        45.0
+      ]
+    },
+    {
+      "name": "Total on Launch",
+      "price_raw": "$16",
+      "amount": 16.0,
+      "currency": "USD",
+      "period": "month",
+      "features": [],
+      "slot_prices": [
+        16.0
+      ]
+    },
+    {
+      "name": "Total on Scale",
+      "price_raw": "$180",
+      "amount": 180.0,
+      "currency": "USD",
+      "period": "month",
+      "features": [],
+      "slot_prices": [
+        180.0
       ]
     },
     {
@@ -159,7 +309,270 @@
       ]
     }
   ],
-  "models": [],
-  "tables": [],
+  "models": [
+    {
+      "key": "lakebase postgres compute + storage|k6",
+      "model": "Lakebase Postgres Compute + storage",
+      "prices": {
+        "kolom 2": {
+          "raw": "$15.19",
+          "amount": 15.19
+        },
+        "kolom 3": {
+          "raw": "$21.89",
+          "amount": 21.89
+        },
+        "kolom 4": {
+          "raw": "$79.82",
+          "amount": 79.82
+        },
+        "kolom 5": {
+          "raw": "$493",
+          "amount": 493.0
+        },
+        "kolom 6": {
+          "raw": "$1,682",
+          "amount": 1682.0
+        }
+      },
+      "currency": "USD",
+      "unit": ""
+    },
+    {
+      "key": "branches|k6",
+      "model": "Branches",
+      "prices": {
+        "kolom 2": {
+          "raw": "$0",
+          "amount": 0.0
+        },
+        "kolom 3": {
+          "raw": "$0",
+          "amount": 0.0
+        },
+        "kolom 4": {
+          "raw": "$0",
+          "amount": 0.0
+        },
+        "kolom 5": {
+          "raw": "$0",
+          "amount": 0.0
+        },
+        "kolom 6": {
+          "raw": "$0",
+          "amount": 0.0
+        }
+      },
+      "currency": "USD",
+      "unit": ""
+    },
+    {
+      "key": "object storage|k6",
+      "model": "Object Storage",
+      "prices": {
+        "kolom 2": {
+          "raw": "$0.05",
+          "amount": 0.05
+        },
+        "kolom 3": {
+          "raw": "$0.58",
+          "amount": 0.58
+        },
+        "kolom 4": {
+          "raw": "$1.15",
+          "amount": 1.15
+        },
+        "kolom 5": {
+          "raw": "$23",
+          "amount": 23.0
+        },
+        "kolom 6": {
+          "raw": "$69",
+          "amount": 69.0
+        }
+      },
+      "currency": "USD",
+      "unit": ""
+    },
+    {
+      "key": "functions|k6",
+      "model": "Functions",
+      "prices": {
+        "kolom 2": {
+          "raw": "$0.39",
+          "amount": 0.39
+        },
+        "kolom 3": {
+          "raw": "$3.90",
+          "amount": 3.9
+        },
+        "kolom 4": {
+          "raw": "$12.96",
+          "amount": 12.96
+        },
+        "kolom 5": {
+          "raw": "$38.99",
+          "amount": 38.99
+        },
+        "kolom 6": {
+          "raw": "$227.92",
+          "amount": 227.92
+        }
+      },
+      "currency": "USD",
+      "unit": ""
+    },
+    {
+      "key": "egress beyond 500 gb per project|k6",
+      "model": "Egress beyond 500 GB Per project",
+      "prices": {
+        "kolom 2": {
+          "raw": "$0",
+          "amount": 0.0
+        },
+        "kolom 3": {
+          "raw": "$0",
+          "amount": 0.0
+        },
+        "kolom 4": {
+          "raw": "$0",
+          "amount": 0.0
+        },
+        "kolom 5": {
+          "raw": "$22.50",
+          "amount": 22.5
+        },
+        "kolom 6": {
+          "raw": "$45",
+          "amount": 45.0
+        }
+      },
+      "currency": "USD",
+      "unit": ""
+    },
+    {
+      "key": "total on launch|k6",
+      "model": "Total on Launch",
+      "prices": {
+        "kolom 2": {
+          "raw": "$16",
+          "amount": 16.0
+        },
+        "kolom 3": {
+          "raw": "$26",
+          "amount": 26.0
+        },
+        "kolom 4": {
+          "raw": "$94",
+          "amount": 94.0
+        },
+        "kolom 5": {
+          "raw": "$577",
+          "amount": 577.0
+        }
+      },
+      "currency": "USD",
+      "unit": ""
+    },
+    {
+      "key": "total on scale *|k6",
+      "model": "Total on Scale *",
+      "prices": {
+        "kolom 4": {
+          "raw": "$180",
+          "amount": 180.0
+        },
+        "kolom 5": {
+          "raw": "$932",
+          "amount": 932.0
+        },
+        "kolom 6": {
+          "raw": "$2,024",
+          "amount": 2024.0
+        }
+      },
+      "currency": "USD",
+      "unit": ""
+    }
+  ],
+  "tables": [
+    {
+      "caption": "",
+      "rows": [
+        [
+          "Monthly cost",
+          "Side project or MVP Low load",
+          "SaaS with paying users Intermittent load",
+          "AI agent app, a backend per user Medium load",
+          "Production SaaS at scale High load",
+          "High-traffic platform XL load"
+        ],
+        [
+          "Lakebase Postgres Compute + storage",
+          "$15.19",
+          "$21.89",
+          "$79.82",
+          "$493",
+          "$1,682"
+        ],
+        [
+          "Managed Better Auth",
+          "Included",
+          "Included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Branches",
+          "$0",
+          "$0",
+          "$0",
+          "$0",
+          "$0"
+        ],
+        [
+          "Object Storage",
+          "$0.05",
+          "$0.58",
+          "$1.15",
+          "$23",
+          "$69"
+        ],
+        [
+          "Functions",
+          "$0.39",
+          "$3.90",
+          "$12.96",
+          "$38.99",
+          "$227.92"
+        ],
+        [
+          "Egress beyond 500 GB Per project",
+          "$0",
+          "$0",
+          "$0",
+          "$22.50",
+          "$45"
+        ],
+        [
+          "Total on Launch",
+          "$16 /mo",
+          "$26 /mo",
+          "$94 /mo",
+          "$577 /mo",
+          "—"
+        ],
+        [
+          "Total on Scale *",
+          "—",
+          "—",
+          "$180 /mo",
+          "$932 /mo",
+          "$2,024 /mo"
+        ]
+      ]
+    }
+  ],
   "extract_errors": []
 }

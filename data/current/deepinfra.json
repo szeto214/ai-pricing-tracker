@@ -6,9 +6,9 @@
   "url": "https://deepinfra.com/pricing",
   "final_url": "https://deepinfra.com/pricing",
   "parser_version": 4,
-  "content_hash": "6923aab9df0cb1599612319766bf9c1826111c9b2ee3b5c4fd517482ed8416cc",
-  "raw_hash": "c3b31b056b2d945f3ad7628854b08e7aa26006381b3b54a57b66edc8a3a554df",
-  "text_bytes": 17967,
+  "content_hash": "40a7207844582498e2a919baacc257d0f2758fb635e0083a35500ffbecd60ec1",
+  "raw_hash": "0eccc6ce6ff098b2cc65a8c1f7043f2df032d4b5111a36780bad3037243c843b",
+  "text_bytes": 18093,
   "currency_hints": [],
   "extractor": "jsonld",
   "confidence": "medium",
@@ -992,6 +992,22 @@
         "$ per 1m output tokens": {
           "raw": "$0.10",
           "amount": 0.1
+        }
+      },
+      "currency": "USD",
+      "unit": "per 1m input tokens"
+    },
+    {
+      "key": "nvidia-nemotron-3.5-decision-8b-nvfp4",
+      "model": "NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+      "prices": {
+        "$ per 1m input tokens": {
+          "raw": "$0.042",
+          "amount": 0.042
+        },
+        "$ per 1m output tokens": {
+          "raw": "$0.00",
+          "amount": 0.0
         }
       },
       "currency": "USD",
@@ -2222,6 +2238,13 @@
           "Actions"
         ],
         [
+          "NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+          "128k",
+          "$0.042",
+          "$0.00",
+          "View more"
+        ],
+        [
           "NVIDIA-Nemotron-3.5-Lightning",
           "256k",
           "$0.06 / $0.03 cached",
@@ -2260,6 +2283,13 @@
           "$ per 1M input tokens",
           "$ per 1M output tokens",
           "Actions"
+        ],
+        [
+          "NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+          "128k",
+          "$0.042",
+          "$0.00",
+          "View more"
         ],
         [
           "NVIDIA-Nemotron-3.5-Lightning",

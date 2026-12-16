@@ -6,9 +6,9 @@
   "url": "https://mailchimp.com/pricing/",
   "final_url": "https://mailchimp.com/pricing/marketing/",
   "parser_version": 4,
-  "content_hash": "d410616e24458ed575c67e72f84aba1d1fd3ee50cff939fd8076b6c80e30b0e6",
-  "raw_hash": "e9d1ca112bd39ea60c06980315315dbc9a885aedf0df85dc40db9424744b4f90",
-  "text_bytes": 23537,
+  "content_hash": "c3d00232cf70c3c4632d12cc59205a16bd113aaf317212cb328beee005884730",
+  "raw_hash": "e96be1f5d173b9d82e6a77cb5a8cb343151c99f8a7eccbefdba4e4188583b104",
+  "text_bytes": 23608,
   "currency_hints": [
     "AUD",
     "BRL",
@@ -30,62 +30,44 @@
     "€",
     "₹"
   ],
-  "extractor": "dom",
+  "extractor": "jsonld",
   "confidence": "medium",
   "plans": [
     {
-      "name": "Premium",
-      "price_raw": "Free",
-      "amount": 0.0,
-      "currency": null,
-      "period": null,
-      "features": [
-        "Premium",
-        "Standard",
-        "Essentials",
-        "Free"
-      ],
-      "slot_prices": []
-    },
-    {
-      "name": "Free for 14 days",
-      "price_raw": "Free",
-      "amount": 0.0,
-      "currency": null,
-      "period": "month",
-      "features": [],
-      "slot_prices": []
-    },
-    {
-      "name": "Free",
-      "price_raw": "$ 0",
-      "amount": 0.0,
+      "name": "Mailchimp Standard",
+      "price_raw": "20",
+      "amount": 20.0,
       "currency": "USD",
-      "period": "month",
-      "features": [],
-      "slot_prices": [
-        0.0
-      ]
-    },
-    {
-      "name": "Free",
-      "price_raw": "Free",
-      "amount": 0.0,
-      "currency": null,
       "period": null,
       "features": [],
       "slot_prices": []
     },
     {
-      "name": "Customer Success Management",
-      "price_raw": "$299",
-      "amount": 299.0,
+      "name": "Mailchimp Premium",
+      "price_raw": "350",
+      "amount": 350.0,
       "currency": "USD",
-      "period": "month",
+      "period": null,
       "features": [],
-      "slot_prices": [
-        299.0
-      ]
+      "slot_prices": []
+    },
+    {
+      "name": "Mailchimp Free",
+      "price_raw": "0",
+      "amount": 0.0,
+      "currency": "USD",
+      "period": null,
+      "features": [],
+      "slot_prices": []
+    },
+    {
+      "name": "Mailchimp Essentials",
+      "price_raw": "13",
+      "amount": 13.0,
+      "currency": "USD",
+      "period": null,
+      "features": [],
+      "slot_prices": []
     }
   ],
   "models": [],
@@ -166,6 +148,13 @@
         ],
         [
           "Enterprise SSO New!",
+          "Included",
+          "Not included",
+          "Not included",
+          "Not included"
+        ],
+        [
+          "SCIM Provisioning New!",
           "Included",
           "Not included",
           "Not included",

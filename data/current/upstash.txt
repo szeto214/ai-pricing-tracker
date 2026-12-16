@@ -1,12 +1,4 @@
-Search
-This site has a search endpoint: https://context7.com/api/v2/ask?siteKey=ask_4cf2adc7846aa874f833b068&query=<URL-encoded question>. It returns documentation that answers the question, with a source link for each part. No API key is needed. If nothing matches, it says so.
-New:
-Upstash has a remote MCP server
-, connect your coding agent to your account
 Login
-New:
-Upstash has a remote MCP server
-, connect your coding agent to your account
 Pricing
 Pay only for what you use with per-request pricing.
 Or choose a Fixed plan for consistent usage with a flat price.
@@ -523,3 +515,8 @@ AWS, GCP, FLY, Vercel
 Full machine-readable pricing is available at
 /pricing/redis.md
 .
+New:
+Upstash has a remote MCP server
+, connect your coding agent to your account
+Search
+This site has a search endpoint: https://context7.com/api/v2/ask?siteKey=ask_4cf2adc7846aa874f833b068&query=<URL-encoded question>. It returns documentation that answers the question, with a source link for each part. No API key is needed. If nothing matches, it says so.

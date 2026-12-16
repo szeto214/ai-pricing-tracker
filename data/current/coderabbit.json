@@ -6,9 +6,9 @@
   "url": "https://www.coderabbit.ai/pricing",
   "final_url": "https://www.coderabbit.ai/pricing",
   "parser_version": 4,
-  "content_hash": "a0cb2b191c600e2ce1b33603017b459d14bd88f5ab4ea4f1f5b26cb663d7f510",
-  "raw_hash": "161c4e1a19dd8204713c1be94f9e0e3ec57b86c2462860ce2733e90961340658",
-  "text_bytes": 17917,
+  "content_hash": "2ca141036b9ff40ff212260cba0190c2b6cb037aa7a096358ca359d453193c08",
+  "raw_hash": "6bbd3b1bee94d294d3f3f5902a7392be3e9bc637acf2dc0ffc37ff4f9824b5e5",
+  "text_bytes": 17921,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -161,7 +161,7 @@
           "Included"
         ],
         [
-          "Triage Rules Automatically merge ready PRs, close stale ones, and send Slack reminders",
+          "PR Automations Automatically merge ready PRs, close stale ones, and send Slack reminders",
           "Included",
           "Included",
           "Included"

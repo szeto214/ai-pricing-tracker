@@ -6,9 +6,9 @@
   "url": "https://www.baseten.co/pricing/",
   "final_url": "https://www.baseten.co/pricing/",
   "parser_version": 4,
-  "content_hash": "14925a99415aa0cd26896713749c9759fe8c9a7d0aa3fba7a851f9031403de85",
-  "raw_hash": "f1bca7fb1bb415ee25002d92a26bfc56b044bc2fe7da56a2726185165c17f6dd",
-  "text_bytes": 4044,
+  "content_hash": "2d7bc74d757a1c4be0de484f94ec3728bddfe7a0369dee993be24c896fe5b2bd",
+  "raw_hash": "5e74aa587d29a7bdb35dc38b92a32707b1ecdae68fdc0c4b73393ab6023b0984",
+  "text_bytes": 3976,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "low",
@@ -247,6 +247,26 @@
       "unit": ""
     },
     {
+      "key": "deepseek v4.1 flash 1214",
+      "model": "DeepSeek V4.1 Flash 1214",
+      "prices": {
+        "input": {
+          "raw": "$0.30",
+          "amount": 0.3
+        },
+        "cache input": {
+          "raw": "$0.007",
+          "amount": 0.007
+        },
+        "output": {
+          "raw": "$1.20",
+          "amount": 1.2
+        }
+      },
+      "currency": "USD",
+      "unit": ""
+    },
+    {
       "key": "deepseek v4.1 flash 1017 fast",
       "model": "DeepSeek V4.1 Flash 1017 Fast",
       "prices": {
@@ -261,26 +281,6 @@
         "output": {
           "raw": "$2.40",
           "amount": 2.4
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "deepseek-v4.1-flash-1214",
-      "model": "DeepSeek-V4.1-Flash-1214",
-      "prices": {
-        "input": {
-          "raw": "$0.30",
-          "amount": 0.3
-        },
-        "cache input": {
-          "raw": "$0.007",
-          "amount": 0.007
-        },
-        "output": {
-          "raw": "$1.20",
-          "amount": 1.2
         }
       },
       "currency": "USD",
@@ -467,12 +467,12 @@
       "model": "L4",
       "prices": {
         "per minute": {
-          "raw": "$0.01414",
-          "amount": 0.01414
+          "raw": "$0.02833",
+          "amount": 0.02833
         },
         "approx / hour": {
-          "raw": "$0.8484",
-          "amount": 0.8484
+          "raw": "$1.70",
+          "amount": 1.7
         }
       },
       "currency": "USD",
@@ -489,22 +489,6 @@
         "approx / hour": {
           "raw": "$1.2072",
           "amount": 1.2072
-        }
-      },
-      "currency": "USD",
-      "unit": "per minute"
-    },
-    {
-      "key": "a100",
-      "model": "A100",
-      "prices": {
-        "per minute": {
-          "raw": "$0.06667",
-          "amount": 0.06667
-        },
-        "approx / hour": {
-          "raw": "$4.00",
-          "amount": 4.0
         }
       },
       "currency": "USD",
@@ -547,12 +531,12 @@
       "model": "RTX-PRO-6000",
       "prices": {
         "per minute": {
-          "raw": "$0.06667",
-          "amount": 0.06667
+          "raw": "$0.08333",
+          "amount": 0.08333
         },
         "approx / hour": {
-          "raw": "$4.00",
-          "amount": 4.0
+          "raw": "$5.00",
+          "amount": 5.0
         }
       },
       "currency": "USD",
@@ -575,104 +559,40 @@
       "unit": "per minute"
     },
     {
-      "key": "1x2",
-      "model": "1x2",
+      "key": "b300",
+      "model": "B300",
       "prices": {
         "per minute": {
-          "raw": "$0.00058",
-          "amount": 0.00058
+          "raw": "$0.25",
+          "amount": 0.25
         },
         "approx / hour": {
-          "raw": "$0.0348",
-          "amount": 0.0348
+          "raw": "$15.00",
+          "amount": 15.0
         }
       },
       "currency": "USD",
       "unit": "per minute"
     },
     {
-      "key": "1x4",
-      "model": "1x4",
+      "key": "gb300",
+      "model": "GB300",
       "prices": {
         "per minute": {
-          "raw": "$0.00086",
-          "amount": 0.00086
+          "raw": "$0.31667",
+          "amount": 0.31667
         },
         "approx / hour": {
-          "raw": "$0.0516",
-          "amount": 0.0516
+          "raw": "$19.00",
+          "amount": 19.0
         }
       },
       "currency": "USD",
       "unit": "per minute"
     },
     {
-      "key": "2x8",
-      "model": "2x8",
-      "prices": {
-        "per minute": {
-          "raw": "$0.00173",
-          "amount": 0.00173
-        },
-        "approx / hour": {
-          "raw": "$0.1038",
-          "amount": 0.1038
-        }
-      },
-      "currency": "USD",
-      "unit": "per minute"
-    },
-    {
-      "key": "4x16",
-      "model": "4x16",
-      "prices": {
-        "per minute": {
-          "raw": "$0.00346",
-          "amount": 0.00346
-        },
-        "approx / hour": {
-          "raw": "$0.2076",
-          "amount": 0.2076
-        }
-      },
-      "currency": "USD",
-      "unit": "per minute"
-    },
-    {
-      "key": "8x32",
-      "model": "8x32",
-      "prices": {
-        "per minute": {
-          "raw": "$0.00691",
-          "amount": 0.00691
-        },
-        "approx / hour": {
-          "raw": "$0.4146",
-          "amount": 0.4146
-        }
-      },
-      "currency": "USD",
-      "unit": "per minute"
-    },
-    {
-      "key": "16x64",
-      "model": "16x64",
-      "prices": {
-        "per minute": {
-          "raw": "$0.01382",
-          "amount": 0.01382
-        },
-        "approx / hour": {
-          "raw": "$0.8292",
-          "amount": 0.8292
-        }
-      },
-      "currency": "USD",
-      "unit": "per minute"
-    },
-    {
-      "key": "deepseek-v4.1-flash-1214 20% off for limited time",
-      "model": "DeepSeek-V4.1-Flash-1214 20% off for limited time",
+      "key": "deepseek v4.1 flash 1214 20% off for limited time",
+      "model": "DeepSeek V4.1 Flash 1214 20% off for limited time",
       "prices": {
         "prefill": {
           "raw": "$0.48",
@@ -695,24 +615,48 @@
       "unit": ""
     },
     {
-      "key": "qwen4-35b-a3b",
-      "model": "Qwen4-35B-A3B",
+      "key": "deepseek v4.1 flash 1017 20% off for limited time",
+      "model": "DeepSeek V4.1 Flash 1017 20% off for limited time",
       "prices": {
         "prefill": {
-          "raw": "$0.12",
-          "amount": 0.12
+          "raw": "$0.48",
+          "amount": 0.48
         },
         "prefill cached": {
-          "raw": "$0.012",
-          "amount": 0.012
+          "raw": "$0.10",
+          "amount": 0.1
         },
         "sample": {
-          "raw": "$0.96",
-          "amount": 0.96
+          "raw": "$2.88",
+          "amount": 2.88
         },
         "train": {
-          "raw": "$0.65",
-          "amount": 0.65
+          "raw": "$3.98",
+          "amount": 3.98
+        }
+      },
+      "currency": "USD",
+      "unit": ""
+    },
+    {
+      "key": "glm-5.3 20% off for limited time",
+      "model": "GLM-5.3 20% off for limited time",
+      "prices": {
+        "prefill": {
+          "raw": "$3.02",
+          "amount": 3.02
+        },
+        "prefill cached": {
+          "raw": "$0.60",
+          "amount": 0.6
+        },
+        "sample": {
+          "raw": "$9.72",
+          "amount": 9.72
+        },
+        "train": {
+          "raw": "$11.66",
+          "amount": 11.66
         }
       },
       "currency": "USD",
@@ -743,24 +687,24 @@
       "unit": ""
     },
     {
-      "key": "glm-5.3 20% off for limited time",
-      "model": "GLM-5.3 20% off for limited time",
+      "key": "qwen4-35b-a3b",
+      "model": "Qwen4-35B-A3B",
       "prices": {
         "prefill": {
-          "raw": "$3.02",
-          "amount": 3.02
+          "raw": "$0.12",
+          "amount": 0.12
         },
         "prefill cached": {
-          "raw": "$0.60",
-          "amount": 0.6
+          "raw": "$0.012",
+          "amount": 0.012
         },
         "sample": {
-          "raw": "$9.72",
-          "amount": 9.72
+          "raw": "$0.96",
+          "amount": 0.96
         },
         "train": {
-          "raw": "$11.66",
-          "amount": 11.66
+          "raw": "$0.65",
+          "amount": 0.65
         }
       },
       "currency": "USD",
@@ -880,16 +824,16 @@
           "$4.40"
         ],
         [
+          "DeepSeek V4.1 Flash 1214",
+          "$0.30",
+          "$0.007",
+          "$1.20"
+        ],
+        [
           "DeepSeek V4.1 Flash 1017 Fast",
           "$0.60",
           "$0.014",
           "$2.40"
-        ],
-        [
-          "DeepSeek-V4.1-Flash-1214",
-          "$0.30",
-          "$0.007",
-          "$1.20"
         ],
         [
           "DeepSeek V4.1 Flash Fast",
@@ -959,20 +903,14 @@
         [
           "L4",
           "24 GiB VRAM",
-          "$0.01414",
-          "$0.8484"
+          "$0.02833",
+          "$1.70"
         ],
         [
           "A10G",
           "24 GiB VRAM",
           "$0.02012",
           "$1.2072"
-        ],
-        [
-          "A100",
-          "80 GiB VRAM",
-          "$0.06667",
-          "$4.00"
         ],
         [
           "H100 MIG",
@@ -989,8 +927,8 @@
         [
           "RTX-PRO-6000",
           "96 GiB VRAM",
-          "$0.06667",
-          "$4.00"
+          "$0.08333",
+          "$5.00"
         ],
         [
           "B200",
@@ -999,40 +937,16 @@
           "$9.98"
         ],
         [
-          "1x2",
-          "1 vCPU, 2 GiB RAM",
-          "$0.00058",
-          "$0.0348"
+          "B300",
+          "288 GiB VRAM",
+          "$0.25",
+          "$15.00"
         ],
         [
-          "1x4",
-          "1 vCPU, 4 GiB RAM",
-          "$0.00086",
-          "$0.0516"
-        ],
-        [
-          "2x8",
-          "2 vCPUs, 8 GiB RAM",
-          "$0.00173",
-          "$0.1038"
-        ],
-        [
-          "4x16",
-          "4 vCPUs, 16 GiB RAM",
-          "$0.00346",
-          "$0.2076"
-        ],
-        [
-          "8x32",
-          "8 vCPUs, 32 GiB RAM",
-          "$0.00691",
-          "$0.4146"
-        ],
-        [
-          "16x64",
-          "16 vCPUs, 64 GiB RAM",
-          "$0.01382",
-          "$0.8292"
+          "GB300",
+          "288 GiB VRAM",
+          "$0.31667",
+          "$19.00"
         ]
       ]
     },
@@ -1047,18 +961,25 @@
           "Train"
         ],
         [
-          "DeepSeek-V4.1-Flash-1214 20% off for limited time",
+          "DeepSeek V4.1 Flash 1214 20% off for limited time",
           "$0.48",
           "$0.10",
           "$2.88",
           "$3.98"
         ],
         [
-          "Qwen4-35B-A3B",
-          "$0.12",
-          "$0.012",
-          "$0.96",
-          "$0.65"
+          "DeepSeek V4.1 Flash 1017 20% off for limited time",
+          "$0.48",
+          "$0.10",
+          "$2.88",
+          "$3.98"
+        ],
+        [
+          "GLM-5.3 20% off for limited time",
+          "$3.02",
+          "$0.60",
+          "$9.72",
+          "$11.66"
         ],
         [
           "GLM-5.3-Flash 20% off for limited time",
@@ -1068,11 +989,11 @@
           "$4.46"
         ],
         [
-          "GLM-5.3 20% off for limited time",
-          "$3.02",
-          "$0.60",
-          "$9.72",
-          "$11.66"
+          "Qwen4-35B-A3B",
+          "$0.12",
+          "$0.012",
+          "$0.96",
+          "$0.65"
         ],
         [
           "Qwen3.6 35B-A3B 20% off for limited time",
@@ -1095,20 +1016,14 @@
         [
           "L4",
           "24 GiB VRAM",
-          "$0.01414",
-          "$0.8484"
+          "$0.02833",
+          "$1.70"
         ],
         [
           "A10G",
           "24 GiB VRAM",
           "$0.02012",
           "$1.2072"
-        ],
-        [
-          "A100",
-          "80 GiB VRAM",
-          "$0.06667",
-          "$4.00"
         ],
         [
           "H100 MIG",
@@ -1123,10 +1038,28 @@
           "$6.50"
         ],
         [
+          "RTX-PRO-6000",
+          "96 GiB VRAM",
+          "$0.08333",
+          "$5.00"
+        ],
+        [
           "B200",
           "192 GiB VRAM",
           "$0.16633",
           "$9.98"
+        ],
+        [
+          "B300",
+          "288 GiB VRAM",
+          "$0.25",
+          "$15.00"
+        ],
+        [
+          "GB300",
+          "288 GiB VRAM",
+          "$0.31667",
+          "$19.00"
         ]
       ]
     }

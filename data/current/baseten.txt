@@ -109,14 +109,14 @@ GLM-5.2
 $1.40
 $0.14
 $4.40
+DeepSeek V4.1 Flash 1214
+$0.30
+$0.007
+$1.20
 DeepSeek V4.1 Flash 1017 Fast
 $0.60
 $0.014
 $2.40
-DeepSeek-V4.1-Flash-1214
-$0.30
-$0.007
-$1.20
 DeepSeek V4.1 Flash Fast
 $0.60
 $0.014
@@ -162,16 +162,12 @@ Per Minute
 Approx / hour
 L4
 24 GiB VRAM
-$0.01414
-$0.8484
+$0.02833
+$1.70
 A10G
 24 GiB VRAM
 $0.02012
 $1.2072
-A100
-80 GiB VRAM
-$0.06667
-$4.00
 H100 MIG
 40 GiB VRAM
 $0.0625
@@ -182,36 +178,20 @@ $0.10833
 $6.50
 RTX-PRO-6000
 96 GiB VRAM
-$0.06667
-$4.00
+$0.08333
+$5.00
 B200
 192 GiB VRAM
 $0.16633
 $9.98
-1x2
-1 vCPU, 2 GiB RAM
-$0.00058
-$0.0348
-1x4
-1 vCPU, 4 GiB RAM
-$0.00086
-$0.0516
-2x8
-2 vCPUs, 8 GiB RAM
-$0.00173
-$0.1038
-4x16
-4 vCPUs, 16 GiB RAM
-$0.00346
-$0.2076
-8x32
-8 vCPUs, 32 GiB RAM
-$0.00691
-$0.4146
-16x64
-16 vCPUs, 64 GiB RAM
-$0.01382
-$0.8292
+B300
+288 GiB VRAM
+$0.25
+$15.00
+GB300
+288 GiB VRAM
+$0.31667
+$19.00
 Training
 Serverless Loops token pricing ($ per 1M tokens)
 Pay for prefill (uncached and cached), sample, and train tokens.
@@ -220,29 +200,35 @@ Prefill
 Prefill Cached
 Sample
 Train
-DeepSeek-V4.1-Flash-1214
+DeepSeek V4.1 Flash 1214
 20% off for limited time
 $0.48
 $0.10
 $2.88
 $3.98
-Qwen4-35B-A3B
-$0.12
-$0.012
-$0.96
-$0.65
-GLM-5.3-Flash
+DeepSeek V4.1 Flash 1017
 20% off for limited time
-$0.67
-$0.13
-$1.69
-$4.46
+$0.48
+$0.10
+$2.88
+$3.98
 GLM-5.3
 20% off for limited time
 $3.02
 $0.60
 $9.72
 $11.66
+GLM-5.3-Flash
+20% off for limited time
+$0.67
+$0.13
+$1.69
+$4.46
+Qwen4-35B-A3B
+$0.12
+$0.012
+$0.96
+$0.65
 Qwen3.6 35B-A3B
 20% off for limited time
 $0.36
@@ -258,16 +244,12 @@ Per Minute
 Approx / hour
 L4
 24 GiB VRAM
-$0.01414
-$0.8484
+$0.02833
+$1.70
 A10G
 24 GiB VRAM
 $0.02012
 $1.2072
-A100
-80 GiB VRAM
-$0.06667
-$4.00
 H100 MIG
 40 GiB VRAM
 $0.0625
@@ -276,10 +258,22 @@ H100
 80 GiB VRAM
 $0.10833
 $6.50
+RTX-PRO-6000
+96 GiB VRAM
+$0.08333
+$5.00
 B200
 192 GiB VRAM
 $0.16633
 $9.98
+B300
+288 GiB VRAM
+$0.25
+$15.00
+GB300
+288 GiB VRAM
+$0.31667
+$19.00
 Sandboxes
 Runtime Pricing
 Usage-based CPU, memory, and runtime pricing for isolated agent environments.

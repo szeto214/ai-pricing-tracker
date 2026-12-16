@@ -132,7 +132,7 @@ nf-compute-800-16
 16 GB
 $0.27
 $192.00
-Show all 21 plans
+Show all 22 plans
 GPUs on Northflank Cloud
 Run a sandbox with a GPU and multi-read-write storage. On demand, billed by the second.
 GPU
@@ -193,12 +193,6 @@ H100
 GB VRAM
 80
 GB
-1
-×
-2
-×
-4
-×
 8
 ×
 $2.74
@@ -285,6 +279,7 @@ Microservice
 8 vCPU · 40 GB
 16 vCPU · 32 GB
 20 vCPU · 40 GB
+16 vCPU · 64 GB
 32 vCPU · 128 GB
 32 vCPU · 488 GB
 ×2
@@ -309,6 +304,7 @@ Microservice
 8 vCPU · 40 GB
 16 vCPU · 32 GB
 20 vCPU · 40 GB
+16 vCPU · 64 GB
 32 vCPU · 128 GB
 32 vCPU · 488 GB
 ×2
@@ -333,6 +329,7 @@ Database · 10 GB disk
 8 vCPU · 40 GB
 16 vCPU · 32 GB
 20 vCPU · 40 GB
+16 vCPU · 64 GB
 32 vCPU · 128 GB
 32 vCPU · 488 GB
 ×1
@@ -357,6 +354,7 @@ Database · 1 GB disk
 8 vCPU · 40 GB
 16 vCPU · 32 GB
 20 vCPU · 40 GB
+16 vCPU · 64 GB
 32 vCPU · 128 GB
 32 vCPU · 488 GB
 ×1

@@ -6,9 +6,9 @@
   "url": "https://www.together.ai/pricing",
   "final_url": "https://www.together.ai/pricing",
   "parser_version": 4,
-  "content_hash": "430ef37690e1ee142375e5ea418898e0591cd61ced7b4ad5d92b819389072612",
-  "raw_hash": "0804d6e0c13fd560d6516fcfd6ddd2c4218b2c985c581745f6168e36a6b9ac39",
-  "text_bytes": 10865,
+  "content_hash": "e33d45a9450776d8a1b4c013876cd3b2394c47180ffdebaa122f2fe88fa611a8",
+  "raw_hash": "b5401b4698565a6e296a651d1791d5e2f57b315c77882af13469256fb596eddc",
+  "text_bytes": 10928,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -47,6 +47,18 @@
       "slot_prices": [
         0.3,
         0.03
+      ]
+    },
+    {
+      "name": "DeepSeek V4.1 Flash 1214",
+      "price_raw": "$0.24",
+      "amount": 0.24,
+      "currency": "USD",
+      "period": null,
+      "features": [],
+      "slot_prices": [
+        0.24,
+        0.0048
       ]
     },
     {
@@ -2028,6 +2040,11 @@
           "$1.00"
         ],
         [
+          "DeepSeek V4.1 Flash 1214",
+          "$0.24 $0.0048 (cached)",
+          "$0.96"
+        ],
+        [
           "Qwen3.8 Flash",
           "$0.15",
           "$0.47"
@@ -2146,6 +2163,11 @@
           "Inkling 2 Small",
           "$0.30 $0.03 (cached)",
           "$1.00"
+        ],
+        [
+          "DeepSeek V4.1 Flash 1214",
+          "$0.24 $0.0048 (cached)",
+          "$0.96"
         ],
         [
           "Qwen3.8 Flash",

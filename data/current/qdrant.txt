@@ -1,150 +1,53 @@
-Livestream: Product Search for Agentic Shoppers | Vector Retrieval with UCP
-RSVP
-Products
-Deploy
-Qdrant Vector Search Engine
-Qdrant Managed Cloud
-Qdrant Hybrid Cloud
-Qdrant Private Cloud
-Qdrant Edge (Beta)
-Qdrant Serverless (Waitlist)
-Updates
-Changelog
-Roadmap
-Solutions
-Use Cases
-RAG
-Recommendation Systems
-Advanced Search
-Data Analysis & Anomaly Detection
-AI Agents
-Industries
-E-commerce
-Legal Tech
-Hospitality & Travel
-HR Tech
-Healthcare Tech
-Developers
-Build
-Documentation
-API Reference
-GitHub
-Blog
-Learn
-Guides
-Articles
-Courses
-Tutorials
-Join
-Community
-Events
-Qdrant Stars
-Startup Program
-Resources
-Implement
-Partners
-Services
-Integrations
-Migration
-Trust
-Security
-Trust Center
-Bug Bounty
-Incidents
-Pricing
+Skip to content
 Log in
+(opens in a new tab)
 Contact Us
 Start Free
-Products
-Deploy
-Qdrant Vector Search Engine
-Qdrant Managed Cloud
-Qdrant Hybrid Cloud
-Qdrant Private Cloud
-Qdrant Edge (Beta)
-Qdrant Serverless (Waitlist)
-Updates
-Changelog
-Roadmap
-Solutions
-Use Cases
-RAG
-Recommendation Systems
-Advanced Search
-Data Analysis & Anomaly Detection
-AI Agents
-Industries
-E-commerce
-Legal Tech
-Hospitality & Travel
-HR Tech
-Healthcare Tech
-Developers
-Build
-Documentation
-API Reference
-GitHub
-Blog
-Learn
-Guides
-Articles
-Courses
-Tutorials
-Join
-Community
-Events
-Qdrant Stars
-Startup Program
-Resources
-Implement
-Partners
-Services
-Integrations
-Migration
-Trust
-Security
-Trust Center
-Bug Bounty
-Incidents
-Pricing
-Log in
+(opens in a new tab)
+Menu
 Contact Us
-Start Free
+Log in
+(opens in a new tab)
 Qdrant Cloud Pricing
 Start free. Scale to production with fully managed vector search. Meet all enterprise security and compliance requirements.
-Talk to our Team
+Start Free
+(opens in a new tab)
+Talk to Our Team
 Try our Pricing Calculator
+(opens in a new tab)
 Managed
 On-Premise
+Managed
 Free Tier
 Free forever
-For testing, and prototypes
-Single Node Cluster
-0.5 vCPU / 1GB RAM/ 4 GB Disk.
-Free Cloud Inference on All Qdrant-Hosted Models
+For testing and prototypes
 Start Free
+(opens in a new tab)
+Includes:
+Single Node: 0.5 vCPU / 1 GB RAM / 4 GB disk
+Free Cloud Inference on Selected Qdrant-Hosted Models
 Standard Tier
 Usage-based pricing
 For production workloads and scaling applications
-Dedicated Resources
-Flexible Vertical and Horizontal Scaling
-Highly Available Setups
-Backup & Disaster Recovery
+Deploy on Cloud
+(opens in a new tab)
+Everything in Free, plus:
+Dedicated Resources That Scale Up and Out
+High Availability, Backups, and Disaster Recovery
 Free Cloud Inference on All Qdrant-Hosted Models
 99.5% Uptime SLA
-Subscribe on Marketplace.
-Deploy on Cloud
 Premium Tier
 Minimum spend required
 For enterprises with additional security and compliance needs
-SSO
-Private VPC Links
-99.9% Uptime SLA
-Extra Support
 Talk to Our Engineers
+Everything in Standard, plus:
+SSO and Private VPC Links
+99.9% Uptime SLA
+24/7 Support With a 1-Hour Response SLA
+On-Premise
 Hybrid Cloud
-Runs on
 Run managed Qdrant clusters on your own infrastructure using your compute, network and storage.
+Talk to Our Engineers
 Best for:
 Local Data Residency
 Regulated Workloads
@@ -153,10 +56,9 @@ Benefits:
 Data Stays in Your Network
 Fully Managed Through Qdrant Cloud
 Production-Grade Uptime
-Talk to Our Engineers
 Private Cloud
-Runs on
 Dedicated, isolated deployment for strict security or compliance needs.
+Talk to Our Engineers
 Best for:
 Large Enterprises
 Sensitive Workloads
@@ -164,51 +66,40 @@ Air-Gapped Setups
 Benefits:
 Custom SLAs
 Full Isolation
-Talk to Our Engineers
-Not sure how large your cluster needs to be?
-Try our
-Pricing Calculator
+Pay Through Your Cloud Marketplace
+How Marketplace Billing
+Works
 Features by Tier
+Compare All Features
 OSS
 Free Tier
 Standard Tier
 Premium Tier
 OSS
-Free Tier
-Standard Tier
-Premium Tier
-Features
 Cloud Inference
+Not included
 Cloud Providers
 Depends on chosen infrastructure
-AWS, Azure, GCP
-AWS, Azure, GCP
-AWS, Azure, GCP
 Uptime SLA
-99.5
-Single AZ: 99.9, Multi AZ: 99.95
+Not included
 Automation
-API, Terraform, Pulumi, CLI
-API, Terraform, Pulumi, CLI
-API, Terraform, Pulumi, CLI
+Not included
 Vertical Up & Downscaling
 No resource usage safe guards
 Horizontal Up & Downscaling
 No automated shard rebalancing
 Topology Aware Multi AZ Setup
+Not included
 Backup & Disaster Recovery
 Custom automation
 Shard Splitting
+Not included
 GPU Indexing
+Included
 Support Level
 Community
-Community
-Standard
-Premium
 Support Response Times
-Best effort
-10x5
-24x7
+Not included
 Encryption at Rest and in Transit
 Depends on chosen infrastructure
 Disk Encryption with Custom Key
@@ -216,17 +107,352 @@ Depends on chosen infrastructure
 Private VPC Links
 N/A
 Enterprise SSO Authentication
+Not included
+Get Started
+Free Tier
+Cloud Inference
+Included
+Cloud Providers
+AWS, Azure, GCP
+Uptime SLA
+Not included
+Automation
+API, Terraform, Pulumi, CLI
+Vertical Up & Downscaling
+Not included
+Horizontal Up & Downscaling
+Not included
+Topology Aware Multi AZ Setup
+Not included
+Backup & Disaster Recovery
+Not included
+Shard Splitting
+Not included
+GPU Indexing
+Not included
+Support Level
+Community
+Support Response Times
+Best effort
+Encryption at Rest and in Transit
+Included
+Disk Encryption with Custom Key
+Not included
+Private VPC Links
+Not included
+Enterprise SSO Authentication
+Not included
 Start Free
+(opens in a new tab)
+Standard Tier
+Cloud Inference
+Included
+Cloud Providers
+AWS, Azure, GCP
+Uptime SLA
+99.5%
+Automation
+API, Terraform, Pulumi, CLI
+Vertical Up & Downscaling
+Included
+Horizontal Up & Downscaling
+Included
+Topology Aware Multi AZ Setup
+Not included
+Backup & Disaster Recovery
+Included
+Shard Splitting
+Included
+GPU Indexing
+Included
+Support Level
+Standard
+Support Response Times
+10x5
+Encryption at Rest and in Transit
+Included
+Disk Encryption with Custom Key
+Not included
+Private VPC Links
+Not included
+Enterprise SSO Authentication
+Not included
+Deploy on Cloud
+(opens in a new tab)
+Premium Tier
+Cloud Inference
+Included
+Cloud Providers
+AWS, Azure, GCP
+Uptime SLA
+Single AZ: 99.9%, Multi AZ: 99.95%
+Automation
+API, Terraform, Pulumi, CLI
+Vertical Up & Downscaling
+Included
+Horizontal Up & Downscaling
+Included
+Topology Aware Multi AZ Setup
+Included
+Backup & Disaster Recovery
+Included
+Shard Splitting
+Included
+GPU Indexing
+Included
+Support Level
+Premium
+Support Response Times
+24x7
+Encryption at Rest and in Transit
+Included
+Disk Encryption with Custom Key
+Included
+Private VPC Links
+Included
+Enterprise SSO Authentication
+Included
+Talk to Our Engineers
+OSS
+Free Tier
+Standard Tier
+Premium Tier
+Cloud Inference
+Not included
+Included
+Included
+Included
+Cloud Providers
+Depends on chosen infrastructure
+AWS, Azure, GCP
+AWS, Azure, GCP
+AWS, Azure, GCP
+Uptime SLA
+Not included
+Not included
+99.5%
+Single AZ: 99.9%, Multi AZ: 99.95%
+Automation
+Not included
+API, Terraform, Pulumi, CLI
+API, Terraform, Pulumi, CLI
+API, Terraform, Pulumi, CLI
+Vertical Up & Downscaling
+No resource usage safe guards
+Not included
+Included
+Included
+Horizontal Up & Downscaling
+No automated shard rebalancing
+Not included
+Included
+Included
+Topology Aware Multi AZ Setup
+Not included
+Not included
+Not included
+Included
+Backup & Disaster Recovery
+Custom automation
+Not included
+Included
+Included
+Shard Splitting
+Not included
+Not included
+Included
+Included
+GPU Indexing
+Included
+Not included
+Included
+Included
+Support Level
+Community
+Community
+Standard
+Premium
+Support Response Times
+Not included
+Best effort
+10x5
+24x7
+Encryption at Rest and in Transit
+Depends on chosen infrastructure
+Included
+Included
+Included
+Disk Encryption with Custom Key
+Depends on chosen infrastructure
+Not included
+Not included
+Included
+Private VPC Links
+N/A
+Not included
+Not included
+Included
+Enterprise SSO Authentication
+Not included
+Not included
+Not included
+Included
+Get Started
 Start Free
+(opens in a new tab)
 Deploy on Cloud
-Deploy on Cloud
-Compare All Features
-Enterprise Support
+(opens in a new tab)
+Talk to Our Engineers
 Support & Reliability
+Talk to Our Team
 Community
 Standard
 Premium
 Enterprise
+Community
+Pricing
+Price
+Free
+Availability & Uptime
+Helpdesk Hours
+Discord Only
+Uptime SLA
+Not included
+Response SLA
+Severity 1 (Full service outage)
+Not included
+Support Channels
+Email / Ticket Portal
+Not included
+Private Slack / Discord / Teams
+Not included
+Advisory Services
+Migration Support
+Not included
+Architecture Reviews
+Not included
+Performance Consulting
+Not included
+Add-Ons
+Forward Deployed Engineer
+Not included
+Infrastructure/Security
+SSO
+Not included
+VPC Private Links
+Not included
+Multi-AZ Deployment
+Not included
+Encryption with Shared Keys
+Not included
+Standard
+Pricing
+Price
+Included with Paid Tier
+Availability & Uptime
+Helpdesk Hours
+10h/day (Business Hours)
+Uptime SLA
+99.5%
+Response SLA
+Severity 1 (Full service outage)
+4h (Business Hours)
+Support Channels
+Email / Ticket Portal
+Included
+Private Slack / Discord / Teams
+Not included
+Advisory Services
+Migration Support
+Included
+Architecture Reviews
+Not included
+Performance Consulting
+Not included
+Add-Ons
+Forward Deployed Engineer
+Not included
+Infrastructure/Security
+SSO
+Not included
+VPC Private Links
+Not included
+Multi-AZ Deployment
+Not included
+Encryption with Shared Keys
+Not included
+Premium
+Pricing
+Price
+On Request
+Availability & Uptime
+Helpdesk Hours
+24/7, 365
+Uptime SLA
+99.9% (99.95% Multi-AZ)
+Response SLA
+Severity 1 (Full service outage)
+1h (24/7)
+Support Channels
+Email / Ticket Portal
+Included
+Private Slack / Discord / Teams
+Included
+Advisory Services
+Migration Support
+Included
+Architecture Reviews
+Included
+Performance Consulting
+Included
+Add-Ons
+Forward Deployed Engineer
+Optional
+Infrastructure/Security
+SSO
+Included
+VPC Private Links
+Included
+Multi-AZ Deployment
+Included
+Encryption with Shared Keys
+Included
+Enterprise
+Pricing
+Price
+On Request
+Availability & Uptime
+Helpdesk Hours
+24/7, 365
+Uptime SLA
+Custom
+Response SLA
+Severity 1 (Full service outage)
+Custom
+Support Channels
+Email / Ticket Portal
+Included
+Private Slack / Discord / Teams
+Included
+Advisory Services
+Migration Support
+Included
+Architecture Reviews
+Included
+Performance Consulting
+Included
+Add-Ons
+Forward Deployed Engineer
+Optional
+Infrastructure/Security
+SSO
+Included
+VPC Private Links
+Included
+Multi-AZ Deployment
+Included
+Encryption with Shared Keys
+Included
 Community
 Standard
 Premium
@@ -244,44 +470,94 @@ Discord Only
 24/7, 365
 24/7, 365
 Uptime SLA
+Not included
 99.5%
 99.9% (99.95% Multi-AZ)
 Custom
 Response SLA
 Severity 1 (Full service outage)
+Not included
 4h (Business Hours)
 1h (24/7)
 Custom
 Support Channels
 Email / Ticket Portal
+Not included
+Included
+Included
+Included
 Private Slack / Discord / Teams
+Not included
+Not included
+Included
+Included
 Advisory Services
 Migration Support
+Not included
+Included
+Included
+Included
 Architecture Reviews
+Not included
+Not included
+Included
+Included
 Performance Consulting
+Not included
+Not included
+Included
+Included
 Add-Ons
 Forward Deployed Engineer
+Not included
+Not included
 Optional
 Optional
 Infrastructure/Security
 SSO
+Not included
+Not included
+Included
+Included
 VPC Private Links
+Not included
+Not included
+Included
+Included
 Multi-AZ Deployment
+Not included
+Not included
+Included
+Included
 Encryption with Shared Keys
-Talk to Our Team
+Not included
+Not included
+Included
+Included
 FAQs
 What Happens if I Exceed Free Tier Limits?
 If your data size growth exceeds the Free Tier limits (1GB RAM and 4GB disk), you can easily upgrade to a Standard Tier and scale up your cluster.
-How Does Qdrant Cloud Pricing Work
-Qdrant Cloud pricing is based on resource usage, if you have a bigger cluster, you pay for more. The free tier includes 1GB RAM and 4GB disk storage, upgrading will get you a dedicated cluster.
+How Does Qdrant Cloud Pricing Work?
+Qdrant Cloud pricing is based on resource usage. A bigger cluster costs more. The Free Tier includes 1 GB RAM and 4 GB disk storage. Upgrading gets you a dedicated cluster.
 Can I Migrate from OSS to Qdrant Cloud?
 Yes, you can easily migrate your existing Qdrant OSS deployment to Qdrant Cloud. We provide a migration tool and documentation to help you transition smoothly.
 How Do I Choose Between Free Tier and Standard Tier?
-The Free Tier is ideal for testing, and prototypes being limited to 1GB RAM and 4GB disk without high availability. Choose the Standard Tier for workloads that require dedicated clusters, higher availability, and advanced features.
+The Free Tier is ideal for testing and prototypes. It’s limited to 1 GB RAM and 4 GB disk, without high availability. Choose the Standard Tier for workloads that require dedicated clusters, higher availability, and advanced features.
 What's the Difference Between Managed, Hybrid, and Private Cloud?
-Managed Cloud is fully managed by Qdrant. Hybrid Cloud lets you bring your own infrastructure while using Qdrant's management plane. Private Cloud gives you complete control with on-premise deployment.
+Managed Cloud is fully managed by Qdrant. Hybrid Cloud lets you bring your own infrastructure while using Qdrant’s management plane. Private Cloud runs Qdrant in your own Kubernetes cluster, on premises or in your cloud, and can run fully air-gapped.
 How Is Billing Calculated Month-to-Month?
-Billing is calculated based on actual resource usage during the billing period. You're charged for compute (vCPU), memory (GB), storage (GB) consumed by your clusters, and storage (GB) consumed by backups. Usage is billed hourly, and you can monitor it through the Qdrant Cloud dashboard.
+Billing is calculated based on actual resource usage during the billing period. You’re charged for compute (vCPU), memory (GB), storage (GB) consumed by your clusters, and storage (GB) consumed by backups. Usage is billed hourly, and you can monitor it through the Qdrant Cloud dashboard.
+Can I Pay Through AWS, Google Cloud, or Azure Marketplace?
+Yes. You can pay for paid clusters through
+AWS Marketplace
+,
+Google Cloud Marketplace
+, or
+Azure Marketplace
+. Usage is added to your existing cloud bill, and clusters you pay for this way run in that provider’s regions. See
+Billing & Payments
+for setup.
 Engines Ready. Awaiting Your Command.
 Cloud Quickstart - spin up a cluster in seconds.
 Start Building for Free
+(opens in a new tab)

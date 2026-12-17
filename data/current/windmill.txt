@@ -227,6 +227,8 @@ No
 Security & Support
 Number of users with SSO
 10
+Number of users with two-factor authentication
+1
 Workspace secret custom encryption
 Yes
 External secret backends (HashiCorp Vault, Azure Key Vault, AWS Secrets Manager, generic HTTP store)
@@ -444,6 +446,8 @@ Yes
 Security & Support
 Number of users with SSO
 Uncapped (requires seats)
+Number of users with two-factor authentication
+Uncapped
 Workspace secret custom encryption
 Yes
 External secret backends (HashiCorp Vault, Azure Key Vault, AWS Secrets Manager, generic HTTP store)
@@ -702,6 +706,9 @@ tier
 Number of users with SSO
 10
 Uncapped (requires seats)
+Number of users with two-factor authentication
+1
+Uncapped
 Workspace secret custom encryption
 Yes
 Yes

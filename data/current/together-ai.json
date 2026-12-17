@@ -6,9 +6,9 @@
   "url": "https://www.together.ai/pricing",
   "final_url": "https://www.together.ai/pricing",
   "parser_version": 4,
-  "content_hash": "e33d45a9450776d8a1b4c013876cd3b2394c47180ffdebaa122f2fe88fa611a8",
-  "raw_hash": "b5401b4698565a6e296a651d1791d5e2f57b315c77882af13469256fb596eddc",
-  "text_bytes": 10928,
+  "content_hash": "109edb54dcbbb95fe82aaef1efac3926112a30253a4591048182bb35f45970c4",
+  "raw_hash": "b737efa90678dbadcc7b10384e852a20b820fbd69b4d7c2f14672dbe6dca34ae",
+  "text_bytes": 10762,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -2008,12 +2008,12 @@
       "model": "GLM-5.3 US geo-pinned",
       "prices": {
         "kolom 2": {
-          "raw": "$1.75",
-          "amount": 1.75
+          "raw": "$1.575",
+          "amount": 1.575
         },
         "kolom 3": {
-          "raw": "$5.50",
-          "amount": 5.5
+          "raw": "$4.95",
+          "amount": 4.95
         }
       },
       "currency": "USD",
@@ -2578,32 +2578,32 @@
         [
           "NVIDIA HGX H100",
           "$5.49",
-          "Contact sales"
+          "Contact Sales"
         ],
         [
           "NVIDIA HGX H200",
           "$5.99",
-          "Contact sales"
+          "Contact Sales"
         ],
         [
           "NVIDIA HGX B200",
           "$9.29",
-          "Contact sales"
+          "Contact Sales"
         ],
         [
           "NVIDIA HGX B300",
           "$11.49",
-          "Contact sales"
+          "Contact Sales"
         ],
         [
           "NVIDIA GB200 NVL72",
-          "Contact us",
-          "Contact sales"
+          "Contact Sales",
+          "Contact Sales"
         ],
         [
           "NVIDIA GB300 NVL72",
           "$15.79",
-          "Contact sales"
+          "Contact Sales"
         ]
       ]
     },
@@ -2995,8 +2995,8 @@
         ],
         [
           "GLM-5.3 US geo-pinned",
-          "$1.75 $0.325 (cached)",
-          "$5.50"
+          "$1.575 $0.2925 (cached)",
+          "$4.95"
         ]
       ]
     }

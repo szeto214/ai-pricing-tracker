@@ -58,11 +58,7 @@ priority
 google/gemini-3.7-flash
 and
 google/gemini-3.8-flash
-apply through December 31, 2026. Through December 15, 2026, the Orchestrator API bills
-perplexity/deepseek-v4.1-flash
-and
-perplexity/glm-5.3-flash
-at $0.00 per million tokens.
+apply through December 31, 2026.
 Agent API Pricing
 The Agent API charges for model tokens and tool calls. The catalog includes models from OpenAI, Anthropic, Google, xAI, Z.AI, DeepSeek, Moonshot AI, NVIDIA, and Perplexity.
 Model Pricing
@@ -298,6 +294,10 @@ pplx-decider-flash-v1.3
 $0.01
 Free
 None
+guardian-1-decider
+$0.02
+Free
+None
 pplx-decider-v1.2
 $0.02
 Free
@@ -318,6 +318,12 @@ and
 perplexity/pplx-decider-flash-latest
 select
 pplx-decider-flash-v1.3
+.
+guardian-decider-latest
+and
+perplexity/guardian-decider-latest
+select
+guardian-1-decider
 . An alias bills at the rate of the model it selects.
 pplx-decider-v1.1-27b
 is a legacy alias of
@@ -334,13 +340,19 @@ count as input; the response reports the exact number as
 usage.input_tokens
 , so you can compute the token cost of a request from the response you already receive. A request with 600 input tokens costs $0.000012 on
 pplx-decider-v1.3
-or
+,
+guardian-1-decider
+, or
 pplx-decider-v1.2
 and $0.000006 on
 pplx-decider-flash-v1.3
 or
 pplx-decider-flash-v1.2
 .
+Batch:
+Decisions requests in the
+Batch API
+bill input tokens at the same prices. There is no separate batch price.
 Web grounding
 A request with
 mode: "web_grounding"

@@ -1,3 +1,8 @@
+We will be conducting scheduled maintenance on
+Sunday, December 20 9:00PM to 10:00PM UTC
+. Inference will continue to work as normal. API key changes, credit purchases and signups may be unavailable for up to 60 minutes.
+Learn more
+Dismiss
 Models
 List
 Table
@@ -20,23 +25,94 @@ List
 Table
 All
 Text
-473
+472
 Image
-75
+76
 Video
-33
+34
 Speech
 53
 Decisions
-45
+49
 Embeddings
 48
 Rerank
 14
 More
+Levanto: Sage 2
+Sage 2
+17M tokens
+Levanto's Sage 2 is a decision model. It answers typed choice, noul and score questions about a text state with calibrated probabilities instead of generated text, and supports Sage tag bundles and sorting through provider options. Text input only. 32k context window.
+by
+levanto
+Dec 17, 2026
+$0.10/M input
+tokens
+$1/M output
+tokens
+Meta: Muse Image 2
+Muse Image 2
+161M tokens
+Muse Image 2 is an image generation and editing model from Meta and the successor to Muse Image. It creates images from text prompts and edits existing images from plain-language instructions, using reference images to keep subjects and style consistent across a series.
+by
+meta
+Dec 16, 2026
+$0.01/image
+Meta: Muse Video 2
+Muse Video 2
+11 hours
+Muse Video 2 is a video generation model from Meta that renders clips with synchronized audio. It is suited for short-form video, ads, and storyboards: it generates from text, reference images, and reference audio, and can edit or extend existing clips. Up to 20 reference images keep characters and subjects consistent across shots.
+by
+meta
+Dec 16, 2026
+from $0.08/second
+TypeSafe: Jev 1.16
+Jev 1.16
+50% off
+36B tokens
+Jev 1.16 is a System One decision model from TypeSafe. It answers multiple questions about the same input in parallel, returning probabilities, choices, scores, or bounding boxes. Applications can use it to route requests, classify documents, or locate objects in images. TypeSafe guarantees support through at least December 16, 2028 under its
+LTSafe policy
+.
+by
+typesafe
+Dec 16, 2026
+$0.021/M input
+tokens
+$0/M output
+tokens
+LangChain: raven-1 (free)
+raven-1 (free)
+2.78B tokens
+raven-1 is LangChain's trajectory model. It takes an agent trajectory (the messages, tool calls, and tool results from an agent run) and returns scores and labels for it rather than generated text. It answers yes/no, multiple-choice (up to 16 options), and scored (up to 10 levels) questions about a trajectory, and is suited to evaluating and monitoring agent runs.
+by
+langchain
+Dec 16, 2026
+$0/M input
+tokens
+$0/M output
+tokens
+Perplexity: Guardian 1 Decider
+Guardian 1 Decider
+3.09B tokens
+Guardian 1 Decider is a decision model from Perplexity for cybersecurity. Instead of generating text, it reads content passed as
+state
+(text, JSON, or images) and returns typed, probabilistic answers to one or more named questions in a single request: the probability of yes for a yes/no question (
+noul
+), a probability for each option (
+choice
+), or a probability for each level of an ordered rubric (
+score
+).
+by
+perplexity
+Dec 16, 2026
+$0.02/M input
+tokens
+$0/M output
+tokens
 NVIDIA: Nemotron 3.5 Decision 8B (free)
 Nemotron 3.5 Decision 8B (free)
-254K tokens
+85.2M tokens
 Nemotron 3.5 Decision 8B is an 8B-parameter decision model from NVIDIA. Instead of generating text, it reads content passed as
 state
 and returns typed, probabilistic answers to one or more named questions in a single request: the probability of yes for a yes/no question (
@@ -55,7 +131,7 @@ $0/M output
 tokens
 NVIDIA: Nemotron 3.5 Decision 8B
 Nemotron 3.5 Decision 8B
-49.2M tokens
+3.41B tokens
 Nemotron 3.5 Decision 8B is an 8B-parameter decision model from NVIDIA. Instead of generating text, it reads content passed as
 state
 and returns typed, probabilistic answers to one or more named questions in a single request: the probability of yes for a yes/no question (
@@ -74,16 +150,30 @@ $0/M output
 tokens
 Google: Lyria 4
 Lyria 4
-254K tokens
+4.1M tokens
 Full-length songs are priced at $0.10 per song. Lyria 4 is Google's music generation model, available through the Gemini API. Generate full-length songs (45 seconds to 5 minutes) in 48 kHz stereo MP3 from text prompts and optional instrumental audio references, with vocals and lyrics or full instrumental arrangements.
 by
 google
 Dec 15, 2026
 1.05M context
 $0.10/song
+Perplexity: Guardian Decider Latest
+Guardian Decider Latest
+This model always redirects to the latest model in the Guardian Decider family.
+by
+perplexity
+Dec 15, 2026
+$0.02/M input
+tokens
+$0/M output
+tokens
 Google: Gemini Decision 2
 Gemini Decision 2
-3.48B tokens
+36.7B tokens
+Health (#38)
+Legal (#41)
+Translation (#15)
+Trivia (#29)
 Gemini Decision 2 is Google's model for the Decisions API, succeeding Gemini Decision 1 with improved accuracy and lower latency across reasoning, tool routing, clustering, ranking, and long-context evaluation. It answers structured questions about an input state (true/false, multiple choice with up to 255 options, and score with up to 255 levels) and returns calibrated confidence scores, plus a legend and probabilities for score questions. It supports configurable visual resolution on images and video alongside audio and multi-page documents (PDF, CSV, and Office files) sent inline as base64 or by public URL. Every question requires instructions.
 by
 google
@@ -104,31 +194,21 @@ $0/M output
 tokens
 MagicPath: Juice 1
 Juice 1
-62.5M tokens
+20% off
+200M tokens
 Juice 1 is a design model from MagicPath. Given a prompt describing a page, and optionally up to four reference images such as screenshots or logos, it returns one complete HTML document with its layout, styling, and images generated for that design. It suits landing pages, pricing pages, dashboards, and other single-page web designs, either as a finished artifact or as a starting point for a coding agent. Each request is a full design run, so responses typically take one to two minutes.
 by
 juice
 Dec 15, 2026
 32K context
-$4/M input
+$3.20/M input
 tokens
-$22/M output
-tokens
-Qwen: Qwen3.8 Flash Next
-Qwen3.8 Flash Next
-32.2M tokens
-Qwen3.8-Flash-Next is the open-weight multimodal reasoning model from Alibaba's Qwen team that the hosted Qwen3.8 Flash is built on. It accepts text, image, and video input and has a native 262K-token context window. It is an experimental preview of the architecture planned for Qwen4: a roughly 180B-parameter mixture-of-experts model that pairs Gated DeltaNet with Qwen Sparse Attention for lower long-context latency, plus gated residual streams and n-gram embeddings. It is suited to coding, agentic workflows, and visual and document understanding.
-by
-qwen
-Dec 15, 2026
-262K context
-$0.15/M input
-tokens
-$0.50/M output
+$17.60/M output
 tokens
 LiquidAI: d1.3
 d1.3
-1.54B tokens
+4.04B tokens
+Trivia (#19)
 Liquid's fast, cost-efficient omnimodal decision model. Built for classification, routing, information extraction, object detection, and automated decision-making at scale.
 by
 liquid
@@ -139,7 +219,7 @@ $0/M output
 tokens
 ScaleDown: Toolcall Fast (free)
 Toolcall Fast (free)
-3.61B tokens
+34.3B tokens
 Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you supply, so it never generates text or content: it only returns the tool call to make, with arguments that conform to each tool's JSON Schema, in the standard OpenAI / OpenRouter tool_calls format. It does not run the tools; your application does. Pass tools, and optionally tool_choice (auto, required, or a specific function). It returns exactly one tool call; parallel tool calls are not supported, and tool_choice 'none' is not supported.
 by
 scaledown
@@ -151,103 +231,11 @@ $0/M output
 tokens
 StepFun: StepAudio 3 ASR Max
 StepAudio 3 ASR Max
-272K characters
+514K characters
 StepAudio 3 ASR Max is a multilingual automatic speech recognition model from StepFun. It is suited for accurate transcription across Chinese, English, Japanese, Korean, French, and Spanish, including long-form audio recordings.
 by
 stepfun
 Dec 15, 2026
 $0.000167/second
-StepFun: StepAudio 3 TTS
-StepAudio 3 TTS
-22K tokens
-StepAudio 3 TTS is a multilingual text-to-speech model from StepFun. It is suited for natural speech synthesis across English, Chinese, and Japanese, with seven preset voices, adjustable playback speed (0.5x to 2.0x), and MP3 or 24 kHz mono PCM output.
-by
-stepfun
-Dec 15, 2026
-$14/M characters
-Nace.AI: Drex Max v2
-Drex Max v2
-4.37B tokens
-Drex Max v2 is a 27B multimodal decision model from Nace.AI, built on Drex Max v1.2 and fine-tuned further for higher accuracy. It evaluates multiple questions against a shared input in a single forward pass, returning calibrated probabilities without generating text. It supports binary decisions, multiple-choice classification, and ordinal scoring across text, JSON, and images, with a context window of 262,144 tokens. Drex Max v2 achieves 77 on the Artificial Analysis Decision Index.
-by
-nace-ai
-Dec 14, 2026
-$0.06/M input
-tokens
-$0/M output
-tokens
-DeepSeek: DeepSeek V4.1 Flash 1214
-DeepSeek V4.1 Flash 1214
-13.8T tokens
-Academia (#10)
-Finance (#10)
-Health (#8)
-Legal (#21)
-Marketing (#24)
-+7 categories
-DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks in fewer rounds. DeepSeek reports shorter completion times than
-Flash 1017
-on multi-step coding and terminal tasks at similar output lengths.
-by
-deepseek
-Dec 14, 2026
-1.05M context
-$0.034/M input
-tokens
-$0.40/M output
-tokens
-DeepSeek: DeepSeek V4.1 Flash 1214 (batch)
-DeepSeek V4.1 Flash 1214 (batch)
-709M tokens
-DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks in fewer rounds. DeepSeek reports shorter completion times than
-Flash 1017
-on multi-step coding and terminal tasks at similar output lengths.
-by
-deepseek
-Dec 14, 2026
-1.05M context
-$0.05/M input
-tokens
-$0.20/M output
-tokens
-Cloudflare: Clef 2
-Clef 2
-3.07B tokens
-Clef 2 is Cloudflare's multimodal decision model, served on Workers AI. It turns a state plus a schema of typed questions into decisions, returning a probability for every allowed option of every question in a single pass instead of generating tokens. The state can be text, structured JSON, or up to 32 images. Use it for classification, routing, scoring, and guardrails through the Decisions API.
-by
-cloudflare
-Dec 11, 2026
-$0.24/M input
-tokens
-$0/M output
-tokens
-OpenAI: GPT-6.3 Astra (batch)
-GPT-6.3 Astra (batch)
-1.18B tokens
-GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work. It is suited for agentic coding, frontend and physical engineering, and professional work, with stronger visual understanding and better collaboration on long projects. OpenAI reports new highs on Terminal-Bench 4.1 and Vals Code Migration, and faster standard and fast modes than GPT-6.2 Astra at the same price.
-by
-openai
-Dec 11, 2026
-1.05M context
-$4/M input
-tokens
-$20/M output
-tokens
-OpenAI: GPT-6.3 Astra
-GPT-6.3 Astra
-627B tokens
-Programming (#25)
-Roleplay (#48)
-Science (#31)
-Technology (#47)
-GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work. It is suited for agentic coding, frontend and physical engineering, and professional work, with stronger visual understanding and better collaboration on long projects. OpenAI reports new highs on Terminal-Bench 4.1 and Vals Code Migration, and faster standard and fast modes than GPT-6.2 Astra at the same price.
-by
-openai
-Dec 11, 2026
-1.05M context
-$8/M input
-tokens
-$40/M output
-tokens
 Compare
 Discover Models

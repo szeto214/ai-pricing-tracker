@@ -1,46 +1,23 @@
 Skip to content
-Simple, transparent pricing
-Cline is free for individual developers. Pay only for AI inference on a usage basis - no subscriptions, no vendor lock-in.
-Open Source
-Free
-For individual developers
-Install Cline
-Features
-VS Code Extension
-CLI
-Secure Client-Side Architecture
-Purchase and Model Inference at Cost or BYOK
-MCP Marketplace
-Multi-Root Workspaces
-Community Support
-Enterprise
-Custom
-SSO, SLA & Dedicated Support
-Contact Sales
-All Open Source Features +
-JetBrains Extension
-SSO
-SLA
-Dedicated Support
-Centralized Billing
-Simple Config Mgmt
-Role Based Access Control
-Limit Inference Providers
-Team Management System & Dashboard
-Authentication Logs
-Advanced Config Mgmt
-(Coming Soon)
-Fine-Grained Permissioning
-(Coming Soon)
-Trusted by developers and leaders at
-Frequently asked questions
-Is Cline free?
-Yes! The Cline open source extension is completely free for individual developers. You only pay for AI inference on a usage basis - no subscriptions, no vendor lock-in. You can bring your own API keys or use the Cline provider.
-What do I pay for?
-You only pay for AI inference credits when you use AI models. This is usage-based pricing - you pay for what you use, nothing more. There are no subscriptions or seat fees for the open source version.
-Can I use my own API keys?
-Absolutely! You can bring your own API keys from providers like OpenAI, Anthropic, Google, and others. This gives you complete control over your costs and usage.
-When do I need Enterprise?
-Enterprise is for organizations that need team collaboration features and enterprise-grade security. This includes JetBrains extension, centralized billing, team management dashboard, role-based access control, SSO, OIDC, SCIM provisioning, audit logs, VPC deployments, SLA, OpenTelemetry, priority support, and dedicated support.
-Is there vendor lock-in?
-No! Cline is open source and supports providers like Anthropic, Gemini, OpenAI, OpenRouter, AWS Bedrock, GCP Vertex, Groq, Cerebras, Vercel AI Gateway, DeepSeek, and many more. You're never locked into our platform or pricing. Switch providers or self-host anytime.
+Cline is joining Replit!
+Cline started in June 2024 as a hackathon project. Since then, it has grown into an open-source agent used and loved by millions of developers. We are forever proud and grateful for all our community and contributors that got us there today. Today, we are joining a larger platform at Replit, to continue our mission to enable anyone to build with AI.
+Why Replit
+Cline and Replit share the same mission: making AI intelligence accessible to everyone. Cline has worked toward this by putting powerful agents in developers' hands – open and on their own terms. Replit has worked toward this by bringing software creation to people who never thought of themselves as developers. We share the same roots. Both of us started as open-source coding projects and grew into global developer communities. The Cline team is deeply impressed by the Replit team's ambition and commitment to building accessible AI for everyone, and we are excited to join them as the journey continues.
+Holiday gift from Cline
+Cline has always been loved by the local model community. We recently enhanced our local model support across all our products: Cline now checks a developer's hardware, recommends open models that will run well on it, and handles download and setup in one click, with no account or API key required. The release is intended to give the community a strong foundation to build on.
+Read more:
+Replit’s announcement
+Q
+&
+As
+What happens to my Cline account, purchased credit and ClinePass?
+As of Dec 16, 2026, new account sign ups are closed.
+For users of Cline provider and ClinePass, your subscription will not auto-renew next month. Your existing Cline Credits and ClinePass subscriptions are still available to use in the next 30 days, until Jan 15, 2027.
+Please check out
+this page
+under your user dashboard for refund policy. We will also provide 1 month free Replit Pro coupon for ClinePass users to continue your agentic coding journey on Replit!
+For enterprise users, we will reach out separately to ensure a smooth transition off our platform.
+Is the open source still available?
+Yes. Cline is Apache 2.0 licensed. The source code and documentation remain available on GitHub.
+What happened to my data?
+All user data will be deleted in accordance with the privacy notice over the 60 day period following the announcement, except to the extent retention is required for legal, regulatory, tax, accounting, security, or other legitimate business purposes.

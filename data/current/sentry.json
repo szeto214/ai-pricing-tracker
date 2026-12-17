@@ -6,9 +6,9 @@
   "url": "https://sentry.io/pricing/",
   "final_url": "https://sentry.io/pricing/",
   "parser_version": 4,
-  "content_hash": "a89e56af9c9bb23b4ae8f82dc5c938db2b549d21389dce253f15108fe581b8ca",
-  "raw_hash": "f64e03490bb27e8207831b284301041f77e14f966e595b9d4b0d15acbd9e84ee",
-  "text_bytes": 4839,
+  "content_hash": "c2bd9ebc687ddf3fa45306139021793f39f629d6dbc33eacce7150e0d8d39c5b",
+  "raw_hash": "b67e7cbc2f4f969914feba8d546863b3513631a320d6c6e3f05d33e852b232f5",
+  "text_bytes": 4887,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -438,6 +438,13 @@
         ],
         [
           "SAML + SCIM support",
+          "—",
+          "—",
+          "Yes",
+          "Yes"
+        ],
+        [
+          "BAA",
           "—",
           "—",
           "Yes",

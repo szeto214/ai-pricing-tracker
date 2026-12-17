@@ -6,9 +6,9 @@
   "url": "https://www.windmill.dev/pricing",
   "final_url": "https://www.windmill.dev/pricing",
   "parser_version": 4,
-  "content_hash": "cc8ef02dc22811275a135fdc7c87e9b9a759b765d4d80c2ef269f4ccfc5d80d5",
-  "raw_hash": "48fee3e6a91f318afb44b935b3e7957c79450d72130c9ab3f5181112cddc8472",
-  "text_bytes": 18469,
+  "content_hash": "2f04eb5034fe2bb8967f6dc978a5aef54c68da652205a404beb2b5fd8614ae6b",
+  "raw_hash": "a15c5bb7a123232bdbdecab6b5b4a65263184958784ae43f72dfbf134386f286",
+  "text_bytes": 18632,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -209,6 +209,11 @@
           "Number of users with SSO",
           "10",
           "Uncapped (requires seats)"
+        ],
+        [
+          "Number of users with two-factor authentication",
+          "1",
+          "Uncapped"
         ],
         [
           "Workspace secret custom encryption",

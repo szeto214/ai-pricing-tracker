@@ -12,19 +12,19 @@ Free
 $0
 / mo
 includes $5 of usage
-Small projects, free every month.
+For trying Fly.io and small side projects.
 Up to 3 Machines and 3 Sprites
 1 user
 A Developer Managed Postgres database, paid from the $5
-At $5, you move to Pay As You Go and keep running
+At $5, you move to Developer and keep running
 Community support
 Credit card required.
 Start for free
-Pay As You Go
+Developer
 $0
 / mo
 plus usage
-From first sandbox to production.
+For shipping real apps, billed only for what you use.
 Everything in Free, with no cap on spend
 Up to 100 Machines and 100 Sprites
 Invite your whole team
@@ -32,27 +32,29 @@ Partner databases and extensions
 Community support, additional support available for purchase
 No minimum spend
 Usage is billed monthly. Cancel anytime.
-Start with Pay As You Go
+Start with Developer
 Team
 $250
 / mo
 includes $150 of usage
-For teams running production on Fly.io.
-Everything in Pay As You Go
+For companies running production, with support included.
+Everything in Developer
 Standard support, included
 Up to 2,500 Machines and 2,500 Sprites
 8 CPU / 8 GB remote builders
-Usage over $150 at Pay As You Go rates
+Usage over $150 billed as you go
 Credits reset every month. Cancel anytime.
 Start with Team
 Enterprise
-Custom
 For production at scale, with limits and pricing set for you.
 Everything in Team
-Custom limits on Machines, Sprites and volumes
-Volume discounts on committed spend
-Reserved capacity in the regions you need
-Invoicing, security reviews and a DPA on request
+Enterprise support
+SSO with SAML or OIDC
+Audit logs
+Custom limits
+Discounted annual contracts
+Reserved regional capacity
+Invoicing, security reviews and a DPA
 Contact us
 Here's what it costs
 Machines
@@ -157,3 +159,18 @@ Apply for credit
 Custom plan
 Committed spend, volume discounts, invoicing and dedicated capacity. Tell us what you are running.
 Contact us
+Questions
+How am I billed?
+Compute is billed by the second while a Machine runs, storage on what you provision, and egress by the GB. A stopped Machine costs only its root filesystem, $0.15 per GB a month. Usage is billed monthly.
+Is it free?
+Yes. The Free plan includes $5 of usage every month, which covers Machines, Sprites, volumes, bandwidth and networking, and a Developer Managed Postgres database. Deploy your app, keep it running and only pay if you outgrow it.
+What's included in the Free plan?
+Up to 3 Machines and 3 Sprites, 1 user, a Developer Managed Postgres database paid from the $5, and community support. Partner databases and extensions aren't available on Free.
+Do I need a credit card?
+Not to start: you get $1 of welcome credit without one. The Free plan's $5 every month starts once you add a card, and one card can put one organization on Free.
+What happens when I use up the $5?
+You move to Developer and keep running, paying only for what you use past the $5. We email you when you have $1 left.
+What does Team add to Developer?
+Standard support, room for up to 2,500 Machines and 2,500 Sprites, and 8 CPU / 8 GB remote builders. Includes $150 of usage every month for $250, and you pay as you go past that.
+Do you offer discounts?
+Startups can apply for credits through our startup program. Enterprise comes with discounted usage rates in return for an annual commitment: contact us and tell us what you're running.

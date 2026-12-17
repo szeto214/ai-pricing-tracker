@@ -6,24 +6,13 @@
   "url": "https://docs.perplexity.ai/getting-started/pricing",
   "final_url": "https://docs.perplexity.ai/docs/getting-started/pricing",
   "parser_version": 4,
-  "content_hash": "bba4ca5a2aa99f6af01b095367c0ddf34acba80b0af336b6ebcfde5f9ba00dd5",
-  "raw_hash": "e23c8162fedd5f896cdfd7ec90fc71b055950cc0d2db61a4fa76bef9aa0329b3",
-  "text_bytes": 12458,
+  "content_hash": "4b40d69c01b4b3dc15f643a67be46f2e9cc213470190041e23bea75d6ef407e6",
+  "raw_hash": "200e3ca0ce88ac35299327fc666c950f31f5ce1cc5ed193e401ef310a6a8f9b9",
+  "text_bytes": 12579,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
   "plans": [
-    {
-      "name": "For supported OpenAI models,",
-      "price_raw": "$0.00",
-      "amount": 0.0,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": [
-        0.0
-      ]
-    },
     {
       "name": "web_search",
       "price_raw": "$0.0025",
@@ -233,6 +222,17 @@
       "slot_prices": [
         0.12,
         0.42
+      ]
+    },
+    {
+      "name": "pplx-embed-v1-0.6b",
+      "price_raw": "$0.004",
+      "amount": 0.004,
+      "currency": "USD",
+      "period": null,
+      "features": [],
+      "slot_prices": [
+        0.004
       ]
     }
   ],
@@ -534,6 +534,18 @@
       "unit": "/1m"
     },
     {
+      "key": "guardian-1-decider",
+      "model": "guardian-1-decider",
+      "prices": {
+        "price ($/1m input tokens)": {
+          "raw": "$0.02",
+          "amount": 0.02
+        }
+      },
+      "currency": "USD",
+      "unit": "/1m"
+    },
+    {
       "key": "pplx-decider-v1.2",
       "model": "pplx-decider-v1.2",
       "prices": {
@@ -801,6 +813,12 @@
         [
           "pplx-decider-flash-v1.3",
           "$0.01",
+          "Free",
+          "None"
+        ],
+        [
+          "guardian-1-decider",
+          "$0.02",
           "Free",
           "None"
         ],

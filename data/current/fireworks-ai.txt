@@ -54,6 +54,17 @@ Optional overflow to Fireworks-managed capacity
 Commitment:
 Yes
 Talk to us
+Specialized Model Inference
+Pay per token · Your base model’s rates
+Serve your trained models without managing GPUs.
+Best for:
+Testing trained models and serving variable traffic
+Base-model token pricing, with no idle serving charges
+Compatible LoRA adapters trained on Fireworks or elsewhere
+Standard and Priority serving
+Commitment:
+No
+Learn more
 Pick a model. Pick a mode.
 Every serverless request bills on input, cached input and output tokens. Switch modes per request, on the same endpoint.
 Standard
@@ -386,10 +397,10 @@ How is prompt caching billed?
 Caching is automatic, with no setup and no write fee. Cached input bills at 50% off by default, with deeper discounts on select models.
 What happens when we go over our reservation?
 We customize inference to your needs. Usage above your reservation can bill at standard Serverless rates, never a penalty rate. Overage isn’t covered by the SLA and follows your Serverless rate limits.
-When should we move from Serverless to On Demand?
-When utilization is high, when rate limits get in your way, or when you want to serve a model that isn’t on Serverless, including one you trained. On Demand bills per GPU-second, so a busy deployment usually costs less per token.
-Does serving a trained model cost extra?
-No. You pay for the deployment by the GPU-second, plus the cost of the training job.
+When should I use a dedicated deployment?
+Choose a dedicated deployment when sustained traffic makes GPU billing more economical, you need consistent latency or isolated GPUs, or your model isn’t supported on serverless.
+How much does it cost to serve a trained model?
+With Specialized Model Inference, supported LoRA adapters use their base model’s per-token rates, with no loading or idle serving charges. Dedicated deployments are billed by GPU time. Training is billed separately.
 How is Fireworks Sovereign priced?
 By contract. Sovereign is available in preview to Enterprise customers. Talk to us to scope your environment.
 Questions? Talk to an expert today.

@@ -491,7 +491,7 @@ per month* **
 For historical investigations and long-term retention
 One simple rate for storage and query compute, with nothing to size or manage
 Retention options of 1 month, 3 months, 6 months, 12 months, and 15 months
-For log volumes below 2B per month (10B total stored)
+Recommended for up to 10B cumulative log events
 Easily search for logs stored in both Standard and Flex Tier without the need to rehydrate
 *Minimum retention of 1 month, options for 3, 6, 12, and 15 months
 **Billed annually or $

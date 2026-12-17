@@ -236,6 +236,9 @@ Custom
 concurrent sandboxes
 Custom
 max duration
+Early-stage startup? Get 50% off Pro for 12 months.
+New customers that are bootstrapped or have raised between $100K and $5M can apply for the Inngest Startup Program.
+Apply for the Startup Program
 “Inngest completely transformed how Otto (by Cohere) handles AI orchestration.
 What would have taken us a month on other providers we evaluated took us only a couple hours.”
 Sully Omar
@@ -608,6 +611,9 @@ Which vendor is cheapest for my workload?
 It depends on how many steps your typical run has and how long each step takes to execute — that's the number to check before comparing sticker prices, not the headline monthly rate. A third-party cost comparison modeled 500,000 runs/month at 4 steps each against each vendor's published rates and found the ranking can flip depending on step count and compute duration per step — so we'd recommend running your own numbers against your actual workflow shape rather than relying on any one published comparison, including this one.
 Why might the same workload cost different amounts on different platforms?
 Because "cost per run" depends on three separate variables that each vendor weights differently: step count, compute time per step, and whether overage is metered continuously or in fixed tiers. A workflow with few, fast steps and one with many, slow steps won't rank vendors the same way.
+Do you offer a startup discount?
+Yes. Through the Inngest Startup Program, qualifying early-stage startups get 50% off the Pro plan for 12 months. It's for new customers founded in the last 5 years, with 3 to 24 employees, that are bootstrapped or have raised between $100K and $5M.
+Apply for the Startup Program
 Can I switch plans later?
 Yes. You can upgrade from Free to Pro or Business at any time, and switch to Enterprise once you need custom scale, SAML, or dedicated support. Plan changes take effect immediately and prorate the current billing cycle.
 Can I self-host Inngest?

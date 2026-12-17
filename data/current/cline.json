@@ -4,33 +4,15 @@
   "vendor": "Cline",
   "category": "ai-coding",
   "url": "https://cline.bot/pricing",
-  "final_url": "https://cline.bot/pricing",
+  "final_url": "https://cline.bot/",
   "parser_version": 4,
-  "content_hash": "716da52b50bdfa7e9fd110d6a71ce24a6bda43fd3e316a1ba20f205719bceaa3",
-  "raw_hash": "d27d5982695562a6fb3bbb01eb0cc49e20b3f86e7661ae46f11660182188c090",
-  "text_bytes": 2109,
+  "content_hash": "00d8b24cd2b7a6e1167c08c4a394ef6dfe857b1cc3bcc560db5381273e28bb12",
+  "raw_hash": "bcfb1abf5aabbcaf307b033e1c0f4199d491334bf99c058c4c2a7c22cd431e0a",
+  "text_bytes": 2501,
   "currency_hints": [],
-  "extractor": "dom",
-  "confidence": "low",
-  "plans": [
-    {
-      "name": "Open Source",
-      "price_raw": "Free",
-      "amount": 0.0,
-      "currency": null,
-      "period": null,
-      "features": [
-        "VS Code Extension",
-        "CLI",
-        "Secure Client-Side Architecture",
-        "Purchase and Model Inference at Cost or BYOK",
-        "MCP Marketplace",
-        "Multi-Root Workspaces",
-        "Community Support"
-      ],
-      "slot_prices": []
-    }
-  ],
+  "extractor": "none",
+  "confidence": "none",
+  "plans": [],
   "models": [],
   "tables": [],
   "extract_errors": []

@@ -6,9 +6,9 @@
   "url": "https://deepinfra.com/pricing",
   "final_url": "https://deepinfra.com/pricing",
   "parser_version": 4,
-  "content_hash": "40a7207844582498e2a919baacc257d0f2758fb635e0083a35500ffbecd60ec1",
-  "raw_hash": "0eccc6ce6ff098b2cc65a8c1f7043f2df032d4b5111a36780bad3037243c843b",
-  "text_bytes": 18093,
+  "content_hash": "0b876d94462806b7ad66cf16af86e3924bfb347773352413d7fbd9d3105da69d",
+  "raw_hash": "4d18eee9f87671aa925f00c18dd9808bf5ef6448ab2df1a3ccc1844978e14c55",
+  "text_bytes": 18106,
   "currency_hints": [],
   "extractor": "jsonld",
   "confidence": "medium",
@@ -70,8 +70,8 @@
   ],
   "models": [
     {
-      "key": "deepseek-v4.1-flash-1214 51% off",
-      "model": "DeepSeek-V4.1-Flash-1214 51% off",
+      "key": "deepseek-v4.1-flash-1017 51% off",
+      "model": "DeepSeek-V4.1-Flash-1017 51% off",
       "prices": {
         "$ per 1m input tokens": {
           "raw": "$0.20",
@@ -86,8 +86,8 @@
       "unit": "per 1m input tokens"
     },
     {
-      "key": "deepseek-v4.1-flash-1017 51% off",
-      "model": "DeepSeek-V4.1-Flash-1017 51% off",
+      "key": "deepseek-v4.1-flash-1214 51% off",
+      "model": "DeepSeek-V4.1-Flash-1214 51% off",
       "prices": {
         "$ per 1m input tokens": {
           "raw": "$0.20",
@@ -1234,14 +1234,14 @@
           "Actions"
         ],
         [
-          "DeepSeek-V4.1-Flash-1214 51% off",
+          "DeepSeek-V4.1-Flash-1017 51% off",
           "1024k",
           "$0.20 / $0.006 cached $0.098 / $0.0029 cached",
           "$0.60 $0.294",
           "View more"
         ],
         [
-          "DeepSeek-V4.1-Flash-1017 51% off",
+          "DeepSeek-V4.1-Flash-1214 51% off",
           "1024k",
           "$0.20 / $0.006 cached $0.098 / $0.0029 cached",
           "$0.60 $0.294",
@@ -1330,14 +1330,14 @@
           "Actions"
         ],
         [
-          "DeepSeek-V4.1-Flash-1214 51% off",
+          "DeepSeek-V4.1-Flash-1017 51% off",
           "1024k",
           "$0.20 / $0.006 cached $0.098 / $0.0029 cached",
           "$0.60 $0.294",
           "View more"
         ],
         [
-          "DeepSeek-V4.1-Flash-1017 51% off",
+          "DeepSeek-V4.1-Flash-1214 51% off",
           "1024k",
           "$0.20 / $0.006 cached $0.098 / $0.0029 cached",
           "$0.60 $0.294",

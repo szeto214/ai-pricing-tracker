@@ -6,10 +6,12 @@
   "url": "https://www.synthesia.io/pricing",
   "final_url": "https://www.synthesia.io/pricing",
   "parser_version": 4,
-  "content_hash": "b89a0bb87bd17b30a72f8427bc5ee1cb7fa578ebc6fd35c3a1aa77c6082ff8d7",
-  "raw_hash": "996040cd43e3915e3a6750289a413b571f96a3022f231fe91fb14052cc8867bf",
-  "text_bytes": 27268,
-  "currency_hints": [],
+  "content_hash": "6125684cf0604afaa58f2bfcad7f4d4cd53b42e7b4c0b450e2f0357c7b3fd761",
+  "raw_hash": "957239c9fb946b5048f93f7e0f1cf40d10e816854c4175b325959588d8c5d2cf",
+  "text_bytes": 27671,
+  "currency_hints": [
+    "€"
+  ],
   "extractor": "dom",
   "confidence": "medium",
   "plans": [

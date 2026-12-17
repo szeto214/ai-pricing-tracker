@@ -6,9 +6,9 @@
   "url": "https://www.baseten.co/pricing/",
   "final_url": "https://www.baseten.co/pricing/",
   "parser_version": 4,
-  "content_hash": "2d7bc74d757a1c4be0de484f94ec3728bddfe7a0369dee993be24c896fe5b2bd",
-  "raw_hash": "5e74aa587d29a7bdb35dc38b92a32707b1ecdae68fdc0c4b73393ab6023b0984",
-  "text_bytes": 3976,
+  "content_hash": "4a451d7def8fae2dbe3c97fab83013efab242229aae5a6816592646745aa1e7d",
+  "raw_hash": "9c5e1d804b181b25127addeb64380010ec60243c18a992ab702a0a1925f5da0f",
+  "text_bytes": 4068,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "low",
@@ -247,20 +247,40 @@
       "unit": ""
     },
     {
+      "key": "deepseek v4.1 flash 1214 fast",
+      "model": "DeepSeek V4.1 Flash 1214 Fast",
+      "prices": {
+        "input": {
+          "raw": "$0.50",
+          "amount": 0.5
+        },
+        "cache input": {
+          "raw": "$0.01",
+          "amount": 0.01
+        },
+        "output": {
+          "raw": "$2.00",
+          "amount": 2.0
+        }
+      },
+      "currency": "USD",
+      "unit": ""
+    },
+    {
       "key": "deepseek v4.1 flash 1214",
       "model": "DeepSeek V4.1 Flash 1214",
       "prices": {
         "input": {
-          "raw": "$0.30",
-          "amount": 0.3
+          "raw": "$0.25",
+          "amount": 0.25
         },
         "cache input": {
-          "raw": "$0.007",
-          "amount": 0.007
+          "raw": "$0.005",
+          "amount": 0.005
         },
         "output": {
-          "raw": "$1.20",
-          "amount": 1.2
+          "raw": "$1.00",
+          "amount": 1.0
         }
       },
       "currency": "USD",
@@ -281,6 +301,26 @@
         "output": {
           "raw": "$2.40",
           "amount": 2.4
+        }
+      },
+      "currency": "USD",
+      "unit": ""
+    },
+    {
+      "key": "deepseek v4.1 flash 1017",
+      "model": "DeepSeek V4.1 Flash 1017",
+      "prices": {
+        "input": {
+          "raw": "$0.30",
+          "amount": 0.3
+        },
+        "cache input": {
+          "raw": "$0.007",
+          "amount": 0.007
+        },
+        "output": {
+          "raw": "$1.20",
+          "amount": 1.2
         }
       },
       "currency": "USD",
@@ -824,16 +864,28 @@
           "$4.40"
         ],
         [
+          "DeepSeek V4.1 Flash 1214 Fast",
+          "$0.50",
+          "$0.01",
+          "$2.00"
+        ],
+        [
           "DeepSeek V4.1 Flash 1214",
-          "$0.30",
-          "$0.007",
-          "$1.20"
+          "$0.25",
+          "$0.005",
+          "$1.00"
         ],
         [
           "DeepSeek V4.1 Flash 1017 Fast",
           "$0.60",
           "$0.014",
           "$2.40"
+        ],
+        [
+          "DeepSeek V4.1 Flash 1017",
+          "$0.30",
+          "$0.007",
+          "$1.20"
         ],
         [
           "DeepSeek V4.1 Flash Fast",

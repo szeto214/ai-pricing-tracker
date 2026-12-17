@@ -6,13 +6,36 @@
   "url": "https://openrouter.ai/models",
   "final_url": "https://openrouter.ai/models",
   "parser_version": 4,
-  "content_hash": "c54f12ef9c4a4aef2a4e469b8a97059730138d78643b4edd537969702b53ff86",
-  "raw_hash": "12f3f1624d7d14d6e2d58f6e07d7026224e3db71223abcda457d134a8584f901",
-  "text_bytes": 9852,
+  "content_hash": "0f52065c66e490d7cef8d66019eabdeaeabaff9d8a7e01dbd980c59fb9b77b8c",
+  "raw_hash": "16093e6bae5089c06f4af74795265f5475588be0a834bca64282de705a2dc692",
+  "text_bytes": 8665,
   "currency_hints": [],
-  "extractor": "none",
-  "confidence": "none",
-  "plans": [],
+  "extractor": "dom",
+  "confidence": "medium",
+  "plans": [
+    {
+      "name": "Meta: Muse Image 2",
+      "price_raw": "$0.01",
+      "amount": 0.01,
+      "currency": "USD",
+      "period": "image",
+      "features": [],
+      "slot_prices": [
+        0.01
+      ]
+    },
+    {
+      "name": "Meta: Muse Video 2",
+      "price_raw": "$0.08",
+      "amount": 0.08,
+      "currency": "USD",
+      "period": "second",
+      "features": [],
+      "slot_prices": [
+        0.08
+      ]
+    }
+  ],
   "models": [],
   "tables": [],
   "extract_errors": []

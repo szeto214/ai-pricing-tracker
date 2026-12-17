@@ -6,13 +6,22 @@
   "url": "https://qdrant.tech/pricing/",
   "final_url": "https://qdrant.tech/pricing/",
   "parser_version": 4,
-  "content_hash": "acfb5152d7ccd56c409540010102c5e3faf333fd42b886ed82ea54916d6f5606",
-  "raw_hash": "c56bf2b90422592ce8080f8d5c4baedbfff32bc8636184cecdcea64380c3107a",
-  "text_bytes": 6139,
+  "content_hash": "adb0636ccf7814127557188ee5ce832aa06c913a2f19b88481432dc7be90cf69",
+  "raw_hash": "9e431d084657e32a5a94a61250c37ff61e9c535ee3bda47fb15e52c61ca266b5",
+  "text_bytes": 10935,
   "currency_hints": [],
   "extractor": "dom",
-  "confidence": "low",
+  "confidence": "medium",
   "plans": [
+    {
+      "name": "Community",
+      "price_raw": "Free",
+      "amount": 0.0,
+      "currency": null,
+      "period": null,
+      "features": [],
+      "slot_prices": []
+    },
     {
       "name": "Price",
       "price_raw": "Free",
@@ -24,6 +33,269 @@
     }
   ],
   "models": [],
-  "tables": [],
+  "tables": [
+    {
+      "caption": "",
+      "rows": [
+        [
+          "",
+          "OSS",
+          "Free Tier",
+          "Standard Tier",
+          "Premium Tier"
+        ],
+        [
+          "Cloud Inference",
+          "Not included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Cloud Providers",
+          "Depends on chosen infrastructure",
+          "AWS, Azure, GCP",
+          "AWS, Azure, GCP",
+          "AWS, Azure, GCP"
+        ],
+        [
+          "Uptime SLA",
+          "Not included",
+          "Not included",
+          "99.5%",
+          "Single AZ: 99.9%, Multi AZ: 99.95%"
+        ],
+        [
+          "Automation",
+          "Not included",
+          "API, Terraform, Pulumi, CLI",
+          "API, Terraform, Pulumi, CLI",
+          "API, Terraform, Pulumi, CLI"
+        ],
+        [
+          "Vertical Up & Downscaling",
+          "No resource usage safe guards",
+          "Not included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Horizontal Up & Downscaling",
+          "No automated shard rebalancing",
+          "Not included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Topology Aware Multi AZ Setup",
+          "Not included",
+          "Not included",
+          "Not included",
+          "Included"
+        ],
+        [
+          "Backup & Disaster Recovery",
+          "Custom automation",
+          "Not included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Shard Splitting",
+          "Not included",
+          "Not included",
+          "Included",
+          "Included"
+        ],
+        [
+          "GPU Indexing",
+          "Included",
+          "Not included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Support Level",
+          "Community",
+          "Community",
+          "Standard",
+          "Premium"
+        ],
+        [
+          "Support Response Times",
+          "Not included",
+          "Best effort",
+          "10x5",
+          "24x7"
+        ],
+        [
+          "Encryption at Rest and in Transit",
+          "Depends on chosen infrastructure",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Disk Encryption with Custom Key",
+          "Depends on chosen infrastructure",
+          "Not included",
+          "Not included",
+          "Included"
+        ],
+        [
+          "Private VPC Links",
+          "N/A",
+          "Not included",
+          "Not included",
+          "Included"
+        ],
+        [
+          "Enterprise SSO Authentication",
+          "Not included",
+          "Not included",
+          "Not included",
+          "Included"
+        ],
+        [
+          "",
+          "Get Started",
+          "Start Free (opens in a new tab)",
+          "Deploy on Cloud (opens in a new tab)",
+          "Talk to Our Engineers"
+        ]
+      ]
+    },
+    {
+      "caption": "",
+      "rows": [
+        [
+          "",
+          "Community",
+          "Standard",
+          "Premium",
+          "Enterprise"
+        ],
+        [
+          "Pricing"
+        ],
+        [
+          "Price",
+          "Free",
+          "Included with Paid Tier",
+          "On Request",
+          "On Request"
+        ],
+        [
+          "Availability & Uptime"
+        ],
+        [
+          "Helpdesk Hours",
+          "Discord Only",
+          "10h/day (Business Hours)",
+          "24/7, 365",
+          "24/7, 365"
+        ],
+        [
+          "Uptime SLA",
+          "Not included",
+          "99.5%",
+          "99.9% (99.95% Multi-AZ)",
+          "Custom"
+        ],
+        [
+          "Response SLA"
+        ],
+        [
+          "Severity 1 (Full service outage)",
+          "Not included",
+          "4h (Business Hours)",
+          "1h (24/7)",
+          "Custom"
+        ],
+        [
+          "Support Channels"
+        ],
+        [
+          "Email / Ticket Portal",
+          "Not included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Private Slack / Discord / Teams",
+          "Not included",
+          "Not included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Advisory Services"
+        ],
+        [
+          "Migration Support",
+          "Not included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Architecture Reviews",
+          "Not included",
+          "Not included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Performance Consulting",
+          "Not included",
+          "Not included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Add-Ons"
+        ],
+        [
+          "Forward Deployed Engineer",
+          "Not included",
+          "Not included",
+          "Optional",
+          "Optional"
+        ],
+        [
+          "Infrastructure/Security"
+        ],
+        [
+          "SSO",
+          "Not included",
+          "Not included",
+          "Included",
+          "Included"
+        ],
+        [
+          "VPC Private Links",
+          "Not included",
+          "Not included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Multi-AZ Deployment",
+          "Not included",
+          "Not included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Encryption with Shared Keys",
+          "Not included",
+          "Not included",
+          "Included",
+          "Included"
+        ]
+      ]
+    }
+  ],
   "extract_errors": []
 }

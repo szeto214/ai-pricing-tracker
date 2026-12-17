@@ -72,13 +72,11 @@ Copy Page
 Pricing
 Copy Page
 Flagship models
-Use
-Short
-for up to 272,000 input tokens. Above that, use
+For models and service tiers with
 Long
-where available. For
-GPT‐6.3 Astra
-, Long rates apply to the entire request.
+rates, use
+Short
+for requests with up to 272,000 input tokens, including cached input. Above 272,000 input tokens, Long rates apply to all input and output tokens in that request.
 Speed
 Context length
 Short

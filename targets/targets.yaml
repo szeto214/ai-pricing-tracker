@@ -29,10 +29,15 @@ defaults:
 targets:
   # ---------- AI coding assistants ----------
   - slug: cursor
-    name: Cursor
+    # 14/12/2026: cursor.com/pricing dialihkan ke grok.com/pricing sejak
+    # 01/12 (Cursor berganti nama jadi Grok Build). URL ditulis langsung ke
+    # tujuan akhirnya supaya robots.txt yang diperiksa adalah milik host yang
+    # benar-benar diambil. Slug SENGAJA tetap `cursor` supaya riwayat
+    # 27/08-30/11 menyambung di satu halaman per-tool.
+    name: Grok Build (formerly Cursor)
     vendor: Anysphere
     category: ai-coding
-    url: https://cursor.com/pricing
+    url: https://grok.com/pricing
 
   - slug: github-copilot
     name: GitHub Copilot

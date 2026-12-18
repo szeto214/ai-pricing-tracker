@@ -187,7 +187,16 @@ def clean_html(raw_html: str) -> tuple[BeautifulSoup, str]:
         if not _alive(tag):
             continue
         tag.attrs = {k: v for k, v in tag.attrs.items() if k in _KEEP_ATTRS}
-    return soup, str(archive) + jsonld
+    # Arsip mentah wajib disamarkan dengan aturan yang SAMA seperti teks dan
+    # JSON-LD. Sampai 14/12/2026 hanya teks & JSON-LD yang disamarkan; HTML
+    # arsipnya tidak, sehingga 8 arsip planetscale (27/08 s/d 11/12) menyimpan
+    # kredensial basis data contoh yang dipajang vendor apa adanya. Tidak
+    # pernah ditolak push protection hanya karena berkasnya gzip — bukan
+    # karena aman.
+    html = str(archive)
+    for pattern in _SECRETS:
+        html = pattern.sub("<secret-redacted>", html)
+    return soup, html + jsonld
 
 
 def to_text(soup: BeautifulSoup) -> str:

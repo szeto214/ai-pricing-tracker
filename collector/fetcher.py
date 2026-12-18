@@ -273,6 +273,14 @@ def make_client() -> httpx.AsyncClient:
             "User-Agent": config.USER_AGENT,
             "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
             "Accept-Language": "en-US,en;q=0.9",
+            # Dikunci ke nilai yang SELAMA INI terkirim (bawaan httpx tanpa
+            # paket brotli). Paket `brotli` dipasang 14/12/2026 HANYA supaya
+            # httpx bisa MEMBUKA jawaban br dari server yang mengirimnya tanpa
+            # diminta — grafana.com melakukannya (Content-Encoding: br tercatat
+            # 07, 11, 12, 13/12; hari-hari itu kosong). Tanpa baris ini httpx
+            # otomatis menambahkan "br" ke permintaan ke SEMUA vendor, dan
+            # perubahan sebesar itu tidak boleh menumpang perbaikan satu situs.
+            "Accept-Encoding": "gzip, deflate",
         },
         timeout=config.REQUEST_TIMEOUT,
         follow_redirects=True,

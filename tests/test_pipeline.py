@@ -2486,6 +2486,95 @@ def test_judul_kalkulator_07_12() -> None:
           f"-> {a} vs {b}")
 
 
+class _HandlerBr(http.server.BaseHTTPRequestHandler):
+    """Server yang mengirim br TANPA diminta — meniru grafana.com 07-13/12."""
+    isi: bytes = b""
+    accept_encoding: list = []
+
+    def log_message(self, *a):  # senyapkan
+        pass
+
+    def do_GET(self):  # noqa: N802
+        if self.path == "/robots.txt":
+            body, enc = b"User-agent: *\nAllow: /\n", None
+        else:
+            type(self).accept_encoding.append(self.headers.get("Accept-Encoding"))
+            body, enc = type(self).isi, "br"
+        self.send_response(200)
+        self.send_header("Content-Type", "text/html; charset=utf-8")
+        if enc:
+            self.send_header("Content-Encoding", enc)
+        self.send_header("Content-Length", str(len(body)))
+        self.end_headers()
+        self.wfile.write(body)
+
+
+def test_brotli_dan_arsip_14_12() -> None:
+    """Dua perbaikan 14/12/2026.
+
+    1. grafana.com mengirim Content-Encoding: br walau tidak diminta. Penjaga
+       04/12 menahannya (07, 11, 12, 13/12 tercatat "isi tak terbaca"), tapi
+       hari-hari itu kosong. Paket `brotli` membuat httpx bisa membukanya;
+       header Accept-Encoding dikunci supaya permintaan ke vendor lain tidak
+       ikut berubah.
+    2. HTML arsip mentah tidak pernah disamarkan — hanya teks dan JSON-LD.
+    """
+    import asyncio
+
+    from collector.run import build_parser, main_async
+
+    print("\n36. brotli tanpa diminta + penyamaran arsip mentah")
+    try:
+        import brotli
+    except ImportError:
+        check("paket brotli terpasang (pip install -r requirements.txt)", False,
+              "-> tanpa brotli, jawaban br grafana tetap tak terbaca")
+        return
+    req = (ROOT / "requirements.txt").read_text(encoding="utf-8")
+    check("brotli tercantum di requirements.txt", "brotli==" in req)
+
+    socketserver.TCPServer.allow_reuse_address = True
+    srv = socketserver.TCPServer(("127.0.0.1", 0), _HandlerBr)
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    tf = _TMP / "targets-br.yaml"
+    tf.write_text(
+        "defaults:\n  render: static\n  currency: USD\n  enabled: true\n"
+        "targets:\n"
+        "  - slug: brotlik\n    name: Brotlik\n    vendor: Brotlik\n"
+        "    category: observability\n"
+        f"    url: http://127.0.0.1:{srv.server_address[1]}/pricing\n",
+        encoding="utf-8")
+    try:
+        _HandlerBr.isi = brotli.compress(render("cards.html").encode("utf-8"))
+        _HandlerBr.accept_encoding = []
+        asyncio.run(main_async(build_parser().parse_args(
+            ["--targets", str(tf), "--date", "2026-12-14", "--force",
+             "--concurrency", "1"])))
+        log = storage.load_run_log("2026-12-14") or {}
+        e = {x["slug"]: x for x in log.get("targets", [])}.get("brotlik", {})
+        check("jawaban br terbuka: paket terbaca, tidak ditandai tak terbaca",
+              e.get("status") == "ok" and not e.get("unreadable")
+              and (e.get("plans_count") or 0) >= 3,
+              f"-> {e.get('status')} unreadable={e.get('unreadable')} "
+              f"paket={e.get('plans_count')}")
+        check("permintaan ke vendor TIDAK berubah: Accept-Encoding tetap 'gzip, deflate'",
+              _HandlerBr.accept_encoding == ["gzip, deflate"],
+              f"-> {_HandlerBr.accept_encoding}")
+    finally:
+        srv.shutdown()
+        srv.server_close()
+
+    # Dipecah supaya berkas tes ini sendiri tidak pernah cocok dengan pola
+    # kredensial (lihat test_secret_redaction).
+    token = "pscale_" + "pw_aBcD1234EfGh5678IjKl9012"
+    html = ("<html><body><pre>postgresql://u:" + token + "@h/db</pre>"
+            "<p>Scaler Pro $39/month</p></body></html>")
+    arsip = normalize.process(html)["archive_html"]
+    check("HTML arsip mentah disamarkan", token not in arsip
+          and "<secret-redacted>" in arsip, "-> token tersimpan apa adanya")
+    check("harga di arsip mentah tetap utuh", "$39" in arsip)
+
+
 class _HandlerBiner(http.server.BaseHTTPRequestHandler):
     """Menyajikan byte apa adanya — untuk meniru jawaban grafana yang rusak."""
     isi: bytes = b""
@@ -3128,6 +3217,7 @@ def main() -> int:
     test_workflow_tarik_sebelum_ambil_26_11()
     test_isi_tak_terbaca_04_12()
     test_judul_kalkulator_07_12()
+    test_brotli_dan_arsip_14_12()
     test_skrip_cadangan()
 
     print("\n" + "=" * 60)

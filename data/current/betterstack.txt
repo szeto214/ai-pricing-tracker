@@ -53,6 +53,13 @@ Dedicated servers
 Spot servers
 GPU servers
 Mac minis
+Prices shown are for
+us-west-2
+,
+paid annually
+.
+See https://betterstack.com/pricing.md for every region, paid annually and monthly.
+The pricing API returns the same prices as JSON, no token needed: https://betterstack.com/api/v2/pricing?category=cloud (add a `region` filter, such as eu-central-1, for one region). Annual prices there are for the whole year. The CLI (`betterstack pricing`) and the MCP server's `pricing` tool list your own organization's prices, on the Free plan with `all` set to true. Docs: https://betterstack.com/docs/uptime/api/usage/pricing/
 Server
 GPU RAM
 vCPU
@@ -263,6 +270,11 @@ MySQL
 Valkey
 ClickHouse
 Kafka
+Prices shown are for
+us-west-2
+,
+paid annually
+.
 Type
 NVMe SSD
 Max connections
@@ -414,6 +426,11 @@ us-west-2
 us-east-1
 eu-central-1
 Spread TCP, UDP, and HTTP traffic across your servers.
+Prices shown are for
+us-west-2
+,
+paid annually
+.
 Type
 Concurrent connections
 Services
@@ -517,6 +534,11 @@ us-west-2
 us-east-1
 eu-central-1
 Get a hot performance for frequently read files while saving egress fees.
+Prices shown are for
+us-west-2
+,
+paid annually
+.
 Type
 Cache size
 Max cached entries

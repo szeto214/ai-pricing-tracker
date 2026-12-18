@@ -28,7 +28,7 @@ For learning and exploring MongoDB in a cloud environment.
 Shared RAM
 Shared vCPU
 Flex
-$0.011/hour
+$0.01/hour
 Build a Prototype
 Up to $30/month
 For application development and testing, with on-demand burst capacity for unpredictable traffic.
@@ -60,10 +60,10 @@ Throughput: 1M + IOPS burst performance
 View Infinite pricing
 Customize your deployment with tools & services
 MongoDB Search on Atlas
-Build scalable full-text and semantic search apps across any cloud.
+Build semantic search and AI retrieval on your operational data across any cloud.
 See pricing →
 MongoDB Vector Search on Atlas
-Build scalable full-text and semantic search apps across any cloud.
+Build semantic search and AI retrieval on your operational data across any cloud.
 See pricing →
 Atlas Stream Processing
 Build event-driven applications with data-in-motion and data-at-rest.
@@ -84,51 +84,17 @@ Support
 Free and Flex include free Basic Support. Dedicated includes free Developer Support starting Jan 2027.
 Upgrade for faster response times and more security features. Pro and higher include select security features that are add-ons for Developer.
 See pricing →
+AI capabilities and LLM-ready pricing
+Voyage AI models
+Embedding and reranking models are priced based on usage, with a free tier included for all models.
+View Voyage AI pricing →
+Atlas Agent Engine
+Full-lifecycle AI agent deployment is priced by usage across individual components.
+View Atlas Agent Engine pricing →
 View all plan features
 Get Help Choosing a Product
 Talk to us for more information about features, sizing, support plans, and consulting.
 Contact Us
-MongoDB Enterprise Advanced
-The best way to self-manage MongoDB
-Featured Highlights
-MongoDB Enterprise Server
-Ops Manager and Cloud Manager
-Kubernetes Operator
-Enterprise security features
-Business intelligence integration and visualization
-Commercial license
-Self-serve training content
-Consultative support
-Fast initial response goals
-Rich onboarding and regular check-ins
-MongoDB Enterprise Server
-Ops Manager and Cloud Manager
-Kubernetes Operator
-Enterprise security features
-Business intelligence integration and visualization
-Commercial license
-Self-serve training content
-Consultative support
-Fast initial response goals
-Rich onboarding and regular check-ins
-Learn More
-Talk to a Solutions Advisor
-Get Help Choosing a Product
-Talk to us for more information about features, sizing, support plans, and consulting.
-Contact Us
-Customize your deployment with tools & services
-30-minute initial response goal add-on
-MongoDB support engineers provide a helpful first response to Severity 1 issues in 30 minutes instead of the default one hour.
-Learn more →
-MongoDB Search and Vector Search Add-on
-Full-text and vector search for your EA clusters.
-Learn more →
-Named Technical Support Engineers
-MongoDB NTSE assigns a dedicated engineer to your team based on their skill set.
-View plans →
-Extended Lifecycle Support
-The ELS add-on provides ongoing technical support for versions after their EOL.
-View plans →
 FAQ
 Is there a free tier available for MongoDB Atlas? What does it include?
 Yes, MongoDB Atlas offers a free-forever tier, the M0. Atlas’s free tier includes 512 MB of storage, 32MB of sort memory, and up to 100 operations per second. The free tier is a great starting point to learn about MongoDB and explore its capabilities in a fully managed cloud environment.
@@ -257,3 +223,105 @@ Access GitHub Student Developer Pack →
 Ready to get started?
 Launch a new cluster or migrate to MongoDB Atlas with zero downtime.
 Get Started
+Run MongoDB on your own infrastructure
+Manage MongoDB on-premises, in private clouds, or air-gapped environments with tools, advanced security, expert support, and stronger governance.
+Download Free
+Copy as Markdown
+Self-Managed Components
+Deploy with full autonomy, any way you choose: VMs, physical servers, or Kubernetes.
+Enterprise Server
+Commercially licensed MongoDB with support, for any deployment path.
+Plan your deployment →
+Ops Manager
+Self-hosted automation, monitoring, and point-in-time backup.
+Explore Ops Manager architecture →
+MongoDB Controllers for Kubernetes (MCK)
+Provisions and scales MongoDB in a Kubernetes cluster.
+Learn about deploying with Kubernetes →
+Enterprise Security
+Auditing, encryption, and access controls across every deployment path.
+View security features →
+Customize your deployment with tools & services
+30-minute initial response goal add-on
+MongoDB support engineers provide a helpful first response to Severity 1 issues in 30 minutes instead of the default 1 hour.
+Learn more →
+Named Technical Support Engineers
+MongoDB NTSE assigns a dedicated engineer to your team based on their skill set.
+View plans →
+Extended Lifecycle Support (ELS)
+The ELS add-on provides ongoing technical support for versions after their EOL.
+View plans →
+MongoDB Search and Vector Search add-on
+Run advanced AI, semantic search, and text search workloads anywhere your EA clusters are deployed. Leverage Kubernetes-hosted search nodes to isolate and scale workloads on-premise or in your private cloud.
+Data governance
+Run advanced AI applications completely air-gapped. Zero data access by third-party cloud providers, mitigating US CLOUD Act and extraterritorial data compliance risks.
+Proven Atlas binaries, on-premises
+Utilize the exact same search engine binaries powering MongoDB Atlas, fully optimized for your local hardware and managed via the MongoDB Kubernetes Operator.
+Built for regulated industries
+Engineered to eliminate "black box" AI risks for highly regulated sectors like financial services, telecommunications, and OEM applications.
+Enterprise Advanced vs. MongoDB Atlas
+MongoDB Atlas
+Enterprise Advanced
+A fully managed cloud database on AWS, Azure, and Google Cloud. MongoDB runs the infrastructure so your team can focus on building
+A subscription for teams that must run MongoDB on self-managed infrastructure
+Deployment
+125+ regions on AWS, Azure, and Google Cloud
+Deploy anywhere: on-premises, private cloud, and hybrid cloud
+Operations
+Automated provisioning, patches, monitoring, upgrades; backups on eligible tiers
+Tools like Ops Manager and the Kubernetes Operator help automate, back up, and monitor deployments
+Security
+Access control, encryption, auditing, and infrastructure security in your cloud environment
+Includes auditing and authentication features not found in Community Edition. Can support strict requirements like running in an air-gapped environment
+Search & AI
+MongoDB Search and Vector Search; dedicated Search Nodes available
+MongoDB Search and Vector Search paid add-on, runs on your Kubernetes cluster
+Support
+Tiered support plans and named engineer option
+24/7 support plans included and named engineer and extended lifecycle support available
+Get Started with Atlas
+Try Enterprise Advanced
+MongoDB Atlas
+A fully managed cloud database on AWS, Azure, and Google Cloud. MongoDB runs the infrastructure so your team can focus on building
+Deployment
+125+ regions on AWS, Azure, and Google Cloud
+Operations
+Automated provisioning, patches, monitoring, upgrades; backups on eligible tiers
+Security
+Access control, encryption, auditing, and infrastructure security in your cloud environment
+Search & AI
+MongoDB Search and Vector Search; dedicated Search Nodes available
+Support
+Tiered support plans and named engineer option
+Get Started with Atlas
+Enterprise Advanced
+A subscription for teams that must run MongoDB on self-managed infrastructure
+Deployment
+Deploy anywhere: on-premises, private cloud, and hybrid cloud
+Operations
+Tools like Ops Manager and the Kubernetes Operator help automate, back up, and monitor deployments
+Security
+Includes auditing and authentication features not found in Community Edition. Can support strict requirements like running in an air-gapped environment
+Search & AI
+MongoDB Search and Vector Search paid add-on, runs on your Kubernetes cluster
+Support
+24/7 support plans included and named engineer and extended lifecycle support available
+Try Enterprise Advanced
+Get custom pricing for your deployment
+Tell us more about your self-managed environment and a member of our sales team will contact you as soon as possible.
+Submit
+FAQ
+What is the difference between MongoDB Community Edition and MongoDB Enterprise Advanced?
+A MongoDB Enterprise Advanced subscription includes a commercial license for MongoDB Enterprise Server. MongoDB Enterprise Server provides several capabilities unavailable in the MongoDB Community Edition. This includes an in-memory storage engine for self-managed deployments, auditing self-managed deployments, and Kerberos authentication on self-managed deployments.
+Core server capabilities are the same across the two editions. However, a MongoDB Enterprise Advanced subscription includes additional operational and management tools, a commercial license, and access to 24/7/365 technical support.
+When should I choose MongoDB Enterprise Advanced instead of MongoDB Atlas?
+MongoDB Atlas and MongoDB Enterprise Advanced are two great ways of running the popular modern database. Ultimately, it comes down to deployment location and requirements.
+MongoDB Atlas is available in
+125+ regions
+across Amazon Web Services (AWS), Google Cloud, and Microsoft Azure.
+MongoDB Enterprise Advanced is ideal when you need the freedom to run anywhere: on-premises or in a private or hybrid cloud. It is also useful when trying to satisfy compliance or regulatory requirements that are difficult in a public cloud environment.
+Do MongoDB Search and Vector Search work the same in Enterprise Advanced and MongoDB Atlas?
+The full-text search and vector search capabilities work the same, no matter where they are deployed. With Enterprise Advanced, you gain additional governance and control since the search nodes are deployed in a self-managed environment that you choose.
+Get started with Enterprise Advanced
+Simplify operations and security when running self-managed MongoDB deployments.
+Download Free

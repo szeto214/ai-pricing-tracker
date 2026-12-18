@@ -1,3 +1,4 @@
+Skip to content
 Products
 Docs
 Pricing
@@ -8,7 +9,9 @@ Get Started
 Pricing
 Fast, reliable, and cost-efficient.
 fal adapts to your usage, ensuring you only pay for the computing power you consume. It's cost-effective scalability at its best.
-Trusted by over 2,500,000 developers and leading companies.
+Trusted by over
+2,500,000
+developers and leading companies.
 Serverless & Compute Pricing
 Competitive pricing for custom deployments.
 Deploy your own app on our competitively priced GPU fleet, as low as $2.49/hr for H100.
@@ -64,354 +67,1311 @@ Model APIs Pricing
 Video Models
 Video models are billed by output unit — per second or per video — depending on the model. The values shown represent output-based pricing.
 Model
-Unit
 Price
-Units per $1
+Example run
+Per $1
+FLUX 3 Max Image to Video
+Price
+$0.17
+/ second
+Example run
+$0.85
+·
+5 seconds · 720p
+Per $1
+5.88 seconds
+720p
+FLUX 3 Max Text to Video
+Price
+$0.17
+/ second
+Example run
+$0.85
+·
+5 seconds · 720p
+Per $1
+5.88 seconds
+720p
 H3 Max Reference to Video
-↳ minimax/h3-max/reference-to-video
-Unit
-seconds
 Price
-$0.05
-Units per $1
-20 seconds
+$0.08
+/ second
+Example run
+$0.40
+·
+5 seconds · 768p
+Per $1
+12.5 seconds
+768p
 H3 Max Image to Video
-↳ minimax/h3-max/image-to-video
-Unit
-seconds
 Price
-$0.03
-Units per $1
-33.33 seconds
-MiniMax H3 Max Text to Video
-↳ minimax/h3-max/text-to-video
-Unit
-seconds
+$0.08
+/ second
+Example run
+$0.40
+·
+5 seconds · 768p
+Per $1
+12.5 seconds
+768p
+H3 Max Text to Video
 Price
-$0.03
-Units per $1
-33.33 seconds
+$0.08
+/ second
+Example run
+$0.40
+·
+5 seconds · 768p
+Per $1
+12.5 seconds
+768p
 H3 Max Turbo Image to Video
-↳ minimax/h3-max-turbo/image-to-video
-Unit
-seconds
 Price
-$0.015
-Units per $1
-66.67 seconds
+$0.04
+/ second
+Example run
+$0.20
+·
+5 seconds · 768p
+Per $1
+25 seconds
+768p
 H3 Max Turbo Text to Video
-↳ minimax/h3-max-turbo/text-to-video
-Unit
-seconds
 Price
-$0.015
-Units per $1
-66.67 seconds
+$0.04
+/ second
+Example run
+$0.20
+·
+5 seconds · 768p
+Per $1
+25 seconds
+768p
 Kling Video
-↳ fal-ai/kling-video/v2.5-turbo/pro/image-to-video
-Unit
-seconds
 Price
 $0.07
-Units per $1
+/ second
+Example run
+$0.35
+·
+5 seconds
+Per $1
 14.29 seconds
 Kling Video v3 Image to Video [Pro]
-↳ fal-ai/kling-video/v3/pro/image-to-video
-Unit
-seconds
 Price
-$0.14
-Units per $1
-7.14 seconds
+$0.17
+/ second
+Example run
+$2.02
+·
+12 seconds · audio
+Per $1
+5.95 seconds
+audio
 Kling Video v3 Text to Video [Pro]
-↳ fal-ai/kling-video/v3/pro/text-to-video
-Unit
-seconds
+Price
+$0.17
+/ second
+Example run
+$0.84
+·
+5 seconds · audio
+Per $1
+5.95 seconds
+audio
+Kling Video v3 Image to Video [Standard]
+Price
+$0.13
+/ second
+Example run
+$1.51
+·
+12 seconds · audio
+Per $1
+7.94 seconds
+audio
+Kling Video v3 Text to Video [Standard]
+Price
+$0.13
+/ second
+Example run
+$0.63
+·
+5 seconds · audio
+Per $1
+7.94 seconds
+audio
+Grok Imagine Video
+↳ xai/grok-imagine-video/image-to-video
+Price
+$0.07
+/ second
+Example run
+$0.42
+·
+6 seconds · 720p
+Per $1
+2 videos
+720p
+Grok Imagine Reference to Video
+Price
+$0.05
+/ second
+Example run
+$0.40
+·
+8 seconds · 480p
+Per $1
+2 videos
+480p
+Grok Imagine Video
+↳ xai/grok-imagine-video/text-to-video
+Price
+$0.07
+/ second
+Example run
+$0.42
+·
+6 seconds · 720p
+Per $1
+14.29 seconds
+720p
+Seedance 2.0 Fast Reference to Video
+Price
+$0.24
+/ second
+Example run
+$1.22
+·
+5 seconds · 720p
+Per $1
+4.1 seconds
+720p
+Seedance 2.0 Fast Image to Video
+Price
+$0.24
+/ second
+Example run
+$1.22
+·
+5 seconds · 720p
+Per $1
+4.1 seconds
+720p
+Seedance 2.0 Fast Text to Video
+Price
+$0.24
+/ second
+Example run
+$1.22
+·
+5 seconds · 720p
+Per $1
+4.1 seconds
+720p
+Kling O3 Image to Video [Pro]
+↳ fal-ai/kling-video/o3/pro/image-to-video
+Price
+$0.11
+/ second
+Example run
+$1.12
+·
+10 seconds · no audio
+Per $1
+8.93 seconds
+no audio
+Kling O3 Edit Video [Pro]
+Price
+$0.17
+/ second
+Example run
+$0.84
+·
+5 seconds · no audio · input video
+Per $1
+5.95 seconds
+·
+no audio · input video
+Kling O3 Reference to Video [Pro]
+Price
+$0.11
+/ second
+Example run
+$0.90
+·
+8 seconds · no audio
+Per $1
+8.93 seconds
+no audio
+Bytedance Seedance V1 Pro Fast Image To Video
+Price
+$1.00
+/ m token
+Example run
+—
+Per $1
+1 m token
+Video Background Removal
+Price
+$0.008
+/ second
+Example run
+—
+Per $1
+125 seconds
+Grok Imagine Video 1.5
 Price
 $0.14
-Units per $1
+/ second
+Example run
+$0.85
+·
+6 seconds · 720p
+Per $1
+1 video
+720p
+Kling Video v2.6 Image to Video
+Price
+$0.14
+/ second
+Example run
+$0.70
+·
+5 seconds · audio
+Per $1
 7.14 seconds
-Seedance 2 Reference to Video
-↳ bytedance/seedance-2.0/reference-to-video
-Unit
-1000 tokens
+audio
+Seedance 2.5 Reference to Video
 Price
-$0.014
-Units per $1
-71.43 1000 tokens
-Seedance 2 Image to Video
-↳ bytedance/seedance-2.0/image-to-video
-Unit
-1000 tokens
+$0.47
+/ second
+Example run
+$2.33
+·
+5 seconds · 720p
+Per $1
+2.15 seconds
+720p
+Kling Video v2.6 Text to Video
 Price
-$0.014
-Units per $1
-71.43 1000 tokens
+$0.14
+/ second
+Example run
+$0.70
+·
+5 seconds · audio
+Per $1
+7.14 seconds
+audio
+Seedance 2.5 Image to Video
+Price
+$0.47
+/ second
+Example run
+$2.33
+·
+5 seconds · 720p
+Per $1
+2.15 seconds
+720p
+Seedance 2.0 Mini
+Price
+$0.15
+/ second
+Example run
+$0.76
+·
+5 seconds · 720p
+Per $1
+6.56 seconds
+720p
+Seedance 2.0 Mini Image to Video
+Price
+$0.15
+/ second
+Example run
+$0.76
+·
+5 seconds · 720p
+Per $1
+6.56 seconds
+720p
+Veo 3.1 Fast
+↳ fal-ai/veo3.1/fast/image-to-video
+Price
+$0.15
+/ second
+Example run
+$1.20
+·
+8 seconds · 720p · audio
+Per $1
+6.67 seconds
+720p
+audio
+Seedance 2.0 Mini Text to Video
+Price
+$0.15
+/ second
+Example run
+$0.76
+·
+5 seconds · 720p
+Per $1
+6.56 seconds
+720p
+Veo 3.1 Fast
+↳ fal-ai/veo3.1/fast
+Price
+$0.15
+/ second
+Example run
+$1.20
+·
+8 seconds · 720p · audio
+Per $1
+6.67 seconds
+720p
+audio
+Kling O3 Image to Video [Pro]
+↳ fal-ai/kling-video/o3/standard/image-to-video
+Price
+$0.084
+/ second
+Example run
+$0.84
+·
+10 seconds · no audio
+Per $1
+11.9 seconds
+no audio
+Veo 3.1 Fast
+↳ fal-ai/veo3.1/fast/first-last-frame-to-video
+Price
+$0.15
+/ second
+Example run
+$1.20
+·
+8 seconds · 720p · audio
+Per $1
+6.67 seconds
+720p
+audio
+Kling O3 Reference to Video [Standard]
+Price
+$0.084
+/ second
+Example run
+$0.67
+·
+8 seconds · no audio
+Per $1
+11.9 seconds
+no audio
+Kling O3 Text to Video [Standard]
+Price
+$0.084
+/ second
+Example run
+$0.42
+·
+5 seconds · no audio
+Per $1
+11.9 seconds
+no audio
+Kling O3 Edit Video [Standard]
+Price
+$0.13
+/ second
+Example run
+$0.63
+·
+5 seconds · no audio · input video
+Per $1
+7.94 seconds
+·
+no audio · input video
+PixVerse V6 Image To Video
+Price
+$0.045
+/ second
+Example run
+$0.23
+·
+5 seconds · 720p
+Per $1
+22.22 seconds
+720p
+PixVerse V6 Extend
+Price
+$0.045
+/ second
+Example run
+$0.23
+·
+5 seconds · 720p
+Per $1
+22.22 seconds
+720p
+PixVerse V6 Text To Video
+Price
+$0.045
+/ second
+Example run
+$0.23
+·
+5 seconds · 720p
+Per $1
+22.22 seconds
+720p
+Wan 3.0
+↳ alibaba/wan-3.0/reference-to-video
+Price
+$0.20
+/ second
+Example run
+$1.00
+·
+5 seconds · 1080p
+Per $1
+5 seconds
+1080p
+Wan 3.0 Prime
+Price
+$0.28
+/ second
+Example run
+$1.40
+·
+5 seconds · 1080p
+Per $1
+3.57 seconds
+1080p
+Wan 3.0
+↳ alibaba/wan-3.0/image-to-video
+Price
+$0.20
+/ second
+Example run
+$1.00
+·
+5 seconds · 1080p
+Per $1
+5 seconds
+1080p
+Show more
 Start Building
 Contact Sales
-For a fair comparison, we've normalized these values to show approximate output per $1.
-Based on an estimated average video = 5 seconds at 720p. Actual output may vary based on model, resolution, and prompt complexity.
+Where a row shows an example run, its prices are what the model's example request costs at public prices; a row without one shows its price-list unit price. Your account's prices and discounts may differ.
 Image Models
-Image models are billed by either image count or output size in megapixels (MP). All pricing here is normalized to 1MP to allow simple comparison.
+Image models are billed by either image count or output size in megapixels (MP). Prices here are per image, at the size each model's example request asks for.
 Model
-Unit
 Price
-Units per $1
+Example run
+Per $1
+MAI-Image-2.7 Edit
+Price
+$1.00
+/ unit
+Example run
+—
+Per $1
+1 unit
 Nano Banana 2
 ↳ fal-ai/nano-banana-2/edit
-Unit
-images
 Price
 $0.08
-Units per $1
-12.5 images
-Nano Banana 2
-↳ fal-ai/nano-banana-2
-Unit
-images
-Price
+/ image
+Example run
 $0.08
-Units per $1
-12.5 images
+·
+1 image · 1K
+Per $1
+12 images
+<count>
+Flux 3 Image
+Price
+$0.048
+/ image
+Example run
+$0.048
+·
+1 image · 1K
+Per $1
+20 images
+<count>
 GPT Image 2 API
 ↳ openai/gpt-image-2/edit
-Unit
-units
 Price
-$1
-Units per $1
-1 units
+$0.22
+/ image
+Example run
+$0.22
+·
+1 image
+Per $1
+4 images
+Fibo 2.0 Edit
+Price
+$0.04
+/ image
+Example run
+—
+Per $1
+25 images
 GPT Image 2 API
 ↳ openai/gpt-image-2
-Unit
-units
 Price
-$1
-Units per $1
-1 units
+$0.14
+/ image
+Example run
+$0.14
+·
+1 image
+Per $1
+6 images
+Nano Banana 2
+↳ fal-ai/nano-banana-2
+Price
+$0.08
+/ image
+Example run
+$0.08
+·
+1 image · 1K
+Per $1
+12 images
+<count>
 Nano Banana Pro
 ↳ fal-ai/nano-banana-pro/edit
-Unit
-images
 Price
 $0.15
-Units per $1
-6.67 images
+/ image
+Example run
+$0.15
+·
+1 image · 1K
+Per $1
+6 images
+<count>
 Nano Banana Pro
 ↳ fal-ai/nano-banana-pro
-Unit
-images
 Price
 $0.15
-Units per $1
-6.67 images
+/ image
+Example run
+$0.15
+·
+1 image · 1K
+Per $1
+6 images
+<count>
 Nano Banana
 ↳ fal-ai/nano-banana/edit
-Unit
-images
 Price
-$0.0398
-Units per $1
-25.13 images
+$0.04
+/ image
+Example run
+$0.04
+·
+1 image
+Per $1
+25 images
 Nano Banana
 ↳ fal-ai/nano-banana
-Unit
-images
 Price
-$0.0398
-Units per $1
-25.13 images
+$0.04
+/ image
+Example run
+$0.04
+·
+1 image
+Per $1
+25 images
 Z Image Turbo
-↳ fal-ai/z-image/turbo
-Unit
-megapixels
 Price
 $0.005
-Units per $1
-200 megapixels
+/ megapixel
+Example run
+—
+Per $1
+200 images
 FLUX.1 [schnell]
-↳ fal-ai/flux/schnell
-Unit
-megapixels
 Price
 $0.003
-Units per $1
-333.33 megapixels
+/ image
+Example run
+$0.003
+·
+1 image
+Per $1
+333 images
+MoonDreamNext Detection
+Price
+$0.0011
+/ second
+Example run
+—
+Per $1
+909.09 seconds
+FILM
+Price
+$0.001256
+/ image
+Example run
+$0.001256
+·
+1 image
+Per $1
+796 images
+Segment Anything Model 3
+Price
+$0.005
+/ unit
+Example run
+—
+Per $1
+200 units
+Bytedance Seedream V4.5 Edit
+Price
+$0.04
+/ image
+Example run
+—
+Per $1
+25 images
+Bytedance Seedream V4.5 Text To Image
+Price
+$0.04
+/ image
+Example run
+—
+Per $1
+25 images
+SeedVR2
+Price
+$0.001
+/ image
+Example run
+$0.001
+·
+1 image
+Per $1
+1,000 images
+FLUX.1 [dev] with LoRAs
+↳ fal-ai/flux-lora
+Price
+$0.035
+/ megapixel
+Example run
+—
+Per $1
+28 images
+FLUX.1 [dev] with LoRAs
+↳ fal-ai/flux-lora/image-to-image
+Price
+$0.035
+/ megapixel
+Example run
+—
+Per $1
+28 images
+Sana
+Price
+$0.008
+/ image
+Example run
+$0.008
+·
+1 image
+Per $1
+125 images
+FLUX 2 Flash
+Price
+$0.005
+/ image
+Example run
+$0.005
+·
+1 image
+Per $1
+200 images
+FLUX 2 Flash Edit
+Price
+$0.01
+/ image
+Example run
+$0.01
+·
+1 image
+Per $1
+100 images
+Seedream 5.0 Pro Image Editing
+Price
+$0.14
+/ image
+Example run
+$0.14
+·
+1 image
+Per $1
+6.94 runs
+Seedream 5.0 Pro Text to Image
+Price
+$0.14
+/ image
+Example run
+$0.14
+·
+1 image
+Per $1
+7 images
+FLUX 2
+Price
+$0.012
+/ image
+Example run
+$0.012
+·
+1 image
+Per $1
+83 images
+FLUX 2 Edit
+Price
+$0.048
+/ image
+Example run
+$0.048
+·
+1 image
+Per $1
+20 images
+Bria RMBG 2.0
+Price
+$0.03
+/ image
+Example run
+$0.03
+·
+1 image · guided
+Per $1
+33 images
+·
+guided
+FLUX.1 [dev]
+↳ fal-ai/flux/dev
+Price
+$0.025
+/ image
+Example run
+$0.025
+·
+1 image
+Per $1
+40 images
+FLUX.1 [dev]
+↳ fal-ai/flux/dev/image-to-image
+Price
+$0.03
+/ megapixel
+Example run
+—
+Per $1
+33 images
+Nano Banana 2.1
+Price
+$0.047
+/ image
+Example run
+$0.047
+·
+1 image
+Per $1
+21 images
+Nano Banana 2.1 Edit
+Price
+$0.051
+/ image
+Example run
+$0.051
+·
+1 image
+Per $1
+19 images
+Show more
 Start Building
 Contact Sales
-Output is based on 1MP images. Higher resolutions will be priced proportionally. All models listed here follow output-based pricing. Some other models may use GPU-based pricing depending on architecture.
+Where a row shows an example run, its prices are what the model's example request costs at public prices; a row without one shows its price-list unit price. Your account's prices and discounts may differ.
 Audio Models
 Audio models are billed per 1,000 characters or per second, depending on the model. The table shows the price per unit and the approximate units per $1.
 Model
-Unit
 Price
-Units per $1
-ElevenLabs TTS Multilingual v2
-↳ fal-ai/elevenlabs/tts/multilingual-v2
-Unit
-1000 characters
+Example run
+Per $1
+Seed Audio 1.5 Text to Audio
 Price
-$0.1
-Units per $1
-10 1000 characters
-Elevenlabs Tts Eleven V3
-↳ fal-ai/elevenlabs/tts/eleven-v3
-Unit
-1000 characters
-Price
-$0.1
-Units per $1
-10 1000 characters
-Elevenlabs Sound Effects V2
-↳ fal-ai/elevenlabs/sound-effects/v2
-Unit
-seconds
-Price
-$0.002
-Units per $1
-500 seconds
+$0.15
+/ minute
+Example run
+—
+Per $1
+6.67 minutes
 ACE Step Prompt To Audio
-↳ fal-ai/ace-step/prompt-to-audio
-Unit
-seconds
 Price
 $0.0002
-Units per $1
+/ second
+Example run
+$0.012
+·
+60 seconds
+Per $1
 5,000 seconds
-ElevenLabs TTS Turbo v2.5
-↳ fal-ai/elevenlabs/tts/turbo-v2.5
-Unit
-1000 characters
-Price
-$0.05
-Units per $1
-20 1000 characters
 MiniMax Speech-02 HD
-↳ fal-ai/minimax/speech-02-hd
-Unit
-1000 characters
 Price
-$0.1
-Units per $1
-10 1000 characters
+$0.0001
+/ character
+Example run
+$0.0057
+·
+57 characters
+Per $1
+10,000 characters
 xAI Text to Speech
-↳ xai/tts/v1
-Unit
-1000 characters
+Price
+$0.000015
+/ character
+Example run
+$0.0009
+·
+60 characters
+Per $1
+66,666.67 characters
+MiniMax Speech 2.8 [HD]
+Price
+$0.0001
+/ character
+Example run
+$0.011
+·
+111 characters
+Per $1
+10,000 characters
+MiniMax Speech 2.8 [Turbo]
+Price
+$0.00006
+/ character
+Example run
+$0.00678
+·
+113 characters
+Per $1
+16,666.67 characters
+Seed Audio 1.0
+Price
+$0.003125
+/ second
+Example run
+$0.032
+·
+10.2 seconds
+Per $1
+320 seconds
+Lyria 3 Pro
+Price
+$0.08
+/ generation
+Example run
+$0.08
+·
+1 generation
+Per $1
+12.5 generations
+Inworld TTS-1.5 Max
+Price
+$0.00001
+/ character
+Example run
+$0.00039
+·
+39 characters
+Per $1
+100,000 characters
+music generator
+Price
+$0.02
+/ minute
+Example run
+—
+Per $1
+50 minutes
+Index TTS 2.0
+Price
+$0.002
+/ second
+Example run
+—
+Per $1
+500 seconds
+Sonilo V1.1 Text to Music
+Price
+$0.0025
+/ second
+Example run
+—
+Per $1
+400 seconds
+V1.1 Text to Sound Effects
+Price
+$0.0018
+/ second
+Example run
+—
+Per $1
+555.56 seconds
+MiniMax Speech-02 Turbo
+Price
+$0.00006
+/ character
+Example run
+$0.00342
+·
+57 characters
+Per $1
+16,666.67 characters
+Chatterbox
+↳ fal-ai/chatterbox/text-to-speech
+Price
+$0.025
+/ 1,000 characters
+Example run
+$0.025
+·
+1 character
+Per $1
+40,000 characters
+Chatterbox
+↳ fal-ai/chatterbox/speech-to-speech
 Price
 $0.015
-Units per $1
-66.67 1000 characters
-MiniMax Speech 2.8 [HD]
-↳ fal-ai/minimax/speech-2.8-hd
-Unit
-1000 characters
+/ 60 seconds
+Example run
+$0.015
+·
+1 second
+Per $1
+4,000 seconds
+Kokoro TTS
 Price
-$0.1
-Units per $1
-10 1000 characters
-MiniMax Speech 2.8 [Turbo]
-↳ fal-ai/minimax/speech-2.8-turbo
-Unit
-1000 characters
+$0.00002
+/ character
+Example run
+$0.02
+·
+1,000 characters
+Per $1
+50,000 characters
+Minimax Music
 Price
-$0.06
-Units per $1
-16.67 1000 characters
-Gemini 3.1 Flash Tts
-↳ fal-ai/gemini-3.1-flash-tts
-Unit
-1000 characters
-Price
-$0.05
-Units per $1
-20 1000 characters
+$0.03
+/ generation
+Example run
+$0.03
+·
+1 generation
+Per $1
+33.33 generations
+Show more
 3D Models
 3D models are billed in units, generations, or credits, depending on the model. The table shows the price per unit and the approximate units per $1.
 Model
-Unit
 Price
-Units per $1
+Example run
+Per $1
 Sam 3
 ↳ fal-ai/sam-3/3d-objects
-Unit
-units
 Price
 $0.02
-Units per $1
+/ unit
+Example run
+—
+Per $1
 50 units
 Hunyuan Motion [1B]
-↳ fal-ai/hunyuan-motion
-Unit
-generations
 Price
 $0.08
-Units per $1
+/ generation
+Example run
+$0.08
+·
+1 generation
+Per $1
 12.5 generations
 Trellis
 ↳ fal-ai/trellis
-Unit
-generations
 Price
 $0.02
-Units per $1
+/ generation
+Example run
+$0.02
+·
+1 generation
+Per $1
 50 generations
 Tripo H3.1 Image to 3D
-↳ tripo3d/h3.1/image-to-3d
-Unit
-credits
 Price
-$0.01
-Units per $1
-100 credits
+$0.30
+/ generation
+Example run
+$0.30
+·
+1 generation · standard
+Per $1
+3.33 generations
+·
+standard
 Tripo H3.1 Text to 3D
-↳ tripo3d/h3.1/text-to-3d
-Unit
-credits
 Price
-$0.01
-Units per $1
-100 credits
+$0.20
+/ generation
+Example run
+$0.20
+·
+1 generation · standard
+Per $1
+5 generations
+·
+standard
 Tripo H3.1 Multiview to 3D
-↳ tripo3d/h3.1/multiview-to-3d
-Unit
-credits
+Price
+$0.30
+/ generation
+Example run
+$0.30
+·
+1 generation · standard
+Per $1
+3.33 generations
+·
+standard
+Hunyuan 3D Pro Image to 3D
+Price
+$0.50
+/ generation
+Example run
+$0.50
+·
+1 generation · no pbr
+Per $1
+2 generations
+no pbr
+Hunyuan 3D Pro Text to 3D
+Price
+$0.50
+/ generation
+Example run
+$0.50
+·
+1 generation · no pbr
+Per $1
+2 generations
+no pbr
+Trellis 2
+Price
+$0.30
+/ generation
+Example run
+$0.30
+·
+1 generation
+Per $1
+3.33 generations
+Meshy 6
+↳ fal-ai/meshy/v6/image-to-3d
+Price
+$1.20
+/ generation
+Example run
+$1.20
+·
+1 generation · standard
+Per $1
+0.83 generations
+standard
+Meshy 6 - Multi Image To 3D
+Price
+$0.40
+/ generation
+Example run
+—
+Per $1
+2.5 generations
+Meshy 6
+↳ fal-ai/meshy/v6/text-to-3d
+Price
+$1.20
+/ generation
+Example run
+$1.20
+·
+1 generation
+Per $1
+0.83 generations
+Hunyuan3d V3
+↳ fal-ai/hunyuan3d-v3/image-to-3d
+Price
+$0.50
+/ generation
+Example run
+$0.50
+·
+1 generation · no pbr
+Per $1
+2 generations
+no pbr
+Hunyuan3d V3
+↳ fal-ai/hunyuan3d-v3/text-to-3d
+Price
+$0.50
+/ generation
+Example run
+$0.50
+·
+1 generation · no pbr
+Per $1
+2 generations
+no pbr
+Trellis
+↳ fal-ai/trellis/multi
+Price
+$0.02
+/ generation
+Example run
+$0.02
+·
+1 generation
+Per $1
+50 generations
+Hyper3d
+Price
+$0.40
+/ generation
+Example run
+$0.40
+·
+1 generation
+Per $1
+2.5 generations
+Hunyuan3D
+Price
+$0.16
+/ generation
+Example run
+$0.16
+·
+1 generation
+Per $1
+6.25 generations
+Sam 3
+↳ fal-ai/sam-3/3d-body
+Price
+$0.02
+/ unit
+Example run
+—
+Per $1
+50 units
+Hyper3D - Rodin V2.5 - Image to 3D
+Price
+$0.40
+/ generation
+Example run
+$0.40
+·
+1 generation
+Per $1
+2.5 generations
+Hyper3D - Rodin V2.5 - Text to 3D
+Price
+$0.40
+/ generation
+Example run
+$0.40
+·
+1 generation
+Per $1
+2.5 generations
+Meshy Rigging
+Price
+$0.20
+/ rig
+Example run
+$0.20
+·
+1 rig
+Per $1
+5 rigs
+Hunyuan 3D Rapid Image to 3D
+Price
+$0.30
+/ generation
+Example run
+$0.30
+·
+1 generation · no pbr
+Per $1
+3.33 generations
+no pbr
+Hunyuan 3d
+Price
+$0.30
+/ generation
+Example run
+$0.30
+·
+1 generation · no pbr
+Per $1
+3.33 generations
+no pbr
+Hyper3D Rodin
+Price
+$0.40
+/ generation
+Example run
+—
+Per $1
+2.5 generations
+Tripo3D
+↳ tripo3d/tripo/v2.5/image-to-3d
 Price
 $0.01
-Units per $1
+/ credit
+Example run
+—
+Per $1
 100 credits
-Meshy 6 Preview
-↳ fal-ai/meshy/v6-preview/image-to-3d
-Unit
-generations
+Tripo3D
+↳ tripo3d/tripo/v2.5/multiview-to-3d
 Price
-$0.8
-Units per $1
-1.25 generations
-Hunyuan 3D Pro Image to 3D
-↳ fal-ai/hunyuan-3d/v3.1/pro/image-to-3d
-Unit
-units
+$0.01
+/ credit
+Example run
+—
+Per $1
+100 credits
+Tripo P1 Image to 3D
 Price
-$0.015
-Units per $1
-66.67 units
-Hunyuan 3D Pro Text to 3D
-↳ fal-ai/hunyuan-3d/v3.1/pro/text-to-3d
-Unit
-units
-Price
-$0.015
-Units per $1
-66.67 units
-Trellis 2
-↳ fal-ai/trellis-2
-Unit
-units
-Price
-$0.05
-Units per $1
-20 units
+$0.50
+/ generation
+Example run
+$0.50
+·
+1 generation · standard
+Per $1
+2 generations
+standard
+Show more
 Build with the fastest inference platform on the planet.
 Whether you need to ship a feature today or train a massive model from scratch — fal gives you the power and flexibility to do both.
 Get Started

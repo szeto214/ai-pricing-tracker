@@ -6,9 +6,9 @@
   "url": "https://betterstack.com/pricing",
   "final_url": "https://betterstack.com/pricing",
   "parser_version": 4,
-  "content_hash": "d37d78fba36b75a90188cbff7230eeeac1487de6330bfd2d0e606697cd49e30d",
-  "raw_hash": "40d9dbf61c2a3581a7a967d7abf134b2ab148214ce8058acae673b7832b588b7",
-  "text_bytes": 27966,
+  "content_hash": "ec7485103aa46e994d001b065a83fc5222461006acb0d37dff44281a14e08e04",
+  "raw_hash": "43b893407c95b90a3a87d22d5a4a99628c36cd7d777e12607725bf89bfaa8b53",
+  "text_bytes": 28680,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -168,14 +168,14 @@
       ]
     },
     {
-      "name": "Cloud",
-      "price_raw": "$6.05",
-      "amount": 6.05,
+      "name": "IPv4 address costs",
+      "price_raw": "$2.50",
+      "amount": 2.5,
       "currency": "USD",
       "period": "month",
       "features": [],
       "slot_prices": [
-        6.05
+        2.5
       ]
     },
     {

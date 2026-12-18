@@ -6,9 +6,9 @@
   "url": "https://www.together.ai/pricing",
   "final_url": "https://www.together.ai/pricing",
   "parser_version": 4,
-  "content_hash": "109edb54dcbbb95fe82aaef1efac3926112a30253a4591048182bb35f45970c4",
-  "raw_hash": "b737efa90678dbadcc7b10384e852a20b820fbd69b4d7c2f14672dbe6dca34ae",
-  "text_bytes": 10762,
+  "content_hash": "a0171281774efef487addb55b35c3a13fd8a94b0899703d9a0937535b3366074",
+  "raw_hash": "d3089f0ae5373e6ad49671108effe8146c47f1a2281e0d614611faa621b4414c",
+  "text_bytes": 10821,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -1876,6 +1876,22 @@
       "unit": ""
     },
     {
+      "key": "deepseek v4.1 flash 1214 fast|k3",
+      "model": "DeepSeek V4.1 Flash 1214 Fast",
+      "prices": {
+        "kolom 2": {
+          "raw": "$0.48",
+          "amount": 0.48
+        },
+        "kolom 3": {
+          "raw": "$1.92",
+          "amount": 1.92
+        }
+      },
+      "currency": "USD",
+      "unit": ""
+    },
+    {
       "key": "kimi k3.1 pro us geo-pinned|k3",
       "model": "Kimi K3.1 Pro US geo-pinned",
       "prices": {
@@ -2953,6 +2969,11 @@
     {
       "caption": "",
       "rows": [
+        [
+          "DeepSeek V4.1 Flash 1214 Fast",
+          "$0.48 $0.0096 (cached)",
+          "$1.92"
+        ],
         [
           "Kimi K3.1 Pro US geo-pinned",
           "$2.50 $0.25 (cached)",

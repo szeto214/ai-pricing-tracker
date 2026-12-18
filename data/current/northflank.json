@@ -6,9 +6,9 @@
   "url": "https://northflank.com/pricing",
   "final_url": "https://northflank.com/pricing",
   "parser_version": 4,
-  "content_hash": "6156390ec4fac3b6ee475e99348fde2619e8eb8e65c4ca8680a77f4ad60d4caa",
-  "raw_hash": "c932cf6fe59c44acaf1f20121c146d335963ee1d2e17d8d55c822703de066b53",
-  "text_bytes": 16209,
+  "content_hash": "d771934aebf1b777900d278659f60c998c5753c816b4421a238be267534f9659",
+  "raw_hash": "723e59dcd3909481bf04fe475b43b8a6a1e14027d46aeb544a18d93eec835610",
+  "text_bytes": 16224,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -574,7 +574,7 @@
         [
           "NVIDIA H100 80 GB VRAM",
           "80 GB",
-          "8 ×",
+          "1 × 2 × 4 × 8 ×",
           "$2.74 / hour"
         ],
         [

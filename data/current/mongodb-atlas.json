@@ -6,9 +6,9 @@
   "url": "https://www.mongodb.com/pricing",
   "final_url": "https://www.mongodb.com/pricing",
   "parser_version": 4,
-  "content_hash": "f1ebfb24b93fa88b0f91ef5c48e7ce13a9d49ac3ee3b48f1302338973a5a7698",
-  "raw_hash": "98dd26f458f12bd07826de79bebe9a2ec01212f4dc22eb457205d80c002498d5",
-  "text_bytes": 11106,
+  "content_hash": "8b3248e6da27ebd1355e0f60d7a1e22c93d930e0352e093a39c0e2540261a813",
+  "raw_hash": "612f454375c9220f504b249f37c2698993dc0444552ada8f1e69501979e4779c",
+  "text_bytes": 16470,
   "currency_hints": [],
   "extractor": "jsonld",
   "confidence": "medium",
@@ -33,6 +33,124 @@
     }
   ],
   "models": [],
-  "tables": [],
+  "tables": [
+    {
+      "caption": "",
+      "rows": [
+        [
+          "",
+          "MongoDB Atlas",
+          "Enterprise Advanced"
+        ],
+        [
+          "",
+          "A fully managed cloud database on AWS, Azure, and Google Cloud. MongoDB runs the infrastructure so your team can focus on building",
+          "A subscription for teams that must run MongoDB on self-managed infrastructure"
+        ],
+        [
+          "Deployment",
+          "125+ regions on AWS, Azure, and Google Cloud",
+          "Deploy anywhere: on-premises, private cloud, and hybrid cloud"
+        ],
+        [
+          "Operations",
+          "Automated provisioning, patches, monitoring, upgrades; backups on eligible tiers",
+          "Tools like Ops Manager and the Kubernetes Operator help automate, back up, and monitor deployments"
+        ],
+        [
+          "Security",
+          "Access control, encryption, auditing, and infrastructure security in your cloud environment",
+          "Includes auditing and authentication features not found in Community Edition. Can support strict requirements like running in an air-gapped environment"
+        ],
+        [
+          "Search & AI",
+          "MongoDB Search and Vector Search; dedicated Search Nodes available",
+          "MongoDB Search and Vector Search paid add-on, runs on your Kubernetes cluster"
+        ],
+        [
+          "Support",
+          "Tiered support plans and named engineer option",
+          "24/7 support plans included and named engineer and extended lifecycle support available"
+        ],
+        [
+          "",
+          "Get Started with Atlas",
+          "Try Enterprise Advanced"
+        ]
+      ]
+    },
+    {
+      "caption": "",
+      "rows": [
+        [
+          "MongoDB Atlas"
+        ],
+        [
+          "",
+          "A fully managed cloud database on AWS, Azure, and Google Cloud. MongoDB runs the infrastructure so your team can focus on building"
+        ],
+        [
+          "Deployment",
+          "125+ regions on AWS, Azure, and Google Cloud"
+        ],
+        [
+          "Operations",
+          "Automated provisioning, patches, monitoring, upgrades; backups on eligible tiers"
+        ],
+        [
+          "Security",
+          "Access control, encryption, auditing, and infrastructure security in your cloud environment"
+        ],
+        [
+          "Search & AI",
+          "MongoDB Search and Vector Search; dedicated Search Nodes available"
+        ],
+        [
+          "Support",
+          "Tiered support plans and named engineer option"
+        ],
+        [
+          "",
+          "Get Started with Atlas"
+        ]
+      ]
+    },
+    {
+      "caption": "",
+      "rows": [
+        [
+          "Enterprise Advanced"
+        ],
+        [
+          "",
+          "A subscription for teams that must run MongoDB on self-managed infrastructure"
+        ],
+        [
+          "Deployment",
+          "Deploy anywhere: on-premises, private cloud, and hybrid cloud"
+        ],
+        [
+          "Operations",
+          "Tools like Ops Manager and the Kubernetes Operator help automate, back up, and monitor deployments"
+        ],
+        [
+          "Security",
+          "Includes auditing and authentication features not found in Community Edition. Can support strict requirements like running in an air-gapped environment"
+        ],
+        [
+          "Search & AI",
+          "MongoDB Search and Vector Search paid add-on, runs on your Kubernetes cluster"
+        ],
+        [
+          "Support",
+          "24/7 support plans included and named engineer and extended lifecycle support available"
+        ],
+        [
+          "",
+          "Try Enterprise Advanced"
+        ]
+      ]
+    }
+  ],
   "extract_errors": []
 }

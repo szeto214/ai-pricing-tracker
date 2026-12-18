@@ -198,8 +198,16 @@ GitLab Duo and SDLC Trends
 Create test cases from within GitLab
 Agentic AI & Unified Context
 AI Chat in the IDE
+Uses included GitLab Credits
+*
+Uses included GitLab Credits
+*
 AI Code Suggestions in the IDE
 Add-on GitLab Credits
+Uses included GitLab Credits
+*
+Uses included GitLab Credits
+*
 Secure Access and Governance
 Add-on GitLab Credits
 Included GitLab Credits
@@ -214,8 +222,10 @@ Add-on GitLab Credits
 Add-on GitLab Credits
 Agentic Chat
 Add-on GitLab Credits
-Add-on GitLab Credits
-Add-on GitLab Credits
+Uses included GitLab Credits
+*
+Uses included GitLab Credits
+*
 Foundational Agents & Flows
 Add-on GitLab Credits
 Add-on GitLab Credits
@@ -587,6 +597,12 @@ Am I charged a different rate based on what model I use?
 Yes, different AI models draw down credits at different rates based on their capabilities and underlying costs. We will continue to update these draw down rates when new models are made available and new features are introduced. For the most up to date information, please visit our
 documentation page
 .
+Do GitLab Duo Pro and GitLab Duo Enterprise use GitLab Credits?
+Duo Pro and Duo Enterprise seats don't consume GitLab Credits for non-agentic GitLab Duo Chat and Code Suggestions. GitLab Duo Agent Platform features, including the Onboarding Agent, use GitLab Credits.
+Does the GitLab Duo Onboarding Agent use GitLab Credits?
+Yes. From 17 December 2026, the Onboarding Agent on GitLab.com uses GitLab Credits at the standard GitLab Duo Agent Platform rate. New Premium and Ultimate customers on GitLab.com receive a one-time credit grant for the Onboarding Agent, valid for 90 days from their first purchase. After the grant is used up or expires, the agent uses the GitLab Credits included with the subscription. Usage beyond that draws on a GitLab Credits commitment or on-demand billing, if the subscription has one. Otherwise the agent stops when credits run out and nothing is charged. See the
+GitLab Duo Agent Platform documentation
+for the full list of billed features.
 GitLab Flex
 Show all
 Can I purchase GitLab Flex with a credit card?

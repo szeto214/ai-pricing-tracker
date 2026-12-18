@@ -6,48 +6,56 @@
   "url": "https://turso.tech/pricing",
   "final_url": "https://turso.tech/pricing",
   "parser_version": 4,
-  "content_hash": "e476a8a00484924ccad5b58a234f1c9982e83478caa389d4694cef01183cb926",
-  "raw_hash": "4f28503e9200cdcf44632c288eb772579f233d291aa6d323bfed3e3e86c06ae6",
-  "text_bytes": 4562,
+  "content_hash": "495b73d7475af6321ce934637a512ae059e0f41362b212a344cc40fc4d751151",
+  "raw_hash": "e6ea9120a0092497076c5c9b3437527b8172a217d7bad6e37fbdd20ba54088ac",
+  "text_bytes": 4625,
   "currency_hints": [],
-  "extractor": "jsonld",
+  "extractor": "dom",
   "confidence": "medium",
   "plans": [
     {
-      "name": "Turso Database",
-      "price_raw": "0",
+      "name": "Free",
+      "price_raw": "$0",
       "amount": 0.0,
       "currency": "USD",
-      "period": null,
+      "period": "month",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [
+        0.0
+      ]
     },
     {
       "name": "Developer",
-      "price_raw": "5.99",
-      "amount": 5.99,
+      "price_raw": "$4.99",
+      "amount": 4.99,
       "currency": "USD",
       "period": "month",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [
+        4.99
+      ]
     },
     {
       "name": "Scaler",
-      "price_raw": "29",
-      "amount": 29.0,
+      "price_raw": "$24.92",
+      "amount": 24.92,
       "currency": "USD",
       "period": "month",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [
+        24.92
+      ]
     },
     {
       "name": "Pro",
-      "price_raw": "499",
-      "amount": 499.0,
+      "price_raw": "$416.58",
+      "amount": 416.58,
       "currency": "USD",
       "period": "month",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [
+        416.58
+      ]
     }
   ],
   "models": [],

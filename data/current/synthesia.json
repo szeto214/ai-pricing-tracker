@@ -6,26 +6,15 @@
   "url": "https://www.synthesia.io/pricing",
   "final_url": "https://www.synthesia.io/pricing",
   "parser_version": 4,
-  "content_hash": "6125684cf0604afaa58f2bfcad7f4d4cd53b42e7b4c0b450e2f0357c7b3fd761",
-  "raw_hash": "957239c9fb946b5048f93f7e0f1cf40d10e816854c4175b325959588d8c5d2cf",
-  "text_bytes": 27671,
+  "content_hash": "59a9ce3e85939b29c9d37c62dcab173fc76145e2ad321bf664932e0f0d354f96",
+  "raw_hash": "84993c314ecccef75f0852b47650af8c484121fb493e7d5df31a1b1d89f7f0f5",
+  "text_bytes": 27604,
   "currency_hints": [
     "€"
   ],
   "extractor": "dom",
   "confidence": "medium",
   "plans": [
-    {
-      "name": "Holiday Season",
-      "price_raw": "$19",
-      "amount": 19.0,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": [
-        19.0
-      ]
-    },
     {
       "name": "Basic",
       "price_raw": "$0",

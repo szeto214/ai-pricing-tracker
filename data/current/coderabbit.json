@@ -6,9 +6,9 @@
   "url": "https://www.coderabbit.ai/pricing",
   "final_url": "https://www.coderabbit.ai/pricing",
   "parser_version": 4,
-  "content_hash": "2ca141036b9ff40ff212260cba0190c2b6cb037aa7a096358ca359d453193c08",
-  "raw_hash": "1b542736a1e4d707e723c98c40c3ad2ea30d153469f370e1cffefe8bae3921ae",
-  "text_bytes": 17921,
+  "content_hash": "bbaee6210d977244034cb05a15bcaea7c86f69a52cc687d7b1e02ee826408c41",
+  "raw_hash": "1b6a3595892670a9fe5c60db1b8b1eb36d9e5802d64f9c0a5071424de48411a4",
+  "text_bytes": 18197,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -45,6 +45,17 @@
       "slot_prices": [
         80.0
       ]
+    },
+    {
+      "name": "CodeRabbit Review",
+      "price_raw": "$5",
+      "amount": 5.0,
+      "currency": "USD",
+      "period": null,
+      "features": [],
+      "slot_prices": [
+        5.0
+      ]
     }
   ],
   "models": [],
@@ -60,6 +71,12 @@
         ],
         [
           "CodeRabbit Review Challenges every change before the merge. Learn More CodeRabbit Review"
+        ],
+        [
+          "Maximum base charge per review ( Opens in a new tab ) Standard rates only. Add-ons are billed separately.",
+          "5 Carrots ($5)",
+          "10 Carrots ($10)",
+          "10 Carrots ($10)"
         ],
         [
           "Code Review before the PR In the CLI, IDE, and agent loops",

@@ -6,9 +6,9 @@
   "url": "https://platform.openai.com/docs/pricing",
   "final_url": "https://developers.openai.com/api/docs/pricing",
   "parser_version": 4,
-  "content_hash": "18d861be67f3ce751afb4fd1cfacbd35d907708d3c6565fddedebc03746d8342",
-  "raw_hash": "f2200f68da1466bad930589ad088c1887414ad052d07660260d216e4a18d511d",
-  "text_bytes": 7200,
+  "content_hash": "c4ddb7d22c9afb433f7df7e108ee17e70997168fe8f28caa25a7c3863b59d3e1",
+  "raw_hash": "c08b13ed1e1c04e124bb8b74958905c1808a1ab7174093ea5ca1a96a09e924b1",
+  "text_bytes": 7993,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -21,11 +21,7 @@
       "period": null,
       "features": [],
       "slot_prices": [
-        8.0,
-        40.0,
-        0.4,
-        10.0,
-        20.0
+        8.0
       ]
     },
     {
@@ -36,11 +32,7 @@
       "period": null,
       "features": [],
       "slot_prices": [
-        2.0,
-        10.0,
-        0.1,
-        2.5,
-        5.0
+        2.0
       ]
     },
     {
@@ -51,11 +43,7 @@
       "period": null,
       "features": [],
       "slot_prices": [
-        1.0,
-        5.0,
-        0.05,
-        1.25,
-        2.5
+        1.0
       ]
     },
     {
@@ -66,11 +54,7 @@
       "period": null,
       "features": [],
       "slot_prices": [
-        0.1,
-        0.5,
-        0.01,
-        0.125,
-        0.25
+        0.1
       ]
     },
     {
@@ -190,11 +174,7 @@
       "period": null,
       "features": [],
       "slot_prices": [
-        20.0,
-        100.0,
-        2.0,
-        25.0,
-        50.0
+        20.0
       ]
     },
     {
@@ -205,11 +185,7 @@
       "period": null,
       "features": [],
       "slot_prices": [
-        10.0,
-        50.0,
-        1.0,
-        12.5,
-        25.0
+        10.0
       ]
     },
     {
@@ -220,11 +196,7 @@
       "period": null,
       "features": [],
       "slot_prices": [
-        8.0,
-        40.0,
-        0.4,
-        10.0,
-        20.0
+        8.0
       ]
     },
     {
@@ -235,11 +207,7 @@
       "period": null,
       "features": [],
       "slot_prices": [
-        8.0,
-        40.0,
-        0.4,
-        10.0,
-        20.0
+        8.0
       ]
     },
     {
@@ -250,11 +218,7 @@
       "period": null,
       "features": [],
       "slot_prices": [
-        8.0,
-        40.0,
-        0.4,
-        10.0,
-        20.0
+        8.0
       ]
     }
   ],
@@ -662,35 +626,35 @@
         ],
         [
           "gpt-6.3-astra",
-          "$8.00",
-          "$40.00",
-          "$0.40",
-          "$10.00",
-          "$20.00"
+          "Short $8.00 Long $16.00",
+          "Short $40.00 Long $60.00",
+          "Short $0.40 Long $0.80",
+          "Short $10.00 Long $20.00",
+          "Short $20.00 Long $40.00"
         ],
         [
           "gpt-6.2-sol",
-          "$2.00",
-          "$10.00",
-          "$0.10",
-          "$2.50",
-          "$5.00"
+          "Short $2.00 Long $4.00",
+          "Short $10.00 Long $15.00",
+          "Short $0.10 Long $0.20",
+          "Short $2.50 Long $5.00",
+          "Short $5.00 Long $10.00"
         ],
         [
           "gpt-6.1-terra",
-          "$1.00",
-          "$5.00",
-          "$0.05",
-          "$1.25",
-          "$2.50"
+          "Short $1.00 Long $2.00",
+          "Short $5.00 Long $7.50",
+          "Short $0.05 Long $0.10",
+          "Short $1.25 Long $2.50",
+          "Short $2.50 Long $5.00"
         ],
         [
           "gpt-6-luna",
-          "$0.10",
-          "$0.50",
-          "$0.01",
-          "$0.125",
-          "$0.25"
+          "Short $0.10 Long $0.20",
+          "Short $0.50 Long $0.75",
+          "Short $0.01 Long $0.02",
+          "Short $0.125 Long $0.25",
+          "Short $0.25 Long $0.50"
         ]
       ]
     },
@@ -887,46 +851,46 @@
         [
           "Cyber Trusted Access: Daybreak",
           "gpt-6-cyber",
-          "$20.00",
-          "$100.00",
-          "$2.00",
-          "$25.00",
-          "$50.00"
+          "Short $20.00 Long $40.00",
+          "Short $100.00 Long $150.00",
+          "Short $2.00 Long $4.00",
+          "Short $25.00 Long $50.00",
+          "Short $50.00 Long $100.00"
         ],
         [
           "Life Sciences Trusted Access: Rosalind",
           "gpt-6-rosalind",
-          "$10.00",
-          "$50.00",
-          "$1.00",
-          "$12.50",
-          "$25.00"
+          "Short $10.00 Long $20.00",
+          "Short $50.00 Long $75.00",
+          "Short $1.00 Long $2.00",
+          "Short $12.50 Long $25.00",
+          "Short $25.00 Long $50.00"
         ],
         [
           "Legal model configurations",
           "gpt-6.2-astra-law",
-          "$8.00",
-          "$40.00",
-          "$0.40",
-          "$10.00",
-          "$20.00"
+          "Short $8.00 Long $16.00",
+          "Short $40.00 Long $60.00",
+          "Short $0.40 Long $0.80",
+          "Short $10.00 Long $20.00",
+          "Short $20.00 Long $40.00"
         ],
         [
           "Healthcare model configurations",
           "gpt-6.3-astra-healthcare",
-          "$8.00",
-          "$40.00",
-          "$0.40",
-          "$10.00",
-          "$20.00"
+          "Short $8.00 Long $16.00",
+          "Short $40.00 Long $60.00",
+          "Short $0.40 Long $0.80",
+          "Short $10.00 Long $20.00",
+          "Short $20.00 Long $40.00"
         ],
         [
           "gpt-6.2-astra-healthcare",
-          "$8.00",
-          "$40.00",
-          "$0.40",
-          "$10.00",
-          "$20.00"
+          "Short $8.00 Long $16.00",
+          "Short $40.00 Long $60.00",
+          "Short $0.40 Long $0.80",
+          "Short $10.00 Long $20.00",
+          "Short $20.00 Long $40.00"
         ],
         [
           "ChatGPT",

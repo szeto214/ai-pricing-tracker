@@ -6,325 +6,78 @@
   "url": "https://fal.ai/pricing",
   "final_url": "https://fal.ai/pricing",
   "parser_version": 4,
-  "content_hash": "dee913e580b87d83118680a98487d68890936b395036b930a440cc03b28c1723",
-  "raw_hash": "7dd7724f20e5a815c9a904ea451080e8ce6b10bbb5e5cfb1a32e7fac0c226d8f",
-  "text_bytes": 7543,
+  "content_hash": "89142e650f8089cf2e2c4a8d2dbe7bc4885f85a916f9b5ec61171739c603c297",
+  "raw_hash": "8f2d1e3635e6a0a38db033318d1196ab58084541c10f9082f9d34fac487929b5",
+  "text_bytes": 16559,
   "currency_hints": [],
-  "extractor": "dom",
+  "extractor": "jsonld",
   "confidence": "medium",
   "plans": [
     {
-      "name": "Competitive pricing for custom deployments.",
-      "price_raw": "$2.49",
-      "amount": 2.49,
+      "name": "fal Serverless GPUs",
+      "price_raw": "4",
+      "amount": 4.0,
+      "currency": "USD",
+      "period": null,
+      "features": [],
+      "slot_prices": []
+    },
+    {
+      "name": "B300 (288GB)",
+      "price_raw": "12.99",
+      "amount": 12.99,
       "currency": "USD",
       "period": "hour",
       "features": [],
-      "slot_prices": [
-        2.49
-      ]
+      "slot_prices": []
     },
     {
-      "name": "Model",
-      "price_raw": "$1",
-      "amount": 1.0,
+      "name": "GB200 (192GB)",
+      "price_raw": "9.99",
+      "amount": 9.99,
       "currency": "USD",
-      "period": "image",
+      "period": "hour",
       "features": [],
-      "slot_prices": [
-        1.0
-      ]
+      "slot_prices": []
     },
     {
-      "name": "H3 Max Reference to Video",
-      "price_raw": "$0.05",
-      "amount": 0.05,
+      "name": "B200 (192GB)",
+      "price_raw": "7.99",
+      "amount": 7.99,
       "currency": "USD",
-      "period": null,
+      "period": "hour",
       "features": [],
-      "slot_prices": [
-        0.05
-      ]
+      "slot_prices": []
     },
     {
-      "name": "H3 Max Image to Video",
-      "price_raw": "$0.03",
-      "amount": 0.03,
+      "name": "H200 (141GB)",
+      "price_raw": "6",
+      "amount": 6.0,
       "currency": "USD",
-      "period": "image",
+      "period": "hour",
       "features": [],
-      "slot_prices": [
-        0.03
-      ]
+      "slot_prices": []
     },
     {
-      "name": "Kling Video",
-      "price_raw": "$0.07",
-      "amount": 0.07,
+      "name": "H100 (80GB)",
+      "price_raw": "4.5",
+      "amount": 4.5,
       "currency": "USD",
-      "period": "image",
+      "period": "hour",
       "features": [],
-      "slot_prices": [
-        0.07
-      ]
+      "slot_prices": []
     },
     {
-      "name": "Seedance 2 Reference to Video",
-      "price_raw": "$0.014",
-      "amount": 0.014,
+      "name": "RTX PRO 6000 (96GB)",
+      "price_raw": "4",
+      "amount": 4.0,
       "currency": "USD",
-      "period": null,
+      "period": "hour",
       "features": [],
-      "slot_prices": [
-        0.014
-      ]
-    },
-    {
-      "name": "Seedance 2 Image to Video",
-      "price_raw": "$0.014",
-      "amount": 0.014,
-      "currency": "USD",
-      "period": "image",
-      "features": [],
-      "slot_prices": [
-        0.014
-      ]
-    },
-    {
-      "name": "Model",
-      "price_raw": "$1",
-      "amount": 1.0,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": [
-        1.0
-      ]
-    },
-    {
-      "name": "Nano Banana 2",
-      "price_raw": "$0.08",
-      "amount": 0.08,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": [
-        0.08
-      ]
-    },
-    {
-      "name": "GPT Image 2 API",
-      "price_raw": "$1",
-      "amount": 1.0,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": [
-        1.0
-      ]
-    },
-    {
-      "name": "Nano Banana Pro",
-      "price_raw": "$0.15",
-      "amount": 0.15,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": [
-        0.15
-      ]
-    },
-    {
-      "name": "Nano Banana",
-      "price_raw": "$0.0398",
-      "amount": 0.0398,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": [
-        0.0398
-      ]
-    },
-    {
-      "name": "Z Image Turbo",
-      "price_raw": "$0.005",
-      "amount": 0.005,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": [
-        0.005
-      ]
-    },
-    {
-      "name": "FLUX.1 [schnell]",
-      "price_raw": "$0.003",
-      "amount": 0.003,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": [
-        0.003
-      ]
-    },
-    {
-      "name": "Audio Models",
-      "price_raw": "$1",
-      "amount": 1.0,
-      "currency": "USD",
-      "period": "second",
-      "features": [],
-      "slot_prices": [
-        1.0
-      ]
+      "slot_prices": []
     }
   ],
-  "models": [
-    {
-      "key": "b300",
-      "model": "B300",
-      "prices": {
-        "list price": {
-          "raw": "$12.99",
-          "amount": 12.99
-        },
-        "as low as": {
-          "raw": "$5.99",
-          "amount": 5.99
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "gb200",
-      "model": "GB200",
-      "prices": {
-        "list price": {
-          "raw": "$9.99",
-          "amount": 9.99
-        },
-        "as low as": {
-          "raw": "$5.89",
-          "amount": 5.89
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "b200",
-      "model": "B200",
-      "prices": {
-        "list price": {
-          "raw": "$7.99",
-          "amount": 7.99
-        },
-        "as low as": {
-          "raw": "$5.49",
-          "amount": 5.49
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "h200",
-      "model": "H200",
-      "prices": {
-        "list price": {
-          "raw": "$6.00",
-          "amount": 6.0
-        },
-        "as low as": {
-          "raw": "$2.99",
-          "amount": 2.99
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "h100",
-      "model": "H100",
-      "prices": {
-        "list price": {
-          "raw": "$4.50",
-          "amount": 4.5
-        },
-        "as low as": {
-          "raw": "$2.49",
-          "amount": 2.49
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "rtx pro 6000",
-      "model": "RTX PRO 6000",
-      "prices": {
-        "list price": {
-          "raw": "$4.00",
-          "amount": 4.0
-        },
-        "as low as": {
-          "raw": "$1.99",
-          "amount": 1.99
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    }
-  ],
-  "tables": [
-    {
-      "caption": "",
-      "rows": [
-        [
-          "GPU",
-          "VRAM",
-          "List Price",
-          "As low as"
-        ],
-        [
-          "B300",
-          "VRAM 288 GB",
-          "List Price $12.99/h",
-          "As low as $5.99/h"
-        ],
-        [
-          "GB200",
-          "VRAM 192 GB",
-          "List Price $9.99/h",
-          "As low as $5.89/h"
-        ],
-        [
-          "B200",
-          "VRAM 192 GB",
-          "List Price $7.99/h",
-          "As low as $5.49/h"
-        ],
-        [
-          "H200",
-          "VRAM 141 GB",
-          "List Price $6.00/h",
-          "As low as $2.99/h"
-        ],
-        [
-          "H100",
-          "VRAM 80 GB",
-          "List Price $4.50/h",
-          "As low as $2.49/h"
-        ],
-        [
-          "RTX PRO 6000",
-          "VRAM 96 GB",
-          "List Price $4.00/h",
-          "As low as $1.99/h"
-        ]
-      ]
-    }
-  ],
+  "models": [],
+  "tables": [],
   "extract_errors": []
 }

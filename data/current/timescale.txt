@@ -141,7 +141,7 @@ $
 / month
 Storage priced at
 $0.16 / GiB-month
-List price per GiB-month, not adjusted for compression. Standard prices are effective rates at 5x compression.
+Effective storage price is based on 5x compression (average customer savings).
 Branches priced at
 compute + changed data
 A branch shares storage with its parent. You pay per minute for its compute and only the data it changes.
@@ -159,7 +159,7 @@ $
 / month
 Storage priced at
 $0.19 / GiB-month
-List price per GiB-month, not adjusted for compression. Standard prices are effective rates at 5x compression.
+Effective storage price is based on 5x compression (average customer savings).
 Branches priced at
 compute + changed data
 A branch shares storage with its parent. You pay per minute for its compute and only the data it changes.

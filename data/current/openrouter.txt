@@ -3,6 +3,16 @@ Sunday, December 20 9:00PM to 10:00PM UTC
 . Inference will continue to work as normal. API key changes, credit purchases and signups may be unavailable for up to 60 minutes.
 Learn more
 Dismiss
+50% off
+Mistral 5 Flash
+&
+Mistral 5 Nano
+— exclusive on OpenRouter through Dec 31.
+Dismiss
+OpenRouter Universe 2026
+: your year in tokens.
+Enter
+Dismiss
 Models
 List
 Table
@@ -39,9 +49,35 @@ Embeddings
 Rerank
 14
 More
+Mistral: Mistral 5 Nano
+Mistral 5 Nano
+50% off
+145B tokens
+Mistral 5 Nano aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads in latency-sensitive scenarios. It offers a 1M-token context window with up to 256K output tokens, and supports tool calling and structured outputs.
+by
+mistralai
+Dec 17, 2026
+1.05M context
+$0.042/M input
+tokens
+$0.12/M output
+tokens
+Mistral: Mistral 5 Flash
+Mistral 5 Flash
+50% off
+148B tokens
+Mistral 5 Flash aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads. It offers a 1M-token context window with up to 256K output tokens, and supports tool calling and structured outputs.
+by
+mistralai
+Dec 17, 2026
+1.05M context
+$0.084/M input
+tokens
+$0.24/M output
+tokens
 Levanto: Sage 2
 Sage 2
-17M tokens
+243M tokens
 Levanto's Sage 2 is a decision model. It answers typed choice, noul and score questions about a text state with calibrated probabilities instead of generated text, and supports Sage tag bundles and sorting through provider options. Text input only. 32k context window.
 by
 levanto
@@ -52,7 +88,7 @@ $1/M output
 tokens
 Meta: Muse Image 2
 Muse Image 2
-161M tokens
+885M tokens
 Muse Image 2 is an image generation and editing model from Meta and the successor to Muse Image. It creates images from text prompts and edits existing images from plain-language instructions, using reference images to keep subjects and style consistent across a series.
 by
 meta
@@ -60,7 +96,7 @@ Dec 16, 2026
 $0.01/image
 Meta: Muse Video 2
 Muse Video 2
-11 hours
+45 hours
 Muse Video 2 is a video generation model from Meta that renders clips with synchronized audio. It is suited for short-form video, ads, and storyboards: it generates from text, reference images, and reference audio, and can edit or extend existing clips. Up to 20 reference images keep characters and subjects consistent across shots.
 by
 meta
@@ -69,7 +105,12 @@ from $0.08/second
 TypeSafe: Jev 1.16
 Jev 1.16
 50% off
-36B tokens
+215B tokens
+Academia (#31)
+Finance (#45)
+Marketing (#48)
+Translation (#42)
+Trivia (#24)
 Jev 1.16 is a System One decision model from TypeSafe. It answers multiple questions about the same input in parallel, returning probabilities, choices, scores, or bounding boxes. Applications can use it to route requests, classify documents, or locate objects in images. TypeSafe guarantees support through at least December 16, 2028 under its
 LTSafe policy
 .
@@ -82,7 +123,7 @@ $0/M output
 tokens
 LangChain: raven-1 (free)
 raven-1 (free)
-2.78B tokens
+9.48B tokens
 raven-1 is LangChain's trajectory model. It takes an agent trajectory (the messages, tool calls, and tool results from an agent run) and returns scores and labels for it rather than generated text. It answers yes/no, multiple-choice (up to 16 options), and scored (up to 10 levels) questions about a trajectory, and is suited to evaluating and monitoring agent runs.
 by
 langchain
@@ -93,7 +134,7 @@ $0/M output
 tokens
 Perplexity: Guardian 1 Decider
 Guardian 1 Decider
-3.09B tokens
+5.29B tokens
 Guardian 1 Decider is a decision model from Perplexity for cybersecurity. Instead of generating text, it reads content passed as
 state
 (text, JSON, or images) and returns typed, probabilistic answers to one or more named questions in a single request: the probability of yes for a yes/no question (
@@ -112,7 +153,7 @@ $0/M output
 tokens
 NVIDIA: Nemotron 3.5 Decision 8B (free)
 Nemotron 3.5 Decision 8B (free)
-85.2M tokens
+207M tokens
 Nemotron 3.5 Decision 8B is an 8B-parameter decision model from NVIDIA. Instead of generating text, it reads content passed as
 state
 and returns typed, probabilistic answers to one or more named questions in a single request: the probability of yes for a yes/no question (
@@ -131,7 +172,7 @@ $0/M output
 tokens
 NVIDIA: Nemotron 3.5 Decision 8B
 Nemotron 3.5 Decision 8B
-3.41B tokens
+6.66B tokens
 Nemotron 3.5 Decision 8B is an 8B-parameter decision model from NVIDIA. Instead of generating text, it reads content passed as
 state
 and returns typed, probabilistic answers to one or more named questions in a single request: the probability of yes for a yes/no question (
@@ -150,7 +191,7 @@ $0/M output
 tokens
 Google: Lyria 4
 Lyria 4
-4.1M tokens
+8.44M tokens
 Full-length songs are priced at $0.10 per song. Lyria 4 is Google's music generation model, available through the Gemini API. Generate full-length songs (45 seconds to 5 minutes) in 48 kHz stereo MP3 from text prompts and optional instrumental audio references, with vocals and lyrics or full instrumental arrangements.
 by
 google
@@ -169,11 +210,11 @@ $0/M output
 tokens
 Google: Gemini Decision 2
 Gemini Decision 2
-36.7B tokens
-Health (#38)
-Legal (#41)
-Translation (#15)
-Trivia (#29)
+68.8B tokens
+Health (#35)
+Legal (#19)
+Translation (#5)
+Trivia (#11)
 Gemini Decision 2 is Google's model for the Decisions API, succeeding Gemini Decision 1 with improved accuracy and lower latency across reasoning, tool routing, clustering, ranking, and long-context evaluation. It answers structured questions about an input state (true/false, multiple choice with up to 255 options, and score with up to 255 levels) and returns calibrated confidence scores, plus a legend and probabilities for score questions. It supports configurable visual resolution on images and video alongside audio and multi-page documents (PDF, CSV, and Office files) sent inline as base64 or by public URL. Every question requires instructions.
 by
 google
@@ -195,7 +236,7 @@ tokens
 MagicPath: Juice 1
 Juice 1
 20% off
-200M tokens
+241M tokens
 Juice 1 is a design model from MagicPath. Given a prompt describing a page, and optionally up to four reference images such as screenshots or logos, it returns one complete HTML document with its layout, styling, and images generated for that design. It suits landing pages, pricing pages, dashboards, and other single-page web designs, either as a finished artifact or as a starting point for a coding agent. Each request is a full design run, so responses typically take one to two minutes.
 by
 juice
@@ -207,8 +248,8 @@ $17.60/M output
 tokens
 LiquidAI: d1.3
 d1.3
-4.04B tokens
-Trivia (#19)
+8.06B tokens
+Trivia (#10)
 Liquid's fast, cost-efficient omnimodal decision model. Built for classification, routing, information extraction, object detection, and automated decision-making at scale.
 by
 liquid
@@ -217,25 +258,5 @@ $0.02/M input
 tokens
 $0/M output
 tokens
-ScaleDown: Toolcall Fast (free)
-Toolcall Fast (free)
-34.3B tokens
-Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you supply, so it never generates text or content: it only returns the tool call to make, with arguments that conform to each tool's JSON Schema, in the standard OpenAI / OpenRouter tool_calls format. It does not run the tools; your application does. Pass tools, and optionally tool_choice (auto, required, or a specific function). It returns exactly one tool call; parallel tool calls are not supported, and tool_choice 'none' is not supported.
-by
-scaledown
-Dec 15, 2026
-100K context
-$0/M input
-tokens
-$0/M output
-tokens
-StepFun: StepAudio 3 ASR Max
-StepAudio 3 ASR Max
-514K characters
-StepAudio 3 ASR Max is a multilingual automatic speech recognition model from StepFun. It is suited for accurate transcription across Chinese, English, Japanese, Korean, French, and Spanish, including long-form audio recordings.
-by
-stepfun
-Dec 15, 2026
-$0.000167/second
 Compare
 Discover Models

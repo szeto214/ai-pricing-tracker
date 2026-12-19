@@ -484,19 +484,19 @@ Expand
 compute table
 Sandboxes
 Beta
-Scale up to
-8
-CPU and
-16
-GB of RAM
+Up to
+32
+CPUs and
+128
+GB of RAM per sandbox
 Isolated VMs for agents
 Automatic suspend when idle
-Billing for active CPU time + provisioned memory
+Pay for active CPU and provisioned RAM
 Snapshot storage
 for $0.08/GB per month
-Default limit of 1,000 concurrent sandboxes on Pro, Scale workspaces
 Higher limits
 on request
+Run up to 100 sandboxes at once per group on Hobby, 5,000 on Pro, or 10,000 on Scale
 1 CPU
 $0.12 / active CPU hour
 2 GB RAM
@@ -517,6 +517,21 @@ $0.12 / active CPU hour
 16 GB RAM
 $0.304/hour for provisioned memory
 8c-16g
+16 CPU
+$0.12 / active CPU hour
+32 GB RAM
+$0.608/hour for provisioned memory
+16c-32g
+32 CPU
+$0.12 / active CPU hour
+64 GB RAM
+$1.216/hour for provisioned memory
+32c-64g
+32 CPU
+$0.12 / active CPU hour
+128 GB RAM
+$2.432/hour for provisioned memory
+32c-128g
 Expand
 compute table
 Static Sites
@@ -590,12 +605,12 @@ $0.25 per GB
 $0.25 per GB
 $0.25 per GB
 Sandboxes
-Default concurrent sandboxes
+Default concurrent sandboxes per group
 100
-1,000
-Up to 5,000 on request
-1,000
-Up to 10,000 on request
+5,000
+Some new workspaces start at 1,000
+10,000
+Some new workspaces start at 1,000
 Custom
 Maximum session length
 No limit
@@ -838,7 +853,7 @@ New compute per minute
 Run state retention
 $0.25 per GB
 Sandboxes
-Default concurrent sandboxes
+Default concurrent sandboxes per group
 100
 Maximum session length
 No limit

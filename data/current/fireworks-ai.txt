@@ -75,84 +75,178 @@ Fast
 100+ tokens per second for interactive apps.
 Ultra-fast
 New:
-3-6x the output token speed of Standard, up to 8x on coding. Generally available on DeepSeek V4.1 Flash 1017, with Kimi K3.1 Pro in public preview.
+3-6x the output token speed of Standard, up to 8x on coding.
 Spot
-You give up availability, not speed. Spare capacity at 50% off Standard. Under heavy load your requests can return 429s, so use it for evals and data generation that can retry. Available on GLM 5.3, GLM 5.3 Flash, Kimi K3, Kimi K3.1 Pro, DeepSeek V4.1 Flash, DeepSeek V4.1 Flash 1017, HY4 Flash, Inkling 2 Mini, Muse Spark Open, Nemotron 3 Ultra, Nemotron 3.5 Lightning 30B A3B, Qwen 4 Max and Ember-1.
+You give up availability, not speed. Spare capacity at 50% off Standard. Under heavy load your requests can return 429s, so use it for evals and data generation that can retry.
 Flex
-You give up speed, not reliability. 50% off Standard at slower speeds, and your requests aren’t preempted. Built for background agents and jobs that don’t need real-time responses. Available on DeepSeek V4.1 Flash 1017, GLM 5.3 and GLM 5.3 Flash.
+You give up speed, not reliability. 50% off Standard at slower speeds, and your requests aren’t preempted. Built for background agents and jobs that don’t need real-time responses. On DeepSeek V4.1 Flash 1214, Flex halves the input price and makes cached input free. Output stays at the Standard price.
 Highlighted Serverless rates: Standard and Priority
 USD per 1M tokens.
 Highlighted Serverless rates, Standard and Priority (USD per 1M tokens)
 Model
+Tier
 Input
 Cached input
 Output
-Priority (input / cached / output)
 Ember-1
+Standard
 $3.00
 $0.30
 $15.00
-$3.75 / $0.375 / $18.75
+Ember-1
+Priority
+$3.75
+$0.375
+$18.75
 Kimi K3
+Standard
 $3.00
 $0.30
 $15.00
-$3.75 / $0.375 / $18.75
+Kimi K3
+Priority
+$3.75
+$0.375
+$18.75
 Kimi K3.1 Pro
+Standard
 $2.00
 $0.20
 $10.00
-$3.00 / $0.30 / $15.00
+Kimi K3.1 Pro
+Priority
+$3.00
+$0.30
+$15.00
 Qwen 3.8 Max
+Standard
 $2.00
 $0.25
 $6.00
-$3.00 / $0.375 / $9.00
+Qwen 3.8 Max
+Priority
+$3.00
+$0.375
+$9.00
 GLM 5.3
+Standard
 $1.40
 $0.26
 $4.40
-$1.75 / $0.325 / $5.50
+GLM 5.3
+Priority
+$1.75
+$0.325
+$5.50
 Muse Spark Open
+Standard
 $1.25
 $0.15
 $4.25
-$1.875 / $0.225 / $6.375
-NVIDIA Nemotron 3 Ultra (Preview)
+Muse Spark Open
+Priority
+$1.875
+$0.225
+$6.375
+NVIDIA Nemotron 3 Ultra
+Standard
 $0.60
 $0.12
 $2.40
-$0.75 / $0.15 / $3.00
+NVIDIA Nemotron 3 Ultra
+Priority
+$0.75
+$0.15
+$3.00
 DeepSeek V4.1 Flash
+Standard
 $0.30
 $0.006
 $1.20
-$0.375 / $0.0075 / $1.50
+DeepSeek V4.1 Flash
+Priority
+$0.375
+$0.0075
+$1.50
 DeepSeek V4.1 Flash 1017
+Standard
 $0.30
 $0.006
 $1.20
-$0.375 / $0.0075 / $1.50
+DeepSeek V4.1 Flash 1017
+Priority
+$0.375
+$0.0075
+$1.50
 MiniMax M3
+Standard
 $0.30
 $0.06
 $1.20
-$0.45 / $0.09 / $1.80
+MiniMax M3
+Priority
+$0.45
+$0.09
+$1.80
+DeepSeek V4.1 Flash 1214
+Standard
+$0.15
+$0.003
+$0.60
+DeepSeek V4.1 Flash 1214
+Priority
+$0.1875
+$0.00375
+$0.75
 GLM 5.3 Flash
+Standard
 $0.15
 $0.03
 $0.50
-$0.1875 / $0.0375 / $0.625
+GLM 5.3 Flash
+Priority
+$0.1875
+$0.0375
+$0.625
 OpenAI GPT OSS 120B
+Standard
 $0.15
 $0.015
 $0.60
-$0.18 / $0.018 / $0.72
+OpenAI GPT OSS 120B
+Priority
+$0.18
+$0.018
+$0.72
 NVIDIA Nemotron 3.5 Lightning 30B A3B
+Standard
 $0.05
 $0.01
 $0.20
-$0.0625 / $0.0125 / $0.25
+NVIDIA Nemotron 3.5 Lightning 30B A3B
+Priority
+$0.0625
+$0.0125
+$0.25
+Ultra-fast rates
+USD per 1M tokens.
+Ultra-fast rates (USD per 1M tokens)
+Model
+Input
+Cached input
+Output
+Kimi K3.1 Pro (Preview)
+$5.00
+$0.50
+$25.00
+DeepSeek V4.1 Flash 1017
+$1.20
+$0.024
+$4.80
+DeepSeek V4.1 Flash 1214 (Preview)
+$0.375
+$0.0075
+$1.50
 Spot rates
 USD per 1M tokens.
 US-only Serverless is available on select models at a premium (varies by model);
@@ -162,177 +256,221 @@ See all models and rates
 Spot rates (USD per 1M tokens)
 Model
 Tier
+Input
 Cached input
-Uncached input
 Output
 GLM 5.3
 Standard
-$0.26
 $1.40
+$0.26
 $4.40
 GLM 5.3
 Spot
-$0.13
 $0.70
+$0.13
 $2.20
 GLM 5.3 Flash
 Standard
-$0.03
 $0.15
+$0.03
 $0.50
 GLM 5.3 Flash
 Spot
-$0.015
 $0.075
+$0.015
 $0.25
 Kimi K3
 Standard
-$0.30
 $3.00
+$0.30
 $15.00
 Kimi K3
 Spot
-$0.15
 $1.50
+$0.15
 $7.50
 Kimi K3.1 Pro
 Standard
-$0.20
 $2.00
+$0.20
 $10.00
 Kimi K3.1 Pro
 Spot
-$0.10
 $1.00
+$0.10
 $5.00
 DeepSeek V4.1 Flash
 Standard
-$0.006
 $0.30
+$0.006
 $1.20
 DeepSeek V4.1 Flash
 Spot
-$0.003
 $0.15
+$0.003
 $0.60
 DeepSeek V4.1 Flash 1017
 Standard
-$0.006
 $0.30
+$0.006
 $1.20
 DeepSeek V4.1 Flash 1017
 Spot
-$0.003
 $0.15
+$0.003
 $0.60
+DeepSeek V4.1 Flash 1214
+Standard
+$0.15
+$0.003
+$0.60
+DeepSeek V4.1 Flash 1214
+Spot
+$0.075
+$0.0015
+$0.30
 HY4 Flash
 Standard
-$0.003
 $0.07
+$0.003
 $0.281
 HY4 Flash
 Spot
-$0.0015
 $0.035
+$0.0015
 $0.1405
 Inkling 2 Mini
 Standard
-$0.015
 $0.15
+$0.015
 $0.50
 Inkling 2 Mini
 Spot
-$0.0075
 $0.075
+$0.0075
 $0.25
 Muse Spark Open
 Standard
-$0.15
 $1.25
+$0.15
 $4.25
 Muse Spark Open
 Spot
-$0.075
 $0.625
+$0.075
 $2.125
 Nemotron 3 Ultra
 Standard
-$0.12
 $0.60
+$0.12
 $2.40
 Nemotron 3 Ultra
 Spot
-$0.06
 $0.30
+$0.06
 $1.20
 Nemotron 3.5 Lightning 30B A3B
 Standard
-$0.01
 $0.05
+$0.01
 $0.20
 Nemotron 3.5 Lightning 30B A3B
 Spot
-$0.005
 $0.025
+$0.005
 $0.10
 Qwen 4 Max
 Standard
-$0.075
 $1.50
+$0.075
 $4.50
 Qwen 4 Max
 Spot
-$0.0375
 $0.75
+$0.0375
 $2.25
 Ember-1
 Standard
-$0.30
 $3.00
+$0.30
 $15.00
 Ember-1
 Spot
-$0.15
 $1.50
+$0.15
 $7.50
 Flex rates
 USD per 1M tokens.
 Flex rates (USD per 1M tokens)
 Model
 Tier
+Input
 Cached input
-Uncached input
 Output
 DeepSeek V4.1 Flash 1017
 Standard
-$0.006
 $0.30
+$0.006
 $1.20
 DeepSeek V4.1 Flash 1017
 Flex
-$0.003
 $0.15
+$0.003
+$0.60
+DeepSeek V4.1 Flash 1214
+Standard
+$0.15
+$0.003
+$0.60
+DeepSeek V4.1 Flash 1214
+Flex
+$0.075
+$0.00
 $0.60
 GLM 5.3
 Standard
-$0.26
 $1.40
+$0.26
 $4.40
 GLM 5.3
 Flex
-$0.13
 $0.70
+$0.13
 $2.20
 GLM 5.3 Flash
 Standard
-$0.03
 $0.15
+$0.03
 $0.50
 GLM 5.3 Flash
 Flex
-$0.015
 $0.075
+$0.015
 $0.25
+Flex Spot rates
+Our lowest price, at half the cost of Flex. Built for background agents, evals and data generation, running on spare capacity for work that can wait. Tier 3+ and Enterprise.
+USD per 1M tokens.
+Flex Spot rates (USD per 1M tokens)
+Model
+Input
+Cached input
+Output
+DeepSeek V4.1 Flash 1017
+$0.075
+$0.0015
+$0.30
+DeepSeek V4.1 Flash 1214
+$0.0375
+$0.00
+$0.30
+GLM 5.3
+$0.35
+$0.065
+$1.10
+GLM 5.3 Flash
+$0.0375
+$0.0075
+$0.125
 Embeddings
 Embeddings (USD per 1M input tokens)
 Base model

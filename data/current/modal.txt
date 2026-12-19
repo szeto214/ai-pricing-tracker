@@ -1,6 +1,6 @@
 Skip to content
-GLM 5.4 is now on Model APIs: GPT-6 Sol class intelligence at up to 200 tok/s.
-GLM 5.4 is now on Model APIs: GPT-6 Sol class intelligence at up to 200 tok/s.
+MiniMax M4 is now available on Model APIs: 3T-class frontier intelligence at a fraction of the cost.
+MiniMax M4 is now available on Model APIs: 3T-class frontier intelligence at a fraction of the cost.
 Learn more
 Product
 Inference
@@ -12,10 +12,10 @@ Fine-tune, run RL, and evaluate models on GPUs that spin up in seconds
 Model APIs
 Access the latest open weight models, optimized for production performance and security
 Featured models
+MiniMax M4
 Kimi K3.1 Pro
 GLM 5.4
 DeepSeek v4.1 Flash 1017
-GLM 5.3
 See all models
 Tools
 GPU Glossary
@@ -158,6 +158,14 @@ $0.005
 Completion:
 $1.00
 per 1M tokens.
+DeepSeek V4.1 Flash 1214 EU
+Prompt:
+$0.375
+Cached prompt:
+$0.0075
+Completion:
+$1.50
+per 1M tokens.
 DeepSeek V4.1 Flash 1214 Fast
 Prompt:
 $0.50
@@ -229,6 +237,14 @@ Cached prompt:
 $0.20
 Completion:
 $10.00
+per 1M tokens.
+MiniMax M4
+Prompt:
+$0.80
+Cached prompt:
+$0.05
+Completion:
+$3.10
 per 1M tokens.
 Muse Spark Open
 Prompt:

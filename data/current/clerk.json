@@ -6,9 +6,9 @@
   "url": "https://clerk.com/pricing",
   "final_url": "https://clerk.com/pricing",
   "parser_version": 4,
-  "content_hash": "31f8d3a6306e715a211cd0a4a266dd4ce2b08587414b9d89a3485c90b00b1cfa",
-  "raw_hash": "906de9814427bcefdcd2d3641b9ae5a77cacc8285612c50f1568cf72f1edc7b1",
-  "text_bytes": 14411,
+  "content_hash": "ed9e3ca4aa534326c240ca5ec6aa72d5e210bf36fa7f58fee595efdc614d8f2e",
+  "raw_hash": "d88db5d3b06b2df754b991391953e00daecfb27126566f0e2dd92b5e1ee5a7ef",
+  "text_bytes": 14628,
   "currency_hints": [],
   "extractor": "jsonld",
   "confidence": "medium",
@@ -265,6 +265,12 @@
         ],
         [
           "Advanced protections Stronger protections for applications under frequent attack, such as rate limits, network-type blocks, country restrictions, and more.",
+          "Not included",
+          "Not included",
+          "Included"
+        ],
+        [
+          "Custom protections App-specific conditions and actions.",
           "Not included",
           "Not included",
           "Included"

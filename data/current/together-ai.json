@@ -6,9 +6,9 @@
   "url": "https://www.together.ai/pricing",
   "final_url": "https://www.together.ai/pricing",
   "parser_version": 4,
-  "content_hash": "a0171281774efef487addb55b35c3a13fd8a94b0899703d9a0937535b3366074",
-  "raw_hash": "d3089f0ae5373e6ad49671108effe8146c47f1a2281e0d614611faa621b4414c",
-  "text_bytes": 10821,
+  "content_hash": "bfcf428291c98637c0fc0ee17aabf14a7c571d512e286ae8a21b573a592e678e",
+  "raw_hash": "6b41c60c71b4f8da5c1a1967242f7dceb6f6c18d9ec533d9e3d72f036b7aee0a",
+  "text_bytes": 8807,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -71,18 +71,6 @@
       "slot_prices": [
         1.25,
         0.15
-      ]
-    },
-    {
-      "name": "Beam 1.0 501B A23B",
-      "price_raw": "$0.40",
-      "amount": 0.4,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": [
-        0.4,
-        0.04
       ]
     },
     {
@@ -184,336 +172,12 @@
   ],
   "models": [
     {
-      "key": "gpt image 2|k4",
-      "model": "GPT Image 2",
-      "prices": {
-        "kolom 3": {
-          "raw": "$0.053",
-          "amount": 0.053
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "gemini 3.1 flash image (nano banana 2)|k4",
-      "model": "Gemini 3.1 Flash Image (Nano Banana 2)",
-      "prices": {
-        "kolom 3": {
-          "raw": "$0.04657",
-          "amount": 0.04657
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "nano banana pro (gemini 3 pro image)|k4",
-      "model": "Nano Banana Pro (Gemini 3 Pro Image)",
-      "prices": {
-        "kolom 3": {
-          "raw": "$0.134",
-          "amount": 0.134
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "flux.2 [pro]|k4",
-      "model": "FLUX.2 [pro]",
-      "prices": {
-        "kolom 3": {
-          "raw": "$0.03",
-          "amount": 0.03
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "seedream 5.0 lite|k4",
-      "model": "Seedream 5.0 Lite",
-      "prices": {
-        "kolom 3": {
-          "raw": "$0.035",
-          "amount": 0.035
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "qwen image 2.0 pro|k4",
-      "model": "Qwen Image 2.0 Pro",
-      "prices": {
-        "kolom 3": {
-          "raw": "$0.075",
-          "amount": 0.075
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "qwen image 2.0|k4",
-      "model": "Qwen Image 2.0",
-      "prices": {
-        "kolom 3": {
-          "raw": "$0.035",
-          "amount": 0.035
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "ideogram 4.0|k4",
-      "model": "Ideogram 4.0",
-      "prices": {
-        "kolom 3": {
-          "raw": "$0.06",
-          "amount": 0.06
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "gemini 3.1 flash-lite image (nano banana 2 lite)|k4",
-      "model": "Gemini 3.1 Flash-Lite Image (Nano Banana 2 Lite)",
-      "prices": {
-        "kolom 3": {
-          "raw": "$0.069",
-          "amount": 0.069
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "p-image-ideogram|k4",
-      "model": "P-Image-Ideogram",
-      "prices": {
-        "kolom 3": {
-          "raw": "$0.00225",
-          "amount": 0.00225
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "wan 2.6 image|k4",
-      "model": "Wan 2.6 Image",
-      "prices": {
-        "kolom 3": {
-          "raw": "$0.03",
-          "amount": 0.03
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "flux.2 [dev]|k4",
-      "model": "FLUX.2 [dev]",
-      "prices": {
-        "kolom 3": {
-          "raw": "$0.0154",
-          "amount": 0.0154
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "flux.2 [flex]|k4",
-      "model": "FLUX.2 [flex]",
-      "prices": {
-        "kolom 3": {
-          "raw": "$0.03",
-          "amount": 0.03
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "flux.2 [max]|k4",
-      "model": "FLUX.2 [max]",
-      "prices": {
-        "kolom 2": {
-          "raw": "$0.070",
-          "amount": 0.07
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "flux.1 kontext [pro]|k4",
-      "model": "FLUX.1 Kontext [pro]",
-      "prices": {
-        "kolom 2": {
-          "raw": "$0.04",
-          "amount": 0.04
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "flux1.1 [pro]|k4",
-      "model": "FLUX1.1 [pro]",
-      "prices": {
-        "kolom 2": {
-          "raw": "$0.04",
-          "amount": 0.04
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "juggernaut pro flux|k4",
-      "model": "Juggernaut Pro Flux",
-      "prices": {
-        "kolom 3": {
-          "raw": "$0.0049",
-          "amount": 0.0049
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "gpt image 1.5|k4",
-      "model": "GPT Image 1.5",
-      "prices": {
-        "kolom 3": {
-          "raw": "$0.034",
-          "amount": 0.034
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "flux.1 kontext [max]|k4",
-      "model": "FLUX.1 Kontext [max]",
-      "prices": {
-        "kolom 2": {
-          "raw": "$0.08",
-          "amount": 0.08
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "sd xl|k4",
-      "model": "SD XL",
-      "prices": {
-        "kolom 3": {
-          "raw": "$0.0019",
-          "amount": 0.0019
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "ideogram 3.0|k4",
-      "model": "Ideogram 3.0",
-      "prices": {
-        "kolom 3": {
-          "raw": "$0.06",
-          "amount": 0.06
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "juggernaut lightning flux|k4",
-      "model": "Juggernaut Lightning Flux",
-      "prices": {
-        "kolom 3": {
-          "raw": "$0.0017",
-          "amount": 0.0017
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "qwen image|k4",
-      "model": "Qwen Image",
-      "prices": {
-        "kolom 3": {
-          "raw": "$0.0058",
-          "amount": 0.0058
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "bytedance seedream 4.0|k4",
-      "model": "ByteDance Seedream 4.0",
-      "prices": {
-        "kolom 3": {
-          "raw": "$0.03",
-          "amount": 0.03
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "gemini flash image 2.5 (nano banana)|k4",
-      "model": "Gemini Flash Image 2.5 (Nano Banana)",
-      "prices": {
-        "kolom 3": {
-          "raw": "$0.039",
-          "amount": 0.039
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "bytedance seedream 3.0|k4",
-      "model": "ByteDance Seedream 3.0",
-      "prices": {
-        "kolom 3": {
-          "raw": "$0.018",
-          "amount": 0.018
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
       "key": "qwen3 tts 12hz 1.7b|k2",
       "model": "Qwen3 TTS 12Hz 1.7B",
       "prices": {
         "kolom 2": {
           "raw": "$20.00",
           "amount": 20.0
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "cartesia sonic-3|k2",
-      "model": "Cartesia Sonic-3",
-      "prices": {
-        "kolom 2": {
-          "raw": "$65.00",
-          "amount": 65.0
         }
       },
       "currency": "USD",
@@ -538,306 +202,6 @@
         "kolom 2": {
           "raw": "$65.00",
           "amount": 65.0
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "bytedance seedance 2.5|k2",
-      "model": "ByteDance Seedance 2.5",
-      "prices": {
-        "kolom 2": {
-          "raw": "$0.115",
-          "amount": 0.115
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "minimax h3|k2",
-      "model": "MiniMax H3",
-      "prices": {
-        "kolom 2": {
-          "raw": "$0.1391",
-          "amount": 0.1391
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "bytedance seedance 2.0|k2",
-      "model": "ByteDance Seedance 2.0",
-      "prices": {
-        "kolom 2": {
-          "raw": "$0.16",
-          "amount": 0.16
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "flux 3|k2",
-      "model": "FLUX 3",
-      "prices": {
-        "kolom 2": {
-          "raw": "$0.17",
-          "amount": 0.17
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "happyhorse 1.0 t2v|k2",
-      "model": "HappyHorse 1.0 T2V",
-      "prices": {
-        "kolom 2": {
-          "raw": "$0.24",
-          "amount": 0.24
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "happyhorse 1.0 i2v|k2",
-      "model": "HappyHorse 1.0 I2V",
-      "prices": {
-        "kolom 2": {
-          "raw": "$0.24",
-          "amount": 0.24
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "happyhorse 1.0 r2v|k2",
-      "model": "HappyHorse 1.0 R2V",
-      "prices": {
-        "kolom 2": {
-          "raw": "$0.24",
-          "amount": 0.24
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "happyhorse 1.1 t2v|k2",
-      "model": "HappyHorse 1.1 T2V",
-      "prices": {
-        "kolom 2": {
-          "raw": "$0.14",
-          "amount": 0.14
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "happyhorse 1.1 i2v|k2",
-      "model": "HappyHorse 1.1 I2V",
-      "prices": {
-        "kolom 2": {
-          "raw": "$0.14",
-          "amount": 0.14
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "happyhorse 1.1 r2v|k2",
-      "model": "HappyHorse 1.1 R2V",
-      "prices": {
-        "kolom 2": {
-          "raw": "$0.14",
-          "amount": 0.14
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "google veo 3.1|k2",
-      "model": "Google Veo 3.1",
-      "prices": {
-        "kolom 2": {
-          "raw": "$0.08",
-          "amount": 0.08
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "google veo 3.1 lite|k2",
-      "model": "Google Veo 3.1 Lite",
-      "prices": {
-        "kolom 2": {
-          "raw": "$0.05",
-          "amount": 0.05
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "pixverse v5.6|k2",
-      "model": "PixVerse v5.6",
-      "prices": {
-        "kolom 2": {
-          "raw": "$0.1326",
-          "amount": 0.1326
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "pixverse v6|k2",
-      "model": "PixVerse v6",
-      "prices": {
-        "kolom 2": {
-          "raw": "$0.09",
-          "amount": 0.09
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "vidu q3|k2",
-      "model": "Vidu Q3",
-      "prices": {
-        "kolom 2": {
-          "raw": "$0.0975",
-          "amount": 0.0975
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "vidu q3 turbo|k2",
-      "model": "Vidu Q3 Turbo",
-      "prices": {
-        "kolom 2": {
-          "raw": "$0.195",
-          "amount": 0.195
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "wan 2.7 reference-to-video|k2",
-      "model": "Wan 2.7 Reference-to-Video",
-      "prices": {
-        "kolom 2": {
-          "raw": "$0.10",
-          "amount": 0.1
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "wan 2.7 image-to-video|k2",
-      "model": "Wan 2.7 Image-to-Video",
-      "prices": {
-        "kolom 2": {
-          "raw": "$0.10",
-          "amount": 0.1
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "wan 2.7 text-to-video|k2",
-      "model": "Wan 2.7 Text-to-Video",
-      "prices": {
-        "kolom 2": {
-          "raw": "$0.10",
-          "amount": 0.1
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "pixverse v5|k2",
-      "model": "PixVerse v5",
-      "prices": {
-        "kolom 2": {
-          "raw": "$0.30",
-          "amount": 0.3
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "bytedance seedance 1.0 lite|k2",
-      "model": "ByteDance Seedance 1.0 Lite",
-      "prices": {
-        "kolom 2": {
-          "raw": "$0.143",
-          "amount": 0.143
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "bytedance seedance 1.0 pro|k2",
-      "model": "ByteDance Seedance 1.0 Pro",
-      "prices": {
-        "kolom 2": {
-          "raw": "$0.57",
-          "amount": 0.57
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "minimax hailuo 02|k2",
-      "model": "MiniMax Hailuo 02",
-      "prices": {
-        "kolom 2": {
-          "raw": "$0.49",
-          "amount": 0.49
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "minimax 01 director|k2",
-      "model": "MiniMax 01 Director",
-      "prices": {
-        "kolom 2": {
-          "raw": "$0.28",
-          "amount": 0.28
-        }
-      },
-      "currency": "USD",
-      "unit": ""
-    },
-    {
-      "key": "vidu q1|k2",
-      "model": "Vidu Q1",
-      "prices": {
-        "kolom 2": {
-          "raw": "$0.22",
-          "amount": 0.22
         }
       },
       "currency": "USD",
@@ -2061,19 +1425,9 @@
           "$0.96"
         ],
         [
-          "Qwen3.8 Flash",
-          "$0.15",
-          "$0.47"
-        ],
-        [
           "Muse Spark Open 816B A42B",
           "$1.25 $0.15 (cached)",
           "$4.25"
-        ],
-        [
-          "Beam 1.0 501B A23B",
-          "$0.40 $0.04 (cached)",
-          "$1.20"
         ],
         [
           "MiniMax M3.1 Flash",
@@ -2084,11 +1438,6 @@
           "DeepSeek V4.1 Flash 1017",
           "$0.30 $0.006 (cached)",
           "$1.20"
-        ],
-        [
-          "Qwen4 Max",
-          "$1.50 $0.075 (cached)",
-          "$4.50"
         ],
         [
           "Tencent Hy4",
@@ -2121,16 +1470,6 @@
           "$0.60"
         ],
         [
-          "Qwen3.7-Max",
-          "$2.50 $0.50 (cached)",
-          "$7.50"
-        ],
-        [
-          "Qwen3.7-Plus",
-          "$0.32",
-          "$1.28"
-        ],
-        [
           "GLM-5.2",
           "$1.40 $0.26 (cached)",
           "$4.40"
@@ -2159,11 +1498,6 @@
           "DeepSeek V4.1 Flash",
           "$0.30 $0.006 (cached)",
           "$1.20"
-        ],
-        [
-          "Qwen3.6-Plus",
-          "$0.50",
-          "$3.00"
         ]
       ]
     },
@@ -2186,11 +1520,6 @@
           "$0.96"
         ],
         [
-          "Qwen3.8 Flash",
-          "$0.15",
-          "$0.47"
-        ],
-        [
           "Muse Spark Open 816B A42B",
           "$1.25 $0.15 (cached)",
           "$4.25"
@@ -2204,11 +1533,6 @@
           "DeepSeek V4.1 Flash 1017",
           "$0.30 $0.006 (cached)",
           "$1.20"
-        ],
-        [
-          "Qwen4 Max",
-          "$1.50 $0.075 (cached)",
-          "$4.50"
         ],
         [
           "Tencent Hy4",
@@ -2236,11 +1560,6 @@
           "$3.00"
         ],
         [
-          "Qwen3.7-Plus",
-          "$0.32",
-          "$1.28"
-        ],
-        [
           "Ternary Bonsai 27B",
           "Free",
           "Free"
@@ -2264,172 +1583,6 @@
           "DeepSeek V4.1 Flash",
           "$0.30 $0.006 (cached)",
           "$1.20"
-        ],
-        [
-          "Qwen3.6-Plus",
-          "$0.50",
-          "$3.00"
-        ]
-      ]
-    },
-    {
-      "caption": "",
-      "rows": [
-        [
-          "GPT Image 2",
-          "-",
-          "$0.053 + ( varies )",
-          "-"
-        ],
-        [
-          "Gemini 3.1 Flash Image (Nano Banana 2)",
-          "-",
-          "$0.04657 at 512×512 ( varies )",
-          "-"
-        ],
-        [
-          "Nano Banana Pro (Gemini 3 Pro Image)",
-          "-",
-          "$0.134 at 1K or 2K ( varies )",
-          "-"
-        ],
-        [
-          "FLUX.2 [pro]",
-          "-",
-          "$0.03 + ( varies )",
-          "-"
-        ],
-        [
-          "Seedream 5.0 Lite",
-          "-",
-          "$0.035 + ( varies )",
-          "-"
-        ],
-        [
-          "Qwen Image 2.0 Pro",
-          "-",
-          "$0.075 + ( varies )",
-          "-"
-        ],
-        [
-          "Qwen Image 2.0",
-          "-",
-          "$0.035 + ( varies )",
-          "-"
-        ],
-        [
-          "Ideogram 4.0",
-          "-",
-          "$0.06 + ( varies )",
-          "-"
-        ],
-        [
-          "Gemini 3.1 Flash-Lite Image (Nano Banana 2 Lite)",
-          "-",
-          "$0.069 + ( varies )",
-          "0"
-        ],
-        [
-          "P-Image-Ideogram",
-          "-",
-          "$0.00225 + ( varies )",
-          "0"
-        ],
-        [
-          "Wan 2.6 Image",
-          "-",
-          "$0.03 + ( varies )",
-          "-"
-        ],
-        [
-          "FLUX.2 [dev]",
-          "-",
-          "$0.0154 + ( varies )",
-          "-"
-        ],
-        [
-          "FLUX.2 [flex]",
-          "-",
-          "$0.03 + ( varies )",
-          "-"
-        ],
-        [
-          "FLUX.2 [max]",
-          "$0.070",
-          "-",
-          "50"
-        ],
-        [
-          "FLUX.1 Kontext [pro]",
-          "$0.04",
-          "-",
-          "28"
-        ],
-        [
-          "FLUX1.1 [pro]",
-          "$0.04",
-          "-",
-          "-"
-        ],
-        [
-          "Juggernaut Pro Flux",
-          "-",
-          "$0.0049 + ( varies )",
-          "-"
-        ],
-        [
-          "GPT Image 1.5",
-          "-",
-          "$0.034 + ( varies )",
-          "-"
-        ],
-        [
-          "FLUX.1 Kontext [max]",
-          "$0.08",
-          "-",
-          "28"
-        ],
-        [
-          "SD XL",
-          "-",
-          "$0.0019 + ( varies )",
-          "-"
-        ],
-        [
-          "Ideogram 3.0",
-          "-",
-          "$0.06 + ( varies )",
-          "-"
-        ],
-        [
-          "Juggernaut Lightning Flux",
-          "-",
-          "$0.0017 + ( varies )",
-          "-"
-        ],
-        [
-          "Qwen Image",
-          "-",
-          "$0.0058 + ( varies )",
-          "-"
-        ],
-        [
-          "ByteDance Seedream 4.0",
-          "-",
-          "$0.03 + ( varies )",
-          "-"
-        ],
-        [
-          "Gemini Flash Image 2.5 (Nano Banana)",
-          "-",
-          "$0.039 + ( varies )",
-          "-"
-        ],
-        [
-          "ByteDance Seedream 3.0",
-          "-",
-          "$0.018 + ( varies )",
-          "-"
         ]
       ]
     },
@@ -2441,121 +1594,12 @@
           "$20.00"
         ],
         [
-          "Cartesia Sonic-3",
-          "$65.00"
-        ],
-        [
           "Kokoro-82M TTS",
           "$4.00"
         ],
         [
           "Cartesia Sonic-2",
           "$65.00"
-        ]
-      ]
-    },
-    {
-      "caption": "",
-      "rows": [
-        [
-          "ByteDance Seedance 2.5",
-          "$0.115"
-        ],
-        [
-          "MiniMax H3",
-          "$0.1391"
-        ],
-        [
-          "ByteDance Seedance 2.0",
-          "$0.16"
-        ],
-        [
-          "FLUX 3",
-          "$0.17"
-        ],
-        [
-          "HappyHorse 1.0 T2V",
-          "$0.24"
-        ],
-        [
-          "HappyHorse 1.0 I2V",
-          "$0.24"
-        ],
-        [
-          "HappyHorse 1.0 R2V",
-          "$0.24"
-        ],
-        [
-          "HappyHorse 1.1 T2V",
-          "$0.14"
-        ],
-        [
-          "HappyHorse 1.1 I2V",
-          "$0.14"
-        ],
-        [
-          "HappyHorse 1.1 R2V",
-          "$0.14"
-        ],
-        [
-          "Google Veo 3.1",
-          "$0.08"
-        ],
-        [
-          "Google Veo 3.1 Lite",
-          "$0.05"
-        ],
-        [
-          "PixVerse v5.6",
-          "$0.1326"
-        ],
-        [
-          "PixVerse v6",
-          "$0.09"
-        ],
-        [
-          "Vidu Q3",
-          "$0.0975"
-        ],
-        [
-          "Vidu Q3 Turbo",
-          "$0.195"
-        ],
-        [
-          "Wan 2.7 Reference-to-Video",
-          "$0.10"
-        ],
-        [
-          "Wan 2.7 Image-to-Video",
-          "$0.10"
-        ],
-        [
-          "Wan 2.7 Text-to-Video",
-          "$0.10"
-        ],
-        [
-          "PixVerse v5",
-          "$0.30"
-        ],
-        [
-          "ByteDance Seedance 1.0 Lite",
-          "$0.143"
-        ],
-        [
-          "ByteDance Seedance 1.0 Pro",
-          "$0.57"
-        ],
-        [
-          "MiniMax Hailuo 02",
-          "$0.49"
-        ],
-        [
-          "MiniMax 01 Director",
-          "$0.28"
-        ],
-        [
-          "Vidu Q1",
-          "$0.22"
         ]
       ]
     },

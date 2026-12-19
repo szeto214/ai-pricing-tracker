@@ -7,216 +7,326 @@
   "final_url": "https://www.hyperstack.cloud/gpu-pricing",
   "parser_version": 4,
   "content_hash": "d52b2590258f52865ff9d62733f414af2d7df3ed3b27f4246fa818777f1a74a2",
-  "raw_hash": "ec408399159b578cbccf4a08cf807260d014ea07e62960b240f3db2660b61e7f",
+  "raw_hash": "07c6db71476514a071b5d7f3279d53c685b79596e6e62febf2cb4f493e42b93f",
   "text_bytes": 11795,
   "currency_hints": [],
-  "extractor": "dom",
+  "extractor": "jsonld",
   "confidence": "medium",
   "plans": [
     {
-      "name": "Storage",
-      "price_raw": "$0.000096",
-      "amount": 9.6e-05,
+      "name": "CPU VM n1-cpu-xxlarge",
+      "price_raw": "3.74",
+      "amount": 3.74,
       "currency": "USD",
-      "period": "hour",
-      "features": [],
-      "slot_prices": [
-        9.6e-05
-      ]
-    },
-    {
-      "name": "Other Services",
-      "price_raw": "Free",
-      "amount": 0.0,
-      "currency": null,
-      "period": "hour",
+      "period": "per hour",
       "features": [],
       "slot_prices": []
     },
     {
-      "name": "A100-80G-PCIe",
-      "price_raw": "$1.40",
-      "amount": 1.4,
+      "name": "CPU VM n1-cpu-xlarge",
+      "price_raw": "1.90",
+      "amount": 1.9,
       "currency": "USD",
-      "period": "hour",
-      "features": [
-        "1× A100 80G",
-        "100 GB Disk",
-        "28 vCPUs",
-        "750 GB E. Storage",
-        "120 GB RAM"
-      ],
-      "slot_prices": [
-        1.4
-      ]
+      "period": "per hour",
+      "features": [],
+      "slot_prices": []
     },
     {
-      "name": "A100-80G-SXM4",
-      "price_raw": "$1.75",
+      "name": "CPU VM n1-cpu-large",
+      "price_raw": "1.30",
+      "amount": 1.3,
+      "currency": "USD",
+      "period": "per hour",
+      "features": [],
+      "slot_prices": []
+    },
+    {
+      "name": "CPU VM n1-cpu-medium",
+      "price_raw": "0.65",
+      "amount": 0.65,
+      "currency": "USD",
+      "period": "per hour",
+      "features": [],
+      "slot_prices": []
+    },
+    {
+      "name": "CPU VM n1-cpu-small",
+      "price_raw": "0.35",
+      "amount": 0.35,
+      "currency": "USD",
+      "period": "per hour",
+      "features": [],
+      "slot_prices": []
+    },
+    {
+      "name": "NVIDIA RTX Pro 6000 SE Spot GPU VM",
+      "price_raw": "1.48",
+      "amount": 1.48,
+      "currency": "USD",
+      "period": "per hour",
+      "features": [],
+      "slot_prices": []
+    },
+    {
+      "name": "NVIDIA L40 Spot GPU VM",
+      "price_raw": "0.80",
+      "amount": 0.8,
+      "currency": "USD",
+      "period": "per hour",
+      "features": [],
+      "slot_prices": []
+    },
+    {
+      "name": "NVIDIA H100 PCIe Spot GPU VM",
+      "price_raw": "2.00",
+      "amount": 2.0,
+      "currency": "USD",
+      "period": "per hour",
+      "features": [],
+      "slot_prices": []
+    },
+    {
+      "name": "NVIDIA A6000 Spot GPU VM",
+      "price_raw": "0.40",
+      "amount": 0.4,
+      "currency": "USD",
+      "period": "per hour",
+      "features": [],
+      "slot_prices": []
+    },
+    {
+      "name": "NVIDIA A100 Spot GPU VM",
+      "price_raw": "1.08",
+      "amount": 1.08,
+      "currency": "USD",
+      "period": "per hour",
+      "features": [],
+      "slot_prices": []
+    },
+    {
+      "name": "NVIDIA RTX Pro 6000 SE Reserved GPU VM",
+      "price_raw": "1.30",
+      "amount": 1.3,
+      "currency": "USD",
+      "period": "per hour",
+      "features": [],
+      "slot_prices": []
+    },
+    {
+      "name": "NVIDIA L40 Reserved GPU VM",
+      "price_raw": "0.70",
+      "amount": 0.7,
+      "currency": "USD",
+      "period": "per hour",
+      "features": [],
+      "slot_prices": []
+    },
+    {
+      "name": "NVIDIA H200 SXM Reserved GPU VM",
+      "price_raw": "2.79",
+      "amount": 2.79,
+      "currency": "USD",
+      "period": "per hour",
+      "features": [],
+      "slot_prices": []
+    },
+    {
+      "name": "NVIDIA H100 SXM Reserved GPU VM",
+      "price_raw": "2.72",
+      "amount": 2.72,
+      "currency": "USD",
+      "period": "per hour",
+      "features": [],
+      "slot_prices": []
+    },
+    {
+      "name": "NVIDIA H100 NVLink Reserved GPU VM",
+      "price_raw": "1.82",
+      "amount": 1.82,
+      "currency": "USD",
+      "period": "per hour",
+      "features": [],
+      "slot_prices": []
+    },
+    {
+      "name": "NVIDIA H100 Reserved GPU VM",
+      "price_raw": "1.75",
       "amount": 1.75,
       "currency": "USD",
-      "period": "hour",
-      "features": [
-        "8xA100 80G-SXM4",
-        "100 GB Disk",
-        "192 vCPUs",
-        "16000 GB E. Storage",
-        "960GB RAM"
-      ],
-      "slot_prices": [
-        1.75
-      ]
+      "period": "per hour",
+      "features": [],
+      "slot_prices": []
     },
     {
-      "name": "A100-80G-PCIe-NVLink",
-      "price_raw": "$1.45",
-      "amount": 1.45,
+      "name": "NVIDIA B200 Reserved GPU VM",
+      "price_raw": "5.10",
+      "amount": 5.1,
       "currency": "USD",
-      "period": "hour",
-      "features": [
-        "8× A100 80G",
-        "100 GB Disk",
-        "248 vCPUs",
-        "6,500 GB E. Storage",
-        "1,920 GB RAM"
-      ],
-      "slot_prices": [
-        1.45
-      ]
+      "period": "per hour",
+      "features": [],
+      "slot_prices": []
     },
     {
-      "name": "H100-80G-PCIe",
-      "price_raw": "$2.70",
-      "amount": 2.7,
+      "name": "NVIDIA A6000 Reserved GPU VM",
+      "price_raw": "0.35",
+      "amount": 0.35,
       "currency": "USD",
-      "period": "hour",
-      "features": [
-        "1× H100 80G",
-        "100 GB Disk",
-        "28 vCPUs",
-        "750 GB E. Storage",
-        "180 GB RAM"
-      ],
-      "slot_prices": [
-        2.7
-      ]
+      "period": "per hour",
+      "features": [],
+      "slot_prices": []
     },
     {
-      "name": "H100-80G-PCIe-NVLink",
-      "price_raw": "$2.80",
-      "amount": 2.8,
+      "name": "NVIDIA A4000 Reserved GPU VM",
+      "price_raw": "0.11",
+      "amount": 0.11,
       "currency": "USD",
-      "period": "hour",
-      "features": [
-        "8× H100 80G",
-        "100 GB Disk",
-        "248 vCPUs",
-        "6,500 GB E. Storage",
-        "1,440 GB RAM"
-      ],
-      "slot_prices": [
-        2.8
-      ]
+      "period": "per hour",
+      "features": [],
+      "slot_prices": []
     },
     {
-      "name": "H100-80G-SXM5",
-      "price_raw": "$3.84",
-      "amount": 3.84,
+      "name": "NVIDIA A100 SXM Reserved GPU VM",
+      "price_raw": "1.36",
+      "amount": 1.36,
       "currency": "USD",
-      "period": "hour",
-      "features": [
-        "8× H100 80G",
-        "100 GB Disk",
-        "192 vCPUs",
-        "32 TB E. Storage",
-        "1,920 GB RAM"
-      ],
-      "slot_prices": [
-        3.84
-      ]
+      "period": "per hour",
+      "features": [],
+      "slot_prices": []
     },
     {
-      "name": "L40",
-      "price_raw": "$1.00",
-      "amount": 1.0,
+      "name": "NVIDIA A100 NVLink Reserved GPU VM",
+      "price_raw": "0.98",
+      "amount": 0.98,
       "currency": "USD",
-      "period": "hour",
-      "features": [
-        "1× L40",
-        "100 GB Disk",
-        "28 vCPUs",
-        "725 GB E. Storage",
-        "56 GB RAM"
-      ],
-      "slot_prices": [
-        1.0
-      ]
+      "period": "per hour",
+      "features": [],
+      "slot_prices": []
     },
     {
-      "name": "RTX-A4000",
-      "price_raw": "$0.15",
-      "amount": 0.15,
+      "name": "NVIDIA A100 Reserved GPU VM",
+      "price_raw": "0.95",
+      "amount": 0.95,
       "currency": "USD",
-      "period": "hour",
-      "features": [
-        "1× RTX A4000",
-        "100 GB Disk",
-        "4 vCPUs",
-        "21 GB RAM"
-      ],
-      "slot_prices": [
-        0.15
-      ]
+      "period": "per hour",
+      "features": [],
+      "slot_prices": []
     },
     {
-      "name": "RTX-A6000",
-      "price_raw": "$0.50",
-      "amount": 0.5,
-      "currency": "USD",
-      "period": "hour",
-      "features": [
-        "1× RTX A6000",
-        "100 GB Disk",
-        "28 vCPUs",
-        "58 GB RAM"
-      ],
-      "slot_prices": [
-        0.5
-      ]
-    },
-    {
-      "name": "RTX-PRO6000-SE",
-      "price_raw": "$2.10",
+      "name": "NVIDIA RTX Pro 6000 SE On-Demand GPU VM",
+      "price_raw": "2.10",
       "amount": 2.1,
       "currency": "USD",
-      "period": "hour",
-      "features": [
-        "1× RTX PRO6000",
-        "100 GB Disk",
-        "31 vCPUs",
-        "3,300 GB E. Storage",
-        "180 GB RAM"
-      ],
-      "slot_prices": [
-        2.1
-      ]
+      "period": "per hour",
+      "features": [],
+      "slot_prices": []
     },
     {
-      "name": "H200-141G-SXM5",
-      "price_raw": "$5.00",
+      "name": "NVIDIA L40 On-Demand GPU VM",
+      "price_raw": "1.00",
+      "amount": 1.0,
+      "currency": "USD",
+      "period": "per hour",
+      "features": [],
+      "slot_prices": []
+    },
+    {
+      "name": "NVIDIA H200 SXM On-Demand GPU VM",
+      "price_raw": "5.00",
       "amount": 5.0,
       "currency": "USD",
-      "period": "hour",
-      "features": [
-        "8× H200 141G",
-        "100 GB Disk",
-        "176 vCPUs",
-        "48 TB E. Storage",
-        "1,800 GB RAM"
-      ],
-      "slot_prices": [
-        5.0
-      ]
+      "period": "per hour",
+      "features": [],
+      "slot_prices": []
+    },
+    {
+      "name": "NVIDIA H100 SXM On-Demand GPU VM",
+      "price_raw": "3.84",
+      "amount": 3.84,
+      "currency": "USD",
+      "period": "per hour",
+      "features": [],
+      "slot_prices": []
+    },
+    {
+      "name": "NVIDIA H100 NVLink On-Demand GPU VM",
+      "price_raw": "2.80",
+      "amount": 2.8,
+      "currency": "USD",
+      "period": "per hour",
+      "features": [],
+      "slot_prices": []
+    },
+    {
+      "name": "NVIDIA H100 On-Demand GPU VM",
+      "price_raw": "2.70",
+      "amount": 2.7,
+      "currency": "USD",
+      "period": "per hour",
+      "features": [],
+      "slot_prices": []
+    },
+    {
+      "name": "NVIDIA B300 On-Demand GPU VM",
+      "price_raw": "10.00",
+      "amount": 10.0,
+      "currency": "USD",
+      "period": "per hour",
+      "features": [],
+      "slot_prices": []
+    },
+    {
+      "name": "NVIDIA B200 On-Demand GPU VM",
+      "price_raw": "7.00",
+      "amount": 7.0,
+      "currency": "USD",
+      "period": "per hour",
+      "features": [],
+      "slot_prices": []
+    },
+    {
+      "name": "NVIDIA A6000 On-Demand GPU VM",
+      "price_raw": "0.50",
+      "amount": 0.5,
+      "currency": "USD",
+      "period": "per hour",
+      "features": [],
+      "slot_prices": []
+    },
+    {
+      "name": "NVIDIA A4000 On-Demand GPU VM",
+      "price_raw": "0.15",
+      "amount": 0.15,
+      "currency": "USD",
+      "period": "per hour",
+      "features": [],
+      "slot_prices": []
+    },
+    {
+      "name": "NVIDIA A100 SXM On-Demand GPU VM",
+      "price_raw": "1.75",
+      "amount": 1.75,
+      "currency": "USD",
+      "period": "per hour",
+      "features": [],
+      "slot_prices": []
+    },
+    {
+      "name": "NVIDIA A100 NVLink On-Demand GPU VM",
+      "price_raw": "1.45",
+      "amount": 1.45,
+      "currency": "USD",
+      "period": "per hour",
+      "features": [],
+      "slot_prices": []
+    },
+    {
+      "name": "NVIDIA A100 On-Demand GPU VM",
+      "price_raw": "1.40",
+      "amount": 1.4,
+      "currency": "USD",
+      "period": "per hour",
+      "features": [],
+      "slot_prices": []
     }
   ],
   "models": [],

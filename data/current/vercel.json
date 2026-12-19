@@ -6,9 +6,9 @@
   "url": "https://vercel.com/pricing",
   "final_url": "https://vercel.com/pricing",
   "parser_version": 4,
-  "content_hash": "bb51214f9e37ecf3953fff0039e4f7a1893e3705ef5d3ed1df1c0c7373a5bb29",
-  "raw_hash": "b84736ac6985e4886101207dcc063f3d2bb1d68f9b48dfbb7480041ca8efc169",
-  "text_bytes": 14379,
+  "content_hash": "8448a1b9ae1281b5fddbe41e0a8d09c5059822f59087aff831348268f3656672",
+  "raw_hash": "fbfbb114269da791c366d0a6d5667c6f12019003eadcf3adb0bdedc4099dc3a7",
+  "text_bytes": 15289,
   "currency_hints": [
     "USD"
   ],
@@ -27,25 +27,31 @@
       ]
     },
     {
-      "name": "Pro",
-      "price_raw": "$20",
-      "amount": 20.0,
-      "currency": "USD",
-      "period": "month",
-      "features": [],
-      "slot_prices": [
-        20.0
-      ]
-    },
-    {
       "name": "All Hobby features, plus",
-      "price_raw": "$20",
-      "amount": 20.0,
+      "price_raw": "$5",
+      "amount": 5.0,
       "currency": "USD",
       "period": null,
       "features": [],
       "slot_prices": [
-        20.0
+        5.0
+      ]
+    },
+    {
+      "name": "Token Pass",
+      "price_raw": "$ 5",
+      "amount": 5.0,
+      "currency": "USD",
+      "period": "month",
+      "features": [
+        "GLM 5.3 $ 100 20 ×",
+        "DeepSeek V4.1 Flash 1214 $ 50 10 ×",
+        "Kimi / Kimi 3.1 $ 25 5 ×",
+        "GLM 5.3 Flash $ 25 5 ×",
+        "Ergo 1.0 $ 25 5 ×"
+      ],
+      "slot_prices": [
+        5.0
       ]
     },
     {

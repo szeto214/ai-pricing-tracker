@@ -390,12 +390,14 @@ $
 0
 0
 per month
+, billed monthly
 $
 3
 .
 3
 3
 per month
+, billed annually
 IPv6 address
 Free
 Reserved IPv6 address
@@ -406,12 +408,14 @@ $
 0
 0
 per month
+, billed monthly
 $
 0
 .
 8
 3
 per month
+, billed annually
 Private networks
 Included
 Basic DDoS protection
@@ -525,10 +529,6 @@ Snapshots
 $0.05
 per GB
 per month
-Vulnerability monitoring
-$5.00
-per server
-per month
 Object storage cache
 us-west-2
 us-east-1
@@ -592,10 +592,12 @@ $
 3
 4
 per license per month
+, billed monthly
 $
 2
 9
 per license per month
+, billed annually
 Unlimited phone call alerts
 included
 Unlimited SMS alerts
@@ -676,10 +678,12 @@ $2
 5
 0
 per month
+, billed monthly
 $2
 0
 8
 per month
+, billed annually
 USA, CA, EU & UK
 Video: USA, CA, EU & UK, 3 minutes
 Welcome message
@@ -717,12 +721,15 @@ Europe
 Singapore
 All bundles include 30 day logs retention. 60-day money back guarantee.
 Nano
+, Europe data region
 $
 3
 0
+, billed monthly
 $
 2
 5
+, billed yearly
 6% OFF
 22% OFF
 per month
@@ -734,12 +741,15 @@ Logs
 Metrics
 40 GB
 Micro
+, Europe data region
 $1
 2
 0
+, billed monthly
 $1
 0
 0
+, billed yearly
 6% OFF
 22% OFF
 per month
@@ -751,12 +761,15 @@ Logs
 Metrics
 160 GB
 Mega
+, Europe data region
 $2
 5
 0
+, billed monthly
 $2
 1
 0
+, billed yearly
 8% OFF
 23% OFF
 per month
@@ -768,14 +781,17 @@ Logs
 Metrics
 340 GB
 Tera
+, Europe data region
 $
 5
 0
 0
+, billed monthly
 $
 4
 2
 0
+, billed yearly
 11% OFF
 25% OFF
 per month
@@ -794,10 +810,12 @@ Aggregate structured logs & traces from anywhere, transform them with VRL and qu
 Included
 3 GB per month retained for 3 days
 Ingestion
+Europe:
 $0.10
 per GB
 approx. million events
 Retention
+Europe:
 $0.05
 per GB per month
 Standard querying
@@ -811,10 +829,12 @@ $2
 5
 0
 per month
+, billed monthly
 $2
 0
 8
 per month
+, billed annually
 Ingestion via AWS Direct Connect
 Hosted on AWS? Leverage our ingestion endpoints hosted within AWS so that you don't need to pay AWS $0.09/GB for egress. We've set up AWS Direct Connect so that you don't have to. Hosted in eu-central-1, if you're sending data from a different AWS region, you might also need to pay $0.02/GB inter‐region AWS fee.
 $0.04
@@ -870,6 +890,7 @@ ready-made dashboards
 Included
 30 GB
 Retention
+Europe:
 $0.50
 per GB per month
 approx. 1,000 time series
@@ -901,6 +922,7 @@ Sentry‐compatible at 1/6th the price. Scale your infrastructure, not your budg
 Included
 100,000 exceptions
 Additional exceptions
+Europe:
 $0.000050
 per exception
 approx. 6x cheaper than Sentry
@@ -935,6 +957,7 @@ See how your users interact with your product. Watch at 2x speed, skip pauses, v
 Included
 5,000 session replays
 Additional session replays
+Europe:
 $0.00150
 per session replay
 up to 2x cheaper than PostHog
@@ -954,10 +977,12 @@ At 1/10 of the cost of PostHog or Amplitude. Auto-capture user events, explore f
 Included
 3 GB per month retained for 3 days
 Ingestion
+Europe:
 $0.10
 per GB
 approx. million events
 Retention
+Europe:
 $0.05
 per GB per month
 Extracted metrics
@@ -998,9 +1023,11 @@ Additional 50 monitors
 $2
 5
 per month
+, billed monthly
 $2
 1
 per month
+, billed annually
 Unlimited phone call alerts
 Up to 30 seconds check frequency
 Screenshots of errors
@@ -1085,10 +1112,12 @@ $
 2
 0
 per month
+, billed monthly
 $
 1
 7
 per month
+, billed annually
 Unlimited phone call alerts
 Up to 1 second check resolution
 Video: Up to 1 second check resolution, 2 minutes
@@ -1123,52 +1152,64 @@ Additional public status page
 $1
 5
 per month
+, billed monthly
 $1
 2
 per month
+, billed annually
 Custom CSS & JavaScript
 $1
 5
 per page per month
+, billed monthly
 $1
 2
 per page per month
+, billed annually
 White-label by removing "Powered by Better Stack" footer
 $2
 5
 0
 per page per month
+, billed monthly
 $2
 0
 8
 per page per month
+, billed annually
 Password authentication
 $
 5
 0
 per page per month
+, billed monthly
 $
 4
 2
 per page per month
+, billed annually
 IP allowlisting
 $2
 5
 0
 per page per month
+, billed monthly
 $2
 0
 8
 per page per month
+, billed annually
 Single Sign-On
 $2
 5
 0
 per page per month
+, billed monthly
 $2
 0
 8
 per page per month
+, billed annually
 Subscribers
 1,000 subscribers included
 Additional 1,000 subscribers
@@ -1179,10 +1220,12 @@ $2
 5
 0
 per page per month
+, billed monthly
 $2
 0
 8
 per page per month
+, billed annually
 Custom sub-domain
 Video: Custom sub-domain, 4 minutes
 Migration support
@@ -1251,9 +1294,11 @@ Reporting & analytics
 $
 5
 per member per month
+, billed monthly
 $
 4
 per member per month
+, billed annually
 Historical uptime SLA
 Video: Historical uptime SLA, 2 minutes
 AI post-mortems
@@ -1284,10 +1329,12 @@ $2
 5
 0
 per month
+, billed monthly
 $2
 0
 8
 per month
+, billed annually
 SOC 2 Type II-compliant
 Single Sign-On
 Video: Single Sign-On, 1 minute
@@ -1318,7 +1365,7 @@ for more details or to access the latest report.
 Is Better Stack GDPR compliant?
 Yes. For more information, see our
 Data Processing Agreement
-. By default, all data is stored in the EU regions in GDPR-compliant DIN ISO/IEC 27001-certified data centers.
+. Data is stored in GDPR-compliant DIN ISO/IEC 27001-certified data centers.
 Is Better Stack HIPAA compliant?
 Better Stack is currently not HIPAA compliant.
 Contact us

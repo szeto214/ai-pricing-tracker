@@ -35,24 +35,106 @@ List
 Table
 All
 Text
-472
+479
 Image
 76
 Video
-34
+35
 Speech
 53
 Decisions
-49
+50
 Embeddings
 48
 Rerank
 14
 More
+Prime Intellect: INTELLECT-4 (free)
+INTELLECT-4 (free)
+10.9B tokens
+INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work. It is trained as a recursive language model: it acts by writing Python in a persistent kernel, calls tools from code, compacts its own context to work past the context window, and delegates subtasks to sub-agents. It is co-trained with Prime Agent, Prime Intellect's harness, and supports a 1M-token context with low, high, and max reasoning effort.
+by
+prime-intellect
+Dec 19, 2026
+1.05M context
+$0/M input
+tokens
+$0/M output
+tokens
+Prime Intellect: INTELLECT-4
+INTELLECT-4
+935M tokens
+INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work. It is trained as a recursive language model: it acts by writing Python in a persistent kernel, calls tools from code, compacts its own context to work past the context window, and delegates subtasks to sub-agents. It is co-trained with Prime Agent, Prime Intellect's harness, and supports a 1M-token context with low, high, and max reasoning effort.
+by
+prime-intellect
+Dec 19, 2026
+1.05M context
+$0.10/M input
+tokens
+$0.40/M output
+tokens
+Meta: Muse Glimmer 1.5
+Muse Glimmer 1.5
+10.9M tokens
+Muse Glimmer 1.5 is a 30B dense, open-weight multimodal model from Meta Superintelligence Labs, built for agentic and coding workflows that run locally on a single consumer GPU. Compared with Muse Glimmer 1.0 it completes complex coding and multi-step agent tasks more reliably, uses shorter reasoning traces and more concise tool-call sequences, handles 1M+ token contexts, and accepts text, image, and video input.
+by
+meta
+Dec 18, 2026
+1.05M context
+$0.30/M input
+tokens
+$1.20/M output
+tokens
+ByteDance: Seedance 2.6
+Seedance 2.6
+1 hour
+Seedance 2.6 is a video generation model from ByteDance that creates 4 to 30 second clips at 720p, 1080p, or 4K with optional synchronized audio. It supports text prompts, first and last frame images, and combinations of image, video, and audio references. It can also edit or extend an existing video.
+by
+bytedance
+Dec 18, 2026
+from $0.2527/second
+Google: Gemini Helium Latest
+Gemini Helium Latest
+2.65B tokens
+This model always redirects to the latest model in the Gemini Helium family.
+by
+google
+Dec 18, 2026
+1.05M context
+$1.50/M input
+tokens
+$7.50/M output
+tokens
+Google: Gemini Helium (batch)
+Gemini Helium (batch)
+9.03M tokens
+Gemini Helium is Google’s successor to Gemini Hydrogen. It accepts text, images, audio, PDFs and video and generates text. It supports reasoning, function calling, JSON Schema outputs and Google Search.
+by
+google
+Dec 18, 2026
+1.05M context
+$0.75/M input
+tokens
+$3.75/M output
+tokens
+Google: Gemini Helium
+Gemini Helium
+28.4B tokens
+Gemini Helium is Google’s successor to Gemini Hydrogen. It accepts text, images, audio, PDFs and video and generates text. It supports reasoning, function calling, JSON Schema outputs and Google Search.
+by
+google
+Dec 18, 2026
+1.05M context
+$1.50/M input
+tokens
+$7.50/M output
+tokens
 Mistral: Mistral 5 Nano
 Mistral 5 Nano
 50% off
-145B tokens
+409B tokens
+Programming (#36)
+Science (#47)
 Mistral 5 Nano aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads in latency-sensitive scenarios. It offers a 1M-token context window with up to 256K output tokens, and supports tool calling and structured outputs.
 by
 mistralai
@@ -65,7 +147,9 @@ tokens
 Mistral: Mistral 5 Flash
 Mistral 5 Flash
 50% off
-148B tokens
+425B tokens
+Programming (#34)
+Science (#42)
 Mistral 5 Flash aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads. It offers a 1M-token context window with up to 256K output tokens, and supports tool calling and structured outputs.
 by
 mistralai
@@ -75,10 +159,32 @@ $0.084/M input
 tokens
 $0.24/M output
 tokens
-Levanto: Sage 2
-Sage 2
-243M tokens
-Levanto's Sage 2 is a decision model. It answers typed choice, noul and score questions about a text state with calibrated probabilities instead of generated text, and supports Sage tag bundles and sorting through provider options. Text input only. 32k context window.
+Nex AGI: Nex-IC
+Nex-IC
+25.1M tokens
+Nex-IC is a multimodal agentic model from Nex-AGI, built on
+DeepSeek-V4.1-Flash-1017
+for the semiconductor industry. Engineered to drive circuit simulators and EDA tools in long-horizon workflows, it supports analog circuit design, digital design and verification, physical design, computational lithography (OPC), and chip testing.
+Highlights
+-
+Analog circuit design:
+Scored 90.0 on Analog Design Bench and 53.7 on AnalogPortBench (up from 77.3 and 25.9 for DeepSeek-V4.1-Flash-1017). -
+Digital design and verification:
+Scored 93.5 on HWE-Bench v1.1 and 88.1 on CVDP Verified (up from 92.6 and 86.9 for the base model). -
+Physical design:
+Scored 92.7 on PostEDA-Bench and 96.7 on PDAgent-Bench QA (up from 86.8 and 93.7 for the base model).
+by
+nex-agi
+Dec 17, 2026
+262K context
+$0.60/M input
+tokens
+$2.40/M output
+tokens
+Levanto: Sage2
+Sage2
+329M tokens
+Sage 2 makes decisions and extracts data from text. Decisions: yes/no, choice, score, tags and sort, each with a probability. Extraction: typed fields such as numbers, dates and durations. Reasoning is optional. Text input, 32K context.
 by
 levanto
 Dec 17, 2026
@@ -88,7 +194,7 @@ $1/M output
 tokens
 Meta: Muse Image 2
 Muse Image 2
-885M tokens
+1.65B tokens
 Muse Image 2 is an image generation and editing model from Meta and the successor to Muse Image. It creates images from text prompts and edits existing images from plain-language instructions, using reference images to keep subjects and style consistent across a series.
 by
 meta
@@ -96,7 +202,7 @@ Dec 16, 2026
 $0.01/image
 Meta: Muse Video 2
 Muse Video 2
-45 hours
+83 hours
 Muse Video 2 is a video generation model from Meta that renders clips with synchronized audio. It is suited for short-form video, ads, and storyboards: it generates from text, reference images, and reference audio, and can edit or extend existing clips. Up to 20 reference images keep characters and subjects consistent across shots.
 by
 meta
@@ -105,12 +211,12 @@ from $0.08/second
 TypeSafe: Jev 1.16
 Jev 1.16
 50% off
-215B tokens
-Academia (#31)
-Finance (#45)
-Marketing (#48)
-Translation (#42)
-Trivia (#24)
+371B tokens
+Academia (#21)
+Finance (#29)
+Legal (#41)
+Marketing (#35)
+Roleplay (#39)
 Jev 1.16 is a System One decision model from TypeSafe. It answers multiple questions about the same input in parallel, returning probabilities, choices, scores, or bounding boxes. Applications can use it to route requests, classify documents, or locate objects in images. TypeSafe guarantees support through at least December 16, 2028 under its
 LTSafe policy
 .
@@ -123,7 +229,7 @@ $0/M output
 tokens
 LangChain: raven-1 (free)
 raven-1 (free)
-9.48B tokens
+18.2B tokens
 raven-1 is LangChain's trajectory model. It takes an agent trajectory (the messages, tool calls, and tool results from an agent run) and returns scores and labels for it rather than generated text. It answers yes/no, multiple-choice (up to 16 options), and scored (up to 10 levels) questions about a trajectory, and is suited to evaluating and monitoring agent runs.
 by
 langchain
@@ -134,7 +240,7 @@ $0/M output
 tokens
 Perplexity: Guardian 1 Decider
 Guardian 1 Decider
-5.29B tokens
+6.32B tokens
 Guardian 1 Decider is a decision model from Perplexity for cybersecurity. Instead of generating text, it reads content passed as
 state
 (text, JSON, or images) and returns typed, probabilistic answers to one or more named questions in a single request: the probability of yes for a yes/no question (
@@ -147,113 +253,6 @@ score
 by
 perplexity
 Dec 16, 2026
-$0.02/M input
-tokens
-$0/M output
-tokens
-NVIDIA: Nemotron 3.5 Decision 8B (free)
-Nemotron 3.5 Decision 8B (free)
-207M tokens
-Nemotron 3.5 Decision 8B is an 8B-parameter decision model from NVIDIA. Instead of generating text, it reads content passed as
-state
-and returns typed, probabilistic answers to one or more named questions in a single request: the probability of yes for a yes/no question (
-noul
-), a probability for every option plus the most likely one (
-choice
-, up to 256 options), or a probability for every level of an ordered rubric plus the expected score (
-score
-, up to 256 levels). Each answer takes a single forward pass, so it suits high-volume classification, routing, moderation, and rubric grading where application code thresholds the returned numbers rather than parsing a chat reply. It accepts text state with a 131K-token context window and is part of the NVIDIA Nemotron family of open models.
-by
-nvidia
-Dec 16, 2026
-$0/M input
-tokens
-$0/M output
-tokens
-NVIDIA: Nemotron 3.5 Decision 8B
-Nemotron 3.5 Decision 8B
-6.66B tokens
-Nemotron 3.5 Decision 8B is an 8B-parameter decision model from NVIDIA. Instead of generating text, it reads content passed as
-state
-and returns typed, probabilistic answers to one or more named questions in a single request: the probability of yes for a yes/no question (
-noul
-), a probability for every option plus the most likely one (
-choice
-, up to 256 options), or a probability for every level of an ordered rubric plus the expected score (
-score
-, up to 256 levels). Each answer takes a single forward pass, so it suits high-volume classification, routing, moderation, and rubric grading where application code thresholds the returned numbers rather than parsing a chat reply. It accepts text state with a 131K-token context window and is part of the NVIDIA Nemotron family of open models.
-by
-nvidia
-Dec 16, 2026
-$0.042/M input
-tokens
-$0/M output
-tokens
-Google: Lyria 4
-Lyria 4
-8.44M tokens
-Full-length songs are priced at $0.10 per song. Lyria 4 is Google's music generation model, available through the Gemini API. Generate full-length songs (45 seconds to 5 minutes) in 48 kHz stereo MP3 from text prompts and optional instrumental audio references, with vocals and lyrics or full instrumental arrangements.
-by
-google
-Dec 15, 2026
-1.05M context
-$0.10/song
-Perplexity: Guardian Decider Latest
-Guardian Decider Latest
-This model always redirects to the latest model in the Guardian Decider family.
-by
-perplexity
-Dec 15, 2026
-$0.02/M input
-tokens
-$0/M output
-tokens
-Google: Gemini Decision 2
-Gemini Decision 2
-68.8B tokens
-Health (#35)
-Legal (#19)
-Translation (#5)
-Trivia (#11)
-Gemini Decision 2 is Google's model for the Decisions API, succeeding Gemini Decision 1 with improved accuracy and lower latency across reasoning, tool routing, clustering, ranking, and long-context evaluation. It answers structured questions about an input state (true/false, multiple choice with up to 255 options, and score with up to 255 levels) and returns calibrated confidence scores, plus a legend and probabilities for score questions. It supports configurable visual resolution on images and video alongside audio and multi-page documents (PDF, CSV, and Office files) sent inline as base64 or by public URL. Every question requires instructions.
-by
-google
-Dec 15, 2026
-$0.10/M input
-tokens
-$0/M output
-tokens
-Google: Gemini Decision Latest
-Gemini Decision Latest
-This model always redirects to the latest model in the Gemini Decision family.
-by
-google
-Dec 15, 2026
-$0.10/M input
-tokens
-$0/M output
-tokens
-MagicPath: Juice 1
-Juice 1
-20% off
-241M tokens
-Juice 1 is a design model from MagicPath. Given a prompt describing a page, and optionally up to four reference images such as screenshots or logos, it returns one complete HTML document with its layout, styling, and images generated for that design. It suits landing pages, pricing pages, dashboards, and other single-page web designs, either as a finished artifact or as a starting point for a coding agent. Each request is a full design run, so responses typically take one to two minutes.
-by
-juice
-Dec 15, 2026
-32K context
-$3.20/M input
-tokens
-$17.60/M output
-tokens
-LiquidAI: d1.3
-d1.3
-8.06B tokens
-Trivia (#10)
-Liquid's fast, cost-efficient omnimodal decision model. Built for classification, routing, information extraction, object detection, and automated decision-making at scale.
-by
-liquid
-Dec 15, 2026
 $0.02/M input
 tokens
 $0/M output

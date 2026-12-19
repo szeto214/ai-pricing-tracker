@@ -6,9 +6,9 @@
   "url": "https://www.zendesk.com/pricing/",
   "final_url": "https://www.zendesk.com/pricing/",
   "parser_version": 4,
-  "content_hash": "67032966ba5f10daa15a6eb4970fa322653814e42102345ae33080c4c36ec0aa",
-  "raw_hash": "b0c39271ce6f88e492be853de60c09ba87854c08ea2208afed5f3ada73c3e9da",
-  "text_bytes": 64306,
+  "content_hash": "cf2fb0259addacb666df9ed17d7e905ab07f9d73cc684a73c9a1ec8a203ed13f",
+  "raw_hash": "b09d165f7e93ccf680afe50563d9cff7c903ed1e0fa87106e607f2a97cec295d",
+  "text_bytes": 64278,
   "currency_hints": [
     "BRL",
     "EUR",
@@ -92,17 +92,6 @@
       "features": [],
       "slot_prices": [
         50.0
-      ]
-    },
-    {
-      "name": "Contact Center",
-      "price_raw": "$83",
-      "amount": 83.0,
-      "currency": "USD",
-      "period": "month",
-      "features": [],
-      "slot_prices": [
-        83.0
       ]
     },
     {

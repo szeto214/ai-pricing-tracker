@@ -306,12 +306,14 @@ Per $1
 no audio
 Bytedance Seedance V1 Pro Fast Image To Video
 Price
-$1.00
-/ m token
+$0.049
+/ second
 Example run
-—
+$0.25
+·
+5 seconds
 Per $1
-1 m token
+20.26 seconds
 Video Background Removal
 Price
 $0.008
@@ -573,12 +575,14 @@ Example run
 Per $1
 MAI-Image-2.7 Edit
 Price
-$1.00
-/ unit
+$0.043
+/ image
 Example run
-—
+$0.043
+·
+1 image
 Per $1
-1 unit
+23 images
 Nano Banana 2
 ↳ fal-ai/nano-banana-2/edit
 Price
@@ -693,9 +697,11 @@ Per $1
 Z Image Turbo
 Price
 $0.005
-/ megapixel
+/ image
 Example run
-—
+$0.005
+·
+1 image
 Per $1
 200 images
 FLUX.1 [schnell]
@@ -739,7 +745,9 @@ Price
 $0.04
 / image
 Example run
-—
+$0.04
+·
+1 image
 Per $1
 25 images
 Bytedance Seedream V4.5 Text To Image
@@ -747,7 +755,9 @@ Price
 $0.04
 / image
 Example run
-—
+$0.04
+·
+1 image
 Per $1
 25 images
 SeedVR2
@@ -764,18 +774,22 @@ FLUX.1 [dev] with LoRAs
 ↳ fal-ai/flux-lora
 Price
 $0.035
-/ megapixel
+/ image
 Example run
-—
+$0.035
+·
+1 image
 Per $1
 28 images
 FLUX.1 [dev] with LoRAs
 ↳ fal-ai/flux-lora/image-to-image
 Price
 $0.035
-/ megapixel
+/ image
 Example run
-—
+$0.035
+·
+1 image
 Per $1
 28 images
 Sana
@@ -912,12 +926,14 @@ Example run
 Per $1
 Seed Audio 1.5 Text to Audio
 Price
-$0.15
-/ minute
+$0.0025
+/ second
 Example run
-—
+$0.0075
+·
+3 seconds
 Per $1
-6.67 minutes
+400 seconds
 ACE Step Prompt To Audio
 Price
 $0.0002
@@ -1011,7 +1027,9 @@ Price
 $0.002
 / second
 Example run
-—
+$0.006
+·
+3 seconds
 Per $1
 500 seconds
 Sonilo V1.1 Text to Music

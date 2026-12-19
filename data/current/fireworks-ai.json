@@ -6,9 +6,9 @@
   "url": "https://fireworks.ai/pricing",
   "final_url": "https://fireworks.ai/pricing",
   "parser_version": 4,
-  "content_hash": "e1579ecf7a22057826388346c3bf68d26749c802a5ea3350799193ae5fa04dce",
-  "raw_hash": "e16319642bb55d335fbd34620c794a178f730537009744846427034f1ee1e0a6",
-  "text_bytes": 9269,
+  "content_hash": "62c992f968fdc49edb63e232c869fcdda5d3f1e34881569f3410966562003470",
+  "raw_hash": "f0b5ff90eab484ccab07381a987795f76c923c2bd3a0a95d40ddbd43cdfdd080",
+  "text_bytes": 10351,
   "currency_hints": [
     "USD"
   ],
@@ -47,10 +47,26 @@
         "output": {
           "raw": "$15.00",
           "amount": 15.0
-        },
-        "priority (input / cached / output)": {
+        }
+      },
+      "currency": "USD",
+      "unit": "per 1m tokens"
+    },
+    {
+      "key": "ember-1#2",
+      "model": "Ember-1",
+      "prices": {
+        "input": {
           "raw": "$3.75",
           "amount": 3.75
+        },
+        "cached input": {
+          "raw": "$0.375",
+          "amount": 0.375
+        },
+        "output": {
+          "raw": "$18.75",
+          "amount": 18.75
         }
       },
       "currency": "USD",
@@ -71,10 +87,26 @@
         "output": {
           "raw": "$15.00",
           "amount": 15.0
-        },
-        "priority (input / cached / output)": {
+        }
+      },
+      "currency": "USD",
+      "unit": "per 1m tokens"
+    },
+    {
+      "key": "kimi k3#2",
+      "model": "Kimi K3",
+      "prices": {
+        "input": {
           "raw": "$3.75",
           "amount": 3.75
+        },
+        "cached input": {
+          "raw": "$0.375",
+          "amount": 0.375
+        },
+        "output": {
+          "raw": "$18.75",
+          "amount": 18.75
         }
       },
       "currency": "USD",
@@ -95,10 +127,26 @@
         "output": {
           "raw": "$10.00",
           "amount": 10.0
-        },
-        "priority (input / cached / output)": {
+        }
+      },
+      "currency": "USD",
+      "unit": "per 1m tokens"
+    },
+    {
+      "key": "kimi k3.1 pro#2",
+      "model": "Kimi K3.1 Pro",
+      "prices": {
+        "input": {
           "raw": "$3.00",
           "amount": 3.0
+        },
+        "cached input": {
+          "raw": "$0.30",
+          "amount": 0.3
+        },
+        "output": {
+          "raw": "$15.00",
+          "amount": 15.0
         }
       },
       "currency": "USD",
@@ -119,10 +167,26 @@
         "output": {
           "raw": "$6.00",
           "amount": 6.0
-        },
-        "priority (input / cached / output)": {
+        }
+      },
+      "currency": "USD",
+      "unit": "per 1m tokens"
+    },
+    {
+      "key": "qwen 3.8 max#2",
+      "model": "Qwen 3.8 Max",
+      "prices": {
+        "input": {
           "raw": "$3.00",
           "amount": 3.0
+        },
+        "cached input": {
+          "raw": "$0.375",
+          "amount": 0.375
+        },
+        "output": {
+          "raw": "$9.00",
+          "amount": 9.0
         }
       },
       "currency": "USD",
@@ -143,10 +207,26 @@
         "output": {
           "raw": "$4.40",
           "amount": 4.4
-        },
-        "priority (input / cached / output)": {
+        }
+      },
+      "currency": "USD",
+      "unit": "per 1m tokens"
+    },
+    {
+      "key": "glm 5.3#2",
+      "model": "GLM 5.3",
+      "prices": {
+        "input": {
           "raw": "$1.75",
           "amount": 1.75
+        },
+        "cached input": {
+          "raw": "$0.325",
+          "amount": 0.325
+        },
+        "output": {
+          "raw": "$5.50",
+          "amount": 5.5
         }
       },
       "currency": "USD",
@@ -167,18 +247,34 @@
         "output": {
           "raw": "$4.25",
           "amount": 4.25
-        },
-        "priority (input / cached / output)": {
-          "raw": "$1.875",
-          "amount": 1.875
         }
       },
       "currency": "USD",
       "unit": "per 1m tokens"
     },
     {
-      "key": "nvidia nemotron 3 ultra (preview)",
-      "model": "NVIDIA Nemotron 3 Ultra (Preview)",
+      "key": "muse spark open#2",
+      "model": "Muse Spark Open",
+      "prices": {
+        "input": {
+          "raw": "$1.875",
+          "amount": 1.875
+        },
+        "cached input": {
+          "raw": "$0.225",
+          "amount": 0.225
+        },
+        "output": {
+          "raw": "$6.375",
+          "amount": 6.375
+        }
+      },
+      "currency": "USD",
+      "unit": "per 1m tokens"
+    },
+    {
+      "key": "nvidia nemotron 3 ultra",
+      "model": "NVIDIA Nemotron 3 Ultra",
       "prices": {
         "input": {
           "raw": "$0.60",
@@ -191,10 +287,26 @@
         "output": {
           "raw": "$2.40",
           "amount": 2.4
-        },
-        "priority (input / cached / output)": {
+        }
+      },
+      "currency": "USD",
+      "unit": "per 1m tokens"
+    },
+    {
+      "key": "nvidia nemotron 3 ultra#2",
+      "model": "NVIDIA Nemotron 3 Ultra",
+      "prices": {
+        "input": {
           "raw": "$0.75",
           "amount": 0.75
+        },
+        "cached input": {
+          "raw": "$0.15",
+          "amount": 0.15
+        },
+        "output": {
+          "raw": "$3.00",
+          "amount": 3.0
         }
       },
       "currency": "USD",
@@ -215,10 +327,26 @@
         "output": {
           "raw": "$1.20",
           "amount": 1.2
-        },
-        "priority (input / cached / output)": {
+        }
+      },
+      "currency": "USD",
+      "unit": "per 1m tokens"
+    },
+    {
+      "key": "deepseek v4.1 flash#2",
+      "model": "DeepSeek V4.1 Flash",
+      "prices": {
+        "input": {
           "raw": "$0.375",
           "amount": 0.375
+        },
+        "cached input": {
+          "raw": "$0.0075",
+          "amount": 0.0075
+        },
+        "output": {
+          "raw": "$1.50",
+          "amount": 1.5
         }
       },
       "currency": "USD",
@@ -239,10 +367,26 @@
         "output": {
           "raw": "$1.20",
           "amount": 1.2
-        },
-        "priority (input / cached / output)": {
+        }
+      },
+      "currency": "USD",
+      "unit": "per 1m tokens"
+    },
+    {
+      "key": "deepseek v4.1 flash 1017#2",
+      "model": "DeepSeek V4.1 Flash 1017",
+      "prices": {
+        "input": {
           "raw": "$0.375",
           "amount": 0.375
+        },
+        "cached input": {
+          "raw": "$0.0075",
+          "amount": 0.0075
+        },
+        "output": {
+          "raw": "$1.50",
+          "amount": 1.5
         }
       },
       "currency": "USD",
@@ -263,10 +407,66 @@
         "output": {
           "raw": "$1.20",
           "amount": 1.2
-        },
-        "priority (input / cached / output)": {
+        }
+      },
+      "currency": "USD",
+      "unit": "per 1m tokens"
+    },
+    {
+      "key": "minimax m3#2",
+      "model": "MiniMax M3",
+      "prices": {
+        "input": {
           "raw": "$0.45",
           "amount": 0.45
+        },
+        "cached input": {
+          "raw": "$0.09",
+          "amount": 0.09
+        },
+        "output": {
+          "raw": "$1.80",
+          "amount": 1.8
+        }
+      },
+      "currency": "USD",
+      "unit": "per 1m tokens"
+    },
+    {
+      "key": "deepseek v4.1 flash 1214",
+      "model": "DeepSeek V4.1 Flash 1214",
+      "prices": {
+        "input": {
+          "raw": "$0.15",
+          "amount": 0.15
+        },
+        "cached input": {
+          "raw": "$0.003",
+          "amount": 0.003
+        },
+        "output": {
+          "raw": "$0.60",
+          "amount": 0.6
+        }
+      },
+      "currency": "USD",
+      "unit": "per 1m tokens"
+    },
+    {
+      "key": "deepseek v4.1 flash 1214#2",
+      "model": "DeepSeek V4.1 Flash 1214",
+      "prices": {
+        "input": {
+          "raw": "$0.1875",
+          "amount": 0.1875
+        },
+        "cached input": {
+          "raw": "$0.00375",
+          "amount": 0.00375
+        },
+        "output": {
+          "raw": "$0.75",
+          "amount": 0.75
         }
       },
       "currency": "USD",
@@ -287,10 +487,26 @@
         "output": {
           "raw": "$0.50",
           "amount": 0.5
-        },
-        "priority (input / cached / output)": {
+        }
+      },
+      "currency": "USD",
+      "unit": "per 1m tokens"
+    },
+    {
+      "key": "glm 5.3 flash#2",
+      "model": "GLM 5.3 Flash",
+      "prices": {
+        "input": {
           "raw": "$0.1875",
           "amount": 0.1875
+        },
+        "cached input": {
+          "raw": "$0.0375",
+          "amount": 0.0375
+        },
+        "output": {
+          "raw": "$0.625",
+          "amount": 0.625
         }
       },
       "currency": "USD",
@@ -311,10 +527,26 @@
         "output": {
           "raw": "$0.60",
           "amount": 0.6
-        },
-        "priority (input / cached / output)": {
+        }
+      },
+      "currency": "USD",
+      "unit": "per 1m tokens"
+    },
+    {
+      "key": "openai gpt oss 120b#2",
+      "model": "OpenAI GPT OSS 120B",
+      "prices": {
+        "input": {
           "raw": "$0.18",
           "amount": 0.18
+        },
+        "cached input": {
+          "raw": "$0.018",
+          "amount": 0.018
+        },
+        "output": {
+          "raw": "$0.72",
+          "amount": 0.72
         }
       },
       "currency": "USD",
@@ -335,86 +567,22 @@
         "output": {
           "raw": "$0.20",
           "amount": 0.2
-        },
-        "priority (input / cached / output)": {
+        }
+      },
+      "currency": "USD",
+      "unit": "per 1m tokens"
+    },
+    {
+      "key": "nvidia nemotron 3.5 lightning 30b a3b#2",
+      "model": "NVIDIA Nemotron 3.5 Lightning 30B A3B",
+      "prices": {
+        "input": {
           "raw": "$0.0625",
           "amount": 0.0625
-        }
-      },
-      "currency": "USD",
-      "unit": "per 1m tokens"
-    },
-    {
-      "key": "glm 5.3#2",
-      "model": "GLM 5.3",
-      "prices": {
+        },
         "cached input": {
-          "raw": "$0.26",
-          "amount": 0.26
-        },
-        "uncached input": {
-          "raw": "$1.40",
-          "amount": 1.4
-        },
-        "output": {
-          "raw": "$4.40",
-          "amount": 4.4
-        }
-      },
-      "currency": "USD",
-      "unit": "per 1m tokens"
-    },
-    {
-      "key": "glm 5.3#3",
-      "model": "GLM 5.3",
-      "prices": {
-        "cached input": {
-          "raw": "$0.13",
-          "amount": 0.13
-        },
-        "uncached input": {
-          "raw": "$0.70",
-          "amount": 0.7
-        },
-        "output": {
-          "raw": "$2.20",
-          "amount": 2.2
-        }
-      },
-      "currency": "USD",
-      "unit": "per 1m tokens"
-    },
-    {
-      "key": "glm 5.3 flash#2",
-      "model": "GLM 5.3 Flash",
-      "prices": {
-        "cached input": {
-          "raw": "$0.03",
-          "amount": 0.03
-        },
-        "uncached input": {
-          "raw": "$0.15",
-          "amount": 0.15
-        },
-        "output": {
-          "raw": "$0.50",
-          "amount": 0.5
-        }
-      },
-      "currency": "USD",
-      "unit": "per 1m tokens"
-    },
-    {
-      "key": "glm 5.3 flash#3",
-      "model": "GLM 5.3 Flash",
-      "prices": {
-        "cached input": {
-          "raw": "$0.015",
-          "amount": 0.015
-        },
-        "uncached input": {
-          "raw": "$0.075",
-          "amount": 0.075
+          "raw": "$0.0125",
+          "amount": 0.0125
         },
         "output": {
           "raw": "$0.25",
@@ -425,20 +593,100 @@
       "unit": "per 1m tokens"
     },
     {
-      "key": "kimi k3#2",
-      "model": "Kimi K3",
+      "key": "kimi k3.1 pro (preview)",
+      "model": "Kimi K3.1 Pro (Preview)",
       "prices": {
-        "cached input": {
-          "raw": "$0.30",
-          "amount": 0.3
+        "input": {
+          "raw": "$5.00",
+          "amount": 5.0
         },
-        "uncached input": {
-          "raw": "$3.00",
-          "amount": 3.0
+        "cached input": {
+          "raw": "$0.50",
+          "amount": 0.5
         },
         "output": {
-          "raw": "$15.00",
-          "amount": 15.0
+          "raw": "$25.00",
+          "amount": 25.0
+        }
+      },
+      "currency": "USD",
+      "unit": "per 1m tokens"
+    },
+    {
+      "key": "deepseek v4.1 flash 1017#3",
+      "model": "DeepSeek V4.1 Flash 1017",
+      "prices": {
+        "input": {
+          "raw": "$1.20",
+          "amount": 1.2
+        },
+        "cached input": {
+          "raw": "$0.024",
+          "amount": 0.024
+        },
+        "output": {
+          "raw": "$4.80",
+          "amount": 4.8
+        }
+      },
+      "currency": "USD",
+      "unit": "per 1m tokens"
+    },
+    {
+      "key": "deepseek v4.1 flash 1214 (preview)",
+      "model": "DeepSeek V4.1 Flash 1214 (Preview)",
+      "prices": {
+        "input": {
+          "raw": "$0.375",
+          "amount": 0.375
+        },
+        "cached input": {
+          "raw": "$0.0075",
+          "amount": 0.0075
+        },
+        "output": {
+          "raw": "$1.50",
+          "amount": 1.5
+        }
+      },
+      "currency": "USD",
+      "unit": "per 1m tokens"
+    },
+    {
+      "key": "glm 5.3#3",
+      "model": "GLM 5.3",
+      "prices": {
+        "input": {
+          "raw": "$0.70",
+          "amount": 0.7
+        },
+        "cached input": {
+          "raw": "$0.13",
+          "amount": 0.13
+        },
+        "output": {
+          "raw": "$2.20",
+          "amount": 2.2
+        }
+      },
+      "currency": "USD",
+      "unit": "per 1m tokens"
+    },
+    {
+      "key": "glm 5.3 flash#3",
+      "model": "GLM 5.3 Flash",
+      "prices": {
+        "input": {
+          "raw": "$0.075",
+          "amount": 0.075
+        },
+        "cached input": {
+          "raw": "$0.015",
+          "amount": 0.015
+        },
+        "output": {
+          "raw": "$0.25",
+          "amount": 0.25
         }
       },
       "currency": "USD",
@@ -448,13 +696,13 @@
       "key": "kimi k3#3",
       "model": "Kimi K3",
       "prices": {
+        "input": {
+          "raw": "$1.50",
+          "amount": 1.5
+        },
         "cached input": {
           "raw": "$0.15",
           "amount": 0.15
-        },
-        "uncached input": {
-          "raw": "$1.50",
-          "amount": 1.5
         },
         "output": {
           "raw": "$7.50",
@@ -465,36 +713,16 @@
       "unit": "per 1m tokens"
     },
     {
-      "key": "kimi k3.1 pro#2",
-      "model": "Kimi K3.1 Pro",
-      "prices": {
-        "cached input": {
-          "raw": "$0.20",
-          "amount": 0.2
-        },
-        "uncached input": {
-          "raw": "$2.00",
-          "amount": 2.0
-        },
-        "output": {
-          "raw": "$10.00",
-          "amount": 10.0
-        }
-      },
-      "currency": "USD",
-      "unit": "per 1m tokens"
-    },
-    {
       "key": "kimi k3.1 pro#3",
       "model": "Kimi K3.1 Pro",
       "prices": {
+        "input": {
+          "raw": "$1.00",
+          "amount": 1.0
+        },
         "cached input": {
           "raw": "$0.10",
           "amount": 0.1
-        },
-        "uncached input": {
-          "raw": "$1.00",
-          "amount": 1.0
         },
         "output": {
           "raw": "$5.00",
@@ -505,36 +733,16 @@
       "unit": "per 1m tokens"
     },
     {
-      "key": "deepseek v4.1 flash#2",
-      "model": "DeepSeek V4.1 Flash",
-      "prices": {
-        "cached input": {
-          "raw": "$0.006",
-          "amount": 0.006
-        },
-        "uncached input": {
-          "raw": "$0.30",
-          "amount": 0.3
-        },
-        "output": {
-          "raw": "$1.20",
-          "amount": 1.2
-        }
-      },
-      "currency": "USD",
-      "unit": "per 1m tokens"
-    },
-    {
       "key": "deepseek v4.1 flash#3",
       "model": "DeepSeek V4.1 Flash",
       "prices": {
+        "input": {
+          "raw": "$0.15",
+          "amount": 0.15
+        },
         "cached input": {
           "raw": "$0.003",
           "amount": 0.003
-        },
-        "uncached input": {
-          "raw": "$0.15",
-          "amount": 0.15
         },
         "output": {
           "raw": "$0.60",
@@ -545,40 +753,40 @@
       "unit": "per 1m tokens"
     },
     {
-      "key": "deepseek v4.1 flash 1017#2",
+      "key": "deepseek v4.1 flash 1017#4",
       "model": "DeepSeek V4.1 Flash 1017",
       "prices": {
-        "cached input": {
-          "raw": "$0.006",
-          "amount": 0.006
+        "input": {
+          "raw": "$0.15",
+          "amount": 0.15
         },
-        "uncached input": {
+        "cached input": {
+          "raw": "$0.003",
+          "amount": 0.003
+        },
+        "output": {
+          "raw": "$0.60",
+          "amount": 0.6
+        }
+      },
+      "currency": "USD",
+      "unit": "per 1m tokens"
+    },
+    {
+      "key": "deepseek v4.1 flash 1214#3",
+      "model": "DeepSeek V4.1 Flash 1214",
+      "prices": {
+        "input": {
+          "raw": "$0.075",
+          "amount": 0.075
+        },
+        "cached input": {
+          "raw": "$0.0015",
+          "amount": 0.0015
+        },
+        "output": {
           "raw": "$0.30",
           "amount": 0.3
-        },
-        "output": {
-          "raw": "$1.20",
-          "amount": 1.2
-        }
-      },
-      "currency": "USD",
-      "unit": "per 1m tokens"
-    },
-    {
-      "key": "deepseek v4.1 flash 1017#3",
-      "model": "DeepSeek V4.1 Flash 1017",
-      "prices": {
-        "cached input": {
-          "raw": "$0.003",
-          "amount": 0.003
-        },
-        "uncached input": {
-          "raw": "$0.15",
-          "amount": 0.15
-        },
-        "output": {
-          "raw": "$0.60",
-          "amount": 0.6
         }
       },
       "currency": "USD",
@@ -588,13 +796,13 @@
       "key": "hy4 flash",
       "model": "HY4 Flash",
       "prices": {
+        "input": {
+          "raw": "$0.07",
+          "amount": 0.07
+        },
         "cached input": {
           "raw": "$0.003",
           "amount": 0.003
-        },
-        "uncached input": {
-          "raw": "$0.07",
-          "amount": 0.07
         },
         "output": {
           "raw": "$0.281",
@@ -608,13 +816,13 @@
       "key": "hy4 flash#2",
       "model": "HY4 Flash",
       "prices": {
+        "input": {
+          "raw": "$0.035",
+          "amount": 0.035
+        },
         "cached input": {
           "raw": "$0.0015",
           "amount": 0.0015
-        },
-        "uncached input": {
-          "raw": "$0.035",
-          "amount": 0.035
         },
         "output": {
           "raw": "$0.1405",
@@ -628,13 +836,13 @@
       "key": "inkling 2 mini",
       "model": "Inkling 2 Mini",
       "prices": {
+        "input": {
+          "raw": "$0.15",
+          "amount": 0.15
+        },
         "cached input": {
           "raw": "$0.015",
           "amount": 0.015
-        },
-        "uncached input": {
-          "raw": "$0.15",
-          "amount": 0.15
         },
         "output": {
           "raw": "$0.50",
@@ -648,13 +856,13 @@
       "key": "inkling 2 mini#2",
       "model": "Inkling 2 Mini",
       "prices": {
+        "input": {
+          "raw": "$0.075",
+          "amount": 0.075
+        },
         "cached input": {
           "raw": "$0.0075",
           "amount": 0.0075
-        },
-        "uncached input": {
-          "raw": "$0.075",
-          "amount": 0.075
         },
         "output": {
           "raw": "$0.25",
@@ -665,36 +873,16 @@
       "unit": "per 1m tokens"
     },
     {
-      "key": "muse spark open#2",
-      "model": "Muse Spark Open",
-      "prices": {
-        "cached input": {
-          "raw": "$0.15",
-          "amount": 0.15
-        },
-        "uncached input": {
-          "raw": "$1.25",
-          "amount": 1.25
-        },
-        "output": {
-          "raw": "$4.25",
-          "amount": 4.25
-        }
-      },
-      "currency": "USD",
-      "unit": "per 1m tokens"
-    },
-    {
       "key": "muse spark open#3",
       "model": "Muse Spark Open",
       "prices": {
+        "input": {
+          "raw": "$0.625",
+          "amount": 0.625
+        },
         "cached input": {
           "raw": "$0.075",
           "amount": 0.075
-        },
-        "uncached input": {
-          "raw": "$0.625",
-          "amount": 0.625
         },
         "output": {
           "raw": "$2.125",
@@ -708,13 +896,13 @@
       "key": "nemotron 3 ultra",
       "model": "Nemotron 3 Ultra",
       "prices": {
+        "input": {
+          "raw": "$0.60",
+          "amount": 0.6
+        },
         "cached input": {
           "raw": "$0.12",
           "amount": 0.12
-        },
-        "uncached input": {
-          "raw": "$0.60",
-          "amount": 0.6
         },
         "output": {
           "raw": "$2.40",
@@ -728,13 +916,13 @@
       "key": "nemotron 3 ultra#2",
       "model": "Nemotron 3 Ultra",
       "prices": {
+        "input": {
+          "raw": "$0.30",
+          "amount": 0.3
+        },
         "cached input": {
           "raw": "$0.06",
           "amount": 0.06
-        },
-        "uncached input": {
-          "raw": "$0.30",
-          "amount": 0.3
         },
         "output": {
           "raw": "$1.20",
@@ -748,13 +936,13 @@
       "key": "nemotron 3.5 lightning 30b a3b",
       "model": "Nemotron 3.5 Lightning 30B A3B",
       "prices": {
+        "input": {
+          "raw": "$0.05",
+          "amount": 0.05
+        },
         "cached input": {
           "raw": "$0.01",
           "amount": 0.01
-        },
-        "uncached input": {
-          "raw": "$0.05",
-          "amount": 0.05
         },
         "output": {
           "raw": "$0.20",
@@ -768,13 +956,13 @@
       "key": "nemotron 3.5 lightning 30b a3b#2",
       "model": "Nemotron 3.5 Lightning 30B A3B",
       "prices": {
+        "input": {
+          "raw": "$0.025",
+          "amount": 0.025
+        },
         "cached input": {
           "raw": "$0.005",
           "amount": 0.005
-        },
-        "uncached input": {
-          "raw": "$0.025",
-          "amount": 0.025
         },
         "output": {
           "raw": "$0.10",
@@ -788,13 +976,13 @@
       "key": "qwen 4 max",
       "model": "Qwen 4 Max",
       "prices": {
+        "input": {
+          "raw": "$1.50",
+          "amount": 1.5
+        },
         "cached input": {
           "raw": "$0.075",
           "amount": 0.075
-        },
-        "uncached input": {
-          "raw": "$1.50",
-          "amount": 1.5
         },
         "output": {
           "raw": "$4.50",
@@ -808,13 +996,13 @@
       "key": "qwen 4 max#2",
       "model": "Qwen 4 Max",
       "prices": {
+        "input": {
+          "raw": "$0.75",
+          "amount": 0.75
+        },
         "cached input": {
           "raw": "$0.0375",
           "amount": 0.0375
-        },
-        "uncached input": {
-          "raw": "$0.75",
-          "amount": 0.75
         },
         "output": {
           "raw": "$2.25",
@@ -825,36 +1013,16 @@
       "unit": "per 1m tokens"
     },
     {
-      "key": "ember-1#2",
-      "model": "Ember-1",
-      "prices": {
-        "cached input": {
-          "raw": "$0.30",
-          "amount": 0.3
-        },
-        "uncached input": {
-          "raw": "$3.00",
-          "amount": 3.0
-        },
-        "output": {
-          "raw": "$15.00",
-          "amount": 15.0
-        }
-      },
-      "currency": "USD",
-      "unit": "per 1m tokens"
-    },
-    {
       "key": "ember-1#3",
       "model": "Ember-1",
       "prices": {
+        "input": {
+          "raw": "$1.50",
+          "amount": 1.5
+        },
         "cached input": {
           "raw": "$0.15",
           "amount": 0.15
-        },
-        "uncached input": {
-          "raw": "$1.50",
-          "amount": 1.5
         },
         "output": {
           "raw": "$7.50",
@@ -865,36 +1033,36 @@
       "unit": "per 1m tokens"
     },
     {
-      "key": "deepseek v4.1 flash 1017#4",
+      "key": "deepseek v4.1 flash 1017#5",
       "model": "DeepSeek V4.1 Flash 1017",
       "prices": {
-        "cached input": {
-          "raw": "$0.006",
-          "amount": 0.006
+        "input": {
+          "raw": "$0.15",
+          "amount": 0.15
         },
-        "uncached input": {
-          "raw": "$0.30",
-          "amount": 0.3
+        "cached input": {
+          "raw": "$0.003",
+          "amount": 0.003
         },
         "output": {
-          "raw": "$1.20",
-          "amount": 1.2
+          "raw": "$0.60",
+          "amount": 0.6
         }
       },
       "currency": "USD",
       "unit": "per 1m tokens"
     },
     {
-      "key": "deepseek v4.1 flash 1017#5",
-      "model": "DeepSeek V4.1 Flash 1017",
+      "key": "deepseek v4.1 flash 1214#4",
+      "model": "DeepSeek V4.1 Flash 1214",
       "prices": {
-        "cached input": {
-          "raw": "$0.003",
-          "amount": 0.003
+        "input": {
+          "raw": "$0.075",
+          "amount": 0.075
         },
-        "uncached input": {
-          "raw": "$0.15",
-          "amount": 0.15
+        "cached input": {
+          "raw": "$0.00",
+          "amount": 0.0
         },
         "output": {
           "raw": "$0.60",
@@ -908,33 +1076,13 @@
       "key": "glm 5.3#4",
       "model": "GLM 5.3",
       "prices": {
-        "cached input": {
-          "raw": "$0.26",
-          "amount": 0.26
+        "input": {
+          "raw": "$0.70",
+          "amount": 0.7
         },
-        "uncached input": {
-          "raw": "$1.40",
-          "amount": 1.4
-        },
-        "output": {
-          "raw": "$4.40",
-          "amount": 4.4
-        }
-      },
-      "currency": "USD",
-      "unit": "per 1m tokens"
-    },
-    {
-      "key": "glm 5.3#5",
-      "model": "GLM 5.3",
-      "prices": {
         "cached input": {
           "raw": "$0.13",
           "amount": 0.13
-        },
-        "uncached input": {
-          "raw": "$0.70",
-          "amount": 0.7
         },
         "output": {
           "raw": "$2.20",
@@ -948,17 +1096,77 @@
       "key": "glm 5.3 flash#4",
       "model": "GLM 5.3 Flash",
       "prices": {
-        "cached input": {
-          "raw": "$0.03",
-          "amount": 0.03
+        "input": {
+          "raw": "$0.075",
+          "amount": 0.075
         },
-        "uncached input": {
-          "raw": "$0.15",
-          "amount": 0.15
+        "cached input": {
+          "raw": "$0.015",
+          "amount": 0.015
         },
         "output": {
-          "raw": "$0.50",
-          "amount": 0.5
+          "raw": "$0.25",
+          "amount": 0.25
+        }
+      },
+      "currency": "USD",
+      "unit": "per 1m tokens"
+    },
+    {
+      "key": "deepseek v4.1 flash 1017#6",
+      "model": "DeepSeek V4.1 Flash 1017",
+      "prices": {
+        "input": {
+          "raw": "$0.075",
+          "amount": 0.075
+        },
+        "cached input": {
+          "raw": "$0.0015",
+          "amount": 0.0015
+        },
+        "output": {
+          "raw": "$0.30",
+          "amount": 0.3
+        }
+      },
+      "currency": "USD",
+      "unit": "per 1m tokens"
+    },
+    {
+      "key": "deepseek v4.1 flash 1214#5",
+      "model": "DeepSeek V4.1 Flash 1214",
+      "prices": {
+        "input": {
+          "raw": "$0.0375",
+          "amount": 0.0375
+        },
+        "cached input": {
+          "raw": "$0.00",
+          "amount": 0.0
+        },
+        "output": {
+          "raw": "$0.30",
+          "amount": 0.3
+        }
+      },
+      "currency": "USD",
+      "unit": "per 1m tokens"
+    },
+    {
+      "key": "glm 5.3#5",
+      "model": "GLM 5.3",
+      "prices": {
+        "input": {
+          "raw": "$0.35",
+          "amount": 0.35
+        },
+        "cached input": {
+          "raw": "$0.065",
+          "amount": 0.065
+        },
+        "output": {
+          "raw": "$1.10",
+          "amount": 1.1
         }
       },
       "currency": "USD",
@@ -968,17 +1176,17 @@
       "key": "glm 5.3 flash#5",
       "model": "GLM 5.3 Flash",
       "prices": {
-        "cached input": {
-          "raw": "$0.015",
-          "amount": 0.015
+        "input": {
+          "raw": "$0.0375",
+          "amount": 0.0375
         },
-        "uncached input": {
-          "raw": "$0.075",
-          "amount": 0.075
+        "cached input": {
+          "raw": "$0.0075",
+          "amount": 0.0075
         },
         "output": {
-          "raw": "$0.25",
-          "amount": 0.25
+          "raw": "$0.125",
+          "amount": 0.125
         }
       },
       "currency": "USD",
@@ -1107,101 +1315,235 @@
       "rows": [
         [
           "Model",
+          "Tier",
           "Input",
           "Cached input",
-          "Output",
-          "Priority (input / cached / output)"
+          "Output"
         ],
         [
           "Ember-1",
+          "Standard",
           "$3.00",
           "$0.30",
-          "$15.00",
-          "$3.75 / $0.375 / $18.75"
+          "$15.00"
+        ],
+        [
+          "Ember-1",
+          "Priority",
+          "$3.75",
+          "$0.375",
+          "$18.75"
         ],
         [
           "Kimi K3",
+          "Standard",
           "$3.00",
           "$0.30",
-          "$15.00",
-          "$3.75 / $0.375 / $18.75"
+          "$15.00"
+        ],
+        [
+          "Kimi K3",
+          "Priority",
+          "$3.75",
+          "$0.375",
+          "$18.75"
         ],
         [
           "Kimi K3.1 Pro",
+          "Standard",
           "$2.00",
           "$0.20",
-          "$10.00",
-          "$3.00 / $0.30 / $15.00"
+          "$10.00"
+        ],
+        [
+          "Kimi K3.1 Pro",
+          "Priority",
+          "$3.00",
+          "$0.30",
+          "$15.00"
         ],
         [
           "Qwen 3.8 Max",
+          "Standard",
           "$2.00",
           "$0.25",
-          "$6.00",
-          "$3.00 / $0.375 / $9.00"
+          "$6.00"
+        ],
+        [
+          "Qwen 3.8 Max",
+          "Priority",
+          "$3.00",
+          "$0.375",
+          "$9.00"
         ],
         [
           "GLM 5.3",
+          "Standard",
           "$1.40",
           "$0.26",
-          "$4.40",
-          "$1.75 / $0.325 / $5.50"
+          "$4.40"
+        ],
+        [
+          "GLM 5.3",
+          "Priority",
+          "$1.75",
+          "$0.325",
+          "$5.50"
         ],
         [
           "Muse Spark Open",
+          "Standard",
           "$1.25",
           "$0.15",
-          "$4.25",
-          "$1.875 / $0.225 / $6.375"
+          "$4.25"
         ],
         [
-          "NVIDIA Nemotron 3 Ultra (Preview)",
+          "Muse Spark Open",
+          "Priority",
+          "$1.875",
+          "$0.225",
+          "$6.375"
+        ],
+        [
+          "NVIDIA Nemotron 3 Ultra",
+          "Standard",
           "$0.60",
           "$0.12",
-          "$2.40",
-          "$0.75 / $0.15 / $3.00"
+          "$2.40"
+        ],
+        [
+          "NVIDIA Nemotron 3 Ultra",
+          "Priority",
+          "$0.75",
+          "$0.15",
+          "$3.00"
         ],
         [
           "DeepSeek V4.1 Flash",
+          "Standard",
           "$0.30",
           "$0.006",
-          "$1.20",
-          "$0.375 / $0.0075 / $1.50"
+          "$1.20"
+        ],
+        [
+          "DeepSeek V4.1 Flash",
+          "Priority",
+          "$0.375",
+          "$0.0075",
+          "$1.50"
         ],
         [
           "DeepSeek V4.1 Flash 1017",
+          "Standard",
           "$0.30",
           "$0.006",
-          "$1.20",
-          "$0.375 / $0.0075 / $1.50"
+          "$1.20"
+        ],
+        [
+          "DeepSeek V4.1 Flash 1017",
+          "Priority",
+          "$0.375",
+          "$0.0075",
+          "$1.50"
         ],
         [
           "MiniMax M3",
+          "Standard",
           "$0.30",
           "$0.06",
-          "$1.20",
-          "$0.45 / $0.09 / $1.80"
+          "$1.20"
+        ],
+        [
+          "MiniMax M3",
+          "Priority",
+          "$0.45",
+          "$0.09",
+          "$1.80"
+        ],
+        [
+          "DeepSeek V4.1 Flash 1214",
+          "Standard",
+          "$0.15",
+          "$0.003",
+          "$0.60"
+        ],
+        [
+          "DeepSeek V4.1 Flash 1214",
+          "Priority",
+          "$0.1875",
+          "$0.00375",
+          "$0.75"
         ],
         [
           "GLM 5.3 Flash",
+          "Standard",
           "$0.15",
           "$0.03",
-          "$0.50",
-          "$0.1875 / $0.0375 / $0.625"
+          "$0.50"
+        ],
+        [
+          "GLM 5.3 Flash",
+          "Priority",
+          "$0.1875",
+          "$0.0375",
+          "$0.625"
         ],
         [
           "OpenAI GPT OSS 120B",
+          "Standard",
           "$0.15",
           "$0.015",
-          "$0.60",
-          "$0.18 / $0.018 / $0.72"
+          "$0.60"
+        ],
+        [
+          "OpenAI GPT OSS 120B",
+          "Priority",
+          "$0.18",
+          "$0.018",
+          "$0.72"
         ],
         [
           "NVIDIA Nemotron 3.5 Lightning 30B A3B",
+          "Standard",
           "$0.05",
           "$0.01",
-          "$0.20",
-          "$0.0625 / $0.0125 / $0.25"
+          "$0.20"
+        ],
+        [
+          "NVIDIA Nemotron 3.5 Lightning 30B A3B",
+          "Priority",
+          "$0.0625",
+          "$0.0125",
+          "$0.25"
+        ]
+      ]
+    },
+    {
+      "caption": "Ultra-fast rates (USD per 1M tokens)",
+      "rows": [
+        [
+          "Model",
+          "Input",
+          "Cached input",
+          "Output"
+        ],
+        [
+          "Kimi K3.1 Pro (Preview)",
+          "$5.00",
+          "$0.50",
+          "$25.00"
+        ],
+        [
+          "DeepSeek V4.1 Flash 1017",
+          "$1.20",
+          "$0.024",
+          "$4.80"
+        ],
+        [
+          "DeepSeek V4.1 Flash 1214 (Preview)",
+          "$0.375",
+          "$0.0075",
+          "$1.50"
         ]
       ]
     },
@@ -1211,190 +1553,204 @@
         [
           "Model",
           "Tier",
+          "Input",
           "Cached input",
-          "Uncached input",
           "Output"
         ],
         [
           "GLM 5.3",
           "Standard",
-          "$0.26",
           "$1.40",
+          "$0.26",
           "$4.40"
         ],
         [
           "GLM 5.3",
           "Spot",
-          "$0.13",
           "$0.70",
+          "$0.13",
           "$2.20"
         ],
         [
           "GLM 5.3 Flash",
           "Standard",
-          "$0.03",
           "$0.15",
+          "$0.03",
           "$0.50"
         ],
         [
           "GLM 5.3 Flash",
           "Spot",
-          "$0.015",
           "$0.075",
+          "$0.015",
           "$0.25"
         ],
         [
           "Kimi K3",
           "Standard",
-          "$0.30",
           "$3.00",
+          "$0.30",
           "$15.00"
         ],
         [
           "Kimi K3",
           "Spot",
-          "$0.15",
           "$1.50",
+          "$0.15",
           "$7.50"
         ],
         [
           "Kimi K3.1 Pro",
           "Standard",
-          "$0.20",
           "$2.00",
+          "$0.20",
           "$10.00"
         ],
         [
           "Kimi K3.1 Pro",
           "Spot",
-          "$0.10",
           "$1.00",
+          "$0.10",
           "$5.00"
         ],
         [
           "DeepSeek V4.1 Flash",
           "Standard",
-          "$0.006",
           "$0.30",
+          "$0.006",
           "$1.20"
         ],
         [
           "DeepSeek V4.1 Flash",
           "Spot",
-          "$0.003",
           "$0.15",
+          "$0.003",
           "$0.60"
         ],
         [
           "DeepSeek V4.1 Flash 1017",
           "Standard",
-          "$0.006",
           "$0.30",
+          "$0.006",
           "$1.20"
         ],
         [
           "DeepSeek V4.1 Flash 1017",
           "Spot",
-          "$0.003",
           "$0.15",
+          "$0.003",
           "$0.60"
+        ],
+        [
+          "DeepSeek V4.1 Flash 1214",
+          "Standard",
+          "$0.15",
+          "$0.003",
+          "$0.60"
+        ],
+        [
+          "DeepSeek V4.1 Flash 1214",
+          "Spot",
+          "$0.075",
+          "$0.0015",
+          "$0.30"
         ],
         [
           "HY4 Flash",
           "Standard",
-          "$0.003",
           "$0.07",
+          "$0.003",
           "$0.281"
         ],
         [
           "HY4 Flash",
           "Spot",
-          "$0.0015",
           "$0.035",
+          "$0.0015",
           "$0.1405"
         ],
         [
           "Inkling 2 Mini",
           "Standard",
-          "$0.015",
           "$0.15",
+          "$0.015",
           "$0.50"
         ],
         [
           "Inkling 2 Mini",
           "Spot",
-          "$0.0075",
           "$0.075",
+          "$0.0075",
           "$0.25"
         ],
         [
           "Muse Spark Open",
           "Standard",
-          "$0.15",
           "$1.25",
+          "$0.15",
           "$4.25"
         ],
         [
           "Muse Spark Open",
           "Spot",
-          "$0.075",
           "$0.625",
+          "$0.075",
           "$2.125"
         ],
         [
           "Nemotron 3 Ultra",
           "Standard",
-          "$0.12",
           "$0.60",
+          "$0.12",
           "$2.40"
         ],
         [
           "Nemotron 3 Ultra",
           "Spot",
-          "$0.06",
           "$0.30",
+          "$0.06",
           "$1.20"
         ],
         [
           "Nemotron 3.5 Lightning 30B A3B",
           "Standard",
-          "$0.01",
           "$0.05",
+          "$0.01",
           "$0.20"
         ],
         [
           "Nemotron 3.5 Lightning 30B A3B",
           "Spot",
-          "$0.005",
           "$0.025",
+          "$0.005",
           "$0.10"
         ],
         [
           "Qwen 4 Max",
           "Standard",
-          "$0.075",
           "$1.50",
+          "$0.075",
           "$4.50"
         ],
         [
           "Qwen 4 Max",
           "Spot",
-          "$0.0375",
           "$0.75",
+          "$0.0375",
           "$2.25"
         ],
         [
           "Ember-1",
           "Standard",
-          "$0.30",
           "$3.00",
+          "$0.30",
           "$15.00"
         ],
         [
           "Ember-1",
           "Spot",
-          "$0.15",
           "$1.50",
+          "$0.15",
           "$7.50"
         ]
       ]
@@ -1405,51 +1761,100 @@
         [
           "Model",
           "Tier",
+          "Input",
           "Cached input",
-          "Uncached input",
           "Output"
         ],
         [
           "DeepSeek V4.1 Flash 1017",
           "Standard",
-          "$0.006",
           "$0.30",
+          "$0.006",
           "$1.20"
         ],
         [
           "DeepSeek V4.1 Flash 1017",
           "Flex",
-          "$0.003",
           "$0.15",
+          "$0.003",
+          "$0.60"
+        ],
+        [
+          "DeepSeek V4.1 Flash 1214",
+          "Standard",
+          "$0.15",
+          "$0.003",
+          "$0.60"
+        ],
+        [
+          "DeepSeek V4.1 Flash 1214",
+          "Flex",
+          "$0.075",
+          "$0.00",
           "$0.60"
         ],
         [
           "GLM 5.3",
           "Standard",
-          "$0.26",
           "$1.40",
+          "$0.26",
           "$4.40"
         ],
         [
           "GLM 5.3",
           "Flex",
-          "$0.13",
           "$0.70",
+          "$0.13",
           "$2.20"
         ],
         [
           "GLM 5.3 Flash",
           "Standard",
-          "$0.03",
           "$0.15",
+          "$0.03",
           "$0.50"
         ],
         [
           "GLM 5.3 Flash",
           "Flex",
-          "$0.015",
           "$0.075",
+          "$0.015",
           "$0.25"
+        ]
+      ]
+    },
+    {
+      "caption": "Flex Spot rates (USD per 1M tokens)",
+      "rows": [
+        [
+          "Model",
+          "Input",
+          "Cached input",
+          "Output"
+        ],
+        [
+          "DeepSeek V4.1 Flash 1017",
+          "$0.075",
+          "$0.0015",
+          "$0.30"
+        ],
+        [
+          "DeepSeek V4.1 Flash 1214",
+          "$0.0375",
+          "$0.00",
+          "$0.30"
+        ],
+        [
+          "GLM 5.3",
+          "$0.35",
+          "$0.065",
+          "$1.10"
+        ],
+        [
+          "GLM 5.3 Flash",
+          "$0.0375",
+          "$0.0075",
+          "$0.125"
         ]
       ]
     },

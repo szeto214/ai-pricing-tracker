@@ -6,9 +6,9 @@
   "url": "https://platform.openai.com/docs/pricing",
   "final_url": "https://developers.openai.com/api/docs/pricing",
   "parser_version": 4,
-  "content_hash": "c4ddb7d22c9afb433f7df7e108ee17e70997168fe8f28caa25a7c3863b59d3e1",
-  "raw_hash": "c08b13ed1e1c04e124bb8b74958905c1808a1ab7174093ea5ca1a96a09e924b1",
-  "text_bytes": 7993,
+  "content_hash": "57251ce71a5a6e86b785e9ace4fcab0492db27f5920c32e4da8583a421b05c14",
+  "raw_hash": "0895cb98e2586fa7d11c944c4df7708829829eedf97dc8bc07a61cd2a7f23444",
+  "text_bytes": 8178,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -84,7 +84,7 @@
       ]
     },
     {
-      "name": "gpt-live-1.1",
+      "name": "gpt-live-1.2",
       "price_raw": "$0.05",
       "amount": 0.05,
       "currency": "USD",
@@ -701,12 +701,14 @@
       "rows": [
         [
           "Model",
-          "Active rate",
-          "Standby rate"
+          "Active audio",
+          "Active audio and video",
+          "Standby"
         ],
         [
-          "gpt-live-1.1",
+          "gpt-live-1.2",
           "$0.05 / minute",
+          "$0.07 / minute",
           "$0.02 / minute"
         ]
       ]

@@ -6,9 +6,9 @@
   "url": "https://render.com/pricing",
   "final_url": "https://render.com/pricing",
   "parser_version": 4,
-  "content_hash": "cb55b79430c13cee6e774b95ce331f0bf8da96ba25e7d0c17f0a6f8d7e8036bb",
-  "raw_hash": "eb670b599ea051562946a0b2eaa92ae76fbbedc8a8adede8cd391f2c10e98a24",
-  "text_bytes": 16743,
+  "content_hash": "feffe7cc4a8efc10a35f54fbc799e23ced23d641b2c3e3c0fbefc04d4e33393b",
+  "raw_hash": "f5a6d44642185dfbe1eeab67b7ca67f3685932f04f1425898cf96bd8dac1d95b",
+  "text_bytes": 17056,
   "currency_hints": [
     "USD"
   ],
@@ -749,6 +749,27 @@
           "16 GB RAM",
           "$0.304/hour for provisioned memory",
           "8c-16g"
+        ],
+        [
+          "16 CPU",
+          "$0.12 / active CPU hour",
+          "32 GB RAM",
+          "$0.608/hour for provisioned memory",
+          "16c-32g"
+        ],
+        [
+          "32 CPU",
+          "$0.12 / active CPU hour",
+          "64 GB RAM",
+          "$1.216/hour for provisioned memory",
+          "32c-64g"
+        ],
+        [
+          "32 CPU",
+          "$0.12 / active CPU hour",
+          "128 GB RAM",
+          "$2.432/hour for provisioned memory",
+          "32c-128g"
         ]
       ]
     }

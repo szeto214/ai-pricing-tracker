@@ -6,9 +6,9 @@
   "url": "https://www.baseten.co/pricing/",
   "final_url": "https://www.baseten.co/pricing/",
   "parser_version": 4,
-  "content_hash": "4a451d7def8fae2dbe3c97fab83013efab242229aae5a6816592646745aa1e7d",
-  "raw_hash": "a9ccc274824089b5fd25b9cb5811976e08961cd2ddb4eb18799e8693c184fec4",
-  "text_bytes": 4068,
+  "content_hash": "d9a24057d3d0718c452f981b41d3843d256bae62bf884aff4a38b71a91535126",
+  "raw_hash": "cc04e58936140c7ade00575514fe2bc180d2b8713fdd173924d41c8d3d63ca3e",
+  "text_bytes": 4099,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "low",
@@ -773,6 +773,30 @@
       },
       "currency": "USD",
       "unit": ""
+    },
+    {
+      "key": "inkling 2 mini",
+      "model": "Inkling 2 Mini",
+      "prices": {
+        "prefill": {
+          "raw": "$0.15",
+          "amount": 0.15
+        },
+        "prefill cached": {
+          "raw": "$0.015",
+          "amount": 0.015
+        },
+        "sample": {
+          "raw": "$0.50",
+          "amount": 0.5
+        },
+        "train": {
+          "raw": "$1.50",
+          "amount": 1.5
+        }
+      },
+      "currency": "USD",
+      "unit": ""
     }
   ],
   "tables": [
@@ -1053,6 +1077,13 @@
           "$0.07",
           "$1.07",
           "$1.71"
+        ],
+        [
+          "Inkling 2 Mini",
+          "$0.15",
+          "$0.015",
+          "$0.50",
+          "$1.50"
         ]
       ]
     },

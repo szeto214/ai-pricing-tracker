@@ -1,4 +1,3 @@
-Fluid Services, now in public preview: high-performance databases with branching.
 Product
 Product
 Tiger Cloud
@@ -68,7 +67,7 @@ Scales up to
 8 CPU, 32 GB memory
 16 TB storage, 5K IOPS
 Security
-1 VPC, 1 IP allow-list, Private endpoints
+1 VPC, 1 IP allow-list, 1 Private endpoint
 Reliability & support
 1 HA replica
 3-day point-in-time recovery
@@ -98,7 +97,8 @@ Unlimited services
 64 TB storage, 40K IOPS
 Read replicas and unlimited tiered storage
 Security
-Unlimited VPCs, Transit Gateway
+Unlimited VPCs, Private Endpoints, IP allow-lists
+Transit Gateway
 SOC 2 report
 Reliability & support
 Multi-node HA replicas
@@ -311,7 +311,7 @@ Production support
 Add-on
 Add-on
 Named account manager
-JOIN services (Jumpstart Onboarding and Integration)
+Professional Services
 Available at minimum
 spend
 Features
@@ -376,7 +376,7 @@ Production support
 (24x7)
 Add-on
 Named account manager
-JOIN services (Jumpstart Onboarding and Integration)
+Professional Services
 Show
 more
 Get started in seconds with our free trial

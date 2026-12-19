@@ -6,9 +6,9 @@
   "url": "https://www.netlify.com/pricing/",
   "final_url": "https://www.netlify.com/pricing/",
   "parser_version": 4,
-  "content_hash": "81e6be2daa8b404b17c8307d940bb94c9def05220364fc1e47e8c2b3d07e10e3",
-  "raw_hash": "c2bef47501158205e89a6cd14d345f7b33581507d0087cd9a9ec69f712ad2f66",
-  "text_bytes": 18004,
+  "content_hash": "6b0ca26f6241bb1305e17e7759e5f960066355dee3a954c7c2734217c6f06c74",
+  "raw_hash": "f0dd574a01541ae93dceec8472faaf9f7a883e069ecb8a78d1dca713f639a1eb",
+  "text_bytes": 18142,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -179,6 +179,13 @@
           "1 (then $15 each)",
           "1 (then $15 each)",
           "Custom"
+        ],
+        [
+          "Remove Powered by Netlify badge Hide the Powered by Netlify badge that new public projects on the Free plan show by default.",
+          "Not included",
+          "",
+          "",
+          ""
         ],
         [
           "Scope environment variables per deploy context Customize environment variables for different deploy contexts, i.e. staging vs. production.",

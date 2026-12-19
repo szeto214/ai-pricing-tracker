@@ -51,19 +51,11 @@ $0.24
 $0.0048
 (cached)
 $0.96
-Qwen3.8 Flash
-$0.15
-$0.47
 Muse Spark Open 816B A42B
 $1.25
 $0.15
 (cached)
 $4.25
-Beam 1.0 501B A23B
-$0.40
-$0.04
-(cached)
-$1.20
 MiniMax M3.1 Flash
 $0.15
 $0.015
@@ -74,11 +66,6 @@ $0.30
 $0.006
 (cached)
 $1.20
-Qwen4 Max
-$1.50
-$0.075
-(cached)
-$4.50
 Tencent Hy4
 $0.83
 $0.042
@@ -109,14 +96,6 @@ $0.20
 $0.02
 (cached)
 $0.60
-Qwen3.7-Max
-$2.50
-$0.50
-(cached)
-$7.50
-Qwen3.7-Plus
-$0.32
-$1.28
 GLM-5.2
 $1.40
 $0.26
@@ -143,9 +122,6 @@ $0.30
 $0.006
 (cached)
 $1.20
-Qwen3.6-Plus
-$0.50
-$3.00
 Price per 1M tokens
 Model
 Input
@@ -165,9 +141,6 @@ $0.24
 $0.0048
 (cached)
 $0.96
-Qwen3.8 Flash
-$0.15
-$0.47
 Muse Spark Open 816B A42B
 $1.25
 $0.15
@@ -183,11 +156,6 @@ $0.30
 $0.006
 (cached)
 $1.20
-Qwen4 Max
-$1.50
-$0.075
-(cached)
-$4.50
 Tencent Hy4
 $0.83
 $0.042
@@ -213,9 +181,6 @@ $0.60
 $0.06
 (cached)
 $3.00
-Qwen3.7-Plus
-$0.32
-$1.28
 Ternary Bonsai 27B
 Free
 Free
@@ -237,206 +202,12 @@ $0.30
 $0.006
 (cached)
 $1.20
-Qwen3.6-Plus
-$0.50
-$3.00
 Displayed prices refer to the lowest resolution/duration settings. Actual prices might vary.
 Model
 Price per mp
 Price per iMAGE
 Default steps
-GPT Image 2
--
-$0.053
-+
-(
-varies
-)
--
-Gemini 3.1 Flash Image (Nano Banana 2)
--
-$0.04657
-at 512×512
-(
-varies
-)
--
-Nano Banana Pro (Gemini 3 Pro Image)
--
-$0.134
-at 1K or 2K
-(
-varies
-)
--
-FLUX.2 [pro]
--
-$0.03
-+
-(
-varies
-)
--
-Seedream 5.0 Lite
--
-$0.035
-+
-(
-varies
-)
--
-Qwen Image 2.0 Pro
--
-$0.075
-+
-(
-varies
-)
--
-Qwen Image 2.0
--
-$0.035
-+
-(
-varies
-)
--
-Ideogram 4.0
--
-$0.06
-+
-(
-varies
-)
--
-Gemini 3.1 Flash-Lite Image (Nano Banana 2 Lite)
--
-$0.069
-+
-(
-varies
-)
-0
-P-Image-Ideogram
--
-$0.00225
-+
-(
-varies
-)
-0
-Wan 2.6 Image
--
-$0.03
-+
-(
-varies
-)
--
-FLUX.2 [dev]
--
-$0.0154
-+
-(
-varies
-)
--
-FLUX.2 [flex]
--
-$0.03
-+
-(
-varies
-)
--
-FLUX.2 [max]
-$0.070
--
-50
-FLUX.1 Kontext [pro]
-$0.04
--
-28
-FLUX1.1 [pro]
-$0.04
--
--
-Juggernaut Pro Flux
--
-$0.0049
-+
-(
-varies
-)
--
-GPT Image 1.5
--
-$0.034
-+
-(
-varies
-)
--
-FLUX.1 Kontext [max]
-$0.08
--
-28
-SD XL
--
-$0.0019
-+
-(
-varies
-)
--
-Ideogram 3.0
--
-$0.06
-+
-(
-varies
-)
--
-Juggernaut Lightning Flux
--
-$0.0017
-+
-(
-varies
-)
--
-Qwen Image
--
-$0.0058
-+
-(
-varies
-)
--
-ByteDance Seedream 4.0
--
-$0.03
-+
-(
-varies
-)
--
-Gemini Flash Image 2.5 (Nano Banana)
--
-$0.039
-+
-(
-varies
-)
--
-ByteDance Seedream 3.0
--
-$0.018
-+
-(
-varies
-)
--
+No matching models
 Prices include default steps shown above. Additional costs apply only when exceeding default steps.
 See full pricing details →
 Price per 1M Characters
@@ -444,8 +215,6 @@ Model
 Price
 Qwen3 TTS 12Hz 1.7B
 $20.00
-Cartesia Sonic-3
-$65.00
 Kokoro-82M TTS
 $4.00
 Cartesia Sonic-2
@@ -453,56 +222,7 @@ $65.00
 Price per video
 Model
 Price
-ByteDance Seedance 2.5
-$0.115
-MiniMax H3
-$0.1391
-ByteDance Seedance 2.0
-$0.16
-FLUX 3
-$0.17
-HappyHorse 1.0 T2V
-$0.24
-HappyHorse 1.0 I2V
-$0.24
-HappyHorse 1.0 R2V
-$0.24
-HappyHorse 1.1 T2V
-$0.14
-HappyHorse 1.1 I2V
-$0.14
-HappyHorse 1.1 R2V
-$0.14
-Google Veo 3.1
-$0.08
-Google Veo 3.1 Lite
-$0.05
-PixVerse v5.6
-$0.1326
-PixVerse v6
-$0.09
-Vidu Q3
-$0.0975
-Vidu Q3 Turbo
-$0.195
-Wan 2.7 Reference-to-Video
-$0.10
-Wan 2.7 Image-to-Video
-$0.10
-Wan 2.7 Text-to-Video
-$0.10
-PixVerse v5
-$0.30
-ByteDance Seedance 1.0 Lite
-$0.143
-ByteDance Seedance 1.0 Pro
-$0.57
-MiniMax Hailuo 02
-$0.49
-MiniMax 01 Director
-$0.28
-Vidu Q1
-$0.22
+No matching models
 Displayed prices refer to the lowest resolution/duration settings. Actual prices might vary.
 Price per audio minute
 Batch API price

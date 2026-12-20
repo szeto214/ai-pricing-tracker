@@ -6,44 +6,44 @@
   "url": "https://vast.ai/pricing",
   "final_url": "https://vast.ai/pricing",
   "parser_version": 4,
-  "content_hash": "2dab2579e0a5961a16ca331bbde65f82b65a1255e362343307906430792be86a",
-  "raw_hash": "ea44319a04244dffd5c18aee8727dce2244e19606750cbf49e4751b9e3716d8f",
-  "text_bytes": 7695,
+  "content_hash": "fbcf538c96f0cb3797c9d9b03b2f07b82afeec6b0097baff1bb6da40e571ec35",
+  "raw_hash": "5e6e04dbdf87366a222ff2fd5f03fa210475cc4684a849201ec83ffb294ac505",
+  "text_bytes": 7711,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
   "plans": [
     {
       "name": "B300",
-      "price_raw": "$9.13",
-      "amount": 9.13,
+      "price_raw": "$6.73",
+      "amount": 6.73,
       "currency": "USD",
       "period": "hour",
       "features": [],
       "slot_prices": [
-        9.13
-      ]
-    },
-    {
-      "name": "B200",
-      "price_raw": "$7.00",
-      "amount": 7.0,
-      "currency": "USD",
-      "period": "hour",
-      "features": [],
-      "slot_prices": [
-        7.0
+        6.73
       ]
     },
     {
       "name": "H200 NVL",
-      "price_raw": "$2.34",
-      "amount": 2.34,
+      "price_raw": "$2.52",
+      "amount": 2.52,
       "currency": "USD",
       "period": "hour",
       "features": [],
       "slot_prices": [
-        2.34
+        2.52
+      ]
+    },
+    {
+      "name": "B200",
+      "price_raw": "$6.79",
+      "amount": 6.79,
+      "currency": "USD",
+      "period": "hour",
+      "features": [],
+      "slot_prices": [
+        6.79
       ]
     },
     {
@@ -59,13 +59,13 @@
     },
     {
       "name": "H100 SXM",
-      "price_raw": "$1.73",
-      "amount": 1.73,
+      "price_raw": "$1.60",
+      "amount": 1.6,
       "currency": "USD",
       "period": "hour",
       "features": [],
       "slot_prices": [
-        1.73
+        1.6
       ]
     },
     {
@@ -81,13 +81,13 @@
     },
     {
       "name": "H100 NVL",
-      "price_raw": "$3.37",
-      "amount": 3.37,
+      "price_raw": "$2.40",
+      "amount": 2.4,
       "currency": "USD",
       "period": "hour",
       "features": [],
       "slot_prices": [
-        3.37
+        2.4
       ]
     },
     {
@@ -103,13 +103,13 @@
     },
     {
       "name": "RTX 5090",
-      "price_raw": "$0.31",
-      "amount": 0.31,
+      "price_raw": "$0.39",
+      "amount": 0.39,
       "currency": "USD",
       "period": "hour",
       "features": [],
       "slot_prices": [
-        0.31
+        0.39
       ]
     },
     {
@@ -136,24 +136,13 @@
     },
     {
       "name": "RTX 3090 Ti",
-      "price_raw": "$0.19",
-      "amount": 0.19,
+      "price_raw": "$0.17",
+      "amount": 0.17,
       "currency": "USD",
       "period": "hour",
       "features": [],
       "slot_prices": [
-        0.19
-      ]
-    },
-    {
-      "name": "RTX 4090D",
-      "price_raw": "$0.66",
-      "amount": 0.66,
-      "currency": "USD",
-      "period": "hour",
-      "features": [],
-      "slot_prices": [
-        0.66
+        0.17
       ]
     },
     {
@@ -165,6 +154,17 @@
       "features": [],
       "slot_prices": [
         0.51
+      ]
+    },
+    {
+      "name": "RTX 4090D",
+      "price_raw": "$0.38",
+      "amount": 0.38,
+      "currency": "USD",
+      "period": "hour",
+      "features": [],
+      "slot_prices": [
+        0.38
       ]
     },
     {
@@ -180,13 +180,13 @@
     },
     {
       "name": "RTX PRO 6000 S",
-      "price_raw": "$1.20",
-      "amount": 1.2,
+      "price_raw": "$1.33",
+      "amount": 1.33,
       "currency": "USD",
       "period": "hour",
       "features": [],
       "slot_prices": [
-        1.2
+        1.33
       ]
     },
     {
@@ -213,24 +213,24 @@
     },
     {
       "name": "RTX PRO 6000 WS",
-      "price_raw": "$0.97",
-      "amount": 0.97,
+      "price_raw": "$0.85",
+      "amount": 0.85,
       "currency": "USD",
       "period": "hour",
       "features": [],
       "slot_prices": [
-        0.97
+        0.85
       ]
     },
     {
       "name": "RTX 5060 Ti",
-      "price_raw": "$0.07",
-      "amount": 0.07,
+      "price_raw": "$0.08",
+      "amount": 0.08,
       "currency": "USD",
       "period": "hour",
       "features": [],
       "slot_prices": [
-        0.07
+        0.08
       ]
     }
   ],

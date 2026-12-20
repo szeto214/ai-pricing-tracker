@@ -597,7 +597,7 @@ targets:
   - {slug: weaviate,     name: Weaviate,          vendor: Weaviate,     category: database, url: "https://weaviate.io/pricing"}
   - {slug: zilliz,       name: Zilliz Cloud,      vendor: Zilliz,       category: database, url: "https://zilliz.com/pricing"}
   - {slug: turso,        name: Turso,             vendor: Turso,        category: database, url: "https://turso.tech/pricing"}
-  - {slug: xata,         name: Xata,              vendor: Xata,         category: database, url: "https://xata.io/pricing"}
+  - {slug: xata,         name: Xata,              vendor: Xata,         category: database, url: "https://xata.io/pricing", enabled: false, notes: "20/12/2026: sejak 10/12 halaman harga Xata tidak memuat harga apa pun — teksnya 370 byte, nol angka berawalan mata uang, dan halaman itu sendiri menulis 'Xata recently joined ClickHouse and we're working on our joint offering'. Sebelumnya 2 paket + 8 baris model terbaca setiap hari. Bukan celah pembacaan, melainkan halaman tanpa harga — sama seperti writer 10/11 dan scaleway 08/11 (§9 etika no. 2: jangan mengambil halaman vendor tiap hari tanpa hasil). Slug DIPERTAHANKAN supaya riwayat 27/08-09/12 tidak putus; aktifkan lagi kalau Xata (atau ClickHouse untuk Xata) menerbitkan harga."}
   - {slug: influxdata,   name: InfluxDB Cloud,    vendor: InfluxData,   category: database, url: "https://www.influxdata.com/influxdb-cloud-pricing/"}
 
   # ----- observability & keamanan -----

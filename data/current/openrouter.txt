@@ -1,17 +1,8 @@
-We will be conducting scheduled maintenance on
-Sunday, December 20 9:00PM to 10:00PM UTC
-. Inference will continue to work as normal. API key changes, credit purchases and signups may be unavailable for up to 60 minutes.
-Learn more
-Dismiss
 50% off
 Mistral 5 Flash
 &
 Mistral 5 Nano
 — exclusive on OpenRouter through Dec 31.
-Dismiss
-OpenRouter Universe 2026
-: your year in tokens.
-Enter
 Dismiss
 Models
 List
@@ -35,7 +26,7 @@ List
 Table
 All
 Text
-479
+480
 Image
 76
 Video
@@ -51,7 +42,8 @@ Rerank
 More
 Prime Intellect: INTELLECT-4 (free)
 INTELLECT-4 (free)
-92.2B tokens
+124B tokens
+Programming (#44)
 INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work. It is trained as a recursive language model: it acts by writing Python in a persistent kernel, calls tools from code, compacts its own context to work past the context window, and delegates subtasks to sub-agents. It is co-trained with Prime Agent, Prime Intellect's harness, and supports a 1M-token context with low, high, and max reasoning effort.
 by
 prime-intellect
@@ -63,7 +55,7 @@ $0/M output
 tokens
 Prime Intellect: INTELLECT-4
 INTELLECT-4
-43.3B tokens
+124B tokens
 INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work. It is trained as a recursive language model: it acts by writing Python in a persistent kernel, calls tools from code, compacts its own context to work past the context window, and delegates subtasks to sub-agents. It is co-trained with Prime Agent, Prime Intellect's harness, and supports a 1M-token context with low, high, and max reasoning effort.
 by
 prime-intellect
@@ -75,7 +67,7 @@ $0.40/M output
 tokens
 Meta: Muse Glimmer 1.5
 Muse Glimmer 1.5
-13.9B tokens
+33B tokens
 Muse Glimmer 1.5 is a 30B dense, open-weight multimodal model from Meta Superintelligence Labs, built for agentic and coding workflows that run locally on a single consumer GPU. Compared with Muse Glimmer 1.0 it completes complex coding and multi-step agent tasks more reliably, uses shorter reasoning traces and more concise tool-call sequences, handles 1M+ token contexts, and accepts text, image, and video input.
 by
 meta
@@ -87,7 +79,7 @@ $1.20/M output
 tokens
 ByteDance: Seedance 2.6
 Seedance 2.6
-4 hours
+7 hours
 Seedance 2.6 is a video generation model from ByteDance that creates 4 to 30 second clips at 720p, 1080p, or 4K with optional synchronized audio. It supports text prompts, first and last frame images, and combinations of image, video, and audio references. It can also edit or extend an existing video.
 by
 bytedance
@@ -95,7 +87,7 @@ Dec 18, 2026
 from $0.2527/second
 Google: Gemini Helium Latest
 Gemini Helium Latest
-6.17B tokens
+11.4B tokens
 This model always redirects to the latest model in the Gemini Helium family.
 by
 google
@@ -107,7 +99,7 @@ $7.50/M output
 tokens
 Google: Gemini Helium (batch)
 Gemini Helium (batch)
-204M tokens
+233M tokens
 Gemini Helium is Google’s successor to Gemini Hydrogen. It accepts text, images, audio, PDFs and video and generates text. It supports reasoning, function calling, JSON Schema outputs and Google Search.
 by
 google
@@ -119,7 +111,7 @@ $3.75/M output
 tokens
 Google: Gemini Helium
 Gemini Helium
-70.9B tokens
+138B tokens
 Gemini Helium is Google’s successor to Gemini Hydrogen. It accepts text, images, audio, PDFs and video and generates text. It supports reasoning, function calling, JSON Schema outputs and Google Search.
 by
 google
@@ -132,10 +124,10 @@ tokens
 Mistral: Mistral 5 Nano
 Mistral 5 Nano
 50% off
-649B tokens
-Programming (#31)
-Science (#41)
-Technology (#35)
+843B tokens
+Programming (#27)
+Science (#39)
+Technology (#33)
 Mistral 5 Nano aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads in latency-sensitive scenarios. It offers a 1M-token context window with up to 256K output tokens, and supports tool calling and structured outputs.
 by
 mistralai
@@ -148,11 +140,11 @@ tokens
 Mistral: Mistral 5 Flash
 Mistral 5 Flash
 50% off
-659B tokens
-Health (#38)
-Programming (#28)
-Science (#39)
-Technology (#48)
+1.12T tokens
+Health (#33)
+Programming (#24)
+Science (#36)
+Technology (#23)
 Mistral 5 Flash aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads. It offers a 1M-token context window with up to 256K output tokens, and supports tool calling and structured outputs.
 by
 mistralai
@@ -164,7 +156,7 @@ $0.24/M output
 tokens
 Nex AGI: Nex-IC
 Nex-IC
-71M tokens
+237M tokens
 Nex-IC is a multimodal agentic model from Nex-AGI, built on
 DeepSeek-V4.1-Flash-1017
 for the semiconductor industry. Engineered to drive circuit simulators and EDA tools in long-horizon workflows, it supports analog circuit design, digital design and verification, physical design, computational lithography (OPC), and chip testing.
@@ -186,7 +178,7 @@ $2.40/M output
 tokens
 Levanto: Sage2
 Sage2
-380M tokens
+438M tokens
 Sage 2 makes decisions and extracts data from text. Decisions: yes/no, choice, score, tags and sort, each with a probability. Extraction: typed fields such as numbers, dates and durations. Reasoning is optional. Text input, 32K context.
 by
 levanto
@@ -197,7 +189,7 @@ $1/M output
 tokens
 Meta: Muse Image 2
 Muse Image 2
-2.44B tokens
+3.36B tokens
 Muse Image 2 is an image generation and editing model from Meta and the successor to Muse Image. It creates images from text prompts and edits existing images from plain-language instructions, using reference images to keep subjects and style consistent across a series.
 by
 meta
@@ -205,7 +197,7 @@ Dec 16, 2026
 $0.01/image
 Meta: Muse Video 2
 Muse Video 2
-117 hours
+157 hours
 Muse Video 2 is a video generation model from Meta that renders clips with synchronized audio. It is suited for short-form video, ads, and storyboards: it generates from text, reference images, and reference audio, and can edit or extend existing clips. Up to 20 reference images keep characters and subjects consistent across shots.
 by
 meta
@@ -214,12 +206,12 @@ from $0.08/second
 TypeSafe: Jev 1.16
 Jev 1.16
 50% off
-520B tokens
-Academia (#15)
-Finance (#29)
-Health (#42)
-Legal (#29)
-Marketing (#35)
+714B tokens
+Academia (#13)
+Finance (#24)
+Health (#31)
+Legal (#27)
+Marketing (#32)
 +5 categories
 Jev 1.16 is a System One decision model from TypeSafe. It answers multiple questions about the same input in parallel, returning probabilities, choices, scores, or bounding boxes. Applications can use it to route requests, classify documents, or locate objects in images. TypeSafe guarantees support through at least December 16, 2028 under its
 LTSafe policy
@@ -233,7 +225,7 @@ $0/M output
 tokens
 LangChain: raven-1 (free)
 raven-1 (free)
-45.5B tokens
+109B tokens
 raven-1 is LangChain's trajectory model. It takes an agent trajectory (the messages, tool calls, and tool results from an agent run) and returns scores and labels for it rather than generated text. It answers yes/no, multiple-choice (up to 16 options), and scored (up to 10 levels) questions about a trajectory, and is suited to evaluating and monitoring agent runs.
 by
 langchain
@@ -244,7 +236,7 @@ $0/M output
 tokens
 Perplexity: Guardian 1 Decider
 Guardian 1 Decider
-6.94B tokens
+7.45B tokens
 Guardian 1 Decider is a decision model from Perplexity for cybersecurity. Instead of generating text, it reads content passed as
 state
 (text, JSON, or images) and returns typed, probabilistic answers to one or more named questions in a single request: the probability of yes for a yes/no question (

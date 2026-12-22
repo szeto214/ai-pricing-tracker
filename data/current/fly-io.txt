@@ -8,7 +8,6 @@ Calculate your cost
 Pick a plan
 Every plan runs the same platform, from a weekend project to production. Switch whenever you like.
 View usage pricing
-New
 Free
 $0
 / mo
@@ -18,7 +17,7 @@ For trying Fly.io and small side projects.
 3 Machines, 3 Sprites
 1 user
 A Developer Managed Postgres database, paid from the $5
-At $5, you move to Developer and keep running
+When your $5 and any purchased credit run out, you move to Developer
 Community support
 Credit card required.
 Start for free
@@ -50,16 +49,21 @@ Usage over $150 billed as you go
 Credits reset every month. Cancel anytime.
 Start with Team
 Enterprise
+Custom
 For production at scale, with limits and pricing set for you.
 Everything in Team
 Enterprise support
-SSO with SAML or OIDC
-Audit logs
-Custom limits
+SSO with SAML or OIDC, audit logs
+Custom limits, reserved regional capacity
 Discounted annual contracts
-Reserved regional capacity
 Invoicing, security reviews and a DPA
 Contact us
+Agent Plan
+Let your agent pay its own way. Prepaid credit, paid with
+MPP
+.
+Copy agent prompt
+Copied
 Here's what usage costs
 Machines
 Sprites
@@ -173,8 +177,10 @@ Up to 3 Machines and 3 Sprites, 1 user, a Developer Managed Postgres database pa
 Do I need a credit card?
 Not to start: you get $1 of welcome credit without one. The Free plan's $5 every month starts once you add a card, and one card can put one organization on Free.
 What happens when I use up the $5?
-You move to Developer and keep running, paying only for what you use past the $5. We email you when you have $1 left.
+We apply any credit you already bought and email you when you have $1 or less left. When that runs out, you move to Developer and keep running. Developer bills the whole month, minus any purchased credit. To buy more credit, upgrade to Developer or Team.
 What does Team add to Developer?
 Standard support, room for up to 2,500 Machines and 2,500 running Sprites, and 8 CPU / 8 GB remote builders. Includes $150 of usage every month for $250, and you pay as you go past that.
+Can my agent pay for Fly.io?
+Yes, on the Agent Plan. Your agent buys credit with MPP, the Machine Payments Protocol, and you approve the payment, with no card on file at Fly.io. The first purchase must use a card from your Link wallet. Your organization then runs on that credit alone, and its Machines and Sprites stop shortly before it runs out. An organization on Free with a card on file upgrades to Developer or Team to buy credit.
 Do you offer discounts?
 Startups can apply for credits through our startup program. Enterprise comes with discounted usage rates in return for an annual commitment: contact us and tell us what you're running.

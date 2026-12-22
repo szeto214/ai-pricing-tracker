@@ -7,104 +7,29 @@
   "final_url": "https://www.warp.dev/pricing",
   "parser_version": 4,
   "content_hash": "106d0ddf7bc55c59a15c63eb3db61d7b3a69d88ba26237c2002a663d73b9c671",
-  "raw_hash": "1fa282e6e52c3c744e0458c1e3e622a621aead2e7701b7d55b365b90ba5edf50",
+  "raw_hash": "68474d5180d8006db114debe1a802c32b69587c1f79e21956a66c0f56aef4162",
   "text_bytes": 7147,
   "currency_hints": [],
-  "extractor": "dom",
+  "extractor": "jsonld",
   "confidence": "medium",
   "plans": [
     {
-      "name": "Start",
-      "price_raw": "$0",
-      "amount": 0.0,
-      "currency": "USD",
-      "period": "month",
-      "features": [
-        "Up to 10 seats",
-        "$0 included usage pool",
-        "Inference at API rates",
-        "Passthrough Compute",
-        "$3.50 / agent hour",
-        "Pay-as-you-go usage",
-        "Factory workflows run via",
-        "Warp-hosted factory definitions",
-        "Warp-hosted Linux, Mac, and Windows cloud sandboxes",
-        "Scoring, self-improvement and benchmarking of factory workflows",
-        "Custom model routing",
-        "Factory management including telemetry, agent conversation storage, and team-wide control plane"
-      ],
-      "slot_prices": [
-        0.0
-      ]
-    },
-    {
       "name": "Scale",
-      "price_raw": "$250",
+      "price_raw": "250",
       "amount": 250.0,
-      "currency": "USD",
-      "period": "month",
-      "features": [
-        "Up to 50 seats",
-        "$150 included monthly usage per team",
-        "Inference at API rates or BYO keys",
-        "Passthrough Compute",
-        "$3.00 / agent hour",
-        "Pay-as-you-go after included usage",
-        "Factory workflows run via",
-        "Warp or self-hosted factory definitions",
-        "Warp-hosted Linux, Mac, and Windows cloud sandboxes",
-        "Team usage metrics and admin-configurable data controls",
-        "Multi-admin support",
-        "SAML-based SSO",
-        "Bring your own API keys and custom inference endpoints"
-      ],
-      "slot_prices": [
-        250.0
-      ]
-    },
-    {
-      "name": "Usage pool",
-      "price_raw": "$0",
-      "amount": 0.0,
-      "currency": "USD",
-      "period": "month",
-      "features": [],
-      "slot_prices": [
-        0.0
-      ]
-    },
-    {
-      "name": "Agent hours",
-      "price_raw": "$3.50",
-      "amount": 3.5,
       "currency": "USD",
       "period": null,
       "features": [],
-      "slot_prices": [
-        3.5
-      ]
+      "slot_prices": []
     },
     {
-      "name": "Plan details",
-      "price_raw": "$0",
+      "name": "Start",
+      "price_raw": "0",
       "amount": 0.0,
       "currency": "USD",
       "period": null,
       "features": [],
-      "slot_prices": [
-        0.0
-      ]
-    },
-    {
-      "name": "Warp Factories pricing FAQ",
-      "price_raw": "$250",
-      "amount": 250.0,
-      "currency": "USD",
-      "period": "month",
-      "features": [],
-      "slot_prices": [
-        250.0
-      ]
+      "slot_prices": []
     }
   ],
   "models": [],

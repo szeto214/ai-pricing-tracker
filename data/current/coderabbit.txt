@@ -71,7 +71,10 @@ Blast Radius: affected components and dependencies
 Architecture impact: how PRs change your system
 Secure
 Continuous PR security review: severity, exploitability, reachability, and merge blocking
-Attack Surface Map
+Attack Surface Map: shows security-relevant areas of your repository
+Supply Chain Protection: surfaces vulnerable dependencies and confirmed malicious packages with usage-based Deep Scan
+Malicious code detection: flags potentially malicious code in PRs before merge
+Runtime verification: tests eligible findings in a sandbox. Runs require the paid Agent add-on and are charged based on run time.
 Verify
 Agentic QA of PR changes*
 Enterprise Controls

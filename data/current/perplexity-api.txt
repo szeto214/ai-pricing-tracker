@@ -40,7 +40,13 @@ Rate Limits & Usage Tiers
 page.
 Estimate your cost
 Orchestrator API Pricing
-Orchestrator API usage is billed per token at each model’s published rates, with no per-request fees. Every model has its own input and output rate, with cache reads billed at the model’s cache-read rate and reasoning tokens billed at the output rate. Some models also charge for cache writes; see
+Orchestrator API usage is billed per token at each model’s published rates, with no per-request fees. Two models are the exception:
+bytedance/seedream-5
+is billed per image and
+bytedance/seedance-2-5
+per second of video. Every other model has its own input and output rate, with cache reads billed at the model’s cache-read rate. Reasoning tokens are billed at the model’s reasoning rate where the
+Orchestrator Models & Pricing
+tables list one (the Nano Banana rows), and at the output rate otherwise. Some models also charge for cache writes; see
 Orchestrator billing
 . You are billed at the requested model’s rates regardless of which deployment serves the request; with
 perplexity/auto
@@ -124,6 +130,10 @@ $5.00
 Ranked web results as JSON, with page text extracted into each result’s
 snippet
 . No model, no generated answer, no token billing. Filter by domain, language, and date, and bias results by country.
+People Search
+(
+search_type: "people"
+) has the same price.
 Search API with
 Fast Search
 $1.00

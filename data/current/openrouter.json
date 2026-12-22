@@ -6,33 +6,22 @@
   "url": "https://openrouter.ai/models",
   "final_url": "https://openrouter.ai/models",
   "parser_version": 4,
-  "content_hash": "20b196c48eccadd0a587fd7ca9a72fd4333a99912bbe29f144b5c4bf2e3fd74e",
-  "raw_hash": "fa8aa9859ece3d4ec64df09e5dcb7c8a88b69101115c15a9437b79c9f3789844",
-  "text_bytes": 8057,
+  "content_hash": "966fda8bcad2f2f68da95fc88b65f6bd6c7dfd8e00a773fe504f134b4b2f2484",
+  "raw_hash": "28f6a56b4588a6fb894655b52eacf30d5c6e2acf3a9623dcaef4df55c7011ce5",
+  "text_bytes": 8092,
   "currency_hints": [],
   "extractor": "dom",
-  "confidence": "medium",
+  "confidence": "low",
   "plans": [
     {
-      "name": "Meta: Muse Image 2",
-      "price_raw": "$0.01",
-      "amount": 0.01,
-      "currency": "USD",
-      "period": "image",
-      "features": [],
-      "slot_prices": [
-        0.01
-      ]
-    },
-    {
-      "name": "Meta: Muse Video 2",
-      "price_raw": "$0.08",
-      "amount": 0.08,
+      "name": "TBC: mischief 2",
+      "price_raw": "$0.02",
+      "amount": 0.02,
       "currency": "USD",
       "period": "second",
       "features": [],
       "slot_prices": [
-        0.08
+        0.02
       ]
     }
   ],

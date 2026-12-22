@@ -6,9 +6,9 @@
   "url": "https://platform.openai.com/docs/pricing",
   "final_url": "https://developers.openai.com/api/docs/pricing",
   "parser_version": 4,
-  "content_hash": "57251ce71a5a6e86b785e9ace4fcab0492db27f5920c32e4da8583a421b05c14",
-  "raw_hash": "1e65d5e1b08012da5eff42aa509112b7dd124c5cc611e935c9e5b710cae15f82",
-  "text_bytes": 8178,
+  "content_hash": "b4217735cf7b9beb611756ca109e93eb387bf8111320884e55a688413cb6a54d",
+  "raw_hash": "ff91f2f972a45eb797b6249833adabe05ea7d4ce2f8bdd887288d304cc317799",
+  "text_bytes": 8404,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -168,6 +168,17 @@
     },
     {
       "name": "Trusted Access: Daybreak",
+      "price_raw": "$40.00",
+      "amount": 40.0,
+      "currency": "USD",
+      "period": null,
+      "features": [],
+      "slot_prices": [
+        40.0
+      ]
+    },
+    {
+      "name": "gpt-6-cyber",
       "price_raw": "$20.00",
       "amount": 20.0,
       "currency": "USD",
@@ -201,17 +212,6 @@
     },
     {
       "name": "Healthcare model configurations",
-      "price_raw": "$8.00",
-      "amount": 8.0,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": [
-        8.0
-      ]
-    },
-    {
-      "name": "gpt-6.2-astra-healthcare",
       "price_raw": "$8.00",
       "amount": 8.0,
       "currency": "USD",
@@ -852,6 +852,14 @@
         ],
         [
           "Cyber Trusted Access: Daybreak",
+          "gpt-6.2-cyber",
+          "Short $40.00 Long $80.00",
+          "Short $200.00 Long $300.00",
+          "Short $2.00 Long $4.00",
+          "Short $50.00 Long $100.00",
+          "Short $100.00 Long $200.00"
+        ],
+        [
           "gpt-6-cyber",
           "Short $20.00 Long $40.00",
           "Short $100.00 Long $150.00",
@@ -870,7 +878,7 @@
         ],
         [
           "Legal model configurations",
-          "gpt-6.2-astra-law",
+          "gpt-6.3-astra-law",
           "Short $8.00 Long $16.00",
           "Short $40.00 Long $60.00",
           "Short $0.40 Long $0.80",

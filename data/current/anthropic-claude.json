@@ -6,9 +6,9 @@
   "url": "https://www.anthropic.com/pricing",
   "final_url": "https://claude.com/pricing",
   "parser_version": 4,
-  "content_hash": "5c1587214aeff4439eb1a42d722e0ac377f46943185d6019b09c0d7d254420f0",
-  "raw_hash": "b360bed2d1c875fad6c7667db96925f4e56fa3a87664983d04d60d2148c21bf8",
-  "text_bytes": 7966,
+  "content_hash": "5f6aee04ade82c91890b00206a002c82ca29fff47c8d51f8493b2d28aa76540b",
+  "raw_hash": "36663db34913d6ae67fab7590fa19109dff2848de7779492b010e525510c2050",
+  "text_bytes": 8005,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -204,6 +204,13 @@
         [
           "Claude Whiteboards",
           "Yes",
+          "Yes",
+          "Yes",
+          "Yes"
+        ],
+        [
+          "Claude 3D Builds (beta)",
+          "No",
           "Yes",
           "Yes",
           "Yes"

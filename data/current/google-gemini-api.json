@@ -6,9 +6,9 @@
   "url": "https://ai.google.dev/pricing",
   "final_url": "https://aistudio.google.com/docs/pricing",
   "parser_version": 4,
-  "content_hash": "12cace34fe171fa233c11fbec39364b59525f3e848857106cd72a50ad9b67893",
-  "raw_hash": "dcaaabe298b30f1d809ee0eedd85fac81be587b47a2c594a7890beecb0d707c8",
-  "text_bytes": 49910,
+  "content_hash": "eaaedcfe2a7a78bf181ba1d884867f74efdab3881c8a73d56d660ba531c29413",
+  "raw_hash": "f162f9a010dd046acc0cc85f618ad4a34e752f1308cef8ebfa16eba8716525d7",
+  "text_bytes": 49995,
   "currency_hints": [
     "USD"
   ],
@@ -104,6 +104,17 @@
       "features": [],
       "slot_prices": [
         0.09
+      ]
+    },
+    {
+      "name": "Session time: standby",
+      "price_raw": "$0.02",
+      "amount": 0.02,
+      "currency": "USD",
+      "period": "minute",
+      "features": [],
+      "slot_prices": [
+        0.02
       ]
     },
     {
@@ -203,17 +214,6 @@
       "features": [],
       "slot_prices": [
         15.0
-      ]
-    },
-    {
-      "name": "Input price",
-      "price_raw": "$2.00",
-      "amount": 2.0,
-      "currency": "USD",
-      "period": "minute",
-      "features": [],
-      "slot_prices": [
-        2.0
       ]
     }
   ],
@@ -435,7 +435,7 @@
         [
           "Session time: standby",
           "Not available",
-          "$0.02 per minute (coming soon; see Standby billing )"
+          "$0.02 per minute (see Standby billing )"
         ],
         [
           "Thinking input (text)",

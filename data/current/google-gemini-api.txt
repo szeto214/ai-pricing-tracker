@@ -273,7 +273,7 @@ $0.105 per minute, billed per second ($0.09 audio + $0.015 video)
 *
 Session time: standby
 Not available
-$0.02 per minute (coming soon; see
+$0.02 per minute (see
 Standby billing
 )
 Thinking input (text)
@@ -358,13 +358,19 @@ interaction.completed
 or
 interaction.cancelled
 event.
-Standby billing (coming soon)
-A lower standby rate ($0.02 per minute) is coming soon. You'll be able to opt in with an idle
-timeout: after the conversation has been quiet for that long, the session enters
-standby, and it wakes automatically when the user speaks or your app sends
-input. Standby will launch for WebRTC first, followed by WebSocket.
-Until standby is available, an open session bills at the full session rate even
-when nobody is speaking. To control cost, call
+Standby billing
+Standby bills an idle session at a lower rate ($0.02 per minute). To opt in, set
+generation_config.audio_config.standby_config.idle_timeout_seconds
+(5 to 60
+seconds). After the conversation has been quiet for that long, the session
+enters standby and emits
+media.standby
+. It wakes automatically and emits
+media.active
+when the user speaks or your app sends input. Standby is available for WebRTC sessions, with WebSocket support
+to follow.
+Without standby, an open session bills at the full session rate even when
+nobody is speaking. To control cost, call
 interaction.complete
 (
 session.complete()

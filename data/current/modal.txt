@@ -39,14 +39,17 @@ Scaling to 1 million concurrent sandboxes in seconds
 Engineering
 Log in
 Sign up
+Pricing
 Pricing as
 magical
 as our product
 With Modal, you always pay for what you use and nothing more. You never pay for idle resources — just actual compute time, by the CPU cycle.
 Get started
-Contact us
-Resource costs
+Contact sales
+Functions & Servers
+Hour
 Per hour
+Second
 Per second
 GPU Tasks
 Nvidia B300
@@ -94,6 +97,7 @@ $
 0.000150
 / sec
 CPU
+CPU
 $
 0.0000131
 / core / sec
@@ -104,258 +108,220 @@ $
 0.00000222
 / GiB / sec
 *minimum of 128 MiB per container
-Volumes
+Contact sales
+Sandboxes
+Active billing on CPU and memory, only pay for what you use.
+Burst up
+to what you need without over-allocating resources in advance.
+Limit
+Caps what your Sandbox can use (the size of its computer).
+Bursting
+Grows past the request when needed. Pay only for what you use.
+Request
+Guaranteed. Billed even when idle.
+Limit
+Caps what your Sandbox can use (the size of its computer).
+Bursting
+Grows past the request when needed. Pay only for what you use.
+Request
+Guaranteed. Billed even when idle.
+Compute costs
+Hour
+Per hour
+Second
+Per second
+CPU
+*minimum of 0.125 cores per sandbox
 $
-0.09
+0.1419
+/ core / h
+equivalent to
+$0.05/core/h
+fixed billing
+equivalent to
+$0.00001389/core/sec
+fixed billing
+Memory
+*minimum of 128 MiB per sandbox
+$
+0.024
+/ GiB / h
+equivalent to
+$0.018/GiB/h
+fixed billing
+equivalent to
+$0.000005/GiB/sec
+fixed billing
+GPU
+GPU Sandbox docs
+A default-sized Sandbox costs $0.0207/hour on
+average and can burst to 4 cores and 8 GiB reliably.
+Limit
+Caps what your Sandbox can use (the size of its computer).
+Bursting
+Grows past the request when needed. Pay only for what you use.
+Request
+Guaranteed. Billed even when idle.
+Limit
+Caps what your Sandbox can use (the size of its computer).
+Bursting
+Grows past the request when needed. Pay only for what you use.
+Request
+Guaranteed. Billed even when idle.
+Storage & Networking
+Volumes
+$0.09
 / GiB / mo
 *includes 1 TiB / mo free
-Network Egress
-$
-0.04
+Egress
+$0.04
 / GiB
-*See plan for included usage / mo
+*see plan for included usage / mo
 Model APIs
 Model
 Prompt
 Cached prompt
 Completion
-/ 1M tokens
 DeepSeek V4.1 Flash
-Prompt:
 $0.30
-Cached prompt:
+/ Mtok
 $0.03
-Completion:
+/ Mtok
 $1.20
-per 1M tokens.
+/ Mtok
 DeepSeek V4.1 Flash 1017
-Prompt:
 $0.25
-Cached prompt:
+/ Mtok
 $0.005
-Completion:
+/ Mtok
 $1.00
-per 1M tokens.
+/ Mtok
 DeepSeek V4.1 Flash 1017 EU
-Prompt:
 $0.375
-Cached prompt:
+/ Mtok
 $0.0075
-Completion:
+/ Mtok
 $1.50
-per 1M tokens.
+/ Mtok
 DeepSeek V4.1 Flash 1017 Fast
-Prompt:
 $0.50
-Cached prompt:
+/ Mtok
 $0.01
-Completion:
+/ Mtok
 $2.00
-per 1M tokens.
+/ Mtok
 DeepSeek V4.1 Flash 1214
-Prompt:
 $0.25
-Cached prompt:
+/ Mtok
 $0.005
-Completion:
+/ Mtok
 $1.00
-per 1M tokens.
+/ Mtok
 DeepSeek V4.1 Flash 1214 EU
-Prompt:
 $0.375
-Cached prompt:
+/ Mtok
 $0.0075
-Completion:
+/ Mtok
 $1.50
-per 1M tokens.
+/ Mtok
 DeepSeek V4.1 Flash 1214 Fast
-Prompt:
 $0.50
-Cached prompt:
+/ Mtok
 $0.01
-Completion:
+/ Mtok
 $2.00
-per 1M tokens.
+/ Mtok
 GLM 5.3
-Prompt:
 $1.40
-Cached prompt:
+/ Mtok
 $0.26
-Completion:
+/ Mtok
 $4.40
-per 1M tokens.
+/ Mtok
 GLM 5.3 Flash
-Prompt:
 $0.45
-Cached prompt:
+/ Mtok
 $0.09
-Completion:
+/ Mtok
 $1.50
-per 1M tokens.
+/ Mtok
 GLM 5.3 Flash NVFP4
-Prompt:
 $0.15
-Cached prompt:
+/ Mtok
 $0.03
-Completion:
+/ Mtok
 $0.50
-per 1M tokens.
+/ Mtok
 GLM 5.4
-Prompt:
 $1.40
-Cached prompt:
+/ Mtok
 $0.26
-Completion:
+/ Mtok
 $4.40
-per 1M tokens.
+/ Mtok
 Inkling 2 Small
-Prompt:
 $0.30
-Cached prompt:
+/ Mtok
 $0.03
-Completion:
+/ Mtok
 $1.00
-per 1M tokens.
+/ Mtok
 Inkling NVFP4
-Prompt:
 $1.20
-Cached prompt:
+/ Mtok
 $0.27
-Completion:
+/ Mtok
 $5.00
-per 1M tokens.
+/ Mtok
 Kimi K3
-Prompt:
 $3.00
-Cached prompt:
+/ Mtok
 $0.30
-Completion:
+/ Mtok
 $15.00
-per 1M tokens.
+/ Mtok
 Kimi K3.1 Pro
-Prompt:
 $2.00
-Cached prompt:
+/ Mtok
 $0.20
-Completion:
+/ Mtok
 $10.00
-per 1M tokens.
+/ Mtok
 MiniMax M4
-Prompt:
 $0.80
-Cached prompt:
+/ Mtok
 $0.05
-Completion:
+/ Mtok
 $3.10
-per 1M tokens.
+/ Mtok
 Muse Spark Open
-Prompt:
 $1.25
-Cached prompt:
+/ Mtok
 $0.15
-Completion:
+/ Mtok
 $4.25
-per 1M tokens.
+/ Mtok
 Qwen3.8-Max
-Prompt:
 $2.00
-Cached prompt:
+/ Mtok
 $0.25
-Completion:
+/ Mtok
 $6.00
-per 1M tokens.
+/ Mtok
 Qwen3.8-Max VL
-Prompt:
 $2.00
-Cached prompt:
+/ Mtok
 $0.25
-Completion:
+/ Mtok
 $6.00
-per 1M tokens.
+/ Mtok
 Qwen4 35B A3B
-Prompt:
 $0.06
-Cached prompt:
+/ Mtok
 $0.003
-Completion:
+/ Mtok
 $0.36
-per 1M tokens.
-Contact sales
-Pricing plans
-Starter
-Popular
-Built for small teams and independent developers looking to level up.
-$0
-+ compute / month
-$30 / month free credits
-3 workspace seats included
-250 containers + 10 GPU concurrency
-Scheduled and Web Functions (limited)
-Real-time metrics and logs
-Region selection
-1 TiB / month free network egress
-Get started with $30 / month free credit
-Get started
-Team
-Built for startups and larger organizations looking to scale quickly.
-$250
-+ compute / month
-$100 / month free credits
-Unlimited seats
-10,000 containers + 50 GPU concurrency
-Unlimited Scheduled Functions
-Custom domains
-Static IP proxy
-Deployment rollbacks
-Environment-level budgets
-SSO and SCIM
-10 TiB / month free network egress
-Sign in to upgrade
-Enterprise
-For organizations prioritizing security, support, and everlasting confidence.
-Custom
-Volume-based discounts
-Unlimited seats
-Higher GPU concurrency
-Embedded ML engineering services
-Environment-level budgets
-Support via private Slack
-Audit logs, Okta SSO, and HIPAA
-100 TiB / month free network egress
-Get in touch
-Programs and purchasing options
-Credit grants for
-startups
-Early-stage startups can get free compute credits on Modal.
-Apply now
-Credit grants for
-academics
-Graduate students, labs, and researchers can get up to $10k free compute credits on Modal
-Apply now
-Use
-committed spend
-on Modal
-Transact through the AWS and GCP marketplace to use committed spend on Modal.
-Apply now
-Modal Sandbox pricing
-Active billing on CPU and memory, only pay for what you use.
-Burst up
-to what you need without over-allocating resources in advance.
-Compute costs
-Per hour
-Per second
-CPU (non-preemptible)
-*minimum of 0.125 cores per sandbox
-$0.00003942/core/sec
-equivalent to $0.00001389/core/sec
-fixed billing
-Memory (non-preemptible)
-*minimum of 128 MiB per sandbox
-$0.00000667/GiB/sec
-equivalent to $0.000005/GiB/sec
-fixed billing
-A default-sized Sandbox costs $0.0207/hour and can
-burst to 4 cores and 8 GiB reliably.
+/ Mtok
 Why serverless?
 Modal is serverless, which means that we instantly autoscale up and
 down for you based on request volume. For spiky or unpredictable
@@ -363,23 +329,48 @@ workloads, we are more cost-effective than fixed on-demand/reserved
 compute.
 Traditional cloud
 You’re billed for reserved GPUs, even when usage drops.
+Degraded service at peak demand
+Wasted resources
 $5,400
 75 GPUs × 24 hrs × $3 / GPU-hr
 Modal serverless cloud
 Only pay for what you use, when you use it.
+Handle peak demand without idle capacity
 $4,740
-12% lower cost
 Avg 50 GPUs × 24 hrs × $3.95 / GPU-hr
+12% lower cost
+Programs and purchasing options
+Credit grants for
+startups
+Early-stage startups can get free compute credits on Modal.
+More for startups
+Credit grants for
+academics
+Graduate students, labs, and researchers can get up to $10k free compute credits on Modal.
+More for academics
+Use
+committed spend
+on Modal
+Transact through the AWS and GCP marketplace to use committed spend on Modal.
+Contact sales
 Compare features
 Plans
+Compare features
 Starter
 $0
-+ compute / month
++ $30/m
+compute
+credits
 Team
 $250
-+ compute / month
++ $100/m
+compute
+credits
 Enterprise
 Custom compute
+Get started
+Get started
+Contact sales
 Compare Starter, Team, and Enterprise plans
 Plans
 Starter: $0 + compute / month
@@ -410,8 +401,8 @@ GPU concurrency
 Custom
 Deployed apps
 200
-1000
-1000
+1,000
+1,000
 Log retention
 1 day
 30 days
@@ -487,8 +478,8 @@ Not included
 Not included
 Included
 Audit logs
-Not included
-Not included
+Included
+Included
 Included
 Static IP proxy
 Not included
@@ -502,6 +493,77 @@ SSO
 Not included
 Included
 Included
+Load more
+Starter
+$0
++ $30/m
+compute
+credits
+Get started
+Starter
+Team
+Enterprise
+Workspace
+Number of seats
+Up to 3
+Credits and variable costs
+Included compute
+$30 / month
+Included network egress
+1 TiB / month
+Features
+Containers
+250
+GPU concurrency
+10
+Deployed apps
+200
+Log retention
+1 day
+Custom domains
+Not included
+Real-time metrics
+Included
+Sharing and collaboration
+Included
+Secrets
+Unlimited
+Custom images
+Unlimited
+Instant deploys
+Unlimited
+Cron jobs
+5 deployed crons
+Deployment rollbacks
+Not included
+Environment-level budgets
+Not included
+Distributed queue
+Unlimited
+Distributed dict
+Unlimited
+Region selection
+1.15 - 1.75x base prices
+Non-preemptible execution
+3x base prices
+Cloud Marketplaces
+Not included
+Support
+Access to Modal Community Slack
+Security
+SOC 2 compliance
+Included
+HIPAA compatibility
+Not included
+Audit logs
+Included
+Static IP proxy
+Not included
+RBAC
+Included
+SSO
+Not included
+Load more
 Frequently asked questions
 What counts as billable time?
 How are CPU and memory usage metered?

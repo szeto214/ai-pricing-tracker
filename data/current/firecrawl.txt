@@ -35,6 +35,9 @@ pages scraped
 2
 concurrent requests
 Low rate limits
+2,500
+extra credits per
+$5
 Hobby
 Great for side projects and small tools.
 Fast, simple, no overkill.
@@ -141,7 +144,7 @@ Bulk discounts
 Zero-data retention
 SSO & advanced security
 Pay-as-you-go
-Keep accessing web data with search and scrape when your credits run out. We add credits in 5 USD increments, up to a monthly limit you set. Paid plans only.
+Keep accessing web data with search and scrape when your credits run out. We add credits in 5 USD increments, up to a monthly limit you set.
 Enable pay-as-you-go
 Pricing at a
 glance
@@ -187,9 +190,6 @@ Interact
 Monitor
 1
 / page / check
-Agent
-5 daily runs free.
-Dynamic pricing
 [
 02
 /
@@ -344,7 +344,7 @@ Included
 Included
 Pay as you go
 You can manually load extra credits onto your account, or set a monthly spend limit.
-Not available
+Included
 Included
 Included
 Included
@@ -568,19 +568,19 @@ questions
 Everything you need to know about Firecrawl.
 Billing
 Is Firecrawl free?
-Firecrawl gives you 1,000 free credits every month, which covers about 1,000 pages, and no card is required. When you need more, choose Hobby, Standard, Growth, or Scale. Every paid plan runs on pay-as-you-go: you get the plan's monthly credits, and we add more in 5 USD increments when you run out. You set a monthly limit to cap the spend, or turn pay-as-you-go off. AI agents can get started with https://www.firecrawl.dev/agent-onboarding/SKILL.md; agents whose platform can mint a WorkOS ID-JAG for Firecrawl can use https://www.firecrawl.dev/auth.md for direct authentication.
+Firecrawl gives you 1,000 free credits every month, which covers about 1,000 pages, and no card is required. When you need more, turn on pay-as-you-go or choose Hobby, Standard, Growth, or Scale. Every paid plan runs on pay-as-you-go, and so can Free on an account with a single team: you get the plan's monthly credits, and we add more in 5 USD increments when you run out. You set a monthly limit to cap the spend, or turn pay-as-you-go off. AI agents can get started with https://www.firecrawl.dev/agent-onboarding/SKILL.md; agents whose platform can mint a WorkOS ID-JAG for Firecrawl can use https://www.firecrawl.dev/auth.md for direct authentication.
 Is there a pay-per-use plan?
-Yes. Pay-as-you-go is how self-serve billing works. You start with 1,000 free credits every month. On Hobby, Standard, Growth, or Scale you get that plan's monthly credits, and we add more in 5 USD increments when you run out. A 5 USD increment is 3,000 credits on Hobby, 3,500 on Standard, 4,000 on Growth, and 5,000 on Scale. Pay-as-you-go needs a paid plan. You set a monthly limit to cap the spend, and you can buy credits yourself at any time.
+Yes. Pay-as-you-go is how self-serve billing works. You start with 1,000 free credits every month. On Hobby, Standard, Growth, or Scale, and on Free for an account with a single team, you get that plan's monthly credits, and we add more in 5 USD increments when you run out. A 5 USD increment is 3,000 credits on Hobby, 3,500 on Standard, 4,000 on Growth, and 5,000 on Scale. On Free it is 2,500 credits. You set a monthly limit to cap the spend, and you can buy credits yourself at any time.
 Do credits roll over to the next month?
 Credits roll over on Scale and Enterprise. Scale carries unused credits for one month, and Enterprise carries a custom amount. Hobby, Standard and Growth credits do not roll over.
 Do pay-as-you-go credits expire?
 Credits you buy stay on your account until you use them. They expire if you cancel your subscription, so use them before you leave.
 How does pay-as-you-go work?
-We add credits to your account when your balance runs out, so your requests keep working. It is for paid plans only. Each increment costs 5 USD and charges the card on file. Set your Monthly pay-as-you-go limit in your Billing settings: enter a whole multiple of 5 USD to cap the monthly spend, enter 0 to turn pay-as-you-go off, or enter nothing for no limit. Credits you buy yourself do not count toward that limit.
+We add credits to your account when your balance runs out, so your requests keep working. It works on paid plans, and on Free for an account with a single team. Each increment costs 5 USD and charges the card on file. Set your Monthly pay-as-you-go limit in your Billing settings: enter a whole multiple of 5 USD to cap the monthly spend, enter 0 to turn pay-as-you-go off, or enter nothing for no limit. Credits you buy yourself do not count toward that limit.
 How many credits does a 5 USD pay-as-you-go increment give me?
-A 5 USD increment gives you 3,000 credits on Hobby, 3,500 on Standard, 4,000 on Growth, and 5,000 on Scale.
+A 5 USD increment gives you 3,000 credits on Hobby, 3,500 on Standard, 4,000 on Growth, and 5,000 on Scale. On Free it gives you 2,500 credits.
 How many credits does each request cost?
-Scrape and Crawl each cost 1 credit per page, Map costs 1 credit per call, and Monitor costs 1 credit per page per check. Search costs 2 credits per 10 results. Interact bills per browser minute with a one-minute minimum: 2 Firecrawl credits a minute for code-only sessions and 7 when the session uses a prompt. The Firecrawl Research Index paper endpoints are free across every category, including AI/ML and life sciences. Agent is in preview with 5 free daily runs and dynamic pricing. Advanced features (JSON format, etc.) cost additional credits. Check out the credits table on the pricing page for more details.
+Scrape and Crawl each cost 1 credit per page, Map costs 1 credit per call, and Monitor costs 1 credit per page per check. Search costs 2 credits per 10 results. Interact bills per browser minute with a one-minute minimum: 2 Firecrawl credits a minute for code-only sessions and 7 when the session uses a prompt. The Firecrawl Research Index paper endpoints are free across every category, including AI/ML and life sciences. Advanced features (JSON format, etc.) cost additional credits. Check out the credits table on the pricing page for more details.
 How is Firecrawl Alexandria billed?
 Finding a Firecrawl Alexandria tool is free. A search with alexandria as its only source, or a Find Tools call, costs 0 credits; add web to the sources and the web results bill as a normal search. Running a tool costs its listed price in credits, which you can check before the call. Government Index and Research Index tools are free. Firecrawl Alexandria works with a signed-in account or an API key on a team that has Alexandria turned on.
 Do you charge for failed requests?

@@ -6,9 +6,9 @@
   "url": "https://mistral.ai/pricing",
   "final_url": "https://mistral.ai/pricing/",
   "parser_version": 4,
-  "content_hash": "b3408f2bce323ab76aff41c67900585679a2cd8cd204e241a671118261a4e079",
-  "raw_hash": "b190f5052d57e1842f85094ae02dea0257af39c60955eaab9377060e1450cf63",
-  "text_bytes": 8029,
+  "content_hash": "1fb145632b15be5860e130751c6f8cd0071f26d2e09fdb948b16bdb4aeb15fe2",
+  "raw_hash": "e486f42b0c60a7f3ff9a67c72be59e03676736f1ef02968e47368b19f35ff09f",
+  "text_bytes": 8345,
   "currency_hints": [
     "EUR",
     "USD",
@@ -30,6 +30,15 @@
       "name": "Vibe Education",
       "price_raw": "0",
       "amount": 0.0,
+      "currency": "USD",
+      "period": null,
+      "features": [],
+      "slot_prices": []
+    },
+    {
+      "name": "Vibe Max",
+      "price_raw": "74.99",
+      "amount": 74.99,
       "currency": "USD",
       "period": null,
       "features": [],
@@ -63,8 +72,8 @@
           "",
           "Free Start Free",
           "Pro Get Pro",
-          "Team Get Team",
-          "Enterprise Contact Sales"
+          "Max Upgrade to Max",
+          "Team Get Team"
         ],
         [
           "Interfaces."
@@ -105,7 +114,7 @@
           "",
           "Up to 6x free",
           "Up to 6x free",
-          ""
+          "Up to 6x free"
         ],
         [
           "Voice mode Record or upload audio, get transcriptions, ask questions, or generate summaries.",
@@ -126,21 +135,21 @@
           "",
           "Up to 5x free",
           "Up to 5x free",
-          ""
+          "Up to 5x free"
         ],
         [
           "Libraries and document upload Organize and include information for your chats. Supported file formats: PDF, images, CSV, all text files (.json...), Office Suite",
           "Limited",
           "Up to 15GB",
-          "Up to 30GB / user",
-          ""
+          "Up to 15GB",
+          "Up to 30GB / user"
         ],
         [
           "Task scheduling Schedule prompts, agents, or workflows to run automatically at set times.",
           "Up to 5",
           "Unlimited Subject to fair usage limits and Mistral's Terms of Service.",
           "Unlimited Subject to fair usage limits and Mistral's Terms of Service.",
-          ""
+          "Unlimited Subject to fair usage limits and Mistral's Terms of Service."
         ],
         [
           "Spreadsheets Create, edit, and share or download your spreadsheets.",
@@ -189,14 +198,14 @@
           "2",
           "100",
           "100",
-          ""
+          "100"
         ],
         [
           "Image generation Generate and edit high-quality AI images, turning ideas into visuals with just a few words.",
           "",
           "Up to 40x free",
           "Up to 40x free",
-          ""
+          "Up to 40x free"
         ],
         [
           "Verified news Fetch reliable and verified news content in responses.",
@@ -324,7 +333,7 @@
           "Opt-out available",
           "Opt-out available",
           "Opt-out available",
-          "Opt-out"
+          "Opt-out available"
         ],
         [
           "Customer service."

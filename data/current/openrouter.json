@@ -6,22 +6,22 @@
   "url": "https://openrouter.ai/models",
   "final_url": "https://openrouter.ai/models",
   "parser_version": 4,
-  "content_hash": "966fda8bcad2f2f68da95fc88b65f6bd6c7dfd8e00a773fe504f134b4b2f2484",
-  "raw_hash": "28f6a56b4588a6fb894655b52eacf30d5c6e2acf3a9623dcaef4df55c7011ce5",
-  "text_bytes": 8092,
+  "content_hash": "c85bd256e0be422cdd2cebb30b8c943b16a45562892ed5247a148eae3152a820",
+  "raw_hash": "3ec0c50b4a6f63b6fa02a9ba7a5ac5d7f883da1d5ce56a61ea763c273c6aca17",
+  "text_bytes": 8746,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "low",
   "plans": [
     {
-      "name": "TBC: mischief 2",
-      "price_raw": "$0.02",
-      "amount": 0.02,
+      "name": "Inworld: Realtime STT-1.5",
+      "price_raw": "$0.10",
+      "amount": 0.1,
       "currency": "USD",
-      "period": "second",
+      "period": "hour",
       "features": [],
       "slot_prices": [
-        0.02
+        0.1
       ]
     }
   ],

@@ -247,6 +247,54 @@ DeepSeek V4.1 Flash 1214 (Preview)
 $0.375
 $0.0075
 $1.50
+Flex rates
+USD per 1M tokens.
+Flex rates (USD per 1M tokens)
+Model
+Tier
+Input
+Cached input
+Output
+DeepSeek V4.1 Flash 1017
+Standard
+$0.30
+$0.006
+$1.20
+DeepSeek V4.1 Flash 1017
+Flex
+$0.15
+$0.003
+$0.60
+DeepSeek V4.1 Flash 1214
+Standard
+$0.15
+$0.003
+$0.60
+DeepSeek V4.1 Flash 1214
+Flex
+$0.075
+$0.00
+$0.60
+GLM 5.3
+Standard
+$1.40
+$0.26
+$4.40
+GLM 5.3
+Flex
+$0.70
+$0.13
+$2.20
+GLM 5.3 Flash
+Standard
+$0.15
+$0.03
+$0.50
+GLM 5.3 Flash
+Flex
+$0.075
+$0.015
+$0.25
 Spot rates
 USD per 1M tokens.
 US-only Serverless is available on select models at a premium (varies by model);
@@ -399,54 +447,6 @@ Spot
 $1.50
 $0.15
 $7.50
-Flex rates
-USD per 1M tokens.
-Flex rates (USD per 1M tokens)
-Model
-Tier
-Input
-Cached input
-Output
-DeepSeek V4.1 Flash 1017
-Standard
-$0.30
-$0.006
-$1.20
-DeepSeek V4.1 Flash 1017
-Flex
-$0.15
-$0.003
-$0.60
-DeepSeek V4.1 Flash 1214
-Standard
-$0.15
-$0.003
-$0.60
-DeepSeek V4.1 Flash 1214
-Flex
-$0.075
-$0.00
-$0.60
-GLM 5.3
-Standard
-$1.40
-$0.26
-$4.40
-GLM 5.3
-Flex
-$0.70
-$0.13
-$2.20
-GLM 5.3 Flash
-Standard
-$0.15
-$0.03
-$0.50
-GLM 5.3 Flash
-Flex
-$0.075
-$0.015
-$0.25
 Flex Spot rates
 Our lowest price, at half the cost of Flex. Built for background agents, evals and data generation, running on spare capacity for work that can wait. Tier 3+ and Enterprise.
 USD per 1M tokens.

@@ -6,74 +6,44 @@
   "url": "https://modal.com/pricing",
   "final_url": "https://modal.com/pricing",
   "parser_version": 4,
-  "content_hash": "d71be514d135e38ce8cd20cb908592c4eff1c447605d2af4b28009441d37a0c9",
-  "raw_hash": "bbc8f723de9a34fa8ade8fc7892144b4ba750ea7daabb9cef213457893a43765",
-  "text_bytes": 8651,
+  "content_hash": "6cbcf5bb74ecfb28cecc53c014117d7ed7090642cd6b1c929129c8a7d630d67c",
+  "raw_hash": "a89aaf3c4ead9996928e13ddad946fafeed18d5757041dd30d4667240217a29c",
+  "text_bytes": 8931,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
   "plans": [
     {
-      "name": "Starter",
-      "price_raw": "$0",
-      "amount": 0.0,
-      "currency": "USD",
-      "period": "month",
-      "features": [
-        "$30 / month free credits",
-        "3 workspace seats included",
-        "250 containers + 10 GPU concurrency",
-        "Scheduled and Web Functions (limited)",
-        "Real-time metrics and logs",
-        "Region selection",
-        "1 TiB / month free network egress"
-      ],
-      "slot_prices": [
-        0.0
-      ]
-    },
-    {
-      "name": "Team",
-      "price_raw": "$250",
-      "amount": 250.0,
-      "currency": "USD",
-      "period": "month",
-      "features": [
-        "$100 / month free credits",
-        "Unlimited seats",
-        "10,000 containers + 50 GPU concurrency",
-        "Unlimited Scheduled Functions",
-        "Custom domains",
-        "Static IP proxy",
-        "Deployment rollbacks",
-        "Environment-level budgets",
-        "SSO and SCIM",
-        "10 TiB / month free network egress"
-      ],
-      "slot_prices": [
-        250.0
-      ]
-    },
-    {
-      "name": "Credit grants for academics",
-      "price_raw": "$10k",
-      "amount": 10000.0,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": [
-        10.0
-      ]
-    },
-    {
       "name": "Compute costs",
-      "price_raw": "$0.000039",
-      "amount": 3.9e-05,
+      "price_raw": "$ 0.1419",
+      "amount": 0.1419,
       "currency": "USD",
       "period": "hour",
       "features": [],
       "slot_prices": [
-        3.9e-05
+        0.1419
+      ]
+    },
+    {
+      "name": "Sandboxes",
+      "price_raw": "$ 0.1419",
+      "amount": 0.1419,
+      "currency": "USD",
+      "period": "hour",
+      "features": [],
+      "slot_prices": [
+        0.1419
+      ]
+    },
+    {
+      "name": "Storage & Networking",
+      "price_raw": "$0.09",
+      "amount": 0.09,
+      "currency": "USD",
+      "period": "month",
+      "features": [],
+      "slot_prices": [
+        0.09
       ]
     },
     {
@@ -96,6 +66,17 @@
       "features": [],
       "slot_prices": [
         4740.0
+      ]
+    },
+    {
+      "name": "Credit grants for academics",
+      "price_raw": "$10k",
+      "amount": 10000.0,
+      "currency": "USD",
+      "period": null,
+      "features": [],
+      "slot_prices": [
+        10.0
       ]
     },
     {
@@ -134,6 +115,22 @@
   ],
   "models": [],
   "tables": [
+    {
+      "caption": "Plans",
+      "rows": [
+        [
+          "Compare features",
+          "Starter $0 + $30/m compute credits",
+          "Team $250 + $100/m compute credits",
+          "Enterprise Custom compute"
+        ],
+        [
+          "Get started",
+          "Get started",
+          "Contact sales"
+        ]
+      ]
+    },
     {
       "caption": "Compare Starter, Team, and Enterprise plans",
       "rows": [
@@ -185,8 +182,8 @@
         [
           "Deployed apps",
           "200",
-          "1000",
-          "1000"
+          "1,000",
+          "1,000"
         ],
         [
           "Log retention",
@@ -301,8 +298,8 @@
         ],
         [
           "Audit logs",
-          "Not included",
-          "Not included",
+          "Included",
+          "Included",
           "Included"
         ],
         [

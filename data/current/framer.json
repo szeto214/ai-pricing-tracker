@@ -6,10 +6,12 @@
   "url": "https://www.framer.com/pricing/",
   "final_url": "https://www.framer.com/pricing",
   "parser_version": 4,
-  "content_hash": "c46afd4194fb14bc7130a29812ce15e73eb7228ff8aed4149e82c049b8adb411",
-  "raw_hash": "84a491e7a7fe30b4f7861101cc411070998435f4f2a56f4ff3bd474822bfeaa4",
-  "text_bytes": 10130,
-  "currency_hints": [],
+  "content_hash": "8db13c3686b54f1e94b9461a8f9a909947526a08d1fa13972702861f7bd90ce3",
+  "raw_hash": "9e259b1916387b218e23d9c5cc851b57d61f3e8264b91af1859ed897e059ad9d",
+  "text_bytes": 10157,
+  "currency_hints": [
+    "€"
+  ],
   "extractor": "dom",
   "confidence": "medium",
   "plans": [
@@ -56,40 +58,29 @@
       ]
     },
     {
-      "name": "Site pages",
-      "price_raw": "$20",
-      "amount": 20.0,
+      "name": "Basic",
+      "price_raw": "$10",
+      "amount": 10.0,
       "currency": "USD",
       "period": null,
       "features": [],
       "slot_prices": [
-        20.0
+        10.0
       ]
     },
     {
-      "name": "CMS collections",
-      "price_raw": "$40",
-      "amount": 40.0,
+      "name": "50 GB included",
+      "price_raw": "$6",
+      "amount": 6.0,
       "currency": "USD",
       "period": null,
       "features": [],
       "slot_prices": [
-        40.0
+        6.0
       ]
     },
     {
-      "name": "CMS items",
-      "price_raw": "$20",
-      "amount": 20.0,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": [
-        20.0
-      ]
-    },
-    {
-      "name": "Bandwidth",
+      "name": "100 GB included",
       "price_raw": "$6",
       "amount": 6.0,
       "currency": "USD",

@@ -17,9 +17,7 @@ Serverless Inference
 Most teams start with serverless inference and move to dedicated endpoints at scale.
 Chat
 Vision
-Image
 Audio
-Video
 Transcribe
 Embeddings
 Rerank
@@ -203,13 +201,6 @@ $0.006
 (cached)
 $1.20
 Displayed prices refer to the lowest resolution/duration settings. Actual prices might vary.
-Model
-Price per mp
-Price per iMAGE
-Default steps
-No matching models
-Prices include default steps shown above. Additional costs apply only when exceeding default steps.
-See full pricing details →
 Price per 1M Characters
 Model
 Price
@@ -219,11 +210,6 @@ Kokoro-82M TTS
 $4.00
 Cartesia Sonic-2
 $65.00
-Price per video
-Model
-Price
-No matching models
-Displayed prices refer to the lowest resolution/duration settings. Actual prices might vary.
 Price per audio minute
 Batch API price
 Model

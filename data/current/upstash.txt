@@ -141,7 +141,7 @@ Enterprise
 Capacity
 Max commands per second
 10,000
-10,000
+20,000
 10,000
 Custom
 Max request size
@@ -287,7 +287,7 @@ Fixed plans have no command-count billing. You pay for data size, bandwidth, and
 Are all Redis commands counted in billing?
 Operational commands like AUTH, HELLO, SELECT, COMMAND, CONFIG, INFO, PING, RESET, and QUIT are not charged.
 Are databases faster in higher plans?
-Ops/sec limits are the same in the initial plans, while higher plans increase throughput and other limits. There is no performance difference between plans as long as you stay within the limits.
+Higher plans have higher ops/sec and other limits. There is no performance difference between plans as long as you stay within the limits.
 Are read and write commands same price?
 Yes. But for Global databases, the write commands are replicated to all read regions in addition to the primary region. Replications are also counted as commands. For example, if you have one primary and one read region, 100K writes cost $0.4 ($0.2 x 2).
 How is the storage cost calculated?
@@ -434,7 +434,7 @@ $
 /region
 1 GB
 100 GB
-10,000
+15,000
 10 MB
 200 MB
 Fixed 5GB
@@ -446,7 +446,7 @@ $
 /region
 5 GB
 500 GB
-10,000
+20,000
 20 MB
 300 MB
 Fixed 10GB
@@ -458,7 +458,7 @@ $
 /region
 10 GB
 1 TB
-10,000
+25,000
 30 MB
 400 MB
 Fixed 50GB
@@ -470,7 +470,7 @@ $
 /region
 50 GB
 5 TB
-10,000
+30,000
 50 MB
 500 MB
 Fixed 100GB
@@ -482,7 +482,7 @@ $
 /region
 100 GB
 10 TB
-16,000
+40,000
 75 MB
 1 GB
 Fixed 500GB
@@ -494,7 +494,7 @@ $
 /region
 500 GB
 20 TB
-16,000
+50,000
 100 MB
 5 GB
 Pay as You Go — pricing details

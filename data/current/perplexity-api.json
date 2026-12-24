@@ -6,9 +6,9 @@
   "url": "https://docs.perplexity.ai/getting-started/pricing",
   "final_url": "https://docs.perplexity.ai/docs/getting-started/pricing",
   "parser_version": 4,
-  "content_hash": "1e06dd78dee4184b4e6d596bdac5b70b79716a529c6c6a16871fd684fa4579aa",
-  "raw_hash": "39e448780c2c7a79b878b11a579db42d4b15a1de49d186aca085430339cf192e",
-  "text_bytes": 13061,
+  "content_hash": "6e03c2c809bb3e8e0309fc43ccd09aa0a329c5941275b18abbcaf49f222b4dd0",
+  "raw_hash": "36233e85405f072081348dce37806ee388ac6a84da6b81583ae7e7181d4f12e5",
+  "text_bytes": 13293,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -128,7 +128,7 @@
       "price_raw": "$5.00",
       "amount": 5.0,
       "currency": "USD",
-      "period": null,
+      "period": "image",
       "features": [],
       "slot_prices": [
         5.0

@@ -40,11 +40,13 @@ Rate Limits & Usage Tiers
 page.
 Estimate your cost
 Orchestrator API Pricing
-Orchestrator API usage is billed per token at each model’s published rates, with no per-request fees. Two models are the exception:
+Orchestrator API usage is billed per token at each model’s published rates, with no per-request fees. Three models are the exception:
 bytedance/seedream-5
-is billed per image and
+is billed per image, and
 bytedance/seedance-2-5
-per second of video. Every other model has its own input and output rate, with cache reads billed at the model’s cache-read rate. Reasoning tokens are billed at the model’s reasoning rate where the
+and
+bytedance/seedance-2-6
+are billed per second of video. Every other model has its own input and output rate, with cache reads billed at the model’s cache-read rate. Reasoning tokens are billed at the model’s reasoning rate where the
 Orchestrator Models & Pricing
 tables list one (the Nano Banana rows), and at the output rate otherwise. Some models also charge for cache writes; see
 Orchestrator billing
@@ -60,7 +62,9 @@ scale token rates by 0.5× for
 flex
 and 2× for
 priority
-. The listed rates for
+. For Google Gemini models,
+flex
+scales token rates by 0.5×. The listed rates for
 google/gemini-3.7-flash
 and
 google/gemini-3.8-flash
@@ -135,7 +139,11 @@ snippet
 People Search
 (
 search_type: "people"
-) has the same price.
+),
+POST /v1/search/images
+, and
+POST /v1/search/videos
+have the same price.
 Search API with
 Fast Search
 $1.00
@@ -144,7 +152,15 @@ search_type: "fast"
 Billing unit:
 Search API charges for each successful
 POST /search
-request, not for each query in the request. A successful request containing an array of up to five queries is one billing unit. Invalid requests, rate-limited requests, and upstream failures are not billed. A successful response is billed even when it returns no results. There are no additional token-based charges.
+,
+POST /v1/search/images
+, or
+POST /v1/search/videos
+request, not for each query in a
+POST /search
+request. A successful
+POST /search
+request containing an array of up to five queries is one billing unit. Invalid requests, rate-limited requests, and upstream failures are not billed. A successful response is billed even when it returns no results. There are no additional token-based charges.
 Search API cost = successful requests ÷ 1,000 × the price per 1K requests. The amount of page text set by
 max_tokens_per_page
 does not change the price.

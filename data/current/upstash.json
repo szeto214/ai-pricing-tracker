@@ -6,9 +6,9 @@
   "url": "https://upstash.com/pricing",
   "final_url": "https://upstash.com/pricing/redis",
   "parser_version": 4,
-  "content_hash": "655f48cce5939fc7831ad3f1534ecb1f77d484d1a9b3a83be78c75358a6f3093",
-  "raw_hash": "8225cb15fcc9c823dd51424833c955608d54a2db2d14ab8c20ff3c537bfdb940",
-  "text_bytes": 12430,
+  "content_hash": "d2375e44009474e103c73ca701e3f942f64f18e99af0a79e0f859664d5b32618",
+  "raw_hash": "9d2a61eedfaaee656167d459553b91df70452357e772205f0e041b281e3fd33e",
+  "text_bytes": 12374,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -81,7 +81,7 @@
         [
           "Max commands per second",
           "10,000",
-          "10,000",
+          "20,000",
           "10,000",
           "Custom"
         ],
@@ -465,7 +465,7 @@
           "+$ 10 /region",
           "1 GB",
           "100 GB",
-          "10,000",
+          "15,000",
           "10 MB",
           "200 MB"
         ],
@@ -475,7 +475,7 @@
           "+$ 50 /region",
           "5 GB",
           "500 GB",
-          "10,000",
+          "20,000",
           "20 MB",
           "300 MB"
         ],
@@ -485,7 +485,7 @@
           "+$ 100 /region",
           "10 GB",
           "1 TB",
-          "10,000",
+          "25,000",
           "30 MB",
           "400 MB"
         ],
@@ -495,7 +495,7 @@
           "+$ 200 /region",
           "50 GB",
           "5 TB",
-          "10,000",
+          "30,000",
           "50 MB",
           "500 MB"
         ],
@@ -505,7 +505,7 @@
           "+$ 400 /region",
           "100 GB",
           "10 TB",
-          "16,000",
+          "40,000",
           "75 MB",
           "1 GB"
         ],
@@ -515,7 +515,7 @@
           "+$ 750 /region",
           "500 GB",
           "20 TB",
-          "16,000",
+          "50,000",
           "100 MB",
           "5 GB"
         ]

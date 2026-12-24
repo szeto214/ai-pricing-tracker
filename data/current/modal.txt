@@ -51,7 +51,7 @@ Hour
 Per hour
 Second
 Per second
-GPU Tasks
+GPU
 Nvidia B300
 $
 0.002497
@@ -154,8 +154,8 @@ $0.000005/GiB/sec
 fixed billing
 GPU
 GPU Sandbox docs
-A default-sized Sandbox costs $0.0207/hour on
-average and can burst to 4 cores and 8 GiB reliably.
+A default-sized Sandbox costs $0.0207/hour on average and can burst to 4 cores and 8
+GiB reliably.
 Limit
 Caps what your Sandbox can use (the size of its computer).
 Bursting
@@ -323,10 +323,7 @@ $0.003
 $0.36
 / Mtok
 Why serverless?
-Modal is serverless, which means that we instantly autoscale up and
-down for you based on request volume. For spiky or unpredictable
-workloads, we are more cost-effective than fixed on-demand/reserved
-compute.
+Modal is serverless, which means that we instantly autoscale up and down for you based on request volume. For spiky or unpredictable workloads, we are more cost-effective than fixed on-demand/reserved compute.
 Traditional cloud
 You’re billed for reserved GPUs, even when usage drops.
 Degraded service at peak demand
@@ -574,7 +571,7 @@ What's an example of real-world GPU billing?
 How should I estimate the total cost of Modal Sandboxes?
 How are the Sandbox equivalent fixed billing rates calculated?
 Do I need to purchase credits?
-Can I add more than three team members on the starter plan?
+Can I add more than 3 team members on the starter plan?
 What kinds of applications can I deploy using Modal?
 Can I use my AWS, GCP, or Azure credits on Modal?
 What does my included usage cover?

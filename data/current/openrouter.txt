@@ -1,8 +1,6 @@
-50% off
-Mistral 5 Flash
-&
-Mistral 5 Nano
-. Exclusive on OpenRouter through Dec 31.
+Free
+Inworld
+Realtime Speech + up to 50% off DeepSeek, Gemma 4 & more. Exclusive on OpenRouter.
 See all discounted models
 Dismiss
 Models
@@ -27,20 +25,79 @@ List
 Table
 All
 Text
-504
+510
+Routers
+9
 Image
 78
 Video
 37
 Audio
-130
+134
+3D
+1
 Decisions
 48
 Retrieval
 62
+Tencent: Hy4.1 flash
+Hy4.1 flash
+50% off
+667B tokens
+Hy4.1 flash is an open-weight multimodal reasoning model from Tencent, with 12B active parameters, roughly a quarter of the flagship
+Hy4
+. It accepts text and image input, has a 1M-token context window, and lets you turn reasoning on or off. Tencent reports gains over
+Hy4 flash
+in knowledge work, frontend development, and computer use. It is suited for high-volume workloads such as coding assistance, agent workflows, document and chart understanding, and everyday office tasks.
+by
+tencent
+Dec 24, 2026
+1.05M context
+$0.035/M input
+tokens
+$0.1405/M output
+tokens
+Qwen: Qwen3.8 Omni Flash Realtime
+Qwen3.8 Omni Flash Realtime
+2.5M tokens
+Alibaba's Qwen3.8 Omni Flash Realtime speech-to-speech model, served over Model Studio's OpenAI-compatible Realtime API and billed per text and audio token.
+by
+qwen
+Dec 23, 2026
+262K context
+$0.23/M tokens
+ElevenLabs: Realtime v1 Max
+Realtime v1 Max
+2.6M tokens
+ElevenLabs' speech-to-speech model for complex, multi-step voice agent tasks with tool calling, served over ElevenLabs' OpenAI-compatible Realtime API and billed per minute of session time plus LLM tokens.
+by
+elevenlabs
+Dec 23, 2026
+$0.08/minute
+Google: Gemini 4 Live
+Gemini 4 Live
+30.8M tokens
+Gemini 4 Live is Google's realtime multimodal audio model for low-latency voice agents, with fast default responses, optional thinking levels and over 2,000 preset voices. On OpenRouter it is served over a WebSocket that uses OpenAI Realtime API events, so clients built for that protocol can connect by changing the endpoint and model.
+by
+google
+Dec 23, 2026
+131K context
+$0.75/M input
+tokens
+$4.50/M output
+tokens
+OpenAI: GPT Realtime 2.1 Mini
+GPT Realtime 2.1 Mini
+2.17M tokens
+GPT-Realtime-2.1 Mini is a lower-cost realtime model from OpenAI for speech-to-speech voice agents, with tool use, instruction following and interruption handling.
+by
+openai
+Dec 23, 2026
+128K context
+$0.60/M tokens
 Resemble AI: Chatterbox Multilingual
 Chatterbox Multilingual
-17K tokens
+47K tokens
 Chatterbox Multilingual is an open-weight text-to-speech model from Resemble AI that speaks 23 languages, including Arabic, Chinese, Hindi, Japanese, Korean, Swahili and most major European languages. It is suited for localization, multilingual voice agents and narration across markets.
 by
 resembleai
@@ -48,7 +105,7 @@ Dec 22, 2026
 $1/M characters
 Resemble AI: Chatterbox Turbo
 Chatterbox Turbo
-15K tokens
+46K tokens
 Chatterbox Turbo is an open-weight English text-to-speech model from Resemble AI. It is built for low-latency voice agents and also works well for narration and creative audio. It renders inline paralinguistic tags such as [laugh], [cough] and [chuckle]. At 350M parameters, it is the most compute-efficient model in the Chatterbox family.
 by
 resembleai
@@ -63,7 +120,7 @@ Dec 22, 2026
 from $0.035/megapixel-second
 ByteDance: Seedance 2.6 Flash
 Seedance 2.6 Flash
-3 hours
+9 hours
 Seedance 2.6 Flash is the faster, lower-cost tier of ByteDance's Seedance 2.6 video generation model, creating 4 to 30 second clips at 720p or 1080p with optional synchronized audio. It supports text prompts, first and last frame images, and combinations of image, video, and audio references, as well as video editing and extension.
 by
 bytedance
@@ -71,7 +128,7 @@ Dec 22, 2026
 from $0.1015/second
 Inworld: STT-1.5
 STT-1.5
-2.62M characters
+4.2M characters
 STT-1.5 is a speech-to-text model from Inworld. It can return word-level timestamps for aligning captions with recorded speech.
 by
 inworld
@@ -79,7 +136,7 @@ Dec 22, 2026
 $0.000028/second
 Inworld: TTS-2 Flash
 TTS-2 Flash
-411K tokens
+797K tokens
 TTS-2 Flash is a text-to-speech model from Inworld. It generates spoken dialogue and narration with adjustable speaking speed.
 by
 inworld
@@ -87,7 +144,7 @@ Dec 22, 2026
 $15/M characters
 Inworld: TTS-2
 TTS-2
-482K tokens
+1.51M tokens
 TTS-2 is a text-to-speech model from Inworld. It accepts natural-language instructions to guide the delivery of narration and dialogue.
 by
 inworld
@@ -95,7 +152,7 @@ Dec 22, 2026
 $20/M characters
 Subquadratic: SubQ Snap 1.3
 SubQ Snap 1.3
-1.32B tokens
+2.41B tokens
 SubQ Snap 1.3 is Subquadratic's long-context decision model. Instead of generating text, it scores options and answers structured questions about a supplied state in one call, for agent steps such as picking a tool or routing a ticket. It accepts up to 384K tokens of text and image context. Learn more: https://subq.ai/snap
 by
 subquadratic
@@ -134,55 +191,11 @@ $200/M output
 tokens
 Mistral: Voxtral Mini TTS 3.1
 Voxtral Mini TTS 3.1
-871K tokens
+1.36M tokens
 Voxtral Mini TTS 3.1 is Mistral's text-to-speech model and the successor to Voxtral TTS 3. It converts text into natural, expressive speech with controllable emotion and pace across 35+ languages, including Cantonese, and supports phoneme hints and conversation history for consistent delivery. It streams audio with low time-to-first-audio and suits voice agents, narration, and multilingual assistants.
 by
 mistralai
 Dec 21, 2026
 $13/M characters
-Mistral: Voxtral Small Transcribe 3.1 (batch)
-Voxtral Small Transcribe 3.1 (batch)
-Voxtral Small Transcribe 3.1 is Mistral's flagship speech-to-text model and the successor to Voxtral Small Transcribe 3. It takes audio input and returns a transcript with timestamps and speaker diarization, and supports context biasing for domain-specific vocabulary. Version 3.1 adds Cantonese. Suited for high-accuracy multilingual transcription of meetings, interviews, media, and support calls.
-by
-mistralai
-Dec 21, 2026
-$0.000033/second
-Mistral: Voxtral Small Transcribe 3.1
-Voxtral Small Transcribe 3.1
-12.8M characters
-Voxtral Small Transcribe 3.1 is Mistral's flagship speech-to-text model and the successor to Voxtral Small Transcribe 3. It takes audio input and returns a transcript with timestamps and speaker diarization, and supports context biasing for domain-specific vocabulary. Version 3.1 adds Cantonese. Suited for high-accuracy multilingual transcription of meetings, interviews, media, and support calls.
-by
-mistralai
-Dec 21, 2026
-$0.000067/second
-Mistral: Voxtral Mini Transcribe 3.1 (batch)
-Voxtral Mini Transcribe 3.1 (batch)
-Voxtral Mini Transcribe 3.1 is Mistral's compact speech-to-text model and the successor to Voxtral Mini Transcribe 3. It takes audio input and returns a transcript with timestamps and speaker diarization, and supports context biasing for domain terms. Version 3.1 adds Cantonese. It fits meeting notes, call analytics, and voice-agent pipelines where cost matters.
-by
-mistralai
-Dec 21, 2026
-$0.000029/second
-Mistral: Voxtral Mini Transcribe 3.1
-Voxtral Mini Transcribe 3.1
-9.06M characters
-Voxtral Mini Transcribe 3.1 is Mistral's compact speech-to-text model and the successor to Voxtral Mini Transcribe 3. It takes audio input and returns a transcript with timestamps and speaker diarization, and supports context biasing for domain terms. Version 3.1 adds Cantonese. It fits meeting notes, call analytics, and voice-agent pipelines where cost matters.
-by
-mistralai
-Dec 21, 2026
-$0.000058/second
-Sourceful: Riverflow V2.7 Pro
-Riverflow V2.7 Pro
-2.98M tokens
-Riverflow 2.7 Pro is the flagship model of Sourceful's Riverflow 2.7 lineup, a unified text-to-image and image-to-image family that treats generation as a production workflow: an integrated reasoning model plans multi-step edits and judges candidates before accepting a result, combining that reasoning with a mix of closed and open image diffusion models for accuracy and steerability. Reasoning effort is controllable via the reasoning parameter (low/medium/high/xhigh); at high and xhigh, edits also get automatic fidelity repair that restores detail from the input images. Riverflow 2.7 adds optional DeMottle cleanup, which removes mottling artifacts (blotchy, uneven patches in smooth areas) from generated and edited images. Enable it with
-use_demottle: true
-; it can add processing time and a small variable cost. Like 2.6, it supports custom output dimensions via
-size
-as
-WIDTHxHEIGHT
-(up to 16,384 px per edge, 16.8 megapixels total, 16:1 aspect ratio) or 1K/2K/4K presets with an aspect ratio, and accepts up to 10 input images for editing. Pricing is dynamic: cost is finalized per job at completion based on billable processing, so it scales with reasoning effort, output size, editing complexity and DeMottle rather than a fixed per-image rate. Additional features (via image_config): - DeMottle artifact cleanup via use_demottle - Custom font rendering via font_inputs (max 2) to match brand lettering, spacing, and weight - Custom scoring via scoring_prompt and scoring_rubric, so the reasoning model evaluates and steers each candidate against the criteria you care about - Background control via background_mode (original, transparent, solid) and background_hex_color See the image generation docs for details: https://openrouter.ai/docs/features/multimodal/image-generation Note: Sourceful imposes a 4.5MB request size limit, therefore it is highly recommended to pass image URLs instead of Base64 data.
-by
-sourceful
-Dec 21, 2026
-from $0.13/image
 Compare
 Discover Models

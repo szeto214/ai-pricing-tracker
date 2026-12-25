@@ -1,9 +1,13 @@
 Get Started Free
 Products
+Pricing
+Developers
+Resources
+Customers
 Zilliz Cloud
-Fully managed Vector Lakebase services designed for high reliability, performance, and cost efficiency at scale.
+Fully managed Vector Lakebase. Fast, reliable, cost-efficient at scale.
 Milvus
-Open-source vector database built for billion-scale vector similarity search.
+Open-source vector DB for billion-scale similarity search.
 Zilliz Cloud vs. Milvus
 BYOC
 Migration
@@ -11,29 +15,36 @@ Benchmark
 Usability Test Report
 Integrations
 Open Source
-Support Portal
+Blog
 Vector Lakebase Is Now Generally Available on Zilliz Cloud
+Customers
+Powers Medical AI with Zilliz Cloud
 Pricing
-Pricing Plan
-Flexible pricing options for every team on any budget.
+Flexible plans for any budget.
+Compare Plans
 Calculator
-Estimate your cost.
+Estimate costs.
 List Price
-View detailed list prices for every billing item.
+Prices by billing item.
 Free Tier
-Unleash Your Imagination with the Power of Managed Milvus.
+Try managed Milvus.
+Blog
 Business Critical Plan
-Developers
+Customers
+Powers Medical AI with Zilliz Cloud
 Documentation
-The Zilliz Cloud Developer Hub where you can find all the information to work with Zilliz Cloud.
-Learn More
+Your developer hub for everything you need to work with Zilliz Cloud.
+Support
+Changelog
 Learn
 GenAI Resource Hub
 Notebooks
 Community
 Download Milvus
-Join the Milvus Discord Community
-Resources
+Community
+Join our Milvus Discord
+Customers
+Powers Medical AI with Zilliz Cloud
 Blog
 Guides
 Trainings
@@ -43,10 +54,10 @@ Trust Center
 Startup Program
 Migration Program
 Share Rewards
+Guides
 Definitive Guide to Choosing a Vector Database
 Customers
-OpenEvidence Powers Medical AI with Zilliz Cloud
-View all customer stories
+Powers Medical AI with Zilliz Cloud
 English
 日本語
 한국어
@@ -140,7 +151,6 @@ Flexible Deployment Options
 Dedicated
 Serverless
 BYOC
-Dedicated
 Dedicated provides isolated, reserved environments for production workloads that demand consistent and predictable performance. This option is ideal for sustained high-throughput and latency-sensitive applications.
 Predictable Performance
 Leverage dedicated compute units (CU) to ensure stable performance without resource contention.
@@ -182,21 +192,21 @@ From $5
 per million vectors / month
 *This data is based on evaluations of 768-dimensional vectors.
 View Plan Feature Details
+View Plan Feature Details
 Free
-Start for Free
 Serverless
-Try Free
 Dedicated
 Standard
-Try Free
-MOST POPULAR
 Dedicated
 Enterprise
-Try Free
+MOST POPULAR
 Dedicated
 Business Critical
+Start for Free
+Try Free
+Try Free
+Try Free
 Book a Demo
-Deployment
 Deployment
 Environment
 Shared
@@ -232,129 +242,25 @@ Uptime SLA
 99.95%
 99.99% if multi-replica is enabled
 High Availability
-High Availability
-Availability zone
-Single
-Single
-Multiple
-Multiple
-Replica
-Snapshot
-Global Cluster
 Data Service
-Data Service
-Vector search
-Filtered search
-Range search
-Grouping search
-Hybrid search
-Full text search
-Text match
-Query
-Data processing
 Data Management
-Data Management
-Cross-cluster migration
-From free and serverless cluster
-Zero downtime migration
-Migration from external sources
-Volume
-High speed data import
-Recycle bin
 Data Security & Compliance
-Data Security & Compliance
-OAuth 2.0
-Enterprise SSO
-Customer managed encryption keys (CMEK)
-MFA
-Auditing
-API key management
-Data encryption in transit and at rest
-Basic backup & restore
-Cross-region backup
-Continuous data protection
-Book a Demo
-Point-in-time recovery (PITR)
-Book a Demo
-Data masking/tokenization
-Book a Demo
-Cluster IP allowlist
-Private networking
 SOC 2 Type II and ISO/IEC 27001 compliant, GDPR ready
-HIPAA ready
-Observability
 Observability
 Fine-grained metrics with real-time monitoring dashboards
-Alerts
-Alerting and monitoring integrations
-Job Center
 Role-based Access Control
-Role-based Access Control
-Organization and project management
-1 organization
-Up to 100 projects
-1 organization
-Up to 100 projects
-1 organization
-Up to 100 projects
 1 organization (Contact us for more organizations)
 Up to 100 projects
 1 organization (Contact us for more organizations)
 Up to 100 projects
-Organization and project RBAC
-Data plane RBAC
-Integrations and Tools
 Integrations and Tools
 Intuitive RESTful APIs for control and data plane operations
 User-friendly SDKs in multiple programming languages
-Python, Java, Go, and Node.js SDKs
-Python, Java, Go, and Node.js SDKs
-Python, Java, Go, and Node.js SDKs
-Python, Java, Go, and Node.js SDKs
-Python, Java, Go, and Node.js SDKs
-VTS (Vector Transport Service)
-VectorDBBench
 Support
-Support
-On-call availability
-Business hours
-Business hours
-24/7/365
-24/7/365
-First response SLAs
-Emergency
-30 min on-call
-Urgent
-4 hours
-4 hours
-1 hour
-1 hour
-High priority
-1 business day
-1 business day
-4 hours
-4 hours
-Medium/Normal
-2 business days
-2 business days
-1 business day
-1 business day
-Support Options
-Community
-Support bot
-Email/Ticket portal
-Slack private channel
-Zoom/Google Meet/Teams
-Assigned support engineers
-Architectural Guidance
-General
-Use-case specific
-Code reviews
-Live consultations
 Estimate Your Cost
 Use this calculator to understand how Zilliz Cloud charges.
 Loading configuration...
-Frequently Asked Questions
+Frequently asked questions
 What is a Compute Unit (CU)?
 A compute unit (CU) is a group of hardware resources for serving your indexes and search requests. You can simply consider a CU as a fully-managed physical node for deploying search service.
 What is a vCU?
@@ -379,3 +285,4 @@ How can I request a new cloud region?
 To request a new cloud service provider region for Zilliz Cloud, please
 fill out the form
 .
+Ask AI

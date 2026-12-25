@@ -6,9 +6,9 @@
   "url": "https://deepinfra.com/pricing",
   "final_url": "https://deepinfra.com/pricing",
   "parser_version": 4,
-  "content_hash": "0232a3c7e907793e9c5efb49218ae572b11505d839fb3e3263e582491d26c06a",
-  "raw_hash": "7f46e5d75793ae68a6f61aa6aa93dfeb7e1aeeacf824838899e90374cfdd998d",
-  "text_bytes": 17685,
+  "content_hash": "218a337414318325504406d2ab1837ae06bafb63389fa1508d024bb414b38399",
+  "raw_hash": "74faf8096de2e9da601f21f207406b1fbd9314faffcfbd2ded153e5037196489",
+  "text_bytes": 17696,
   "currency_hints": [],
   "extractor": "jsonld",
   "confidence": "medium",
@@ -70,8 +70,8 @@
   ],
   "models": [
     {
-      "key": "deepseek-v4.1-flash-1017",
-      "model": "DeepSeek-V4.1-Flash-1017",
+      "key": "deepseek-v4.1-flash-1214",
+      "model": "DeepSeek-V4.1-Flash-1214",
       "prices": {
         "$ per 1m input tokens": {
           "raw": "$0.098",
@@ -86,8 +86,8 @@
       "unit": "per 1m input tokens"
     },
     {
-      "key": "deepseek-v4.1-flash-1214",
-      "model": "DeepSeek-V4.1-Flash-1214",
+      "key": "deepseek-v4.1-flash-1017",
+      "model": "DeepSeek-V4.1-Flash-1017",
       "prices": {
         "$ per 1m input tokens": {
           "raw": "$0.098",
@@ -326,22 +326,6 @@
       "unit": "per 1m input tokens"
     },
     {
-      "key": "glm-5.4",
-      "model": "GLM-5.4",
-      "prices": {
-        "$ per 1m input tokens": {
-          "raw": "$1.19",
-          "amount": 1.19
-        },
-        "$ per 1m output tokens": {
-          "raw": "$3.74",
-          "amount": 3.74
-        }
-      },
-      "currency": "USD",
-      "unit": "per 1m input tokens"
-    },
-    {
       "key": "glm-5.3-flash",
       "model": "GLM-5.3-Flash",
       "prices": {
@@ -352,6 +336,22 @@
         "$ per 1m output tokens": {
           "raw": "$0.50",
           "amount": 0.5
+        }
+      },
+      "currency": "USD",
+      "unit": "per 1m input tokens"
+    },
+    {
+      "key": "glm-5.4",
+      "model": "GLM-5.4",
+      "prices": {
+        "$ per 1m input tokens": {
+          "raw": "$1.19",
+          "amount": 1.19
+        },
+        "$ per 1m output tokens": {
+          "raw": "$3.74",
+          "amount": 3.74
         }
       },
       "currency": "USD",
@@ -1250,14 +1250,14 @@
           "Actions"
         ],
         [
-          "DeepSeek-V4.1-Flash-1017",
+          "DeepSeek-V4.1-Flash-1214",
           "1024k",
           "$0.098 / $0.0029 cached",
           "$0.294",
           "View more"
         ],
         [
-          "DeepSeek-V4.1-Flash-1214",
+          "DeepSeek-V4.1-Flash-1017",
           "1024k",
           "$0.098 / $0.0029 cached",
           "$0.294",
@@ -1346,14 +1346,14 @@
           "Actions"
         ],
         [
-          "DeepSeek-V4.1-Flash-1017",
+          "DeepSeek-V4.1-Flash-1214",
           "1024k",
           "$0.098 / $0.0029 cached",
           "$0.294",
           "View more"
         ],
         [
-          "DeepSeek-V4.1-Flash-1214",
+          "DeepSeek-V4.1-Flash-1017",
           "1024k",
           "$0.098 / $0.0029 cached",
           "$0.294",
@@ -1515,17 +1515,17 @@
           "View more"
         ],
         [
-          "GLM-5.4",
-          "976k",
-          "$1.19 / $0.221 cached",
-          "$3.74",
-          "View more"
-        ],
-        [
           "GLM-5.3-Flash",
           "1024k",
           "$0.15 / $0.03 cached",
           "$0.50",
+          "View more"
+        ],
+        [
+          "GLM-5.4",
+          "976k",
+          "$1.19 / $0.221 cached",
+          "$3.74",
           "View more"
         ],
         [
@@ -1569,17 +1569,17 @@
           "View more"
         ],
         [
-          "GLM-5.4",
-          "976k",
-          "$1.19 / $0.221 cached",
-          "$3.74",
-          "View more"
-        ],
-        [
           "GLM-5.3-Flash",
           "1024k",
           "$0.15 / $0.03 cached",
           "$0.50",
+          "View more"
+        ],
+        [
+          "GLM-5.4",
+          "976k",
+          "$1.19 / $0.221 cached",
+          "$3.74",
           "View more"
         ],
         [

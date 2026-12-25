@@ -32,12 +32,12 @@ Context
 $ per 1M input tokens
 $ per 1M output tokens
 Actions
-DeepSeek-V4.1-Flash-1017
+DeepSeek-V4.1-Flash-1214
 1024k
 $0.098 / $0.0029 cached
 $0.294
 View more
-DeepSeek-V4.1-Flash-1214
+DeepSeek-V4.1-Flash-1017
 1024k
 $0.098 / $0.0029 cached
 $0.294
@@ -97,12 +97,12 @@ Context
 $ per 1M input tokens
 $ per 1M output tokens
 Actions
-DeepSeek-V4.1-Flash-1017
+DeepSeek-V4.1-Flash-1214
 1024k
 $0.098 / $0.0029 cached
 $0.294
 View more
-DeepSeek-V4.1-Flash-1214
+DeepSeek-V4.1-Flash-1017
 1024k
 $0.098 / $0.0029 cached
 $0.294
@@ -217,15 +217,15 @@ GLM-5.3
 $0.5625 / $0.125 cached
 $2.50
 View more
-GLM-5.4
-976k
-$1.19 / $0.221 cached
-$3.74
-View more
 GLM-5.3-Flash
 1024k
 $0.15 / $0.03 cached
 $0.50
+View more
+GLM-5.4
+976k
+$1.19 / $0.221 cached
+$3.74
 View more
 GLM-5.2
 1024k
@@ -252,15 +252,15 @@ GLM-5.3
 $0.5625 / $0.125 cached
 $2.50
 View more
-GLM-5.4
-976k
-$1.19 / $0.221 cached
-$3.74
-View more
 GLM-5.3-Flash
 1024k
 $0.15 / $0.03 cached
 $0.50
+View more
+GLM-5.4
+976k
+$1.19 / $0.221 cached
+$3.74
 View more
 GLM-5.2
 1024k
@@ -1216,18 +1216,18 @@ Wan-AI
 /
 HappyWan
 Featured Models
+deepseek-ai
+/
+DeepSeek-V4.1-Flash
+black-forest-labs
+/
+FLUX-2-klein-9b
 nvidia
 /
-NVIDIA-Nemotron-3-Ultra-550B-A55B
+NVIDIA-Nemotron-3.5-Super-VL
 zai-org
 /
 GLM-5.4
-moonshotai
-/
-Kimi-K3.1-Pro
-XiaomiMiMo
-/
-MiMo-V2.6-Pro
 Qwen
 /
 Qwen3-TTS

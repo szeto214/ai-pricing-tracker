@@ -6,9 +6,9 @@
   "url": "https://openrouter.ai/models",
   "final_url": "https://openrouter.ai/models",
   "parser_version": 4,
-  "content_hash": "7b1ea0cc90b44f1059ef894d086cc19a226864267d2bd02a670c778b90ab2a5a",
-  "raw_hash": "eefcd1953b784b1ae8ccf6cd8f40020f5958a4dee4f6041388fe4594c6330979",
-  "text_bytes": 6661,
+  "content_hash": "3b2d615be358d56da0db5fae259e61591adc7f89996668c691ddd4bf673b53af",
+  "raw_hash": "0dd387fe8bf3870ade4ac76e173f458f565109ec0af652e54cc657bec6049b2b",
+  "text_bytes": 6182,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -31,17 +31,6 @@
       "features": [],
       "slot_prices": [
         0.08
-      ]
-    },
-    {
-      "name": "Inworld: Realtime STT-1.5",
-      "price_raw": "$0.10",
-      "amount": 0.1,
-      "currency": "USD",
-      "period": "hour",
-      "features": [],
-      "slot_prices": [
-        0.1
       ]
     }
   ],

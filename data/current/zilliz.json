@@ -6,9 +6,9 @@
   "url": "https://zilliz.com/pricing",
   "final_url": "https://zilliz.com/pricing",
   "parser_version": 4,
-  "content_hash": "7d42b7e0c2ef5558b20abedd9ae6f85dd97ffe5e86f72a14383759b5dcf69788",
-  "raw_hash": "6d5ef36f60f3cf01219ff1313ca5f5ca32bc2a7cab016ca8680bf36f54dc56d5",
-  "text_bytes": 10204,
+  "content_hash": "d0190144e0baf6be64d71f9734c21da19eb64c368f34bec23aab86667930b619",
+  "raw_hash": "7554d8d43530a3435cf7f297510cb147d006d9baf283cb9bb6a27942c329a4e8",
+  "text_bytes": 8351,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -112,6 +112,22 @@
       "caption": "",
       "rows": [
         [
+          "View Plan Feature Details",
+          "Free",
+          "Serverless",
+          "Dedicated Standard",
+          "Dedicated Enterprise MOST POPULAR",
+          "Dedicated Business Critical"
+        ],
+        [
+          "",
+          "Start for Free",
+          "Try Free",
+          "Try Free",
+          "Try Free",
+          "Book a Demo"
+        ],
+        [
           "Deployment"
         ],
         [
@@ -172,302 +188,18 @@
           "",
           "99.95%",
           "99.99% if multi-replica is enabled"
-        ]
-      ]
-    },
-    {
-      "caption": "",
-      "rows": [
+        ],
         [
           "High Availability"
         ],
         [
-          "Availability zone",
-          "",
-          "Single",
-          "Single",
-          "Multiple",
-          "Multiple"
-        ],
-        [
-          "Replica",
-          "",
-          "",
-          "",
-          "",
-          ""
-        ],
-        [
-          "Snapshot",
-          "",
-          "",
-          "",
-          "",
-          ""
-        ],
-        [
-          "Global Cluster",
-          "",
-          "",
-          "",
-          "",
-          ""
-        ]
-      ]
-    },
-    {
-      "caption": "",
-      "rows": [
-        [
           "Data Service"
         ],
-        [
-          "Vector search",
-          "",
-          "",
-          "",
-          "",
-          ""
-        ],
-        [
-          "Filtered search",
-          "",
-          "",
-          "",
-          "",
-          ""
-        ],
-        [
-          "Range search",
-          "",
-          "",
-          "",
-          "",
-          ""
-        ],
-        [
-          "Grouping search",
-          "",
-          "",
-          "",
-          "",
-          ""
-        ],
-        [
-          "Hybrid search",
-          "",
-          "",
-          "",
-          "",
-          ""
-        ],
-        [
-          "Full text search",
-          "",
-          "",
-          "",
-          "",
-          ""
-        ],
-        [
-          "Text match",
-          "",
-          "",
-          "",
-          "",
-          ""
-        ],
-        [
-          "Query",
-          "",
-          "",
-          "",
-          "",
-          ""
-        ],
-        [
-          "Data processing",
-          "",
-          "",
-          "",
-          "",
-          ""
-        ]
-      ]
-    },
-    {
-      "caption": "",
-      "rows": [
         [
           "Data Management"
         ],
         [
-          "Cross-cluster migration",
-          "",
-          "From free and serverless cluster",
-          "",
-          "",
-          ""
-        ],
-        [
-          "Zero downtime migration",
-          "",
-          "",
-          "",
-          "",
-          ""
-        ],
-        [
-          "Migration from external sources",
-          "",
-          "",
-          "",
-          "",
-          ""
-        ],
-        [
-          "Volume",
-          "",
-          "",
-          "",
-          "",
-          ""
-        ],
-        [
-          "High speed data import",
-          "",
-          "",
-          "",
-          "",
-          ""
-        ],
-        [
-          "Recycle bin",
-          "",
-          "",
-          "",
-          "",
-          ""
-        ]
-      ]
-    },
-    {
-      "caption": "",
-      "rows": [
-        [
           "Data Security & Compliance"
-        ],
-        [
-          "OAuth 2.0",
-          "",
-          "",
-          "",
-          "",
-          ""
-        ],
-        [
-          "Enterprise SSO",
-          "",
-          "",
-          "",
-          "",
-          ""
-        ],
-        [
-          "Customer managed encryption keys (CMEK)",
-          "",
-          "",
-          "",
-          "",
-          ""
-        ],
-        [
-          "MFA",
-          "",
-          "",
-          "",
-          "",
-          ""
-        ],
-        [
-          "Auditing",
-          "",
-          "",
-          "",
-          "",
-          ""
-        ],
-        [
-          "API key management",
-          "",
-          "",
-          "",
-          "",
-          ""
-        ],
-        [
-          "Data encryption in transit and at rest",
-          "",
-          "",
-          "",
-          "",
-          ""
-        ],
-        [
-          "Basic backup & restore",
-          "",
-          "",
-          "",
-          "",
-          ""
-        ],
-        [
-          "Cross-region backup",
-          "",
-          "",
-          "",
-          "",
-          ""
-        ],
-        [
-          "Continuous data protection",
-          "",
-          "",
-          "",
-          "",
-          "Book a Demo"
-        ],
-        [
-          "Point-in-time recovery (PITR)",
-          "",
-          "",
-          "",
-          "",
-          "Book a Demo"
-        ],
-        [
-          "Data masking/tokenization",
-          "",
-          "",
-          "",
-          "",
-          "Book a Demo"
-        ],
-        [
-          "Cluster IP allowlist",
-          "",
-          "",
-          "",
-          "",
-          ""
-        ],
-        [
-          "Private networking",
-          "",
-          "",
-          "",
-          "",
-          ""
         ],
         [
           "SOC 2 Type II and ISO/IEC 27001 compliant, GDPR ready",
@@ -477,19 +209,6 @@
           "",
           ""
         ],
-        [
-          "HIPAA ready",
-          "",
-          "",
-          "",
-          "",
-          ""
-        ]
-      ]
-    },
-    {
-      "caption": "",
-      "rows": [
         [
           "Observability"
         ],
@@ -502,66 +221,16 @@
           ""
         ],
         [
-          "Alerts",
-          "",
-          "",
-          "",
-          "",
-          ""
-        ],
-        [
-          "Alerting and monitoring integrations",
-          "",
-          "",
-          "",
-          "",
-          ""
-        ],
-        [
-          "Job Center",
-          "",
-          "",
-          "",
-          "",
-          ""
-        ]
-      ]
-    },
-    {
-      "caption": "",
-      "rows": [
-        [
           "Role-based Access Control"
         ],
         [
-          "Organization and project management",
-          "1 organization Up to 100 projects",
-          "1 organization Up to 100 projects",
-          "1 organization Up to 100 projects",
+          "",
+          "",
+          "",
+          "",
           "1 organization (Contact us for more organizations) Up to 100 projects",
           "1 organization (Contact us for more organizations) Up to 100 projects"
         ],
-        [
-          "Organization and project RBAC",
-          "",
-          "",
-          "",
-          "",
-          ""
-        ],
-        [
-          "Data plane RBAC",
-          "",
-          "",
-          "",
-          "",
-          ""
-        ]
-      ]
-    },
-    {
-      "caption": "",
-      "rows": [
         [
           "Integrations and Tools"
         ],
@@ -575,164 +244,14 @@
         ],
         [
           "User-friendly SDKs in multiple programming languages",
-          "Python, Java, Go, and Node.js SDKs",
-          "Python, Java, Go, and Node.js SDKs",
-          "Python, Java, Go, and Node.js SDKs",
-          "Python, Java, Go, and Node.js SDKs",
-          "Python, Java, Go, and Node.js SDKs"
-        ],
-        [
-          "VTS (Vector Transport Service)",
           "",
           "",
           "",
           "",
           ""
         ],
-        [
-          "VectorDBBench",
-          "",
-          "",
-          "",
-          "",
-          ""
-        ]
-      ]
-    },
-    {
-      "caption": "",
-      "rows": [
         [
           "Support"
-        ],
-        [
-          "On-call availability",
-          "",
-          "Business hours",
-          "Business hours",
-          "24/7/365",
-          "24/7/365"
-        ],
-        [
-          "First response SLAs"
-        ],
-        [
-          "Emergency",
-          "",
-          "",
-          "",
-          "",
-          "30 min on-call"
-        ],
-        [
-          "Urgent",
-          "",
-          "4 hours",
-          "4 hours",
-          "1 hour",
-          "1 hour"
-        ],
-        [
-          "High priority",
-          "",
-          "1 business day",
-          "1 business day",
-          "4 hours",
-          "4 hours"
-        ],
-        [
-          "Medium/Normal",
-          "",
-          "2 business days",
-          "2 business days",
-          "1 business day",
-          "1 business day"
-        ],
-        [
-          "Support Options"
-        ],
-        [
-          "Community",
-          "",
-          "",
-          "",
-          "",
-          ""
-        ],
-        [
-          "Support bot",
-          "",
-          "",
-          "",
-          "",
-          ""
-        ],
-        [
-          "Email/Ticket portal",
-          "",
-          "",
-          "",
-          "",
-          ""
-        ],
-        [
-          "Slack private channel",
-          "",
-          "",
-          "",
-          "",
-          ""
-        ],
-        [
-          "Zoom/Google Meet/Teams",
-          "",
-          "",
-          "",
-          "",
-          ""
-        ],
-        [
-          "Assigned support engineers",
-          "",
-          "",
-          "",
-          "",
-          ""
-        ],
-        [
-          "Architectural Guidance"
-        ],
-        [
-          "General",
-          "",
-          "",
-          "",
-          "",
-          ""
-        ],
-        [
-          "Use-case specific",
-          "",
-          "",
-          "",
-          "",
-          ""
-        ],
-        [
-          "Code reviews",
-          "",
-          "",
-          "",
-          "",
-          ""
-        ],
-        [
-          "Live consultations",
-          "",
-          "",
-          "",
-          "",
-          ""
         ]
       ]
     }

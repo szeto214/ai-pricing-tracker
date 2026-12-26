@@ -1,6 +1,6 @@
 Skip to main content
-DeepSeek V4.1 Flash has been updated to version V4.1-Flash-1214, with comprehensive enhancement of agent capabilities, focusing on long-horizon complex tasks.
-Click for details
+The Search API now supports image search: text-to-image and image-to-image search.
+Click to view the guide
 .
 On this page
 Copy Markdown
@@ -91,19 +91,23 @@ Rate Limit & Isolation
 .
 Search & Fetch API Pricing
 The
-Search and Fetch APIs
-are billed per use.
+Search
+and
+Fetch
+APIs are billed per use.
 Item
 Unit
 Price
-Search API (text)
+Search API (text and image search)
 Per 1,000 successful requests
 $0.75
 Fetch API
 Per 1,000 successful requests
 $0.75
 For the billing rules, see
-Search & Fetch
+Web Search
+and
+Web Fetch
 .
 Starting 12:00 on November 18, 2026 (Beijing Time, UTC+8), the server-side search and web fetch tool calls triggered when calling the model are no longer billed; the results they return are appended to the model context and billed as model token usage. Server-side search is triggered when you use the
 web tools

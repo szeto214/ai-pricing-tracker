@@ -6,9 +6,9 @@
   "url": "https://api-docs.deepseek.com/quick_start/pricing",
   "final_url": "https://api-docs.deepseek.com/quick_start/pricing/",
   "parser_version": 4,
-  "content_hash": "7fb93e862cbd94330c29d056d4b89ee1d70821783e9957255976e05054b26ba3",
-  "raw_hash": "6e125bc1b2492bb43c6b0457339500964e2023c845b162962ebf1f3cd6b201f3",
-  "text_bytes": 3531,
+  "content_hash": "8a33154b73bf8ef0fdd8c63d8536b24173e8da4b087a03519aff9942cca133a8",
+  "raw_hash": "8cdf5407047494abfb3405e1cad6a4f5675b836e171a11a1271bdc0335802d00",
+  "text_bytes": 3488,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -35,17 +35,6 @@
       "slot_prices": [
         0.15,
         0.66
-      ]
-    },
-    {
-      "name": "Search API (text)",
-      "price_raw": "$0.75",
-      "amount": 0.75,
-      "currency": "USD",
-      "period": null,
-      "features": [],
-      "slot_prices": [
-        0.75
       ]
     },
     {
@@ -249,7 +238,7 @@
           "Price"
         ],
         [
-          "Search API (text)",
+          "Search API (text and image search)",
           "Per 1,000 successful requests",
           "$0.75"
         ],

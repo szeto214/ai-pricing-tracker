@@ -6,9 +6,9 @@
   "url": "https://vast.ai/pricing",
   "final_url": "https://vast.ai/pricing",
   "parser_version": 4,
-  "content_hash": "0ed564ca2c7d21bc6369fbdce4181ddf1dad5c88c7ebf4e68aa6e90f7dc57e2e",
-  "raw_hash": "1cad1ec8300693dd1fd2128b041c8446a2a11301c2615f7505af7cef4cd74e38",
-  "text_bytes": 7642,
+  "content_hash": "6ef414ec4530f999ff3534a7bfc75828eef02435ed5619f31d84d83e3b964159",
+  "raw_hash": "dcbf8e2056e73b7658a32396abfeaab708af72d7e1b4fa72f76a619c4433e746",
+  "text_bytes": 7719,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -26,13 +26,13 @@
     },
     {
       "name": "H200 NVL",
-      "price_raw": "$1.61",
-      "amount": 1.61,
+      "price_raw": "$3.02",
+      "amount": 3.02,
       "currency": "USD",
       "period": "hour",
       "features": [],
       "slot_prices": [
-        1.61
+        3.02
       ]
     },
     {
@@ -48,13 +48,13 @@
     },
     {
       "name": "H200",
-      "price_raw": "$3.23",
-      "amount": 3.23,
+      "price_raw": "$3.28",
+      "amount": 3.28,
       "currency": "USD",
       "period": "hour",
       "features": [],
       "slot_prices": [
-        3.23
+        3.28
       ]
     },
     {
@@ -70,13 +70,13 @@
     },
     {
       "name": "H100 PCIE",
-      "price_raw": "$2.36",
-      "amount": 2.36,
+      "price_raw": "$1.90",
+      "amount": 1.9,
       "currency": "USD",
       "period": "hour",
       "features": [],
       "slot_prices": [
-        2.36
+        1.9
       ]
     },
     {
@@ -190,17 +190,6 @@
       ]
     },
     {
-      "name": "RTX 5080",
-      "price_raw": "$0.17",
-      "amount": 0.17,
-      "currency": "USD",
-      "period": "hour",
-      "features": [],
-      "slot_prices": [
-        0.17
-      ]
-    },
-    {
       "name": "RTX PRO 6000 Max-Q",
       "price_raw": "$0.66",
       "amount": 0.66,
@@ -213,13 +202,24 @@
     },
     {
       "name": "RTX PRO 6000 WS",
-      "price_raw": "$1.00",
-      "amount": 1.0,
+      "price_raw": "$0.73",
+      "amount": 0.73,
       "currency": "USD",
       "period": "hour",
       "features": [],
       "slot_prices": [
-        1.0
+        0.73
+      ]
+    },
+    {
+      "name": "RTX 5080",
+      "price_raw": "$0.17",
+      "amount": 0.17,
+      "currency": "USD",
+      "period": "hour",
+      "features": [],
+      "slot_prices": [
+        0.17
       ]
     },
     {

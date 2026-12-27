@@ -6,31 +6,39 @@
   "url": "https://render.com/pricing",
   "final_url": "https://render.com/pricing",
   "parser_version": 4,
-  "content_hash": "d0b35b2273a20c8c398abe835020a6edd3b158e01e27235e0b9aa90b9d6cc709",
-  "raw_hash": "264eb5f4b133490217667413d47926e504446c330f9b010a5e1a45a5463f7367",
-  "text_bytes": 16994,
-  "currency_hints": [
-    "USD"
-  ],
+  "content_hash": "de5f32bc50052151e093c719e67e35d473cb236ddd576bd7e572453ed9dd6c67",
+  "raw_hash": "867d4a6586c121efac938f201459955ae361b627d328d2f495256edd04161b68",
+  "text_bytes": 17010,
+  "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
   "plans": [
     {
       "name": "Hobby",
-      "price_raw": "$ 0",
+      "price_raw": "$0",
       "amount": 0.0,
       "currency": "USD",
       "period": "month",
       "features": [
-        "Connect your repo, and go",
         "Deploy up to 25 services",
         "5 GB of bandwidth included",
         "Single-service previews",
         "Global regions & CDN",
         "Custom domains",
         "Firewall & DDoS mitigation",
-        "Chat support",
-        "All Hobby features, plus:",
+        "Chat support"
+      ],
+      "slot_prices": [
+        0.0
+      ]
+    },
+    {
+      "name": "Pro",
+      "price_raw": "$25",
+      "amount": 25.0,
+      "currency": "USD",
+      "period": "month",
+      "features": [
         "Unlimited users & services",
         "25 GB bandwidth included",
         "Full-stack previews",
@@ -38,18 +46,48 @@
         "Isolated environments",
         "OIDC authentication",
         "AWS Private Links",
-        "Workspace audit logs",
-        "All Pro features, plus:",
+        "Workspace audit logs"
+      ],
+      "slot_prices": [
+        25.0
+      ]
+    },
+    {
+      "name": "Scale",
+      "price_raw": "$499",
+      "amount": 499.0,
+      "currency": "USD",
+      "period": "month",
+      "features": [
         "Multiple workspaces",
         "1 TB of bandwidth included",
         "Extended metrics retention",
         "Inbound IP rules",
         "HIPAA-compliant workspaces",
         "SAML SSO & SCIM",
-        "Advanced RBAC roles"
+        "Advanced RBAC roles",
+        "Organization audit logs"
       ],
       "slot_prices": [
-        0.0
+        499.0
+      ]
+    },
+    {
+      "name": "Services and workers",
+      "price_raw": "$0.25",
+      "amount": 0.25,
+      "currency": "USD",
+      "period": "month",
+      "features": [
+        "Private services",
+        "Web services with HTTP/2 and full TLS",
+        "Background workers",
+        "Node, Python, Go, Rust, Ruby, and Elixir",
+        "Custom Docker containers",
+        "SSDs for $0.25/GB per month"
+      ],
+      "slot_prices": [
+        0.25
       ]
     },
     {
@@ -71,33 +109,11 @@
       ]
     },
     {
-      "name": "Free",
-      "price_raw": "$0",
-      "amount": 0.0,
-      "currency": "USD",
-      "period": "month",
-      "features": [],
-      "slot_prices": [
-        0.0
-      ]
-    },
-    {
-      "name": "Less than 1 CPU",
-      "price_raw": "$7",
-      "amount": 7.0,
-      "currency": "USD",
-      "period": "month",
-      "features": [],
-      "slot_prices": [
-        7.0
-      ]
-    },
-    {
-      "name": "Fully managed PostgreSQL",
+      "name": "Postgres",
       "price_raw": "$0.30",
       "amount": 0.3,
       "currency": "USD",
-      "period": "GB",
+      "period": "month",
       "features": [
         "Fully managed PostgreSQL",
         "Logical exports for paid instances",
@@ -111,146 +127,168 @@
       ]
     },
     {
-      "name": "Less than 1 CPU",
-      "price_raw": "$6",
-      "amount": 6.0,
+      "name": "Fully managed PostgreSQL",
+      "price_raw": "$0.30",
+      "amount": 0.3,
       "currency": "USD",
       "period": "month",
-      "features": [],
+      "features": [
+        "Fully managed PostgreSQL",
+        "Logical exports for paid instances",
+        "Connect from anywhere",
+        "Expandable storage ($0.30/GB)",
+        "Connection pooling",
+        "Point-in-time-recovery (PITR)"
+      ],
       "slot_prices": [
-        6.0
+        0.3
       ]
     },
     {
-      "name": "Less than 1 CPU",
-      "price_raw": "$19",
-      "amount": 19.0,
+      "name": "Cron jobs",
+      "price_raw": "$1",
+      "amount": 1.0,
       "currency": "USD",
       "period": "month",
-      "features": [],
+      "features": [
+        "Run any command or script periodically",
+        "Failure notifications",
+        "Full support for cron expressions",
+        "Prorated by the second",
+        "Live cron job logs"
+      ],
       "slot_prices": [
-        19.0
+        1.0
       ]
     },
     {
-      "name": "1 CPU",
-      "price_raw": "$40",
-      "amount": 40.0,
+      "name": "Workflows",
+      "price_raw": "$0.25",
+      "amount": 0.25,
       "currency": "USD",
-      "period": "month",
-      "features": [],
+      "period": "hour",
+      "features": [
+        "Fully managed durable execution",
+        "Sub-second spin-up",
+        "Flex plan billed on active CPU and memory",
+        "Run state retention for $0.25/GB",
+        "Run up to 10,000 CPUs of parallel compute",
+        "Higher limits on request"
+      ],
       "slot_prices": [
-        40.0
+        0.25
       ]
     },
     {
-      "name": "1 CPU",
-      "price_raw": "$55",
-      "amount": 55.0,
+      "name": "Fully managed durable execution",
+      "price_raw": "$0.25",
+      "amount": 0.25,
       "currency": "USD",
-      "period": "month",
-      "features": [],
+      "period": "hour",
+      "features": [
+        "Fully managed durable execution",
+        "Sub-second spin-up",
+        "Flex plan billed on active CPU and memory",
+        "Run state retention for $0.25/GB",
+        "Run up to 10,000 CPUs of parallel compute",
+        "Higher limits on request"
+      ],
       "slot_prices": [
-        55.0
+        0.25
       ]
     },
     {
-      "name": "2 CPU",
-      "price_raw": "$75",
-      "amount": 75.0,
+      "name": "Sandboxes (beta)",
+      "price_raw": "$0.08",
+      "amount": 0.08,
       "currency": "USD",
       "period": "month",
-      "features": [],
+      "features": [
+        "Isolated VMs for agents",
+        "Automatic suspend when idle",
+        "Billing for active CPU time + provisioned memory",
+        "Snapshot storage for $0.08/GB per month",
+        "Run up to 100 sandboxes at once per group on Hobby, 5,000 on Pro, or 10,000 on Scale",
+        "Higher limits on request"
+      ],
       "slot_prices": [
-        75.0
+        0.08
       ]
     },
     {
-      "name": "2 CPU",
-      "price_raw": "$100",
-      "amount": 100.0,
+      "name": "Isolated VMs for agents",
+      "price_raw": "$0.08",
+      "amount": 0.08,
       "currency": "USD",
       "period": "month",
-      "features": [],
+      "features": [
+        "Isolated VMs for agents",
+        "Automatic suspend when idle",
+        "Billing for active CPU time + provisioned memory",
+        "Snapshot storage for $0.08/GB per month",
+        "Run up to 100 sandboxes at once per group on Hobby, 5,000 on Pro, or 10,000 on Scale",
+        "Higher limits on request"
+      ],
       "slot_prices": [
-        100.0
+        0.08
       ]
     },
     {
-      "name": "2 CPU",
-      "price_raw": "$160",
-      "amount": 160.0,
+      "name": "Static sites",
+      "price_raw": "Free",
+      "amount": 0.0,
+      "currency": null,
+      "period": null,
+      "features": [
+        "Lightning-fast CDN",
+        "Automatic continuous deploys from Git",
+        "Instant cache invalidation",
+        "Custom domains with fully managed TLS"
+      ],
+      "slot_prices": []
+    },
+    {
+      "name": "Persistent",
+      "price_raw": "$0.25",
+      "amount": 0.25,
       "currency": "USD",
       "period": "month",
       "features": [],
       "slot_prices": [
-        160.0
+        0.25
       ]
     },
     {
-      "name": "4 CPU",
-      "price_raw": "$200",
-      "amount": 200.0,
+      "name": "Expandable",
+      "price_raw": "$0.30",
+      "amount": 0.3,
       "currency": "USD",
-      "period": "month",
+      "period": "GB",
       "features": [],
       "slot_prices": [
-        200.0
+        0.3
       ]
     },
     {
-      "name": "4 CPU",
-      "price_raw": "$350",
-      "amount": 350.0,
+      "name": "Run state",
+      "price_raw": "$0.25",
+      "amount": 0.25,
       "currency": "USD",
-      "period": "month",
+      "period": "GB",
       "features": [],
       "slot_prices": [
-        350.0
+        0.25
       ]
     },
     {
-      "name": "8 CPU",
-      "price_raw": "$400",
-      "amount": 400.0,
+      "name": "Snapshot",
+      "price_raw": "$0.08",
+      "amount": 0.08,
       "currency": "USD",
       "period": "month",
       "features": [],
       "slot_prices": [
-        400.0
-      ]
-    },
-    {
-      "name": "8 CPU",
-      "price_raw": "$750",
-      "amount": 750.0,
-      "currency": "USD",
-      "period": "month",
-      "features": [],
-      "slot_prices": [
-        750.0
-      ]
-    },
-    {
-      "name": "16 CPU",
-      "price_raw": "$800",
-      "amount": 800.0,
-      "currency": "USD",
-      "period": "month",
-      "features": [],
-      "slot_prices": [
-        800.0
-      ]
-    },
-    {
-      "name": "16 CPU",
-      "price_raw": "$1,500",
-      "amount": 1500.0,
-      "currency": "USD",
-      "period": "month",
-      "features": [],
-      "slot_prices": [
-        1500.0
+        0.08
       ]
     }
   ],
@@ -260,94 +298,92 @@
       "caption": "",
       "rows": [
         [
+          "CPU",
+          "RAM",
+          "Instance ID",
+          "Price"
+        ],
+        [
           "Free ( limitations apply )",
-          "$0/month",
-          "512 MB RAM",
-          "free"
+          "512 MB",
+          "free",
+          "$0/month"
         ],
         [
           "Less than 1 CPU",
-          "$7/month",
-          "512 MB RAM",
-          "0.5c-512mb"
+          "512 MB",
+          "0.5c-512mb",
+          "$7/month"
         ],
         [
           "1 CPU",
-          "$25/month",
-          "2 GB RAM",
-          "1c-2g"
+          "2 GB",
+          "1c-2g",
+          "$25/month"
         ],
         [
           "2 CPU",
-          "$85/month",
-          "4 GB RAM",
-          "2c-4g"
+          "4 GB",
+          "2c-4g",
+          "$85/month"
         ],
         [
-          "2 CPU",
-          "$135/month",
-          "8 GB RAM",
-          "2c-8g"
+          "8 GB",
+          "2c-8g",
+          "$135/month"
         ],
         [
-          "2 CPU",
-          "$200/month",
-          "16 GB RAM",
-          "2c-16g"
-        ],
-        [
-          "4 CPU",
-          "$175/month",
-          "8 GB RAM",
-          "4c-8g"
+          "16 GB",
+          "2c-16g",
+          "$200/month"
         ],
         [
           "4 CPU",
-          "$225/month",
-          "16 GB RAM",
-          "4c-16g"
+          "8 GB",
+          "4c-8g",
+          "$175/month"
         ],
         [
-          "4 CPU",
-          "$350/month",
-          "32 GB RAM",
-          "4c-32g"
+          "16 GB",
+          "4c-16g",
+          "$225/month"
         ],
         [
-          "8 CPU",
-          "$300/month",
-          "16 GB RAM",
-          "8c-16g"
-        ],
-        [
-          "8 CPU",
-          "$450/month",
-          "32 GB RAM",
-          "8c-32g"
+          "32 GB",
+          "4c-32g",
+          "$350/month"
         ],
         [
           "8 CPU",
-          "$1,000/month",
-          "64 GB RAM",
-          "8c-64g"
+          "16 GB",
+          "8c-16g",
+          "$300/month"
+        ],
+        [
+          "32 GB",
+          "8c-32g",
+          "$450/month"
+        ],
+        [
+          "64 GB",
+          "8c-64g",
+          "$1,000/month"
         ],
         [
           "12 CPU",
-          "$450/month",
-          "24 GB RAM",
-          "12c-24g"
+          "24 GB",
+          "12c-24g",
+          "$450/month"
         ],
         [
-          "12 CPU",
-          "$800/month",
-          "48 GB RAM",
-          "12c-48g"
+          "48 GB",
+          "12c-48g",
+          "$800/month"
         ],
         [
-          "12 CPU",
-          "$1,500/month",
-          "96 GB RAM",
-          "12c-96g"
+          "96 GB",
+          "12c-96g",
+          "$1,500/month"
         ]
       ]
     },
@@ -355,172 +391,167 @@
       "caption": "",
       "rows": [
         [
+          "CPU",
+          "RAM",
+          "Connections",
+          "Instance ID",
+          "Price"
+        ],
+        [
           "Free ( limitations apply )",
-          "$0/month",
-          "256 MB RAM",
+          "256 MB",
           "100 connections",
-          "free"
+          "free",
+          "$0/month"
         ],
         [
           "Less than 1 CPU",
-          "$6/month",
-          "256 MB RAM",
+          "256 MB",
           "100 connections",
-          "0.1c-256mb"
+          "0.1c-256mb",
+          "$6/month"
         ],
         [
-          "Less than 1 CPU",
-          "$19/month",
-          "1 GB RAM",
+          "1 GB",
           "100 connections",
-          "0.5c-1g"
-        ],
-        [
-          "1 CPU",
-          "$40/month",
-          "2GB RAM",
-          "100 connections",
-          "1c-2g"
+          "0.5c-1g",
+          "$19/month"
         ],
         [
           "1 CPU",
-          "$55/month",
-          "4GB RAM",
+          "2GB",
           "100 connections",
-          "1c-4g"
+          "1c-2g",
+          "$40/month"
+        ],
+        [
+          "4GB",
+          "100 connections",
+          "1c-4g",
+          "$55/month"
         ],
         [
           "2 CPU",
-          "$75/month",
-          "4GB RAM",
+          "4GB",
           "100 connections",
-          "2c-4g"
+          "2c-4g",
+          "$75/month"
         ],
         [
-          "2 CPU",
-          "$100/month",
-          "8GB RAM",
+          "8GB",
           "200 connections",
-          "2c-8g"
+          "2c-8g",
+          "$100/month"
         ],
         [
-          "2 CPU",
-          "$160/month",
-          "16GB RAM",
+          "16GB",
           "400 connections",
-          "2c-16g"
+          "2c-16g",
+          "$160/month"
         ],
         [
           "4 CPU",
-          "$200/month",
-          "16GB RAM",
+          "16GB",
           "400 connections",
-          "4c-16g"
+          "4c-16g",
+          "$200/month"
         ],
         [
-          "4 CPU",
-          "$350/month",
-          "32GB RAM",
+          "32GB",
           "500 connections",
-          "4c-32g"
-        ],
-        [
-          "8 CPU",
-          "$400/month",
-          "32GB RAM",
-          "500 connections",
-          "8c-32g"
+          "4c-32g",
+          "$350/month"
         ],
         [
           "8 CPU",
-          "$750/month",
-          "64GB RAM",
+          "32GB",
           "500 connections",
-          "8c-64g"
+          "8c-32g",
+          "$400/month"
+        ],
+        [
+          "64GB",
+          "500 connections",
+          "8c-64g",
+          "$750/month"
         ],
         [
           "16 CPU",
-          "$800/month",
-          "64GB RAM",
+          "64GB",
           "500 connections",
-          "16c-64g"
+          "16c-64g",
+          "$800/month"
         ],
         [
-          "16 CPU",
-          "$1,500/month",
-          "128GB RAM",
+          "128GB",
           "500 connections",
-          "16c-128g"
-        ],
-        [
-          "32 CPU",
-          "$1,700/month",
-          "128GB RAM",
-          "500 connections",
-          "32c-128g"
+          "16c-128g",
+          "$1,500/month"
         ],
         [
           "32 CPU",
-          "$2,500/month",
-          "256GB RAM",
+          "128GB",
           "500 connections",
-          "32c-256g"
+          "32c-128g",
+          "$1,700/month"
+        ],
+        [
+          "256GB",
+          "500 connections",
+          "32c-256g",
+          "$2,500/month"
         ],
         [
           "48 CPU",
-          "$2,500/month",
-          "192GB RAM",
+          "192GB",
           "500 connections",
-          "48c-192g"
+          "48c-192g",
+          "$2,500/month"
         ],
         [
-          "48 CPU",
-          "$4,500/month",
-          "384GB RAM",
+          "384GB",
           "500 connections",
-          "48c-384g"
-        ],
-        [
-          "64 CPU",
-          "$3,000/month",
-          "256GB RAM",
-          "500 connections",
-          "64c-256g"
+          "48c-384g",
+          "$4,500/month"
         ],
         [
           "64 CPU",
-          "$6,000/month",
-          "512GB RAM",
+          "256GB",
           "500 connections",
-          "64c-512g"
+          "64c-256g",
+          "$3,000/month"
+        ],
+        [
+          "512GB",
+          "500 connections",
+          "64c-512g",
+          "$6,000/month"
         ],
         [
           "96 CPU",
-          "$4,600/month",
-          "384GB RAM",
+          "384GB",
           "500 connections",
-          "96c-384g"
+          "96c-384g",
+          "$4,600/month"
         ],
         [
-          "96 CPU",
-          "$9,000/month",
-          "768GB RAM",
+          "768GB",
           "500 connections",
-          "96-768g"
-        ],
-        [
-          "128 CPU",
-          "$6,200/month",
-          "512GB RAM",
-          "500 connections",
-          "128c-512g"
+          "96-768g",
+          "$9,000/month"
         ],
         [
           "128 CPU",
-          "$11,000/month",
-          "1024GB RAM",
+          "512GB",
           "500 connections",
-          "128c-1024g"
+          "128c-512g",
+          "$6,200/month"
+        ],
+        [
+          "1024GB",
+          "500 connections",
+          "128c-1024g",
+          "$11,000/month"
         ]
       ]
     },
@@ -528,76 +559,78 @@
       "caption": "",
       "rows": [
         [
+          "CPU",
+          "RAM",
+          "Storage",
+          "Connections",
+          "Instance ID",
+          "Price"
+        ],
+        [
           "Free ( limitations apply )",
-          "$0/month",
-          "25 MB RAM",
+          "25 MB",
           "--",
           "50 connections",
-          "free"
+          "free",
+          "$0/month"
         ],
         [
           "Standard CPU",
-          "$10/month",
-          "256 MB RAM",
+          "256 MB",
           "256 MB storage",
           "250 connections",
-          "256mb"
+          "256mb",
+          "$10/month"
         ],
         [
-          "Standard CPU",
-          "$20/month",
-          "1 GB RAM",
+          "1 GB",
           "2.5 GB storage",
           "1,000 connections",
-          "1g"
+          "1g",
+          "$20/month"
         ],
         [
-          "Standard CPU",
-          "$60/month",
-          "3 GB RAM",
+          "3 GB",
           "3 GB storage",
           "3,000 connections",
-          "3g"
+          "3g",
+          "$60/month"
         ],
         [
-          "Standard CPU",
-          "$100/month",
-          "5 GB RAM",
+          "5 GB",
           "5 GB storage",
           "5,000 connections",
-          "5g"
+          "5g",
+          "$100/month"
         ],
         [
-          "Standard CPU",
-          "$200/month",
-          "10 GB RAM",
+          "10 GB",
           "10 GB storage",
           "10,000 connections",
-          "10g"
+          "10g",
+          "$200/month"
         ],
         [
           "High CPU",
-          "$350/month",
-          "20 GB RAM",
+          "20 GB",
           "20 GB storage",
           "20,000 connections",
-          "20g"
+          "20g",
+          "$350/month"
         ],
         [
-          "High CPU",
-          "$600/month",
-          "40 GB RAM",
+          "40 GB",
           "40 GB storage",
           "40,000 connections",
-          "40g"
+          "40g",
+          "$600/month"
         ],
         [
-          "High CPU",
-          "$750/month",
-          "50 GB RAM",
+          "50 GB",
           "50 GB storage",
           "50,000 connections",
-          "50g"
+          "50g",
+          "$750/month"
         ]
       ]
     },
@@ -605,70 +638,70 @@
       "caption": "",
       "rows": [
         [
+          "CPU",
+          "RAM",
+          "Instance ID",
+          "Price"
+        ],
+        [
           "Less than 1 CPU",
-          "$0.00016/minute",
-          "512 MB RAM",
-          "0.5c-512mb"
+          "512 MB",
+          "0.5c-512mb",
+          "$0.00016/minute"
         ],
         [
           "1 CPU",
-          "$0.00058/minute",
-          "2 GB RAM",
-          "1c-2g"
+          "2 GB",
+          "1c-2g",
+          "$0.00058/minute"
         ],
         [
           "2 CPU",
-          "$0.00197/minute",
-          "4 GB RAM",
-          "2c-4g"
+          "4 GB",
+          "2c-4g",
+          "$0.00197/minute"
         ],
         [
-          "2 CPU",
-          "$0.00313/minute",
-          "8 GB RAM",
-          "2c-8g"
+          "8 GB",
+          "2c-8g",
+          "$0.00313/minute"
         ],
         [
-          "2 CPU",
-          "$0.00463/minute",
-          "16 GB RAM",
-          "2c-16g"
-        ],
-        [
-          "4 CPU",
-          "$0.00405/minute",
-          "8 GB RAM",
-          "4c-8g"
+          "16 GB",
+          "2c-16g",
+          "$0.00463/minute"
         ],
         [
           "4 CPU",
-          "$0.00521/minute",
-          "16 GB RAM",
-          "4c-16g"
+          "8 GB",
+          "4c-8g",
+          "$0.00405/minute"
         ],
         [
-          "4 CPU",
-          "$0.00810/minute",
-          "32 GB RAM",
-          "4c-32g"
+          "16 GB",
+          "4c-16g",
+          "$0.00521/minute"
         ],
         [
-          "8 CPU",
-          "$0.00694/minute",
-          "16 GB RAM",
-          "8c-16g"
-        ],
-        [
-          "8 CPU",
-          "$0.01042/minute",
-          "32 GB RAM",
-          "8c-32g"
+          "32 GB",
+          "4c-32g",
+          "$0.00810/minute"
         ],
         [
           "8 CPU",
-          "$0.02315/minute",
-          "64 GB RAM",
-          "8c-64g"
+          "16 GB",
+          "8c-16g",
+          "$0.00694/minute"
+        ],
+        [
+          "32 GB",
+          "8c-32g",
+          "$0.01042/minute"
+        ],
+        [
+          "64 GB",
+          "8c-64g",
+          "$0.02315/minute"
         ]
       ]
     },
@@ -676,45 +709,50 @@
       "caption": "",
       "rows": [
         [
+          "CPU",
+          "RAM",
+          "Memory price",
+          "CPU Price",
+          "Instance ID"
+        ],
+        [
           "Up to 1 CPU",
-          "$0.20 / active CPU hour",
-          "Up to 4GB RAM",
+          "Up to 4GB",
           "$0.05 / active GB hour",
+          "$0.20 / active CPU hour",
           "flex"
         ],
         [
           "2 CPU",
-          "$0.40/hour",
-          "4 GB RAM",
+          "4 GB",
           "Included in hourly price",
+          "$0.40/hour",
           "2c-4g"
         ],
         [
-          "2 CPU",
-          "$0.70/hour",
-          "8 GB RAM",
+          "8 GB",
           "Included in hourly price",
+          "$0.70/hour",
           "2c-8g"
         ],
         [
           "4 CPU",
-          "$1.00/hour",
-          "8 GB RAM",
+          "8 GB",
           "Included in hourly price",
+          "$1.00/hour",
           "4c-8g"
         ],
         [
-          "4 CPU",
-          "$1.50/hour",
-          "16 GB RAM",
+          "16 GB",
           "Included in hourly price",
+          "$1.50/hour",
           "4c-16g"
         ],
         [
           "8 CPU",
-          "$2.50/hour",
-          "32 GB RAM",
+          "32 GB",
           "Included in hourly price",
+          "$2.50/hour",
           "8c-32g"
         ]
       ]
@@ -723,53 +761,916 @@
       "caption": "",
       "rows": [
         [
+          "CPU",
+          "RAM",
+          "Memory price",
+          "CPU Price",
+          "Instance ID"
+        ],
+        [
           "1 CPU",
-          "$0.12 / active CPU hour",
-          "2 GB RAM",
+          "2 GB",
           "$0.038/hour for provisioned memory",
+          "$0.12 / active CPU hour",
           "1c-2g"
         ],
         [
           "2 CPU",
-          "$0.12 / active CPU hour",
-          "4 GB RAM",
+          "4 GB",
           "$0.076/hour for provisioned memory",
+          "$0.12 / active CPU hour",
           "2c-4g"
         ],
         [
           "4 CPU",
-          "$0.12 / active CPU hour",
-          "8 GB RAM",
+          "8 GB",
           "$0.152/hour for provisioned memory",
+          "$0.12 / active CPU hour",
           "4c-8g"
         ],
         [
           "8 CPU",
-          "$0.12 / active CPU hour",
-          "16 GB RAM",
+          "16 GB",
           "$0.304/hour for provisioned memory",
+          "$0.12 / active CPU hour",
           "8c-16g"
         ],
         [
           "16 CPU",
-          "$0.12 / active CPU hour",
-          "32 GB RAM",
+          "32 GB",
           "$0.608/hour for provisioned memory",
+          "$0.12 / active CPU hour",
           "16c-32g"
         ],
         [
           "32 CPU",
-          "$0.12 / active CPU hour",
-          "64 GB RAM",
+          "64 GB",
           "$1.216/hour for provisioned memory",
+          "$0.12 / active CPU hour",
           "32c-64g"
         ],
         [
-          "32 CPU",
-          "$0.12 / active CPU hour",
-          "128 GB RAM",
+          "128 GB",
           "$2.432/hour for provisioned memory",
+          "$0.12 / active CPU hour",
           "32c-128g"
+        ]
+      ]
+    },
+    {
+      "caption": "",
+      "rows": [
+        [
+          "Feature",
+          "Hobby",
+          "Pro",
+          "Scale",
+          "Enterprise"
+        ],
+        [
+          "Render Services & Storage"
+        ],
+        [
+          "Compute",
+          "Render services run on compute. See compute pricing for details."
+        ],
+        [
+          "Maximum services",
+          "25",
+          "Unlimited",
+          "Unlimited",
+          "Unlimited"
+        ],
+        [
+          "Static Sites",
+          "Included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Standard services",
+          "Included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Web services",
+          "Included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Private services",
+          "Included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Background workers",
+          "Included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Persistent disks",
+          "$0.25 per GB per month",
+          "$0.25 per GB per month",
+          "$0.25 per GB per month",
+          "$0.25 per GB per month"
+        ],
+        [
+          "Postgres databases",
+          "Included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Expandable storage",
+          "$0.30 per GB",
+          "$0.30 per GB",
+          "$0.30 per GB",
+          "$0.30 per GB"
+        ],
+        [
+          "Point-in-time recovery window",
+          "3 days",
+          "7 days",
+          "7 days",
+          "7 days"
+        ],
+        [
+          "Read-only replicas",
+          "Included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "High availability",
+          "Included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Key-value (Redis-compatible)",
+          "Included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Cron jobs",
+          "Included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Workflows",
+          "Included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Parallel compute",
+          "10,000 CPU 40,000 GB RAM",
+          "10,000 CPU 40,000 GB RAM",
+          "10,000 CPU 40,000 GB RAM",
+          "Custom"
+        ],
+        [
+          "New compute per minute",
+          "16 CPU 64 GB RAM",
+          "32 CPU 128 GB RAM",
+          "32 CPU 128 GB RAM",
+          "Custom"
+        ],
+        [
+          "Run state retention",
+          "$0.25 per GB",
+          "$0.25 per GB",
+          "$0.25 per GB",
+          "$0.25 per GB"
+        ],
+        [
+          "Sandboxes",
+          "Included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Default concurrent sandboxes per group",
+          "100",
+          "5,000 Some new workspaces start at 1,000",
+          "10,000 Some new workspaces start at 1,000",
+          "Custom"
+        ],
+        [
+          "Maximum session length",
+          "No limit",
+          "No limit",
+          "No limit",
+          "No limit"
+        ],
+        [
+          "Snapshot storage",
+          "$0.08 per GB per month",
+          "$0.08 per GB per month",
+          "$0.08 per GB per month",
+          "$0.08 per GB per month"
+        ],
+        [
+          "Service scaling",
+          "Included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Vertical scaling",
+          "Included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Horizontal autoscaling",
+          "Not included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Networking"
+        ],
+        [
+          "Automatic private networking",
+          "Included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Bandwidth",
+          "5 GB included per month then $0.15 per GB",
+          "25 GB included per month then $0.15 per GB",
+          "1 TB included per month then $0.15 per GB",
+          "Custom"
+        ],
+        [
+          "Global regions",
+          "Included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Zero-config CDN",
+          "Included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Edge caching for web services",
+          "Included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Custom domains",
+          "2 included then $0.25/domain/month",
+          "15 included then $0.25/domain/month",
+          "25 included then $0.25/domain/month",
+          "Custom"
+        ],
+        [
+          "Automatic TLS",
+          "Included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Wildcard domains",
+          "Included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "WebSockets",
+          "Included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Service discovery",
+          "Included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Dedicated IPs",
+          "Not included",
+          "$100 per month for each IP set",
+          "$100 per month for each IP set",
+          "Custom"
+        ],
+        [
+          "AWS private links",
+          "Not included",
+          "$30 per month Includes up to 3 links",
+          "$30 per month Includes up to 3 links",
+          "Custom"
+        ],
+        [
+          "Private link outbound bandwidth",
+          "Not included",
+          "$0.03 per GB",
+          "$0.03 per GB",
+          "Custom"
+        ],
+        [
+          "Protection"
+        ],
+        [
+          "Automatic DDoS mitigation",
+          "Included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Firewall",
+          "Included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "HTTPS only",
+          "Included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Inbound IP rules",
+          "Datastores only Postgres and Key Value",
+          "Datastores only Postgres and Key Value",
+          "Included",
+          "Included"
+        ],
+        [
+          "Network-isolated environments",
+          "Not included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Build & Deploy"
+        ],
+        [
+          "Automatic builds",
+          "Included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Standard build pipeline",
+          "500 mins per month then $5 per 1K mins",
+          "1K mins per month then $5 per 1K mins",
+          "5K mins per workspace per mo. then $5 per 1K mins",
+          "Custom"
+        ],
+        [
+          "Performance build pipeline",
+          "Not included",
+          "$25 per 1000 mins",
+          "$25 per 1000 mins",
+          "Custom"
+        ],
+        [
+          "Native runtimes",
+          "Included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Docker builds",
+          "Included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Environment variables & secret files",
+          "Included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Monorepo support",
+          "Included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Previews",
+          "Included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Single-service previews",
+          "Included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Full-stack preview environments",
+          "Not included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Deploy orchestration",
+          "Included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Auto-deploys",
+          "Included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Zero-downtime deploys",
+          "Included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Deploy hooks",
+          "Included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Pre-deploy command",
+          "Included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Instant rollbacks",
+          "5 builds retained",
+          "15 builds retained",
+          "30 builds retained",
+          "30 builds retained"
+        ],
+        [
+          "Projects",
+          "Unlimited",
+          "Unlimited",
+          "Unlimited",
+          "Unlimited"
+        ],
+        [
+          "Environments",
+          "2 per project",
+          "Unlimited",
+          "Unlimited",
+          "Unlimited"
+        ],
+        [
+          "Protected environments",
+          "Included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Infrastructure as code",
+          "Included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Monitoring"
+        ],
+        [
+          "SSH access",
+          "Included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Health checks",
+          "Included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Service metrics",
+          "Included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Notifications",
+          "Included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Log retention",
+          "7 days",
+          "14 days",
+          "30 days",
+          "30 days"
+        ],
+        [
+          "Log streams",
+          "Included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "HTTP request logs",
+          "Not included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "OpenTelemetry metrics stream",
+          "Not included",
+          "Included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Platform Access & Security"
+        ],
+        [
+          "Team seats",
+          "1",
+          "Unlimited",
+          "Unlimited",
+          "Unlimited"
+        ]
+      ]
+    },
+    {
+      "caption": "",
+      "rows": [
+        [
+          "Render Services & Storage"
+        ],
+        [
+          "Compute",
+          "Render services run on compute. See compute pricing for details."
+        ],
+        [
+          "Maximum services",
+          "25"
+        ],
+        [
+          "Static Sites",
+          "Included"
+        ],
+        [
+          "Standard services",
+          "Included"
+        ],
+        [
+          "Web services",
+          "Included"
+        ],
+        [
+          "Private services",
+          "Included"
+        ],
+        [
+          "Background workers",
+          "Included"
+        ],
+        [
+          "Persistent disks",
+          "$0.25 per GB per month"
+        ],
+        [
+          "Postgres databases",
+          "Included"
+        ],
+        [
+          "Expandable storage",
+          "$0.30 per GB"
+        ],
+        [
+          "Point-in-time recovery window",
+          "3 days"
+        ],
+        [
+          "Read-only replicas",
+          "Included"
+        ],
+        [
+          "High availability",
+          "Included"
+        ],
+        [
+          "Key-value (Redis-compatible)",
+          "Included"
+        ],
+        [
+          "Cron jobs",
+          "Included"
+        ],
+        [
+          "Workflows",
+          "Included"
+        ],
+        [
+          "Parallel compute",
+          "10,000 CPU 40,000 GB RAM"
+        ],
+        [
+          "New compute per minute",
+          "16 CPU 64 GB RAM"
+        ],
+        [
+          "Run state retention",
+          "$0.25 per GB"
+        ],
+        [
+          "Sandboxes",
+          "Included"
+        ],
+        [
+          "Default concurrent sandboxes per group",
+          "100"
+        ],
+        [
+          "Maximum session length",
+          "No limit"
+        ],
+        [
+          "Snapshot storage",
+          "$0.08 per GB per month"
+        ],
+        [
+          "Service scaling",
+          "Included"
+        ],
+        [
+          "Vertical scaling",
+          "Included"
+        ],
+        [
+          "Horizontal autoscaling",
+          "Not included"
+        ],
+        [
+          "Networking"
+        ],
+        [
+          "Automatic private networking",
+          "Included"
+        ],
+        [
+          "Bandwidth",
+          "5 GB included per month then $0.15 per GB"
+        ],
+        [
+          "Global regions",
+          "Included"
+        ],
+        [
+          "Zero-config CDN",
+          "Included"
+        ],
+        [
+          "Edge caching for web services",
+          "Included"
+        ],
+        [
+          "Custom domains",
+          "2 included then $0.25/domain/month"
+        ],
+        [
+          "Automatic TLS",
+          "Included"
+        ],
+        [
+          "Wildcard domains",
+          "Included"
+        ],
+        [
+          "WebSockets",
+          "Included"
+        ],
+        [
+          "Service discovery",
+          "Included"
+        ],
+        [
+          "Dedicated IPs",
+          "Not included"
+        ],
+        [
+          "AWS private links",
+          "Not included"
+        ],
+        [
+          "Private link outbound bandwidth",
+          "Not included"
+        ],
+        [
+          "Protection"
+        ],
+        [
+          "Automatic DDoS mitigation",
+          "Included"
+        ],
+        [
+          "Firewall",
+          "Included"
+        ],
+        [
+          "HTTPS only",
+          "Included"
+        ],
+        [
+          "Inbound IP rules",
+          "Datastores only Postgres and Key Value"
+        ],
+        [
+          "Network-isolated environments",
+          "Not included"
+        ],
+        [
+          "Build & Deploy"
+        ],
+        [
+          "Automatic builds",
+          "Included"
+        ],
+        [
+          "Standard build pipeline",
+          "500 mins per month then $5 per 1K mins"
+        ],
+        [
+          "Performance build pipeline",
+          "Not included"
+        ],
+        [
+          "Native runtimes",
+          "Included"
+        ],
+        [
+          "Docker builds",
+          "Included"
+        ],
+        [
+          "Environment variables & secret files",
+          "Included"
+        ],
+        [
+          "Monorepo support",
+          "Included"
+        ],
+        [
+          "Previews",
+          "Included"
+        ],
+        [
+          "Single-service previews",
+          "Included"
+        ],
+        [
+          "Full-stack preview environments",
+          "Not included"
+        ],
+        [
+          "Deploy orchestration",
+          "Included"
+        ],
+        [
+          "Auto-deploys",
+          "Included"
+        ],
+        [
+          "Zero-downtime deploys",
+          "Included"
+        ],
+        [
+          "Deploy hooks",
+          "Included"
+        ],
+        [
+          "Pre-deploy command",
+          "Included"
+        ],
+        [
+          "Instant rollbacks",
+          "5 builds retained"
+        ],
+        [
+          "Projects",
+          "Unlimited"
+        ],
+        [
+          "Environments",
+          "2 per project"
+        ],
+        [
+          "Protected environments",
+          "Included"
+        ],
+        [
+          "Infrastructure as code",
+          "Included"
+        ],
+        [
+          "Monitoring"
+        ],
+        [
+          "SSH access",
+          "Included"
+        ],
+        [
+          "Health checks",
+          "Included"
+        ],
+        [
+          "Service metrics",
+          "Included"
+        ],
+        [
+          "Notifications",
+          "Included"
+        ],
+        [
+          "Log retention",
+          "7 days"
+        ],
+        [
+          "Log streams",
+          "Included"
+        ],
+        [
+          "HTTP request logs",
+          "Not included"
+        ],
+        [
+          "OpenTelemetry metrics stream",
+          "Not included"
+        ],
+        [
+          "Platform Access & Security"
+        ],
+        [
+          "Team seats",
+          "1"
+        ],
+        [
+          "Workspaces",
+          "1"
         ]
       ]
     }

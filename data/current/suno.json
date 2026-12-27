@@ -6,20 +6,18 @@
   "url": "https://suno.com/pricing",
   "final_url": "https://suno.com/pricing",
   "parser_version": 4,
-  "content_hash": "4148a43b5dcda637f50d65a63e11f500e6d01ad238a7f095ff5886935daaef17",
-  "raw_hash": "433e5c0bc9876d3ea9dc818ec64a716bf84bef03ba46296571380af12f4ef266",
-  "text_bytes": 6586,
-  "currency_hints": [
-    "£"
-  ],
+  "content_hash": "db934e957cfd3887fa7ff96c53bfe0961c722f1d591729c1663f14a9889997b5",
+  "raw_hash": "6917e3b049aea1451ba7b66c82a6d76d1f772f6720c67adc482bdbb0ff909ac9",
+  "text_bytes": 6581,
+  "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
   "plans": [
     {
       "name": "Free",
-      "price_raw": "£0",
+      "price_raw": "$0",
       "amount": 0.0,
-      "currency": "GBP",
+      "currency": "USD",
       "period": "month",
       "features": [
         "Included Access to our free models",
@@ -38,9 +36,9 @@
     },
     {
       "name": "Pro",
-      "price_raw": "£8",
-      "amount": 8.0,
-      "currency": "GBP",
+      "price_raw": "$10",
+      "amount": 10.0,
+      "currency": "USD",
       "period": "month",
       "features": [
         "Included Access to our best models",
@@ -56,15 +54,15 @@
         "Included Create custom models"
       ],
       "slot_prices": [
-        8.0,
-        6.0
+        10.0,
+        8.0
       ]
     },
     {
       "name": "Premier",
-      "price_raw": "£22",
-      "amount": 22.0,
-      "currency": "GBP",
+      "price_raw": "$30",
+      "amount": 30.0,
+      "currency": "USD",
       "period": "month",
       "features": [
         "Included Access to Suno Studio - now with MIDI, effects, automation, and design-your-own-plugins",
@@ -83,15 +81,15 @@
         "Included Create custom models"
       ],
       "slot_prices": [
-        22.0,
-        18.0
+        30.0,
+        24.0
       ]
     },
     {
       "name": "Platinum",
-      "price_raw": "£90",
-      "amount": 90.0,
-      "currency": "GBP",
+      "price_raw": "$120",
+      "amount": 120.0,
+      "currency": "USD",
       "period": "month",
       "features": [
         "Included Access to Suno Studio - now with MIDI, effects, automation, and design-your-own-plugins",
@@ -111,8 +109,8 @@
         "Included Create custom models"
       ],
       "slot_prices": [
-        90.0,
-        75.0
+        120.0,
+        100.0
       ]
     }
   ],

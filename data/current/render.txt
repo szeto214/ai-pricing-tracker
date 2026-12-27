@@ -2,32 +2,16 @@ To set up Render with an AI agent, fetch https://render.com/agents.md.
 Happy holidays! New customers get $15 in Render credits.
 Claim now
 Predictable pricing that scales with you.
+One flat price for your workspace.
+Compute
+is billed per service, by the second.
 Workspace Plans
 Hobby
-Pro
-Scale
-Enterprise
 For individuals building personal projects and prototypes.
-$
-0
-/mo
-+ compute
-For teams deploying production-grade apps and agents.
-$
-25
-/mo
-+ compute
-For teams that need advanced governance and compliance.
-$
-499
-/mo
-+ compute
-For teams that need dedicated support and uptime SLAs.
-Custom pricing
+$0
+/mo +
+compute
 Deploy for free
-Start with Pro
-Start with Scale
-Get in touch
 Connect your repo, and go
 Deploy up to 25 services
 5 GB of bandwidth included
@@ -36,6 +20,12 @@ Global regions & CDN
 Custom domains
 Firewall & DDoS mitigation
 Chat support
+Pro
+For teams deploying production-grade apps and agents.
+$25
+/mo +
+compute
+Start with Pro
 All Hobby features, plus:
 Unlimited users & services
 25 GB bandwidth included
@@ -45,6 +35,12 @@ Isolated environments
 OIDC authentication
 AWS Private Links
 Workspace audit logs
+Scale
+For teams that need advanced governance and compliance.
+$499
+/mo +
+compute
+Start with Scale
 All Pro features, plus:
 Multiple workspaces
 1 TB of bandwidth included
@@ -54,6 +50,11 @@ HIPAA-compliant workspaces
 SAML SSO & SCIM
 Advanced RBAC roles
 Organization audit logs
+Enterprise
+For teams that need dedicated support and uptime SLAs.
+Custom
+pricing
+Get in touch
 All Scale features, plus:
 Contractual uptime SLAs
 Dedicated technical account team
@@ -63,42 +64,14 @@ Are you a VC-funded startup? Get up to $100K in credits with
 Render for Startups ↗
 Looking to migrate? We can help and you can get up to $10K in credits.
 Sign up now ↗
-Hobby
-For individuals building personal projects and prototypes.
-$
-0
-/mo
-+ compute
-Deploy for free
-Pro
-For teams deploying production-grade apps and agents.
-$
-25
-/mo
-+ compute
-Start with Pro
-Scale
-For teams that need advanced governance and compliance.
-$
-499
-/mo
-+ compute
-Start with Scale
-Enterprise
-For teams that need dedicated support and uptime SLAs.
-Custom pricing
-Get in touch
-Plan Details and Features Prompt
-Compare all workspace features
 Compute
 Compute
-Deploy for free, scale compute as you need.
-Services & Workers
-Scale up to
-12
-CPU and
-96
-GB of RAM
+Deploy for free, then scale compute as you need it.
+Compute plans
+Starting at
+Services and workers
+Scale up to 12 CPU and 96 GB of RAM
+Start for free
 Private services
 Web services with HTTP/2 and full TLS
 Background workers
@@ -106,340 +79,309 @@ Node, Python, Go, Rust, Ruby, and Elixir
 Custom Docker containers
 SSDs
 for $0.25/GB per month
+CPU
+RAM
+Instance ID
+Price
 Free
 (
 limitations apply
 )
-$0/month
-512 MB RAM
+512 MB
 free
+$0/month
 Less than 1 CPU
-$7/month
-512 MB RAM
+512 MB
 0.5c-512mb
+$7/month
 1 CPU
-$25/month
-2 GB RAM
+2 GB
 1c-2g
+$25/month
 2 CPU
-$85/month
-4 GB RAM
+4 GB
 2c-4g
-2 CPU
-$135/month
-8 GB RAM
+$85/month
+8 GB
 2c-8g
-2 CPU
-$200/month
-16 GB RAM
+$135/month
+16 GB
 2c-16g
+$200/month
 4 CPU
-$175/month
-8 GB RAM
+8 GB
 4c-8g
-4 CPU
-$225/month
-16 GB RAM
+$175/month
+16 GB
 4c-16g
-4 CPU
-$350/month
-32 GB RAM
+$225/month
+32 GB
 4c-32g
+$350/month
 8 CPU
-$300/month
-16 GB RAM
+16 GB
 8c-16g
-8 CPU
-$450/month
-32 GB RAM
+$300/month
+32 GB
 8c-32g
-8 CPU
-$1,000/month
-64 GB RAM
-8c-64g
-12 CPU
 $450/month
-24 GB RAM
+64 GB
+8c-64g
+$1,000/month
+12 CPU
+24 GB
 12c-24g
-12 CPU
-$800/month
-48 GB RAM
+$450/month
+48 GB
 12c-48g
-12 CPU
-$1,500/month
-96 GB RAM
+$800/month
+96 GB
 12c-96g
-Expand
-compute table
+$1,500/month
 Postgres
-Scale up to
-128
-CPU and
-1024
-GB of RAM
+Scale up to 128 CPU and 1024 GB of RAM
+Start for free
 Fully managed PostgreSQL
 Logical exports for paid instances
 Connect from anywhere
 Expandable storage ($0.30/GB)
 Connection pooling
 Point-in-time-recovery (PITR)
+CPU
+RAM
+Connections
+Instance ID
+Price
 Free
 (
 limitations apply
 )
-$0/month
-256 MB RAM
+256 MB
 100 connections
 free
+$0/month
 Less than 1 CPU
-$6/month
-256 MB RAM
+256 MB
 100 connections
 0.1c-256mb
-Less than 1 CPU
-$19/month
-1 GB RAM
+$6/month
+1 GB
 100 connections
 0.5c-1g
+$19/month
 1 CPU
-$40/month
-2GB RAM
+2GB
 100 connections
 1c-2g
-1 CPU
-$55/month
-4GB RAM
+$40/month
+4GB
 100 connections
 1c-4g
+$55/month
 2 CPU
-$75/month
-4GB RAM
+4GB
 100 connections
 2c-4g
-2 CPU
-$100/month
-8GB RAM
+$75/month
+8GB
 200 connections
 2c-8g
-2 CPU
-$160/month
-16GB RAM
+$100/month
+16GB
 400 connections
 2c-16g
+$160/month
 4 CPU
-$200/month
-16GB RAM
+16GB
 400 connections
 4c-16g
-4 CPU
-$350/month
-32GB RAM
+$200/month
+32GB
 500 connections
 4c-32g
+$350/month
 8 CPU
-$400/month
-32GB RAM
+32GB
 500 connections
 8c-32g
-8 CPU
-$750/month
-64GB RAM
+$400/month
+64GB
 500 connections
 8c-64g
+$750/month
 16 CPU
-$800/month
-64GB RAM
+64GB
 500 connections
 16c-64g
-16 CPU
-$1,500/month
-128GB RAM
+$800/month
+128GB
 500 connections
 16c-128g
+$1,500/month
 32 CPU
-$1,700/month
-128GB RAM
+128GB
 500 connections
 32c-128g
-32 CPU
-$2,500/month
-256GB RAM
+$1,700/month
+256GB
 500 connections
 32c-256g
-48 CPU
 $2,500/month
-192GB RAM
+48 CPU
+192GB
 500 connections
 48c-192g
-48 CPU
-$4,500/month
-384GB RAM
+$2,500/month
+384GB
 500 connections
 48c-384g
+$4,500/month
 64 CPU
-$3,000/month
-256GB RAM
+256GB
 500 connections
 64c-256g
-64 CPU
-$6,000/month
-512GB RAM
+$3,000/month
+512GB
 500 connections
 64c-512g
+$6,000/month
 96 CPU
-$4,600/month
-384GB RAM
+384GB
 500 connections
 96c-384g
-96 CPU
-$9,000/month
-768GB RAM
+$4,600/month
+768GB
 500 connections
 96-768g
+$9,000/month
 128 CPU
-$6,200/month
-512GB RAM
+512GB
 500 connections
 128c-512g
-128 CPU
-$11,000/month
-1024GB RAM
+$6,200/month
+1024GB
 500 connections
 128c-1024g
-Expand
-compute table
+$11,000/month
 Key Value
-Scale up to
-50
-GB of RAM
+Scale up to 50 GB of RAM
+Start for free
 Fully managed Redis-compatible storage
 Connect from anywhere
 Disk-backed persistence on paid plans
 Maximize availability by queueing jobs
 Reduce primary DB's load
 Cache pages, results, fragments
+CPU
+RAM
+Storage
+Connections
+Instance ID
+Price
 Free
 (
 limitations apply
 )
-$0/month
-25 MB RAM
+25 MB
 --
 50 connections
 free
+$0/month
 Standard CPU
-$10/month
-256 MB RAM
+256 MB
 256 MB storage
 250 connections
 256mb
-Standard CPU
-$20/month
-1 GB RAM
+$10/month
+1 GB
 2.5 GB storage
 1,000 connections
 1g
-Standard CPU
-$60/month
-3 GB RAM
+$20/month
+3 GB
 3 GB storage
 3,000 connections
 3g
-Standard CPU
-$100/month
-5 GB RAM
+$60/month
+5 GB
 5 GB storage
 5,000 connections
 5g
-Standard CPU
-$200/month
-10 GB RAM
+$100/month
+10 GB
 10 GB storage
 10,000 connections
 10g
+$200/month
 High CPU
-$350/month
-20 GB RAM
+20 GB
 20 GB storage
 20,000 connections
 20g
-High CPU
-$600/month
-40 GB RAM
+$350/month
+40 GB
 40 GB storage
 40,000 connections
 40g
-High CPU
-$750/month
-50 GB RAM
+$600/month
+50 GB
 50 GB storage
 50,000 connections
 50g
-Expand
-compute table
-Cron Jobs
-Scale up to
-8
-CPU and
-64
-GB of RAM
+$750/month
+Cron jobs
+Scale up to 8 CPU and 64 GB of RAM
+$1 / month
 Run any command or script periodically
 Failure notifications
 Full support for cron expressions
 Prorated by the second
 Live cron job logs
+CPU
+RAM
+Instance ID
+Price
 Less than 1 CPU
-$0.00016/minute
-512 MB RAM
+512 MB
 0.5c-512mb
+$0.00016/minute
 1 CPU
-$0.00058/minute
-2 GB RAM
+2 GB
 1c-2g
+$0.00058/minute
 2 CPU
-$0.00197/minute
-4 GB RAM
+4 GB
 2c-4g
-2 CPU
-$0.00313/minute
-8 GB RAM
+$0.00197/minute
+8 GB
 2c-8g
-2 CPU
-$0.00463/minute
-16 GB RAM
+$0.00313/minute
+16 GB
 2c-16g
+$0.00463/minute
 4 CPU
-$0.00405/minute
-8 GB RAM
+8 GB
 4c-8g
-4 CPU
-$0.00521/minute
-16 GB RAM
+$0.00405/minute
+16 GB
 4c-16g
-4 CPU
-$0.00810/minute
-32 GB RAM
+$0.00521/minute
+32 GB
 4c-32g
+$0.00810/minute
 8 CPU
-$0.00694/minute
-16 GB RAM
+16 GB
 8c-16g
-8 CPU
-$0.01042/minute
-32 GB RAM
+$0.00694/minute
+32 GB
 8c-32g
-8 CPU
-$0.02315/minute
-64 GB RAM
+$0.01042/minute
+64 GB
 8c-64g
-Expand
-compute table
+$0.02315/minute
 Workflows
-Up to
-8
-CPU and
-32
-GB of RAM per run
+Up to 8 CPU and 32 GB of RAM per run
+Billed on usage
 Fully managed durable execution
 Sub-second spin-up
 Flex plan billed on active CPU and memory
@@ -448,140 +390,205 @@ for $0.25/GB
 Run up to 10,000 CPUs of parallel compute
 Higher limits
 on request
+CPU
+RAM
+Memory price
+CPU Price
+Instance ID
 Up to 1 CPU
-$0.20 / active CPU hour
-Up to 4GB RAM
+Up to 4GB
 $0.05 / active GB hour
+$0.20 / active CPU hour
 flex
 2 CPU
+4 GB
+Included in hourly price
 $0.40/hour
-4 GB RAM
-Included in hourly price
 2c-4g
-2 CPU
-$0.70/hour
-8 GB RAM
+8 GB
 Included in hourly price
+$0.70/hour
 2c-8g
 4 CPU
+8 GB
+Included in hourly price
 $1.00/hour
-8 GB RAM
-Included in hourly price
 4c-8g
-4 CPU
-$1.50/hour
-16 GB RAM
+16 GB
 Included in hourly price
+$1.50/hour
 4c-16g
 8 CPU
-$2.50/hour
-32 GB RAM
+32 GB
 Included in hourly price
+$2.50/hour
 8c-32g
-Expand
-compute table
-Sandboxes
-Beta
-Up to
-32
-CPUs and
-128
-GB of RAM per sandbox
+Sandboxes (beta)
+Up to 32 CPUs and 128 GB of RAM per sandbox
+Billed on usage
 Isolated VMs for agents
 Automatic suspend when idle
-Pay for active CPU and provisioned RAM
+Billing for active CPU time + provisioned memory
 Snapshot storage
 for $0.08/GB per month
+Run up to 100 sandboxes at once per group on Hobby, 5,000 on Pro, or 10,000 on Scale
 Higher limits
 on request
-Run up to 100 sandboxes at once per group on Hobby, 5,000 on Pro, or 10,000 on Scale
+CPU
+RAM
+Memory price
+CPU Price
+Instance ID
 1 CPU
-$0.12 / active CPU hour
-2 GB RAM
+2 GB
 $0.038/hour for provisioned memory
+$0.12 / active CPU hour
 1c-2g
 2 CPU
-$0.12 / active CPU hour
-4 GB RAM
+4 GB
 $0.076/hour for provisioned memory
+$0.12 / active CPU hour
 2c-4g
 4 CPU
-$0.12 / active CPU hour
-8 GB RAM
+8 GB
 $0.152/hour for provisioned memory
+$0.12 / active CPU hour
 4c-8g
 8 CPU
-$0.12 / active CPU hour
-16 GB RAM
+16 GB
 $0.304/hour for provisioned memory
+$0.12 / active CPU hour
 8c-16g
 16 CPU
-$0.12 / active CPU hour
-32 GB RAM
+32 GB
 $0.608/hour for provisioned memory
+$0.12 / active CPU hour
 16c-32g
 32 CPU
-$0.12 / active CPU hour
-64 GB RAM
+64 GB
 $1.216/hour for provisioned memory
-32c-64g
-32 CPU
 $0.12 / active CPU hour
-128 GB RAM
+32c-64g
+128 GB
 $2.432/hour for provisioned memory
+$0.12 / active CPU hour
 32c-128g
-Expand
-compute table
-Static Sites
+Static sites
 Always free to deploy
+Free
 Lightning-fast CDN
 Automatic continuous deploys from Git
 Instant cache invalidation
 Custom domains with fully managed TLS
+Every compute plan is billed per service and prorated to the second. Static sites are always free.
 Features
 Workspace features
-Compare features across workspace plans.
+94
+94
+of
+94
+features
+Feature
 Hobby
 Pro
 Scale
 Enterprise
 Render Services & Storage
 Compute
-Render services run on compute.
-See compute pricing for details
-.
-Maximum services
+Render services run on compute. See
+compute pricing
+for details.
+Maximum
+services
 25
 Unlimited
 Unlimited
 Unlimited
-Static Sites
-Standard services
-Web services
-Private services
-Background workers
-Persistent disks
+Static
+Sites
+Included
+Included
+Included
+Included
+Standard
+services
+Included
+Included
+Included
+Included
+Web
+services
+Included
+Included
+Included
+Included
+Private
+services
+Included
+Included
+Included
+Included
+Background
+workers
+Included
+Included
+Included
+Included
+Persistent
+disks
 $0.25 per GB per month
 $0.25 per GB per month
 $0.25 per GB per month
 $0.25 per GB per month
-Postgres databases
-Expandable storage
+Postgres
+databases
+Included
+Included
+Included
+Included
+Expandable
+storage
 $0.30 per GB
 $0.30 per GB
 $0.30 per GB
 $0.30 per GB
-Point-in-time recovery window
+Point-in-time recovery
+window
 3 days
 7 days
 7 days
 7 days
-Read-only replicas
-High availability
-Key-value (Redis-compatible)
-Cron jobs
+Read-only
+replicas
+Included
+Included
+Included
+Included
+High
+availability
+Included
+Included
+Included
+Included
+Key-value
+(Redis-compatible)
+Included
+Included
+Included
+Included
+Cron
+jobs
+Included
+Included
+Included
+Included
 Workflows
-Parallel compute
+Included
+Included
+Included
+Included
+Parallel
+compute
 10,000 CPU
 40,000 GB RAM
 10,000 CPU
@@ -589,7 +596,8 @@ Parallel compute
 10,000 CPU
 40,000 GB RAM
 Custom
-New compute per minute
+New compute per
+minute
 16 CPU
 64 GB RAM
 32 CPU
@@ -597,35 +605,62 @@ New compute per minute
 32 CPU
 128 GB RAM
 Custom
-Run state retention
+Run state
+retention
 $0.25 per GB
 $0.25 per GB
 $0.25 per GB
 $0.25 per GB
 Sandboxes
-Default concurrent sandboxes per group
+Included
+Included
+Included
+Included
+Default concurrent sandboxes per
+group
 100
 5,000
 Some new workspaces start at 1,000
 10,000
 Some new workspaces start at 1,000
 Custom
-Maximum session length
+Maximum session
+length
 No limit
 No limit
 No limit
 No limit
-Snapshot storage
+Snapshot
+storage
 $0.08 per GB per month
 $0.08 per GB per month
 $0.08 per GB per month
 $0.08 per GB per month
-Service scaling
-Vertical scaling
-Horizontal autoscaling
-—
+Service
+scaling
+Included
+Included
+Included
+Included
+Vertical
+scaling
+Included
+Included
+Included
+Included
+Horizontal
+autoscaling
+Not included
+Included
+Included
+Included
 Networking
-Automatic private networking
+Automatic private
+networking
+Included
+Included
+Included
+Included
 Bandwidth
 5 GB included per month
 then $0.15 per GB
@@ -634,10 +669,26 @@ then $0.15 per GB
 1 TB included per month
 then $0.15 per GB
 Custom
-Global regions
-Zero-config CDN
-Edge caching for web services
-Custom domains
+Global
+regions
+Included
+Included
+Included
+Included
+Zero-config
+CDN
+Included
+Included
+Included
+Included
+Edge caching for web
+services
+Included
+Included
+Included
+Included
+Custom
+domains
 2 included
 then $0.25/domain/month
 15 included
@@ -645,43 +696,92 @@ then $0.25/domain/month
 25 included
 then $0.25/domain/month
 Custom
-Automatic TLS
-Wildcard domains
+Automatic
+TLS
+Included
+Included
+Included
+Included
+Wildcard
+domains
+Included
+Included
+Included
+Included
 WebSockets
-Service discovery
-Dedicated IPs
-—
+Included
+Included
+Included
+Included
+Service
+discovery
+Included
+Included
+Included
+Included
+Dedicated
+IPs
+Not included
 $100 per month
 for each IP set
 $100 per month
 for each IP set
 Custom
-AWS private links
-—
+AWS private
+links
+Not included
 $30 per month
 Includes up to 3 links
 $30 per month
 Includes up to 3 links
 Custom
-Private link outbound bandwidth
-—
+Private link outbound
+bandwidth
+Not included
 $0.03 per GB
 $0.03 per GB
 Custom
 Protection
-Automatic DDoS mitigation
+Automatic DDoS
+mitigation
+Included
+Included
+Included
+Included
 Firewall
-HTTPS only
-Inbound IP rules
+Included
+Included
+Included
+Included
+HTTPS
+only
+Included
+Included
+Included
+Included
+Inbound IP
+rules
 Datastores only
 Postgres and Key Value
 Datastores only
 Postgres and Key Value
-Network-isolated environments
-—
+Included
+Included
+Network-isolated
+environments
+Not included
+Included
+Included
+Included
 Build & Deploy
-Automatic builds
-Standard build pipeline
+Automatic
+builds
+Included
+Included
+Included
+Included
+Standard build
+pipeline
 500 mins per month
 then $5 per 1K mins
 1K mins per month
@@ -689,25 +789,84 @@ then $5 per 1K mins
 5K mins per workspace per mo.
 then $5 per 1K mins
 Custom
-Performance build pipeline
-—
+Performance build
+pipeline
+Not included
 $25 per 1000 mins
 $25 per 1000 mins
 Custom
-Native runtimes
-Docker builds
-Environment variables & secret files
-Monorepo support
+Native
+runtimes
+Included
+Included
+Included
+Included
+Docker
+builds
+Included
+Included
+Included
+Included
+Environment variables & secret
+files
+Included
+Included
+Included
+Included
+Monorepo
+support
+Included
+Included
+Included
+Included
 Previews
-Single-service previews
-Full-stack preview environments
-—
-Deploy orchestration
+Included
+Included
+Included
+Included
+Single-service
+previews
+Included
+Included
+Included
+Included
+Full-stack preview
+environments
+Not included
+Included
+Included
+Included
+Deploy
+orchestration
+Included
+Included
+Included
+Included
 Auto-deploys
-Zero-downtime deploys
-Deploy hooks
-Pre-deploy command
-Instant rollbacks
+Included
+Included
+Included
+Included
+Zero-downtime
+deploys
+Included
+Included
+Included
+Included
+Deploy
+hooks
+Included
+Included
+Included
+Included
+Pre-deploy
+command
+Included
+Included
+Included
+Included
+Instant
+rollbacks
 5 builds retained
 15 builds retained
 30 builds retained
@@ -722,25 +881,69 @@ Environments
 Unlimited
 Unlimited
 Unlimited
-Protected environments
-Infrastructure as code
+Protected
+environments
+Included
+Included
+Included
+Included
+Infrastructure as
+code
+Included
+Included
+Included
+Included
 Monitoring
-SSH access
-Health checks
-Service metrics
+SSH
+access
+Included
+Included
+Included
+Included
+Health
+checks
+Included
+Included
+Included
+Included
+Service
+metrics
+Included
+Included
+Included
+Included
 Notifications
-Log retention
+Included
+Included
+Included
+Included
+Log
+retention
 7 days
 14 days
 30 days
 30 days
-Log streams
-HTTP request logs
-—
-OpenTelemetry metrics stream
-—
+Log
+streams
+Included
+Included
+Included
+Included
+HTTP request
+logs
+Not included
+Included
+Included
+Included
+OpenTelemetry metrics
+stream
+Not included
+Included
+Included
+Included
 Platform Access & Security
-Team seats
+Team
+seats
 1
 Unlimited
 Unlimited
@@ -750,277 +953,428 @@ Workspaces
 1
 Unlimited
 Unlimited
-2FA & Google login
-Enforce 2FA & Google login
-—
-Workspace user roles
-—
+2FA & Google
+login
+Included
+Included
+Included
+Included
+Enforce 2FA & Google
+login
+Not included
+Included
+Included
+Included
+Workspace user
+roles
+Not included
 Admin, Developer
 Admin, Developer, Contributor, Viewer, Billing
 Admin, Developer, Contributor, Viewer, Billing
-Organization user roles
-—
-—
+Organization user
+roles
+Not included
+Not included
 Owner, Member, Guest
 Owner, Member, Guest
-SAML SSO
-—
-—
+SAML
+SSO
+Not included
+Not included
+Included
+Included
 SCIM
-—
-—
-OIDC authentication
-—
-Audit logs
-—
+Not included
+Not included
+Included
+Included
+OIDC
+authentication
+Not included
+Included
+Included
+Included
+Audit
+logs
+Not included
 Workspace
 Workspace and organization
 Workspace and organization
 Compliance
-GDPR DPA
-SOC 2 Type II
-ISO 27001
-SOC 2 & ISO documentation
-—
-HIPAA BAA
-—
-—
+GDPR
+DPA
+Included
+Included
+Included
+Included
+SOC 2 Type
+II
+Included
+Included
+Included
+Included
+ISO
+27001
+Included
+Included
+Included
+Included
+SOC 2 & ISO
+documentation
+Not included
+Included
+Included
+Included
+HIPAA
+BAA
+Not included
+Not included
 20% compute premium for enabled workspaces
 20% compute premium for enabled workspaces
 Support
 Email
+Included
+Included
+Included
+Included
 Chat
-Premium support
-—
+Included
+Included
+Included
+Included
+Premium
+support
+Not included
 Add-on
 Add-on
-Private Slack channel
-—
+Included
+Private Slack
+channel
+Not included
 Add-on
 Add-on
-Dedicated technical account team
-—
+Included
+Dedicated technical account
+team
+Not included
 Add-on
 Add-on
-Support response SLAs
-—
+Included
+Support response
+SLAs
+Not included
 Add-on
 Add-on
-Migration assistance & architecture review
-—
+Included
+Migration assistance & architecture
+review
+Not included
 Add-on
 Add-on
-Compare Pricing
-Find the plan that meets your needs.
-Select Plan
+Included
+Plan
 Hobby
 Pro
 Scale
 Enterprise
-Start deploying
+Deploy for free
 Render Services & Storage
 Compute
-Render services run on compute.
-See compute pricing for details
-.
-Maximum services
+Render services run on compute. See
+compute pricing
+for details.
+Maximum
+services
 25
-Static Sites
-Standard services
-Web services
-Private services
-Background workers
-Persistent disks
+Static
+Sites
+Included
+Standard
+services
+Included
+Web
+services
+Included
+Private
+services
+Included
+Background
+workers
+Included
+Persistent
+disks
 $0.25 per GB per month
-Postgres databases
-Expandable storage
+Postgres
+databases
+Included
+Expandable
+storage
 $0.30 per GB
-Point-in-time recovery window
+Point-in-time recovery
+window
 3 days
-Read-only replicas
-High availability
-Key-value (Redis-compatible)
-Cron jobs
+Read-only
+replicas
+Included
+High
+availability
+Included
+Key-value
+(Redis-compatible)
+Included
+Cron
+jobs
+Included
 Workflows
-Parallel compute
+Included
+Parallel
+compute
 10,000 CPU
 40,000 GB RAM
-New compute per minute
+New compute per
+minute
 16 CPU
 64 GB RAM
-Run state retention
+Run state
+retention
 $0.25 per GB
 Sandboxes
-Default concurrent sandboxes per group
+Included
+Default concurrent sandboxes per
+group
 100
-Maximum session length
+Maximum session
+length
 No limit
-Snapshot storage
+Snapshot
+storage
 $0.08 per GB per month
-Service scaling
-Vertical scaling
-Horizontal autoscaling
-—
+Service
+scaling
+Included
+Vertical
+scaling
+Included
+Horizontal
+autoscaling
+Not included
 Networking
-Automatic private networking
+Automatic private
+networking
+Included
 Bandwidth
 5 GB included per month
 then $0.15 per GB
-Global regions
-Zero-config CDN
-Edge caching for web services
-Custom domains
+Global
+regions
+Included
+Zero-config
+CDN
+Included
+Edge caching for web
+services
+Included
+Custom
+domains
 2 included
 then $0.25/domain/month
-Automatic TLS
-Wildcard domains
+Automatic
+TLS
+Included
+Wildcard
+domains
+Included
 WebSockets
-Service discovery
-Dedicated IPs
-—
-AWS private links
-—
-Private link outbound bandwidth
-—
+Included
+Service
+discovery
+Included
+Dedicated
+IPs
+Not included
+AWS private
+links
+Not included
+Private link outbound
+bandwidth
+Not included
 Protection
-Automatic DDoS mitigation
+Automatic DDoS
+mitigation
+Included
 Firewall
-HTTPS only
-Inbound IP rules
+Included
+HTTPS
+only
+Included
+Inbound IP
+rules
 Datastores only
 Postgres and Key Value
-Network-isolated environments
-—
+Network-isolated
+environments
+Not included
 Build & Deploy
-Automatic builds
-Standard build pipeline
+Automatic
+builds
+Included
+Standard build
+pipeline
 500 mins per month
 then $5 per 1K mins
-Performance build pipeline
-—
-Native runtimes
-Docker builds
-Environment variables & secret files
-Monorepo support
+Performance build
+pipeline
+Not included
+Native
+runtimes
+Included
+Docker
+builds
+Included
+Environment variables & secret
+files
+Included
+Monorepo
+support
+Included
 Previews
-Single-service previews
-Full-stack preview environments
-—
-Deploy orchestration
+Included
+Single-service
+previews
+Included
+Full-stack preview
+environments
+Not included
+Deploy
+orchestration
+Included
 Auto-deploys
-Zero-downtime deploys
-Deploy hooks
-Pre-deploy command
-Instant rollbacks
+Included
+Zero-downtime
+deploys
+Included
+Deploy
+hooks
+Included
+Pre-deploy
+command
+Included
+Instant
+rollbacks
 5 builds retained
 Projects
 Unlimited
 Environments
 2 per project
-Protected environments
-Infrastructure as code
+Protected
+environments
+Included
+Infrastructure as
+code
+Included
 Monitoring
-SSH access
-Health checks
-Service metrics
+SSH
+access
+Included
+Health
+checks
+Included
+Service
+metrics
+Included
 Notifications
-Log retention
+Included
+Log
+retention
 7 days
-Log streams
-HTTP request logs
-—
-OpenTelemetry metrics stream
-—
+Log
+streams
+Included
+HTTP request
+logs
+Not included
+OpenTelemetry metrics
+stream
+Not included
 Platform Access & Security
-Team seats
+Team
+seats
 1
 Workspaces
 1
-2FA & Google login
-Enforce 2FA & Google login
-—
-Workspace user roles
-—
-Organization user roles
-—
-SAML SSO
-—
+2FA & Google
+login
+Included
+Enforce 2FA & Google
+login
+Not included
+Workspace user
+roles
+Not included
+Organization user
+roles
+Not included
+SAML
+SSO
+Not included
 SCIM
-—
-OIDC authentication
-—
-Audit logs
-—
+Not included
+OIDC
+authentication
+Not included
+Audit
+logs
+Not included
 Compliance
-GDPR DPA
-SOC 2 Type II
-ISO 27001
-SOC 2 & ISO documentation
-—
-HIPAA BAA
-—
+GDPR
+DPA
+Included
+SOC 2 Type
+II
+Included
+ISO
+27001
+Included
+SOC 2 & ISO
+documentation
+Not included
+HIPAA
+BAA
+Not included
 Support
 Email
+Included
 Chat
-Premium support
-—
-Private Slack channel
-—
-Dedicated technical account team
-—
-Support response SLAs
-—
-Migration assistance & architecture review
-—
+Included
+Premium
+support
+Not included
+Private Slack
+channel
+Not included
+Dedicated technical account
+team
+Not included
+Support response
+SLAs
+Not included
+Migration assistance & architecture
+review
+Not included
 FAQ
-Frequently Asked Questions
+Frequently asked questions
 How does billing work?
-Render charges for three things: your workspace plan (flat subscription), metered features like bandwidth (usage-based), and
-compute
-for your applications (usage-based).
 How am I billed for compute?
-Compute plans
-are set at a per-service basis, and billing is prorated to the second. If you create a web service on a paid compute plan and turn it off 24 hours later, you are only billed for 24 hours of compute. This also applies to service types that spin up and shut down automatically, like Cron Jobs and Workflows. You are only billed for compute when these services are actively running your workload. For Render Sandboxes, you pay for the CPU each sandbox actually uses plus its provisioned memory, and nothing for compute while it's suspended.
 My Pro or Scale workspace did not have any activity or services this month. Will I still be charged for the workspace subscription?
-If a workspace has no services (live or suspended) and no activity during a month, the workspace subscription fee for that month will be waived.
 I run a large agency with developers on multiple teams. What does this mean for us?
-Scale and Enterprise plans let you create multiple workspaces within the same organization to better manage multiple teams. Our team is happy to help you determine the best way to organize your teams on Render.
-Contact us
-here.
 What are build pipeline minutes, and how can I track my usage?
-Your workspace's builds and other pre-deploy tasks use Render compute resources.
-Pipeline minutes
-track the duration of these tasks. You can view your pipeline usage from your dashboard's Billing page.
-With a Professional plan or higher, you can enable the
-Performance pipeline
-to run builds on larger compute instances, with an additional corresponding charge for pipeline minutes.
 How do free compute plans work?
-With Render’s
-Free compute plans
-, you can spin up
-web services
-,
-Render Key Value instances
-, and
-Render Postgres databases
-at no charge. Free compute plans types have usage limits and are designed to help you to explore new tech, build personal projects, and preview Render's developer experience.
 Which payment methods do you accept?
-We accept all major credit and debit cards. Your payment info is stored and processed securely by
-Stripe
-and never touches our servers.
 Why was I charged $1 after adding a credit card?
-A $1 USD transaction is performed as a credit security check to ensure your card details are correct and authorized. The charge is refunded after the transaction completes.
 We are migrating infrastructure from another provider. Can Render provide professional services to handle the migration?
-Render does not offer full migration professional services. However, you can find a certified solution partner through our
-expert network
-.
 I have an infrequently asked question.
-Great! We're always around to help. You can email us any time at
-support@render.com
-, or talk to us in our
-user community
-.
 CTA
 Start building with Render
 The Zero DevOps cloud for developers and teams.
-Get Started
+Get started
+Contact sales

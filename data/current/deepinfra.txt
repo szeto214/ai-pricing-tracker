@@ -32,12 +32,12 @@ Context
 $ per 1M input tokens
 $ per 1M output tokens
 Actions
-DeepSeek-V4.1-Flash-1214
+DeepSeek-V4.1-Flash-1017
 1024k
 $0.098 / $0.0029 cached
 $0.294
 View more
-DeepSeek-V4.1-Flash-1017
+DeepSeek-V4.1-Flash-1214
 1024k
 $0.098 / $0.0029 cached
 $0.294
@@ -97,12 +97,12 @@ Context
 $ per 1M input tokens
 $ per 1M output tokens
 Actions
-DeepSeek-V4.1-Flash-1214
+DeepSeek-V4.1-Flash-1017
 1024k
 $0.098 / $0.0029 cached
 $0.294
 View more
-DeepSeek-V4.1-Flash-1017
+DeepSeek-V4.1-Flash-1214
 1024k
 $0.098 / $0.0029 cached
 $0.294
@@ -217,15 +217,15 @@ GLM-5.3
 $0.5625 / $0.125 cached
 $2.50
 View more
-GLM-5.3-Flash
-1024k
-$0.15 / $0.03 cached
-$0.50
-View more
 GLM-5.4
 976k
 $1.19 / $0.221 cached
 $3.74
+View more
+GLM-5.3-Flash
+1024k
+$0.15 / $0.03 cached
+$0.50
 View more
 GLM-5.2
 1024k
@@ -252,15 +252,15 @@ GLM-5.3
 $0.5625 / $0.125 cached
 $2.50
 View more
-GLM-5.3-Flash
-1024k
-$0.15 / $0.03 cached
-$0.50
-View more
 GLM-5.4
 976k
 $1.19 / $0.221 cached
 $3.74
+View more
+GLM-5.3-Flash
+1024k
+$0.15 / $0.03 cached
+$0.50
 View more
 GLM-5.2
 1024k
@@ -1216,21 +1216,21 @@ PrunaAI
 /
 p-image-2
 Featured Models
-Qwen
+XiaomiMiMo
 /
-Qwen3-TTS
+MiMo-V2.6-Pro
+tencent
+/
+Hy4.1-flash
+deepseek-ai
+/
+DeepSeek-V4-Pro-0813
+deepseek-ai
+/
+DeepSeek-V4.1-Flash-1214
 Qwen
 /
 Qwen4-35B-A3B
-google
-/
-gemma-4-31B-it-turbo
-nvidia
-/
-NVIDIA-Nemotron-3-Ultra-550B-A55B
-tencent
-/
-Hy4
 © 2026 DeepInfra. All rights reserved.
 Privacy Policy
 Terms of Service

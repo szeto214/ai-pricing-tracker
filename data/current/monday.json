@@ -6,28 +6,19 @@
   "url": "https://monday.com/pricing",
   "final_url": "https://monday.com/pricing",
   "parser_version": 4,
-  "content_hash": "d59adfb541315dba7581b1282475b3f3b572a3c4fdf686f1ac6cb95f47bb50e7",
-  "raw_hash": "3c94895eba4f02613a2dfb9d609abb15e60f8f599cf8cbb1917a92fcbe6eba43",
-  "text_bytes": 50878,
-  "currency_hints": [],
+  "content_hash": "699b0349e68ae792f77f633de4bc27c7584dcf38838e5b6460bdc562a8905069",
+  "raw_hash": "f5afb0df3656e2ea634059d19a2190232d4e5124060613d937278540d08fbc1b",
+  "text_bytes": 51268,
+  "currency_hints": [
+    "CAD"
+  ],
   "extractor": "dom",
   "confidence": "medium",
   "plans": [
     {
-      "name": "Free",
-      "price_raw": "$ 0",
-      "amount": 0.0,
-      "currency": "USD",
-      "period": "month",
-      "features": [],
-      "slot_prices": [
-        0.0
-      ]
-    },
-    {
       "name": "Basic",
-      "price_raw": "$ 9",
-      "amount": 9.0,
+      "price_raw": "$130",
+      "amount": 130.0,
       "currency": "USD",
       "period": "month",
       "features": [
@@ -36,13 +27,13 @@
         "Turn any business need into a custom business app in minutes Vibe app builder"
       ],
       "slot_prices": [
-        9.0
+        130.0
       ]
     },
     {
       "name": "Standard",
-      "price_raw": "$ 12",
-      "amount": 12.0,
+      "price_raw": "$170",
+      "amount": 170.0,
       "currency": "USD",
       "period": "month",
       "features": [
@@ -53,13 +44,13 @@
         "AI columns run your repetitive work directly within your boards, so you can focus on your main priorities AI columns"
       ],
       "slot_prices": [
-        12.0
+        170.0
       ]
     },
     {
       "name": "Pro",
-      "price_raw": "$ 19",
-      "amount": 19.0,
+      "price_raw": "$260",
+      "amount": 260.0,
       "currency": "USD",
       "period": "month",
       "features": [
@@ -71,7 +62,7 @@
         "Orchestrate workflows that connect agents and AI and watch work get done across every team AI workflow builder"
       ],
       "slot_prices": [
-        19.0
+        260.0
       ]
     },
     {

@@ -53,15 +53,15 @@ B300
 Blackwell Ultra
 288GB VRAM
 from
-$5.93
+$5.19
 /hr
-median $8.76/hr
+median $8.75/hr
 Rent
 B200
 Blackwell
 192GB VRAM
 from
-$7.19
+$6.24
 /hr
 median $7.50/hr
 Rent
@@ -71,39 +71,37 @@ Hopper
 from
 $3.00
 /hr
-median $3.60/hr
+median $3.53/hr
 Rent
 H200
 Hopper
 141GB VRAM
 from
-$3.28
+$3.29
 /hr
-median $4.16/hr
-Rent
-H100 PCIE
-Hopper
-80GB VRAM
-from
-$1.27
-/hr
-median $2.53/hr
+median $3.92/hr
 Rent
 H100 SXM
 Hopper
 80GB VRAM
 from
-$1.60
+$1.73
 /hr
-median $2.33/hr
+median $2.00/hr
 Rent
 H100 NVL
 Hopper
 80GB VRAM
 from
-$2.39
+$2.33
 /hr
-median $3.22/hr
+Rent
+H100 PCIE
+Hopper
+80GB VRAM
+from
+$0.76
+/hr
 Rent
 GB200
 Grace Blackwell
@@ -119,9 +117,9 @@ RTX 5090
 Blackwell
 32GB VRAM
 from
-$0.31
+$0.39
 /hr
-median $0.61/hr
+median $0.60/hr
 Rent
 RTX 4090
 Ada Lovelace
@@ -129,7 +127,7 @@ Ada Lovelace
 from
 $0.07
 /hr
-median $0.44/hr
+median $0.45/hr
 Rent
 RTX 3090
 Ampere
@@ -137,7 +135,7 @@ Ampere
 from
 $0.07
 /hr
-median $0.21/hr
+median $0.20/hr
 Rent
 RTX 3090 Ti
 Ampere
@@ -167,9 +165,9 @@ GB10
 Grace Blackwell
 128GB VRAM
 from
-$0.27
+$0.25
 /hr
-median $0.36/hr
+median $0.34/hr
 Rent
 Blackwell
 10 GPUs
@@ -177,9 +175,9 @@ RTX PRO 6000 S
 Blackwell
 96GB VRAM
 from
-$1.20
+$1.11
 /hr
-median $1.59/hr
+median $1.53/hr
 Rent
 RTX PRO 6000 Max-Q
 Blackwell
@@ -187,7 +185,7 @@ Blackwell
 from
 $0.66
 /hr
-median $1.33/hr
+median $1.44/hr
 Rent
 RTX PRO 6000 WS
 Blackwell
@@ -201,33 +199,33 @@ RTX 5080
 Blackwell
 16GB VRAM
 from
-$0.13
+$0.16
 /hr
-median $0.23/hr
+median $0.20/hr
 Rent
 RTX 5060 Ti
 Blackwell
 16GB VRAM
 from
-$0.09
+$0.08
 /hr
-median $0.13/hr
+median $0.12/hr
 Rent
 RTX 5070 Ti
 Blackwell
 16GB VRAM
 from
-$0.13
+$0.14
 /hr
-median $0.19/hr
+median $0.20/hr
 Rent
 RTX PRO 4000
 Blackwell
 20GB VRAM
 from
-$0.25
+$0.23
 /hr
-median $0.29/hr
+median $0.27/hr
 Rent
 RTX 5070
 Blackwell
@@ -241,7 +239,7 @@ RTX PRO 4500
 Blackwell
 24GB VRAM
 from
-$0.35
+$0.33
 /hr
 median $0.37/hr
 Rent
@@ -261,7 +259,7 @@ Ada Lovelace
 from
 $0.47
 /hr
-median $0.64/hr
+median $0.65/hr
 Rent
 RTX 4080S
 Ada Lovelace
@@ -269,7 +267,7 @@ Ada Lovelace
 from
 $0.15
 /hr
-median $0.19/hr
+median $0.20/hr
 Rent
 RTX 4070S
 Ada Lovelace
@@ -279,38 +277,6 @@ $0.08
 /hr
 median $0.10/hr
 Rent
-RTX 4060 Ti
-Ada Lovelace
-8GB VRAM
-from
-$0.05
-/hr
-median $0.11/hr
-Rent
-RTX 4070S Ti
-Ada Lovelace
-16GB VRAM
-from
-$0.07
-/hr
-median $0.16/hr
-Rent
-RTX 4070
-Ada Lovelace
-12GB VRAM
-from
-$0.09
-/hr
-median $0.13/hr
-Rent
-RTX 4080
-Ada Lovelace
-16GB VRAM
-from
-$0.21
-/hr
-median $0.27/hr
-Rent
 RTX 4070 Ti
 Ada Lovelace
 12GB VRAM
@@ -319,21 +285,53 @@ $0.11
 /hr
 median $0.12/hr
 Rent
+RTX 4060 Ti
+Ada Lovelace
+8GB VRAM
+from
+$0.05
+/hr
+median $0.11/hr
+Rent
+RTX 4070
+Ada Lovelace
+12GB VRAM
+from
+$0.09
+/hr
+median $0.14/hr
+Rent
+RTX 4070S Ti
+Ada Lovelace
+16GB VRAM
+from
+$0.09
+/hr
+median $0.14/hr
+Rent
+L40
+Ada Lovelace
+48GB VRAM
+from
+$0.47
+/hr
+median $0.51/hr
+Rent
+RTX 4080
+Ada Lovelace
+16GB VRAM
+from
+$0.20
+/hr
+median $0.21/hr
+Rent
 L4
 Ada Lovelace
 24GB VRAM
 from
 $0.10
 /hr
-median $0.28/hr
-Rent
-L40
-Ada Lovelace
-48GB VRAM
-from
-$0.78
-/hr
-median $0.78/hr
+median $0.29/hr
 Rent
 RTX 4060
 Ada Lovelace
@@ -351,7 +349,15 @@ Ampere
 from
 $0.40
 /hr
-median $0.87/hr
+median $0.80/hr
+Rent
+RTX 3080 Ti
+Ampere
+12GB VRAM
+from
+$0.09
+/hr
+median $0.15/hr
 Rent
 RTX 3080
 Ampere
@@ -361,37 +367,29 @@ $0.07
 /hr
 median $0.12/hr
 Rent
-RTX 3080 Ti
-Ampere
-12GB VRAM
-from
-$0.08
-/hr
-median $0.15/hr
-Rent
-RTX 3060
-Ampere
-12GB VRAM
-from
-$0.03
-/hr
-median $0.07/hr
-Rent
 A100 PCIE
 Ampere
 80GB VRAM
 from
 $0.19
 /hr
-median $0.80/hr
+median $0.73/hr
 Rent
-RTX A6000
+RTX 3060
 Ampere
-48GB VRAM
+12GB VRAM
 from
-$0.33
+$0.04
 /hr
-median $0.48/hr
+median $0.07/hr
+Rent
+RTX A4000
+Ampere
+16GB VRAM
+from
+$0.07
+/hr
+median $0.11/hr
 Rent
 RTX A5000
 Ampere
@@ -405,33 +403,17 @@ RTX 3070
 Ampere
 8GB VRAM
 from
-$0.05
+$0.06
 /hr
-median $0.09/hr
+median $0.08/hr
 Rent
-RTX A4000
+RTX A6000
 Ampere
-16GB VRAM
+48GB VRAM
 from
-$0.07
+$0.31
 /hr
-median $0.11/hr
-Rent
-RTX 3060 Ti
-Ampere
-8GB VRAM
-from
-$0.03
-/hr
-median $0.07/hr
-Rent
-RTX 3060 laptop
-Ampere
-6GB VRAM
-from
-$0.04
-/hr
-median $0.07/hr
+median $0.48/hr
 Rent
 A10
 Ampere
@@ -439,15 +421,31 @@ Ampere
 from
 $0.16
 /hr
-median $0.24/hr
+median $0.23/hr
+Rent
+RTX 3060 Ti
+Ampere
+8GB VRAM
+from
+$0.03
+/hr
+median $0.10/hr
+Rent
+RTX 3060 laptop
+Ampere
+6GB VRAM
+from
+$0.04
+/hr
+median $0.08/hr
 Rent
 RTX 3070 Ti
 Ampere
 8GB VRAM
 from
-$0.08
+$0.06
 /hr
-median $0.12/hr
+median $0.13/hr
 Rent
 RTX A2000
 Ampere
@@ -461,9 +459,9 @@ A40
 Ampere
 48GB VRAM
 from
-$0.55
+$0.50
 /hr
-median $0.63/hr
+median $0.59/hr
 Rent
 Turing
 12 GPUs
@@ -471,17 +469,9 @@ RTX 2080 Ti
 Turing
 11GB VRAM
 from
-$0.07
+$0.06
 /hr
-median $0.10/hr
-Rent
-Tesla T4
-Turing
-16GB VRAM
-from
-$0.09
-/hr
-median $0.15/hr
+median $0.09/hr
 Rent
 RTX 2070S
 Turing
@@ -491,13 +481,13 @@ $0.05
 /hr
 median $0.06/hr
 Rent
-RTX 2060
+Tesla T4
 Turing
-6GB VRAM
+16GB VRAM
 from
-$0.05
+$0.08
 /hr
-median $0.05/hr
+median $0.10/hr
 Rent
 RTX 2060S
 Turing
@@ -511,17 +501,9 @@ Q RTX 8000
 Turing
 48GB VRAM
 from
-$0.24
+$0.25
 /hr
 median $0.27/hr
-Rent
-Q RTX 6000
-Turing
-24GB VRAM
-from
-$0.13
-/hr
-median $0.13/hr
 Rent
 RTX 2070
 Turing
@@ -531,13 +513,28 @@ $0.06
 /hr
 median $0.06/hr
 Rent
+RTX 2060
+Turing
+6GB VRAM
+from
+$0.05
+/hr
+median $0.06/hr
+Rent
 GTX 1660 Ti
 Turing
 6GB VRAM
 from
 $0.06
 /hr
-median $0.09/hr
+median $0.10/hr
+Rent
+Q RTX 6000
+Turing
+24GB VRAM
+from
+$0.13
+/hr
 Rent
 GTX 1660
 Turing
@@ -545,15 +542,14 @@ Turing
 from
 $0.05
 /hr
-median $0.05/hr
 Rent
 Q RTX 5000
 Turing
 16GB VRAM
 from
-$0.09
+$0.10
 /hr
-median $0.11/hr
+median $0.36/hr
 Rent
 GTX 1650
 Turing
@@ -569,9 +565,9 @@ Tesla V100
 Volta
 16GB VRAM
 from
-$0.07
+$0.08
 /hr
-median $0.12/hr
+median $0.13/hr
 Rent
 Pascal
 9 GPUs
@@ -581,23 +577,15 @@ Pascal
 from
 $0.05
 /hr
-median $0.05/hr
+median $0.06/hr
 Rent
 GTX 1080
 Pascal
 8GB VRAM
 from
-$0.04
+$0.03
 /hr
 median $0.04/hr
-Rent
-Tesla P40
-Pascal
-24GB VRAM
-from
-$0.05
-/hr
-median $0.08/hr
 Rent
 Titan Xp
 Pascal
@@ -615,11 +603,19 @@ $0.04
 /hr
 median $0.06/hr
 Rent
+Tesla P40
+Pascal
+24GB VRAM
+from
+$0.07
+/hr
+median $0.11/hr
+Rent
 GTX 1070 Ti
 Pascal
 8GB VRAM
 from
-$0.04
+$0.03
 /hr
 median $0.04/hr
 Rent
@@ -627,17 +623,16 @@ Tesla P100
 Pascal
 16GB VRAM
 from
-$0.08
+$0.06
 /hr
-median $0.09/hr
+median $0.08/hr
 Rent
 GTX 1060
 Pascal
 6GB VRAM
 from
-$0.04
+$0.17
 /hr
-median $0.21/hr
 Rent
 GTX 1070
 Pascal
@@ -659,9 +654,9 @@ Rent
 RTX 6000Ada
 48GB VRAM
 from
-$0.45
+$0.42
 /hr
-median $0.60/hr
+median $0.61/hr
 Rent
 RTX 5880Ada
 48GB VRAM
@@ -670,13 +665,6 @@ $0.48
 /hr
 median $0.67/hr
 Rent
-RTX 5000Ada
-32GB VRAM
-from
-$0.35
-/hr
-median $0.43/hr
-Rent
 RTX 4000Ada
 20GB VRAM
 from
@@ -684,10 +672,16 @@ $0.12
 /hr
 median $0.20/hr
 Rent
+RTX 5000Ada
+32GB VRAM
+from
+$0.36
+/hr
+Rent
 GTX 1660 S
 6GB VRAM
 from
-$0.04
+$0.05
 /hr
 median $0.06/hr
 Rent
@@ -696,7 +690,7 @@ RTX 6000D
 from
 $0.93
 /hr
-median $1.19/hr
+median $1.20/hr
 Rent
 RTX 4500Ada
 24GB VRAM

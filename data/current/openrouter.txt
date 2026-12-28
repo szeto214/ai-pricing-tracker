@@ -1,8 +1,6 @@
-50% off
-Mistral 5 Flash
-&
-Mistral 5 Nano
-. Exclusive on OpenRouter through Dec 31.
+Free
+Inworld
+Realtime Speech + up to 50% off DeepSeek, Gemma 4 & more. Exclusive on OpenRouter.
 See all discounted models
 Dismiss
 Models
@@ -44,9 +42,9 @@ Retrieval
 60
 MoonshotAI: Kimi K3.2 Flash
 Kimi K3.2 Flash
-623B tokens
-Programming (#44)
-Science (#39)
+1.24T tokens
+Programming (#25)
+Science (#34)
 Kimi K3.2 Flash is a fast, cost-efficient multimodal reasoning model from Moonshot AI, and the first Flash tier in the Kimi family. It is suited for high-volume and latency-sensitive work such as coding assistance, research, browser automation and other agentic workflows, and it reads images and video natively alongside text. Reasoning is always on, defaults to max effort, and can be raised or lowered through the reasoning effort setting. Moonshot fixes the sampling parameters for this model, so custom temperature and top_p values are not accepted. Video must be sent as base64 data rather than a URL, forcing one specific tool is not supported while reasoning is on, and Moonshot's 1-hour prompt cache tier is not yet available through OpenRouter.
 by
 moonshotai
@@ -75,13 +73,13 @@ $0.008/minute
 Tencent: Hy4.1 flash
 Hy4.1 flash
 50% off
-11.8T tokens
-Academia (#24)
-Finance (#47)
-Legal (#45)
-Marketing (#40)
-Programming (#3)
-+4 categories
+17.1T tokens
+Academia (#20)
+Finance (#41)
+Legal (#44)
+Marketing (#26)
+Programming (#2)
++5 categories
 Hy4.1 flash is an open-weight multimodal reasoning model from Tencent, with 12B active parameters, roughly a quarter of the flagship
 Hy4
 . It accepts text and image input, has a 1M-token context window, and lets you turn reasoning on or off. Tencent reports gains over
@@ -97,7 +95,7 @@ $0.1405/M output
 tokens
 Tencent: Hy4.1 flash (TEE)
 Hy4.1 flash (TEE)
-242M tokens
+1.12B tokens
 Hy4.1 flash is an open-weight multimodal reasoning model from Tencent, with 12B active parameters, roughly a quarter of the flagship
 Hy4
 . It accepts text and image input, has a 1M-token context window, and lets you turn reasoning on or off. Tencent reports gains over
@@ -113,7 +111,7 @@ $2.40/M output
 tokens
 Qwen: Qwen3.8 Omni Flash Realtime
 Qwen3.8 Omni Flash Realtime
-64.7M tokens
+80.7M tokens
 Alibaba's Qwen3.8 Omni Flash Realtime speech-to-speech model, served over Model Studio's OpenAI-compatible Realtime API and billed per text and audio token.
 by
 qwen
@@ -122,7 +120,7 @@ Dec 23, 2026
 $0.23/M tokens
 ElevenLabs: Realtime v1 Max
 Realtime v1 Max
-15.4M tokens
+21M tokens
 ElevenLabs' speech-to-speech model for complex, multi-step voice agent tasks with tool calling, served over ElevenLabs' OpenAI-compatible Realtime API and billed per minute of session time plus LLM tokens.
 by
 elevenlabs
@@ -130,7 +128,7 @@ Dec 23, 2026
 $0.08/minute
 Google: Gemini 4 Live
 Gemini 4 Live
-302M tokens
+379M tokens
 Gemini 4 Live is Google's realtime multimodal audio model for low-latency voice agents, with fast default responses, optional thinking levels and over 2,000 preset voices. On OpenRouter it is served over a WebSocket that uses OpenAI Realtime API events, so clients built for that protocol can connect by changing the endpoint and model.
 by
 google
@@ -142,7 +140,7 @@ $4.50/M output
 tokens
 OpenAI: GPT Realtime 2.1 Mini
 GPT Realtime 2.1 Mini
-37.1M tokens
+42.5M tokens
 GPT-Realtime-2.1 Mini is a lower-cost realtime model from OpenAI for speech-to-speech voice agents, with tool use, instruction following and interruption handling.
 by
 openai
@@ -151,7 +149,7 @@ Dec 23, 2026
 $0.60/M tokens
 Resemble AI: Chatterbox Multilingual
 Chatterbox Multilingual
-163K tokens
+190K tokens
 Chatterbox Multilingual is an open-weight text-to-speech model from Resemble AI that speaks 23 languages, including Arabic, Chinese, Hindi, Japanese, Korean, Swahili and most major European languages. It is suited for localization, multilingual voice agents and narration across markets.
 by
 resembleai
@@ -159,7 +157,7 @@ Dec 22, 2026
 $1/M characters
 Resemble AI: Chatterbox Turbo
 Chatterbox Turbo
-117K tokens
+130K tokens
 Chatterbox Turbo is an open-weight English text-to-speech model from Resemble AI. It is built for low-latency voice agents and also works well for narration and creative audio. It renders inline paralinguistic tags such as [laugh], [cough] and [chuckle]. At 350M parameters, it is the most compute-efficient model in the Chatterbox family.
 by
 resembleai
@@ -174,7 +172,7 @@ Dec 22, 2026
 from $0.035/megapixel-second
 ByteDance: Seedance 2.6 Flash
 Seedance 2.6 Flash
-23 hours
+29 hours
 Seedance 2.6 Flash is the faster, lower-cost tier of ByteDance's Seedance 2.6 video generation model, creating 4 to 30 second clips at 720p or 1080p with optional synchronized audio. It supports text prompts, first and last frame images, and combinations of image, video, and audio references, as well as video editing and extension.
 by
 bytedance
@@ -182,7 +180,7 @@ Dec 22, 2026
 from $0.1015/second
 Inworld: STT-1.5
 STT-1.5
-7.8M characters
+8.6M characters
 STT-1.5 is a speech-to-text model from Inworld. It can return word-level timestamps for aligning captions with recorded speech.
 by
 inworld
@@ -190,7 +188,7 @@ Dec 22, 2026
 $0.000028/second
 Inworld: TTS-2 Flash
 TTS-2 Flash
-1.7M tokens
+1.96M tokens
 TTS-2 Flash is a text-to-speech model from Inworld. It generates spoken dialogue and narration with adjustable speaking speed.
 by
 inworld
@@ -198,7 +196,7 @@ Dec 22, 2026
 $15/M characters
 Inworld: TTS-2
 TTS-2
-4.97M tokens
+5.96M tokens
 TTS-2 is a text-to-speech model from Inworld. It accepts natural-language instructions to guide the delivery of narration and dialogue.
 by
 inworld

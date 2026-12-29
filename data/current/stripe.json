@@ -4,23 +4,22 @@
   "vendor": "Stripe",
   "category": "dev-infra",
   "url": "https://stripe.com/pricing",
-  "final_url": "https://stripe.com/en-ca/pricing",
+  "final_url": "https://stripe.com/pricing",
   "parser_version": 4,
-  "content_hash": "d2d0c14fa1bf318aedfd3bc606b118a4381b2e437e87330955fb51dc36a9971b",
-  "raw_hash": "d88278ad74f1863a88bbcce66a8ae95b8ce74ace4185cfa4197c7384aa43d692",
-  "text_bytes": 10937,
+  "content_hash": "85b92b81313fb9e462e219ceb159d5e4ec2f03456cfb01b344a9aa91f66ff11c",
+  "raw_hash": "27ce4c3cfb96cf713e414e99be22c589d331d19fbb73a8e6684efc8045d156d8",
+  "text_bytes": 12963,
   "currency_hints": [
-    "CA$",
-    "US$"
+    "USD"
   ],
   "extractor": "dom",
   "confidence": "medium",
   "plans": [
     {
       "name": "Payments",
-      "price_raw": "A$0.30",
+      "price_raw": "$0.30",
       "amount": 0.3,
-      "currency": "AUD",
+      "currency": "USD",
       "period": null,
       "features": [],
       "slot_prices": [
@@ -29,9 +28,9 @@
     },
     {
       "name": "Connect",
-      "price_raw": "A$2.00",
+      "price_raw": "$2.00",
       "amount": 2.0,
-      "currency": "AUD",
+      "currency": "USD",
       "period": "month",
       "features": [],
       "slot_prices": [
@@ -39,21 +38,10 @@
       ]
     },
     {
-      "name": "Radar",
-      "price_raw": "A$0.07",
-      "amount": 0.07,
-      "currency": "AUD",
-      "period": "month",
-      "features": [],
-      "slot_prices": [
-        0.07
-      ]
-    },
-    {
       "name": "Cards and wallets",
-      "price_raw": "A$0.30",
+      "price_raw": "$0.30",
       "amount": 0.3,
-      "currency": "AUD",
+      "currency": "USD",
       "period": null,
       "features": [],
       "slot_prices": [
@@ -62,20 +50,31 @@
     },
     {
       "name": "Payment methods",
-      "price_raw": "A$0.40",
-      "amount": 0.4,
-      "currency": "AUD",
+      "price_raw": "$5.00",
+      "amount": 5.0,
+      "currency": "USD",
       "period": null,
       "features": [],
       "slot_prices": [
-        0.4
+        5.0
+      ]
+    },
+    {
+      "name": "Link",
+      "price_raw": "$0.30",
+      "amount": 0.3,
+      "currency": "USD",
+      "period": null,
+      "features": [],
+      "slot_prices": [
+        0.3
       ]
     },
     {
       "name": "Terminal",
-      "price_raw": "A$0.05",
+      "price_raw": "$0.05",
       "amount": 0.05,
-      "currency": "AUD",
+      "currency": "USD",
       "period": null,
       "features": [],
       "slot_prices": [
@@ -84,40 +83,51 @@
     },
     {
       "name": "Financial Connections",
-      "price_raw": "A$2.00",
-      "amount": 2.0,
-      "currency": "AUD",
+      "price_raw": "$1.50",
+      "amount": 1.5,
+      "currency": "USD",
       "period": null,
       "features": [],
       "slot_prices": [
-        2.0
+        1.5
+      ]
+    },
+    {
+      "name": "Radar",
+      "price_raw": "$0.05",
+      "amount": 0.05,
+      "currency": "USD",
+      "period": "month",
+      "features": [],
+      "slot_prices": [
+        0.05
       ]
     },
     {
       "name": "Identity",
-      "price_raw": "A$2.00",
-      "amount": 2.0,
-      "currency": "AUD",
+      "price_raw": "$1.50",
+      "amount": 1.5,
+      "currency": "USD",
       "period": null,
       "features": [],
       "slot_prices": [
-        2.0
+        1.5
       ]
     },
     {
       "name": "Subscriptions",
-      "price_raw": "A$770.00",
-      "amount": 770.0,
-      "currency": "AUD",
+      "price_raw": "$620.00",
+      "amount": 620.0,
+      "currency": "USD",
       "period": "month",
       "features": [],
       "slot_prices": [
-        770.0
+        620.0
       ]
     },
     {
       "name": "Metronome",
-      "price_raw": "US$0.04",
+      "price_raw": "$0.04",
       "amount": 0.04,
       "currency": "USD",
       "period": null,
@@ -128,51 +138,62 @@
     },
     {
       "name": "Tax",
-      "price_raw": "A$120.00",
-      "amount": 120.0,
-      "currency": "AUD",
+      "price_raw": "$90.00",
+      "amount": 90.0,
+      "currency": "USD",
       "period": "month",
       "features": [],
       "slot_prices": [
-        120.0
+        90.0
       ]
     },
     {
       "name": "Revenue Recognition",
-      "price_raw": "A$35.00",
-      "amount": 35.0,
-      "currency": "AUD",
+      "price_raw": "$25.00",
+      "amount": 25.0,
+      "currency": "USD",
       "period": "month",
       "features": [],
       "slot_prices": [
-        35.0
+        25.0
       ]
     },
     {
       "name": "Data Pipeline",
-      "price_raw": "A$0.0035",
-      "amount": 0.0035,
-      "currency": "AUD",
+      "price_raw": "$0.0025",
+      "amount": 0.0025,
+      "currency": "USD",
       "period": "month",
       "features": [],
       "slot_prices": [
-        0.0035
+        0.0025
       ]
     },
     {
       "name": "Stripe Sigma",
-      "price_raw": "A$21.00",
-      "amount": 21.0,
-      "currency": "AUD",
+      "price_raw": "$15.00",
+      "amount": 15.0,
+      "currency": "USD",
       "period": "month",
       "features": [],
       "slot_prices": [
-        21.0
+        15.0
+      ]
+    },
+    {
+      "name": "Global Payouts",
+      "price_raw": "$0.50",
+      "amount": 0.5,
+      "currency": "USD",
+      "period": null,
+      "features": [],
+      "slot_prices": [
+        0.5
       ]
     },
     {
       "name": "Atlas",
-      "price_raw": "US$500.00",
+      "price_raw": "$500.00",
       "amount": 500.0,
       "currency": "USD",
       "period": null,
@@ -182,36 +203,25 @@
       ]
     },
     {
-      "name": "Instant Payouts for platforms",
-      "price_raw": "A$0.60",
-      "amount": 0.6,
-      "currency": "AUD",
+      "name": "Issuing",
+      "price_raw": "$0.10",
+      "amount": 0.1,
+      "currency": "USD",
       "period": null,
       "features": [],
       "slot_prices": [
-        0.6
+        0.1
       ]
     },
     {
-      "name": "Embedded wallets by Privy",
-      "price_raw": "US$1",
-      "amount": 1.0,
+      "name": "Instant Payouts for platforms",
+      "price_raw": "$0.50",
+      "amount": 0.5,
       "currency": "USD",
-      "period": "month",
+      "period": null,
       "features": [],
       "slot_prices": [
-        1.0
-      ]
-    },
-    {
-      "name": "Workflows",
-      "price_raw": "A$0.025",
-      "amount": 0.025,
-      "currency": "AUD",
-      "period": "month",
-      "features": [],
-      "slot_prices": [
-        0.025
+        0.5
       ]
     }
   ],

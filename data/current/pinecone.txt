@@ -233,13 +233,13 @@ below.
 Storage
 Measured in GB across all your records. In a document index, record size counts every field in the schema, including vectors and text, plus metadata and the record ID.
 Reads
-A query or a full-text search uses 1 read unit per GB of the namespace it searches, with a minimum of 0.25. The number of results returned does not change the cost. A hybrid search sent as one request counts once. Two searches merged in your code count twice. On Dedicated Read Nodes, reads are a fixed hourly rate instead.
+A query or a full-text search uses 1 read unit per GB of the namespace it searches, with a minimum of 0.25. The number of results returned does not change the cost. A hybrid search that filters by text match and ranks by vector counts once. One that merges two rankings counts twice, whether Pinecone or your code merges them. On Dedicated Read Nodes, reads are a fixed hourly rate instead.
 Writes
 An upsert uses 1 write unit per KB of the request, with a minimum of 5 per request. An upsert or update that replaces an existing record also counts that record's size. Batching records into fewer requests avoids paying the minimum on each one.
 Egress
 Measured in GB of data returned to you by reads such as query, fetch, list, and search. Every plan includes a monthly allowance. Writes, index stats, and index management are not counted.
 Updated
-November 2026
+December 2026
 . Formulas and worked examples are in
 Understand Pinecone cost
 . To estimate a workload, use the
@@ -528,7 +528,7 @@ The same way as vectors. Document indexes use the same storage, read, write, and
 Does full-text search cost extra?
 No. A full-text search is billed in read units like any query: 1 read unit per GB of the namespace searched, with a minimum of 0.25. Full-text search is available on every plan, including Starter.
 How is hybrid search billed?
-By the number of searches it runs. Filtering by text match and then ranking by vector is one search. Separate keyword and vector searches merged in your application are billed as two.
+By the number of rankings it uses. Filtering by text match and then ranking by vector is billed as one search. Merging a keyword ranking with a vector ranking is billed as two, whether Pinecone merges them in one request or your application merges separate searches.
 How is integrated embedding billed?
 When Pinecone embeds a text field for you, embedding is billed separately by the number of tokens, both for the text you upsert and for query text. A retried or duplicate write is embedded and billed again. The field's text counts toward storage unless the field sets store_text to false. Then only the generated vector counts.
 How is pg_pinecone priced?

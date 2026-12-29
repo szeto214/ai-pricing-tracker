@@ -6,9 +6,9 @@
   "url": "https://mailchimp.com/pricing/",
   "final_url": "https://mailchimp.com/pricing/marketing/",
   "parser_version": 4,
-  "content_hash": "2920fcc62b833f1be919ca1e5cfabf8ef8512c0f9ac7bd4b5664a68c818e7ddb",
-  "raw_hash": "72fe6f431a821f2cf5abeed9356288ace88e99ad8eb8ac8a3be6fda74ba4f4d4",
-  "text_bytes": 23584,
+  "content_hash": "9a73b0404cb5803d5fc8b5f2d0d69eef8a05a2763f2eb348d9e7d4071451d885",
+  "raw_hash": "858f8ad4c6434c58862362e163faa39efdabb93d323395918980ef9c8d05f51b",
+  "text_bytes": 23641,
   "currency_hints": [
     "AUD",
     "BRL",
@@ -35,18 +35,18 @@
   "plans": [
     {
       "name": "Mailchimp Standard",
-      "price_raw": "28.9",
-      "amount": 28.9,
-      "currency": "CAD",
+      "price_raw": "20",
+      "amount": 20.0,
+      "currency": "USD",
       "period": null,
       "features": [],
       "slot_prices": []
     },
     {
       "name": "Mailchimp Premium",
-      "price_raw": "505.76",
-      "amount": 505.76,
-      "currency": "CAD",
+      "price_raw": "350",
+      "amount": 350.0,
+      "currency": "USD",
       "period": null,
       "features": [],
       "slot_prices": []
@@ -55,16 +55,16 @@
       "name": "Mailchimp Free",
       "price_raw": "0",
       "amount": 0.0,
-      "currency": "CAD",
+      "currency": "USD",
       "period": null,
       "features": [],
       "slot_prices": []
     },
     {
       "name": "Mailchimp Essentials",
-      "price_raw": "18.79",
-      "amount": 18.79,
-      "currency": "CAD",
+      "price_raw": "13",
+      "amount": 13.0,
+      "currency": "USD",
       "period": null,
       "features": [],
       "slot_prices": []
@@ -77,7 +77,7 @@
       "rows": [
         [
           "",
-          "Free Trial of Premium for 1 Month and plans for large contact lists available. Talk to our Sales team at 1800 433 7197 or contact us ."
+          "Free Trial of Premium for 1 Month and plans for large contact lists available. Talk to our Sales team at +1 (800) 330-4838 or contact us ."
         ],
         [
           "Not sure how to choose? Here are your results We’ve got your back. Answer a few quick questions and we can make a personalized recommendation for you. We’ve got",

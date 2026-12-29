@@ -6,9 +6,9 @@
   "url": "https://deepinfra.com/pricing",
   "final_url": "https://deepinfra.com/pricing",
   "parser_version": 4,
-  "content_hash": "ce5b8144fcbc16c6720f728a7f5231c23b2c8cc83cb3c7f5473ebef42aead2cc",
-  "raw_hash": "5b14cb05bd65cf6d15b88282564fb483757291c80e4f294d668bc13b0f90cb0b",
-  "text_bytes": 17731,
+  "content_hash": "acf95d896c18509c72185db45e93db800485ca670c539e306041746693b1a9ce",
+  "raw_hash": "548521fc3b46cfdb3db96ae45f2ca8f156ac53095b29d6690a06a6c8a60f6463",
+  "text_bytes": 17733,
   "currency_hints": [],
   "extractor": "jsonld",
   "confidence": "medium",
@@ -326,22 +326,6 @@
       "unit": "per 1m input tokens"
     },
     {
-      "key": "glm-5.3-flash",
-      "model": "GLM-5.3-Flash",
-      "prices": {
-        "$ per 1m input tokens": {
-          "raw": "$0.15",
-          "amount": 0.15
-        },
-        "$ per 1m output tokens": {
-          "raw": "$0.50",
-          "amount": 0.5
-        }
-      },
-      "currency": "USD",
-      "unit": "per 1m input tokens"
-    },
-    {
       "key": "glm-5.4",
       "model": "GLM-5.4",
       "prices": {
@@ -352,6 +336,22 @@
         "$ per 1m output tokens": {
           "raw": "$3.74",
           "amount": 3.74
+        }
+      },
+      "currency": "USD",
+      "unit": "per 1m input tokens"
+    },
+    {
+      "key": "glm-5.3-flash",
+      "model": "GLM-5.3-Flash",
+      "prices": {
+        "$ per 1m input tokens": {
+          "raw": "$0.15",
+          "amount": 0.15
+        },
+        "$ per 1m output tokens": {
+          "raw": "$0.50",
+          "amount": 0.5
         }
       },
       "currency": "USD",
@@ -1515,17 +1515,17 @@
           "View more"
         ],
         [
-          "GLM-5.3-Flash",
-          "1024k",
-          "$0.15 / $0.03 cached",
-          "$0.50",
-          "View more"
-        ],
-        [
           "GLM-5.4",
           "976k",
           "$1.19 / $0.221 cached",
           "$3.74",
+          "View more"
+        ],
+        [
+          "GLM-5.3-Flash",
+          "1024k",
+          "$0.15 / $0.03 cached",
+          "$0.50",
           "View more"
         ],
         [
@@ -1569,17 +1569,17 @@
           "View more"
         ],
         [
-          "GLM-5.3-Flash",
-          "1024k",
-          "$0.15 / $0.03 cached",
-          "$0.50",
-          "View more"
-        ],
-        [
           "GLM-5.4",
           "976k",
           "$1.19 / $0.221 cached",
           "$3.74",
+          "View more"
+        ],
+        [
+          "GLM-5.3-Flash",
+          "1024k",
+          "$0.15 / $0.03 cached",
+          "$0.50",
           "View more"
         ],
         [

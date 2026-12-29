@@ -6,9 +6,9 @@
   "url": "https://docs.perplexity.ai/getting-started/pricing",
   "final_url": "https://docs.perplexity.ai/docs/getting-started/pricing",
   "parser_version": 4,
-  "content_hash": "6e03c2c809bb3e8e0309fc43ccd09aa0a329c5941275b18abbcaf49f222b4dd0",
-  "raw_hash": "2ad1944707f861879df7d975f0eba082dd425ee60c90f9b91cef9aae2cb5e1a1",
-  "text_bytes": 13293,
+  "content_hash": "6c548271deab2023ebbf1e81249a1d65495bb8d987cb75c8d90c11edc6399bed",
+  "raw_hash": "52a3808a9c3d62fad9639c2286e123ae03392cbcf041e1a8f08c795591c43860",
+  "text_bytes": 13226,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -558,18 +558,6 @@
       "unit": "/1m"
     },
     {
-      "key": "pplx-decider-flash-v1.2",
-      "model": "pplx-decider-flash-v1.2",
-      "prices": {
-        "price ($/1m input tokens)": {
-          "raw": "$0.01",
-          "amount": 0.01
-        }
-      },
-      "currency": "USD",
-      "unit": "/1m"
-    },
-    {
       "key": "model output tokens",
       "model": "Model output tokens",
       "prices": {
@@ -825,12 +813,6 @@
         [
           "pplx-decider-v1.2",
           "$0.02",
-          "Free",
-          "None"
-        ],
-        [
-          "pplx-decider-flash-v1.2",
-          "$0.01",
           "Free",
           "None"
         ]

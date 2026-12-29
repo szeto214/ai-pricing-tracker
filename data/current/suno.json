@@ -6,9 +6,9 @@
   "url": "https://suno.com/pricing",
   "final_url": "https://suno.com/pricing",
   "parser_version": 4,
-  "content_hash": "c131c8cb63a3dad2caba2086a380b404b03416d29b69e6afedcbd8e4097cedac",
-  "raw_hash": "29596d4a8b67cda88e785293eb362a9e6fd1cbe3a1460e551cb8af26edf4e57b",
-  "text_bytes": 6583,
+  "content_hash": "db934e957cfd3887fa7ff96c53bfe0961c722f1d591729c1663f14a9889997b5",
+  "raw_hash": "069018ea78acd029f7e499e6d2b7943aabef62601871065fe15577b59c6cc16d",
+  "text_bytes": 6581,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -36,8 +36,8 @@
     },
     {
       "name": "Pro",
-      "price_raw": "$14",
-      "amount": 14.0,
+      "price_raw": "$10",
+      "amount": 10.0,
       "currency": "USD",
       "period": "month",
       "features": [
@@ -54,14 +54,14 @@
         "Included Create custom models"
       ],
       "slot_prices": [
-        14.0,
-        11.0
+        10.0,
+        8.0
       ]
     },
     {
       "name": "Premier",
-      "price_raw": "$40",
-      "amount": 40.0,
+      "price_raw": "$30",
+      "amount": 30.0,
       "currency": "USD",
       "period": "month",
       "features": [
@@ -81,14 +81,14 @@
         "Included Create custom models"
       ],
       "slot_prices": [
-        40.0,
-        35.0
+        30.0,
+        24.0
       ]
     },
     {
       "name": "Platinum",
-      "price_raw": "$165",
-      "amount": 165.0,
+      "price_raw": "$120",
+      "amount": 120.0,
       "currency": "USD",
       "period": "month",
       "features": [
@@ -109,8 +109,8 @@
         "Included Create custom models"
       ],
       "slot_prices": [
-        165.0,
-        135.0
+        120.0,
+        100.0
       ]
     }
   ],

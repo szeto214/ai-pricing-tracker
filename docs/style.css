@@ -24,7 +24,7 @@ th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);
 th{font-weight:600;color:var(--dim);font-size:12px;text-transform:uppercase;
    letter-spacing:.04em}
 tr:last-child td{border-bottom:0}
-td.wrap-ok{white-space:normal;min-width:220px}
+td.wrap-ok{white-space:normal;min-width:220px;overflow-wrap:anywhere}
 a{color:var(--link)}
 .naik{color:var(--naik);font-weight:600}
 .turun{color:var(--turun);font-weight:600}

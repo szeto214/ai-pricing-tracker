@@ -6,13 +6,24 @@
   "url": "https://www.coderabbit.ai/pricing",
   "final_url": "https://www.coderabbit.ai/pricing",
   "parser_version": 4,
-  "content_hash": "c9d441819e96e3255111258fcb3960f02649fdfef45711c57dc85d32c4356fbe",
-  "raw_hash": "f69dfccfdb8c7c8fc99da2f5b7baa6ccc850e48ad5c41ccc325e4bea5ac610ba",
-  "text_bytes": 19032,
+  "content_hash": "1929cea9346a9037a3991d52fd9fc2e5a1810126a796af7bcf3c49f74d4a2859",
+  "raw_hash": "ba30e130d18d119280b584c68ca596c19fd1e4f3ff2b77f51bd326741568a709",
+  "text_bytes": 19689,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
   "plans": [
+    {
+      "name": "Individual developers get",
+      "price_raw": "$50",
+      "amount": 50.0,
+      "currency": "USD",
+      "period": null,
+      "features": [],
+      "slot_prices": [
+        50.0
+      ]
+    },
     {
       "name": "CodeRabbit Reviews",
       "price_raw": "$1",
@@ -48,13 +59,13 @@
     },
     {
       "name": "CodeRabbit Review",
-      "price_raw": "$5",
-      "amount": 5.0,
+      "price_raw": "$50",
+      "amount": 50.0,
       "currency": "USD",
-      "period": null,
+      "period": "month",
       "features": [],
       "slot_prices": [
-        5.0
+        50.0
       ]
     }
   ],
@@ -71,6 +82,12 @@
         ],
         [
           "CodeRabbit Review Challenges every change before the merge. Learn More CodeRabbit Review"
+        ],
+        [
+          "Individual Developer monthly credit across all products ( Opens in a new tab ) One monthly balance for one developer on a personal GitHub account. Public reposi",
+          "50 Carrot credits ($50)",
+          "50 Carrot credits ($50)",
+          "Not included"
         ],
         [
           "Maximum base charge per review ( Opens in a new tab ) Standard rates only. Add-ons are billed separately.",

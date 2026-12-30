@@ -7,42 +7,38 @@
   "final_url": "https://lovable.dev/pricing",
   "parser_version": 4,
   "content_hash": "51b4ca3435df5419f81ae6b4fb553854b1f793679ace039acfc3ccac2a206f3f",
-  "raw_hash": "47ca37104612f8dc22e1e767851584c756c9da424e2dd4836c9097879c12bcb9",
+  "raw_hash": "2f228cf849adcacfc6a176999f8555490283b3ab68b7ba79ffc62ec58cfa9132",
   "text_bytes": 2762,
   "currency_hints": [],
-  "extractor": "dom",
+  "extractor": "jsonld",
   "confidence": "medium",
   "plans": [
     {
-      "name": "Free",
-      "price_raw": "Free",
-      "amount": 0.0,
-      "currency": null,
+      "name": "Business",
+      "price_raw": "50",
+      "amount": 50.0,
+      "currency": "USD",
       "period": null,
       "features": [],
       "slot_prices": []
     },
     {
       "name": "Pro",
-      "price_raw": "$25",
+      "price_raw": "25",
       "amount": 25.0,
       "currency": "USD",
-      "period": "month",
+      "period": null,
       "features": [],
-      "slot_prices": [
-        25.0
-      ]
+      "slot_prices": []
     },
     {
-      "name": "Business",
-      "price_raw": "$50",
-      "amount": 50.0,
+      "name": "Free",
+      "price_raw": "0",
+      "amount": 0.0,
       "currency": "USD",
-      "period": "month",
+      "period": null,
       "features": [],
-      "slot_prices": [
-        50.0
-      ]
+      "slot_prices": []
     }
   ],
   "models": [],

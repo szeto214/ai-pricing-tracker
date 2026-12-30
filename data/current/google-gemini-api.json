@@ -6,9 +6,9 @@
   "url": "https://ai.google.dev/pricing",
   "final_url": "https://aistudio.google.com/docs/pricing",
   "parser_version": 4,
-  "content_hash": "eaaedcfe2a7a78bf181ba1d884867f74efdab3881c8a73d56d660ba531c29413",
-  "raw_hash": "91e57e6f5787a5d8c6e09052135e4022b5c28d52f2822812bf6e12af9acde943",
-  "text_bytes": 49995,
+  "content_hash": "18b063d4a05e1cbe62e1da0a4a2f84eabb1f3162360e96aaefa26837dc7b07f4",
+  "raw_hash": "d71014c1a30bd08cfead630564e22c6313bee0218b0afb607a740845f75ade0c",
+  "text_bytes": 52087,
   "currency_hints": [
     "USD"
   ],
@@ -245,7 +245,7 @@
         [
           "Grounding with Google Search *",
           "Not available",
-          "5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests (subject to a daily cap of 1,500 requests per da"
+          "5,000 free search queries per month (shared across all Gemini 3 and newer models), then $14 per 1,000 search queries (subject to a default daily cap of 1,500 gr"
         ],
         [
           "Grounding with Google Maps",
@@ -285,7 +285,7 @@
         [
           "Grounding with Google Search *",
           "Not available",
-          "5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests (subject to a daily cap of 1,500 requests per da"
+          "5,000 free search queries per month (shared across all Gemini 3 and newer models), then $14 per 1,000 search queries (subject to a default daily cap of 1,500 gr"
         ],
         [
           "Grounding with Google Maps",
@@ -325,7 +325,7 @@
         [
           "Grounding with Google Search *",
           "Not available",
-          "5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests (subject to a daily cap of 1,500 requests per da"
+          "5,000 free search queries per month (shared across all Gemini 3 and newer models), then $14 per 1,000 search queries (subject to a default daily cap of 1,500 gr"
         ],
         [
           "Grounding with Google Maps",
@@ -365,7 +365,7 @@
         [
           "Grounding with Google Search *",
           "Not available",
-          "5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests (subject to a daily cap of 1,500 requests per da"
+          "5,000 free search queries per month (shared across all Gemini 3 and newer models), then $14 per 1,000 search queries (subject to a default daily cap of 1,500 gr"
         ],
         [
           "Grounding with Google Maps",
@@ -405,7 +405,7 @@
         [
           "Grounding with Google Search *",
           "Supported",
-          "5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests (subject to a daily cap of 1,500 requests per da"
+          "5,000 free search queries per month (shared across all Gemini 3 and newer models), then $14 per 1,000 search queries (subject to a default daily cap of 1,500 gr"
         ],
         [
           "Used to improve our products",
@@ -453,9 +453,9 @@
           "$0.075 per 1M tokens (implicit caching only, 95% discount)"
         ],
         [
-          "Grounding with Google Search",
+          "Grounding with Google Search **",
           "Supported",
-          "5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests (subject to a daily cap of 1,500 requests per da"
+          "5,000 free search queries per month (shared across all Gemini 3 and newer models), then $14 per 1,000 search queries (subject to a default daily cap of 1,500 gr"
         ],
         [
           "Used to improve our products",
@@ -514,7 +514,7 @@
         [
           "Grounding with Google Search *",
           "Supported",
-          "5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests (subject to a daily cap of 1,500 requests per da"
+          "5,000 free search queries per month (shared across all Gemini 3 and newer models), then $14 per 1,000 search queries (subject to a default daily cap of 1,500 gr"
         ],
         [
           "Used to improve our products",
@@ -622,13 +622,13 @@
           "$0.075 through December 31, 2026. $0.15 starting January 1, 2027. $0.50 / 1,000,000 tokens per hour (storage price) through December 31, 2026. $1.00 / 1,000,000"
         ],
         [
-          "Grounding with Google Search",
-          "Not available",
-          "5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests (subject to a daily cap of 1,500 requests per da"
+          "Grounding with Google Search *",
+          "Not available **",
+          "5,000 free search queries per month (shared across all Gemini 3 and newer models), then $14 per 1,000 search queries (subject to a default daily cap of 1,500 gr"
         ],
         [
           "Grounding with Google Maps",
-          "Not available",
+          "Not available **",
           "5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000 search queries."
         ],
         [
@@ -664,7 +664,7 @@
         [
           "Grounding with Google Search *",
           "Not available **",
-          "5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests (subject to a daily cap of 1,500 requests per da"
+          "5,000 free search queries per month (shared across all Gemini 3 and newer models), then $14 per 1,000 search queries (subject to a default daily cap of 1,500 gr"
         ],
         [
           "Grounding with Google Maps",
@@ -764,7 +764,7 @@
         [
           "Grounding with Google Search *",
           "Not available **",
-          "5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests (subject to a daily cap of 1,500 requests per da"
+          "5,000 free search queries per month (shared across all Gemini 3 and newer models), then $14 per 1,000 search queries (subject to a default daily cap of 1,500 gr"
         ],
         [
           "Grounding with Google Maps",
@@ -854,7 +854,7 @@
         [
           "Grounding with Google Search *",
           "Supported",
-          "5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests (subject to a daily cap of 1,500 requests per da"
+          "5,000 free search queries per month (shared across all Gemini 3 and newer models), then $14 per 1,000 search queries (subject to a default daily cap of 1,500 gr"
         ],
         [
           "Used to improve our products",

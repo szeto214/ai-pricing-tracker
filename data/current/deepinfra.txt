@@ -217,15 +217,15 @@ GLM-5.3
 $0.5625 / $0.125 cached
 $2.50
 View more
-GLM-5.4
-976k
-$1.19 / $0.221 cached
-$3.74
-View more
 GLM-5.3-Flash
 1024k
 $0.15 / $0.03 cached
 $0.50
+View more
+GLM-5.4
+976k
+$1.19 / $0.221 cached
+$3.74
 View more
 GLM-5.2
 1024k
@@ -252,15 +252,15 @@ GLM-5.3
 $0.5625 / $0.125 cached
 $2.50
 View more
-GLM-5.4
-976k
-$1.19 / $0.221 cached
-$3.74
-View more
 GLM-5.3-Flash
 1024k
 $0.15 / $0.03 cached
 $0.50
+View more
+GLM-5.4
+976k
+$1.19 / $0.221 cached
+$3.74
 View more
 GLM-5.2
 1024k
@@ -285,9 +285,12 @@ $ per 1M input tokens
 $ per 1M output tokens
 Actions
 Qwen4-35B-A3B
+20% off
 1024k
 $0.06 / $0.003 cached
+$0.048 / $0.0024 cached
 $0.36
+$0.288
 View more
 Qwen4-Max
 976k
@@ -395,9 +398,12 @@ $ per 1M input tokens
 $ per 1M output tokens
 Actions
 Qwen4-35B-A3B
+20% off
 1024k
 $0.06 / $0.003 cached
+$0.048 / $0.0024 cached
 $0.36
+$0.288
 View more
 Qwen4-Max
 976k
@@ -642,11 +648,6 @@ Context
 $ per 1M input tokens
 $ per 1M output tokens
 Actions
-gemma-4-31B-it-Ultra
-128k
-$0.27
-$0.76
-View more
 gemma-4-31B-it-turbo
 256k
 $0.09 / $0.05 cached
@@ -682,11 +683,6 @@ Context
 $ per 1M input tokens
 $ per 1M output tokens
 Actions
-gemma-4-31B-it-Ultra
-128k
-$0.27
-$0.76
-View more
 gemma-4-31B-it-turbo
 256k
 $0.09 / $0.05 cached
@@ -1070,7 +1066,10 @@ Read more
 .
 Custom LLMs
 You can deploy your own fine-tuned or custom model on our hardware and pay for uptime. You get dedicated SXM-connected GPUs (for multi-GPU setups) and automatic scaling to handle load fluctuations.
-Read the custom LLM docs
+See dedicated endpoints
+or
+read the custom LLM docs
+.
 Dedicated A100, H100, H200, B200 and B300 GPUs for your custom LLM needs
 Billed in minute granularity
 Invoiced weekly
@@ -1101,6 +1100,9 @@ $5.89
 Dedicated Instances and Clusters
 For dedicated instances, DGX H100, B200 and B300 clusters with 3.2Tbps bandwidth, please contact us at
 dedicated@deepinfra.com
+For NVIDIA B300,
+compare endpoints, nodes and clusters
+.
 Embeddings Pricing
 Model
 Context
@@ -1203,6 +1205,9 @@ Latest Models
 salesforce-sovereign-intelligence
 /
 SOV-Omni-1-Mini
+salesforce-sovereign-intelligence
+/
+SOV-Transcribe-1
 inclusionAI
 /
 Ling-3.3-flash
@@ -1212,25 +1217,22 @@ Hy4.1-flash
 zai-org
 /
 GLM-5.4
-meta-models
-/
-Muse-Glimmer-1.5-30B
 Featured Models
-nvidia
-/
-NVIDIA-Nemotron-3.5-Super-VL
-Qwen
-/
-Qwen4-35B-A3B
 deepseek-ai
 /
 DeepSeek-V4.1-Flash
+Qwen
+/
+Qwen3-TTS
+tencent
+/
+Hy4.1-flash
 google
 /
 gemma-4-31B-it-turbo
-tencent
+Qwen
 /
-Hy4
+Qwen4-35B-A3B
 © 2026 DeepInfra. All rights reserved.
 Privacy Policy
 Terms of Service

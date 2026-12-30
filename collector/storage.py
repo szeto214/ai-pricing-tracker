@@ -121,6 +121,36 @@ def load_corrections() -> set[tuple[str, str, str]]:
     return out
 
 
+CONFIRMED_LOG = config.CHANGES_DIR / "confirmed.jsonl"
+
+
+def load_confirmed() -> set[tuple[str, str]]:
+    """(tanggal, slug) yang lonjakannya SUDAH dicocokkan ke arsip mentah.
+
+    Pasangan dari corrections.jsonl: di sana sinyal yang terbukti palsu, di
+    sini lonjakan besar yang terbukti nyata. Dipakai build_site.py untuk
+    melepas perubahan yang ditahan. Tambah-saja, dan baris rusak tidak boleh
+    menjatuhkan pemanggilnya — akibatnya hanya satu lonjakan tetap tertahan.
+    """
+    out: set[tuple[str, str]] = set()
+    if not CONFIRMED_LOG.exists():
+        return out
+    for no, line in enumerate(
+            CONFIRMED_LOG.read_text(encoding="utf-8").splitlines(), 1):
+        if not line.strip():
+            continue
+        try:
+            e = json.loads(line)
+        except json.JSONDecodeError:
+            e = None
+        if isinstance(e, dict) and e.get("date") and e.get("slug"):
+            out.add((str(e["date"]), str(e["slug"])))
+        else:
+            print(f"! confirmed.jsonl baris {no}: tidak terbaca — diabaikan",
+                  file=sys.stderr)
+    return out
+
+
 def load_run_log(date: str) -> dict | None:
     path = config.RUNS_DIR / f"{date}.json"
     if not path.exists():

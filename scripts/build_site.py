@@ -22,6 +22,7 @@ Prinsip yang dipegang berkas ini:
 from __future__ import annotations
 
 import argparse
+import csv
 import datetime as dt
 import html
 import json
@@ -113,6 +114,58 @@ def counted(c: dict, corrections: set) -> bool:
     if c.get("kind") == "parser_upgrade":
         return False
     return (c.get("date"), c.get("slug"), "price_change") not in corrections
+
+
+# Lonjakan sebesar ini tidak tampil ke publik sebelum dicocokkan ke arsip
+# mentah. Diukur 26/12/2026 pada seluruh 92 sinyal software & API yang sudah
+# diperiksa satu per satu: 59 palsu, 33 nyata. Aturan ini menahan 33 dari 59
+# yang palsu dan hanya 3 dari 33 yang nyata (ketiganya kini tercatat di
+# confirmed.jsonl). Pemicunya: 23-26/12 baris PERTAMA halaman utama berbunyi
+# "Modal +363746%" — tarif yang sama, ditulis per jam alih-alih per detik.
+BATAS_LONJAKAN = 3.0
+
+
+def rasio_terbesar(entry: dict) -> float:
+    """Kelipatan terbesar (naik atau turun) pada satu halaman-hari."""
+    pasangan = [(e["from"].get("amount"), e["to"].get("amount"))
+                for e in entry.get("plan_events") or []
+                if e["type"] == "price_changed"]
+    pasangan += [(ch["from"].get("amount"), ch["to"].get("amount"))
+                 for e in entry.get("model_events") or []
+                 if e["type"] == "model_price_changed" for ch in e["changes"]]
+    besar = 1.0
+    for a, b in pasangan:
+        try:
+            a, b = float(a), float(b)
+        except (TypeError, ValueError):
+            return float("inf")
+        if a == b:
+            continue
+        # Ke/dari nol: hampir selalu harga yang tidak terbaca, bukan gratis.
+        if min(a, b) <= 0:
+            return float("inf")
+        besar = max(besar, a / b, b / a)
+    return besar
+
+
+def ditahan(changes: list[dict], corrections: set, confirmed: set,
+            gpu_slugs: set) -> set:
+    """Kunci (tanggal, slug, "price_change") yang menunggu pemeriksaan.
+
+    Bentuknya sengaja sama dengan `corrections`, jadi cukup digabungkan dan
+    semua penghitung halaman publik memperlakukannya sama. Arsipnya tidak
+    disentuh. Sewa GPU dikecualikan: harga pasar memang melompat.
+    """
+    out = set()
+    for c in changes:
+        kunci = (c.get("date"), c.get("slug"), "price_change")
+        if (c.get("slug") in gpu_slugs or kunci[:2] in confirmed
+                or not counted(c, corrections)):
+            continue
+        # Toleransi kecil: 0.0045/0.0015 = 2.9999999999999996 di float.
+        if rasio_terbesar(c) >= BATAS_LONJAKAN - 1e-9:
+            out.add(kunci)
+    return out
 
 
 def moved_numbers(entry: dict) -> int:
@@ -440,7 +493,7 @@ th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);
 th{font-weight:600;color:var(--dim);font-size:12px;text-transform:uppercase;
    letter-spacing:.04em}
 tr:last-child td{border-bottom:0}
-td.wrap-ok{white-space:normal;min-width:220px}
+td.wrap-ok{white-space:normal;min-width:220px;overflow-wrap:anywhere}
 a{color:var(--link)}
 .naik{color:var(--naik);font-weight:600}
 .turun{color:var(--turun);font-weight:600}
@@ -533,7 +586,7 @@ def build_html(*, tanggal: str, hari: int, halaman: int, angka: int,
                gpu: list[dict], gpu_lain: list[dict], model: list[dict],
                lain: list[dict], terbaru: list[dict], terbaru_gpu: list[dict],
                repo: str, parser_version: int, daftar: str = "",
-               bulanan: str = "") -> str:
+               bulanan: str = "", menunggu: int = 0) -> str:
     def sumber(url, vendor):
         return f'<a href="{esc(url)}" rel="nofollow noopener">{esc(vendor)}</a>'
 
@@ -565,6 +618,12 @@ def build_html(*, tanggal: str, hari: int, halaman: int, angka: int,
     kol_ubah = ["Date (UTC)", "Source", "Item", "From", "To", "Change"]
     kol_sewa = ["Provider", "Item", "Latest price", "Unit", "Last change"]
     lapor = f"{repo}/issues/new?title=Wrong+number+report"
+    catatan_tahan = (
+        f'<p class="sub">{menunggu} more '
+        f'{"signal is" if menunggu == 1 else "signals are"} on hold: a jump of '
+        f'{BATAS_LONJAKAN:g}× or more is not shown until it has been checked '
+        f'against that day’s saved page. Most of them turn out to be layout '
+        f'changes.</p>' if menunggu else "")
 
     return f"""<!doctype html>
 <html lang="en">
@@ -590,6 +649,9 @@ def build_html(*, tanggal: str, hari: int, halaman: int, angka: int,
      <a href="feed.xml">RSS — software &amp; API</a> ·
      <a href="feed-gpu.xml">RSS — GPU rentals</a>.
      No account, no email, nothing to sign up for.</p>
+  <p class="sub"><b>New research:</b>
+     <a href="{JALUR_RISET}">We checked every price change we detected.
+     Most of them never happened.</a></p>
   <ul class="stats">
     <li><b>{halaman}</b><span>pages tracked</span></li>
     <li><b>{hari}</b><span>days archived</span></li>
@@ -605,6 +667,7 @@ def build_html(*, tanggal: str, hari: int, halaman: int, angka: int,
    market and move almost daily, so mixing them in would bury the handful of
    software changes that matter.</p>
 {table(kol_ubah, baris_perubahan(terbaru))}
+{catatan_tahan}
 
 <h2>GPU rental price changes — last {RECENT_DAYS} days</h2>
 <p class="sub">Market prices. They move almost every day, and that is
@@ -1299,11 +1362,186 @@ def daftar_tool(targets: dict, riwayat: dict) -> str:
 
 
 
+# --------------------------------------------------------------------------- #
+# halaman riset
+# --------------------------------------------------------------------------- #
+JALUR_RISET = "research/false-price-changes.html"
+TANGGAL_RISET = "2026-12-26"
+DATA_RISET = ROOT / "data" / "research" / "2026-12-reviewed-signals.csv"
+
+SEBAB = {
+    "not-a-price": ("The number was not a plan price",
+                    "A trial banner, a cost calculator, a worked example, "
+                    "included credits, or a heading that borrowed the number "
+                    "next to it."),
+    "display": ("Same price, shown differently",
+                "The page started showing monthly instead of annual billing "
+                "first, or put a crossed-out or first-month price on top."),
+    "wrong-row": ("Two different items compared",
+                  "Rows with the same name swapped places, or a new model "
+                  "took over an old label."),
+    "reader": ("Our own reader changed",
+               "We improved how we read numbers, and the same page read "
+               "differently the next day."),
+    "region": ("Page served for another country",
+               "Our run landed in another region and got local prices, then "
+               "went back the next day."),
+    "unit": ("Same price, different unit",
+             "Per hour became per second, or the reverse."),
+}
+
+
+def halaman_riset(*, repo: str) -> str:
+    """Artikel riset 26/12/2026. Semua angkanya DIHITUNG dari satu berkas data
+    yang dibekukan, jadi teks dan tabelnya tidak mungkin bercerita beda."""
+    if not DATA_RISET.exists():
+        return ""
+    with DATA_RISET.open(encoding="utf-8", newline="") as fh:
+        baris = list(csv.DictReader(fh))
+    palsu = [b for b in baris if b["verdict"] == "false"]
+    nyata = [b for b in baris if b["verdict"] == "real"]
+    n, p, r = len(baris), len(palsu), len(nyata)
+    pct = round(p / n * 100)
+    tanpa = [b for b in palsu if b["cause"] != "reader"]
+    pct_tanpa = round(len(tanpa) / (n - (p - len(tanpa))) * 100)
+
+    def tabel(rows, catatan: bool):
+        # Tool dan item disatukan: lima kolom membuat kolom terakhir (yang
+        # justru isinya) terpotong di layar 1200px.
+        isi = [[esc(b["date"]), (f'<a href="{esc(b["source"])}" '
+                f'rel="nofollow noopener">{esc(b["tool"])}</a>: '
+                f'{esc(b["example_item"])}', "wrap-ok"),
+                f'{esc(uang(b["from"], "USD"))} → {esc(uang(b["to"], "USD"))}']
+               + ([(esc(potong_alasan(b["note"])), "wrap-ok")] if catatan else
+                  [esc(b["numbers_moved"])]) for b in rows]
+        return table(["Date (UTC)", "Tool and item", "From → to",
+                      "What really happened" if catatan else "Numbers moved"],
+                     isi)
+
+    urut = sorted(SEBAB, key=lambda k: -len([b for b in palsu
+                                             if b["cause"] == k]))
+    sebab = table(["Cause", "Cases", "What it looks like"], [
+        [(f"<b>{esc(SEBAB[k][0])}</b>", "wrap-ok"),
+         str(len([b for b in palsu if b["cause"] == k])),
+         (esc(SEBAB[k][1]), "wrap-ok")] for k in urut])
+    berkas = (f"{repo}/blob/main/data/research/"
+              f"2026-12-reviewed-signals.csv")
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>We checked every price change we detected. {pct}% never happened.</title>
+<meta name="description" content="We read about 130 AI and software pricing pages every day for 121 days, then checked all {n} detected price changes one by one against the saved pages. {p} were false. Causes, examples and the full dataset.">
+<link rel="canonical" href="{esc(base_url() + JALUR_RISET)}">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap">
+<header>
+  <p class="sub"><a href="../">← Pricing change archive</a> ·
+     {TANGGAL_RISET}</p>
+  <h1>We checked every price change we detected. {pct}% never happened.</h1>
+  <p class="sub">Between 27 August and 25 December 2026 we read about 130 AI
+     and software pricing pages once a day and compared each one with the day
+     before. The comparison flagged {n} price changes. We then opened the saved
+     copy of the page from before and after each one.</p>
+  <ul class="stats">
+    <li><b>{n}</b><span>changes flagged</span></li>
+    <li><b>{p}</b><span>were false</span></li>
+    <li><b>{r}</b><span>were real</span></li>
+    <li><b>121</b><span>days in a row</span></li>
+  </ul>
+</header>
+
+<h2>Why it matters</h2>
+<p>If you watch competitors’ prices with an automatic tool, or ask an AI to
+   compare today’s page with last month’s, this is the kind of error to plan
+   for. A wrong alert is expensive: someone rewrites
+   a sales sheet, or cuts a price to match a cut that never happened.</p>
+<p>The count would be higher without the filters we added along the way, which
+   now set aside changed currencies and billing periods before they are counted.
+   {p - len(tanpa)} of the false ones came from improving our own
+   reader. Leave those out and the false share is still {pct_tanpa}%.</p>
+
+<h2>What fooled the comparison</h2>
+{sebab}
+
+<h2>Four examples</h2>
+<p><b>Modal, 23 December: +363,746%.</b> The CPU rate went from $0.00003942 to
+   $0.1419. The first is per second and the second is per hour. Multiply by
+   3,600 and they are the same price.</p>
+<p><b>Sentry, 8 December: Team $26 to $29.</b> The page gained a
+   monthly/annual switch that starts on monthly. The calculator further down
+   the same page still listed the annual rate at $26.</p>
+<p><b>ElevenLabs, 3 November: Creator $22 to $11.</b> “$22, first month 50% off
+   $11” became “$11 first month, then $22”. Same offer, printed in a
+   different order. We first counted this one as real and only caught it when we
+   re-checked everything for this page.</p>
+<p><b>CockroachDB, December: $0.023 to $400 and back.</b> The page
+   alternates between two layouts. The number beside “Estimate your cost” is a
+   usage rate in one and a free-trial credit in the other. It flipped three
+   times in five days.</p>
+
+<h2>What helped</h2>
+<ul>
+  <li><b>Keep the page, not just the number.</b> Every verdict here was
+      possible only because both versions of the page were saved. Without them
+      most would have been guesses.</li>
+  <li><b>Hold big jumps.</b> We no longer publish a move of
+      {BATAS_LONJAKAN:g}× or more until it has been checked. On this set
+      that would have stopped 33 of the {p} false changes and delayed 3 of the
+      {r} real ones.</li>
+  <li><b>Check the small ones too.</b> Sentry’s “rise” was 12%. No size limit
+      catches that; reading the page does.</li>
+</ul>
+<p>Others see the same thing. Toolradar
+   <a href="https://toolradar.com/reports/software-pricing-change-log"
+   rel="noopener">checked 164 moves in its own log</a> against archived pages
+   and found 8 that were real changes made that quarter.</p>
+
+<h2>The {r} real changes</h2>
+{tabel(nyata, False)}
+
+<h2>The {p} false ones</h2>
+<p class="sub">“From → to” is what an unchecked tracker would have
+   reported. Where several numbers moved at once, one is shown.</p>
+{tabel(palsu, True)}
+
+<h2>Method and limits</h2>
+<p>One signal means one vendor on one day, however many numbers moved. GPU
+   rental marketplaces are excluded because their prices really do move daily.
+   Each verdict comes from comparing the saved pages before and after, done with
+   the help of an AI assistant. This is one project’s reader on one set of
+   pages, so treat {pct}% as our number, not an industry average. We looked for
+   false changes among those we flagged; we cannot say how many real ones we
+   missed.</p>
+<p>Data: <a href="{esc(berkas)}" rel="noopener">all {n} signals as CSV</a>,
+   CC BY 4.0. Think a verdict is wrong?
+   <a href="{esc(repo)}/issues/new?title=Research+verdict" rel="noopener">Tell
+   us which one</a>.</p>
+
+<footer>
+  <p>Product names and trademarks belong to their respective owners. This site
+     is not affiliated with, sponsored by, or representing any vendor. A false
+     signal here is our reading error, not a mistake by the vendor. No ads, no
+     affiliate links, no tracking.</p>
+</footer>
+</div>
+</body>
+</html>
+"""
+
+
 def build() -> dict:
     """Kembalikan {jalur relatif di docs/ -> isi}. Tidak menulis apa pun."""
     targets = {t.slug: t for t in config.load_targets()}
     changes = load_changes()
     corrections = storage.load_corrections()
+    tunggu = ditahan(changes, corrections, storage.load_confirmed(),
+                     {t.slug for t in targets.values()
+                      if t.category == GPU_CATEGORY})
+    corrections = corrections | tunggu
 
     tanggal_semua = sorted({c["date"] for c in changes if c.get("date")})
     if not tanggal_semua:
@@ -1345,6 +1583,7 @@ def build() -> dict:
         parser_version=config.PARSER_VERSION,
         daftar=daftar_tool(targets, riwayat),
         bulanan=tautan_bulan,
+        menunggu=len(tunggu),
     )
 
     berkas = {
@@ -1363,6 +1602,10 @@ def build() -> dict:
             jalur_diri="feed-gpu.xml"),
     }
     berkas.update(berkas_bulan)
+    riset = halaman_riset(repo=repo_url)
+    if riset:
+        berkas[JALUR_RISET] = riset
+        url_bulan = url_bulan + [(base_url() + JALUR_RISET, TANGGAL_RISET)]
     berkas.update(build_pages(targets, changes, corrections, awal, akhir,
                               url_tambahan=url_bulan))
     return berkas

@@ -2687,6 +2687,99 @@ def test_isi_tak_terbaca_04_12() -> None:
         srv.server_close()
 
 
+def test_tahan_lonjakan_dan_riset_26_12() -> None:
+    """Lonjakan >= 3x tidak tampil sebelum diperiksa; halaman riset jujur.
+
+    23-26/12/2026 baris pertama halaman utama berbunyi "Modal +363746%":
+    tarif per detik ditulis ulang per jam. Seluruh 92 sinyal software & API
+    lalu diperiksa ke arsip mentah: 59 palsu, 33 nyata.
+    """
+    print("\n37. lonjakan ditahan + halaman riset")
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import build_site as b
+
+    if not hasattr(b, "ditahan"):
+        check("build_site punya penahan lonjakan", False, "-> kode lama")
+        return
+
+    def ubah(slug, dari, ke, *, model=False, tgl="2026-12-23"):
+        a, z = {"amount": dari, "raw": str(dari)}, {"amount": ke, "raw": str(ke)}
+        return {"date": tgl, "slug": slug, "kind": "price_change",
+                "plan_events": [] if model else [
+                    {"type": "price_changed", "plan": "P", "from": a, "to": z}],
+                "model_events": [{"type": "model_price_changed", "model": "M",
+                                  "changes": [{"field": "in", "from": a,
+                                               "to": z}]}] if model else []}
+
+    def tahan(c, kor=frozenset(), yakin=frozenset(), gpu=frozenset()):
+        return bool(b.ditahan([c], set(kor), set(yakin), set(gpu)))
+
+    check("Modal 23/12 (per detik -> per jam) ditahan",
+          tahan(ubah("modal", 0.000039, 0.1419)))
+    check("turun drastis juga ditahan", tahan(ubah("x", 400, 0.023)))
+    check("ke/dari nol ditahan", tahan(ubah("x", 0.0015, 0, model=True)))
+    check("tepat 3x ditahan walau float 2.9999",
+          tahan(ubah("x", 0.0045, 0.0015, model=True)))
+    check("perubahan wajar TIDAK ditahan (+100%)",
+          not tahan(ubah("airbyte", 10, 20)))
+    check("sudah dikonfirmasi -> dilepas",
+          not tahan(ubah("huggingface", 50, 500),
+                    yakin={("2026-12-23", "huggingface")}))
+    check("sewa GPU dikecualikan (harga pasar)",
+          not tahan(ubah("vast-ai", 0.66, 0.11), gpu={"vast-ai"}))
+    c = ubah("x", 1, 9)
+    kunci = b.ditahan([c], set(), set(), set())
+    check("yang ditahan tidak dihitung maupun tampil",
+          not b.counted(c, kunci)
+          and not b.recent_rows([c], kunci, "2026-12-24"))
+
+    # confirmed.jsonl disunting tangan: baris rusak tidak boleh menjatuhkan.
+    asli = storage.CONFIRMED_LOG
+    try:
+        storage.CONFIRMED_LOG = _TMP / "confirmed.jsonl"
+        storage.CONFIRMED_LOG.write_text(
+            '{"date":"2026-11-21","slug":"huggingface"}\nrusak\n[1]\n',
+            encoding="utf-8")
+        check("confirmed.jsonl: baris rusak dilewati, yang sah terbaca",
+              storage.load_confirmed() == {("2026-11-21", "huggingface")})
+    finally:
+        storage.CONFIRMED_LOG = asli
+
+    import csv
+    with b.DATA_RISET.open(encoding="utf-8", newline="") as fh:
+        baris = list(csv.DictReader(fh))
+    palsu = [x for x in baris if x["verdict"] == "false"]
+    nyata = [x for x in baris if x["verdict"] == "real"]
+    check("data riset: setiap sinyal punya putusan",
+          len(palsu) + len(nyata) == len(baris) > 0)
+    check("data riset: setiap yang palsu punya sebab & penjelasan",
+          all(x["cause"] in b.SEBAB and x["note"] for x in palsu))
+    # Dibaca dari repo asli: config.CHANGES_DIR di tes menunjuk folder uji.
+    kor = {(k["date"], k["slug"]) for k in (json.loads(x) for x in (
+        ROOT / "data/changes/corrections.jsonl").read_text(
+            encoding="utf-8").splitlines() if x.strip())}
+    check("data riset cocok dengan catatan koreksi",
+          all((x["date"], x["slug"]) in kor for x in palsu)
+          and not any((x["date"], x["slug"]) in kor for x in nyata))
+    # Angka "33 of 59" dan "3 of 33" tertulis di artikel; dihitung ulang.
+    log = {(e["date"], e["slug"]): e for e in (json.loads(x) for x in (
+        ROOT / "data/changes/changes.jsonl").read_text(
+            encoding="utf-8").splitlines() if x.strip())}
+
+    def besar(rows):
+        return sum(b.rasio_terbesar(log[(x["date"], x["slug"])]) >= 3 - 1e-9
+                   for x in rows)
+
+    hal = b.halaman_riset(repo="https://github.com/a/b")
+    rapi = " ".join(hal.split())
+    check("artikel: klaim aturan 3x sesuai hasil hitung ulang",
+          f"stopped {besar(palsu)} of the {len(palsu)} false changes and "
+          f"delayed {besar(nyata)} of the {len(nyata)} real ones" in rapi,
+          f"-> {besar(palsu)}/{len(palsu)} {besar(nyata)}/{len(nyata)}")
+    check("artikel tidak memuat teks kerja bahasa Indonesia",
+          not any(k in rapi for k in (" bukan ", " adalah ", "kolom ")))
+
+
 def test_audit_cakupan_15_11() -> None:
     """Alat audit cakupan — dibuat 15/11/2026.
 
@@ -3218,6 +3311,7 @@ def main() -> int:
     test_isi_tak_terbaca_04_12()
     test_judul_kalkulator_07_12()
     test_brotli_dan_arsip_14_12()
+    test_tahan_lonjakan_dan_riset_26_12()
     test_skrip_cadangan()
 
     print("\n" + "=" * 60)

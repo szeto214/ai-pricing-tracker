@@ -567,7 +567,7 @@ targets:
   # ----- AI coding -----
   - {slug: augment,      name: Augment Code,      vendor: Augment,      category: ai-coding, url: "https://www.augmentcode.com/pricing"}
   - {slug: zed,          name: Zed,               vendor: Zed,          category: ai-coding, url: "https://zed.dev/pricing"}
-  - {slug: cline,        name: Cline,             vendor: Cline,        category: ai-coding, url: "https://cline.bot/pricing", render: js}
+  - {slug: cline,        name: Cline,             vendor: Cline,        category: ai-coding, url: "https://cline.bot/pricing", render: js, enabled: false, notes: "26/12/2026: sejak 17/12 alamat ini tidak lagi memuat harga — isinya pengumuman 'Cline is joining Replit!'. Nol angka berawalan mata uang di arsipnya. Sama seperti xata 20/12 (§9 etika no. 2). Slug DIPERTAHANKAN; aktifkan lagi kalau Cline menerbitkan harga."}
   - {slug: qodo,         name: Qodo,              vendor: Qodo,         category: ai-coding, url: "https://www.qodo.ai/pricing/", render: js}
   - {slug: coderabbit,   name: CodeRabbit,        vendor: CodeRabbit,   category: ai-coding, url: "https://www.coderabbit.ai/pricing"}
   - {slug: greptile,     name: Greptile,          vendor: Greptile,     category: ai-coding, url: "https://www.greptile.com/pricing"}

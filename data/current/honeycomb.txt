@@ -121,6 +121,50 @@ Service-Level Objectives (SLOs)
 -
 2
 100+
+Service Map
+-
+-
+Activity Logs
+-
+-
+Honeycomb Intelligence AI-powered features
+Canvas Investigative Workspace
+With Honeycomb Intelligence for Enterprise
+Honeycomb MCP
+With Honeycomb Intelligence for Enterprise
+Anomaly Detection
+5 signals per team
+100 signals per team
+With Honeycomb Intelligence for Enterprise
+Personal Agent
+With Honeycomb Intelligence for Enterprise
+AI SRE Goal Agents
+-
+With Honeycomb Intelligence for Enterprise
+Enterprise Add-ons
+Honeycomb Intelligence for Enterprise
+-
+-
+Available as product add-on
+Honeycomb Telemetry Pipeline
+-
+-
+Available as product add-on
+Refinery Dynamic Sampling
+-
+-
+Enterprise support
+Honeycomb Private Cloud
+-
+-
+Enterprise Support
+Honeycomb Professional Services
+-
+-
+Services contract
+Integrations
+Slack Integration for Queries + Traces
+OpenTelemetry
 Features
 Free
 Start for free
@@ -147,6 +191,50 @@ Service-Level Objectives (SLOs)
 -
 2
 100+
+Service Map
+-
+-
+Activity Logs
+-
+-
+Honeycomb Intelligence AI-powered features
+Canvas Investigative Workspace
+With Honeycomb Intelligence for Enterprise
+Honeycomb MCP
+With Honeycomb Intelligence for Enterprise
+Anomaly Detection
+5 signals per team
+100 signals per team
+With Honeycomb Intelligence for Enterprise
+Personal Agent
+With Honeycomb Intelligence for Enterprise
+AI SRE Goal Agents
+-
+With Honeycomb Intelligence for Enterprise
+Enterprise Add-ons
+Honeycomb Intelligence for Enterprise
+-
+-
+Available as product add-on
+Honeycomb Telemetry Pipeline
+-
+-
+Available as product add-on
+Refinery Dynamic Sampling
+-
+-
+Enterprise support
+Honeycomb Private Cloud
+-
+-
+Enterprise Support
+Honeycomb Professional Services
+-
+-
+Services contract
+Integrations
+Slack Integration for Queries + Traces
+OpenTelemetry
 SEE ALL FEATURES
 Ask us about Enterprise plans
 Enterprise plans start with a base allowance of 10 billion events per year. Need more? No problem. You can add additional capacity whenever you need to.
@@ -162,14 +250,140 @@ Enterprise Plans
 Pricing
 AI & Agents
 What is an event?
+In Honeycomb, an event is a single trace span or structured log that you send as OTLP or JSON to our API. This data can capture anything in your system that’s worth tracking, including all context fields that your application is instrumented to generate.
+Each event can be up to 1MB, with up to 2000 attributes, and these attributes can have any number of values. See our documentation
+here
+. These events get analyzed in seconds whenever your team runs a query in Honeycomb.
+Examples of a single event:
+A span with multiple attributes:
+// trace span
+Copy to Clipboard
+{ "timestamp": "2022-06-05T14:44", "hostname": "a764" , "system.cpu.time": 192877 }
+Copy to Clipboard
+A wide event that’s a structured log:
+// wide event
+{ "Timestamp": "<timestamp>" , "cache_status": "HIT: , "client_ip_hash":
+"<hex>" , "content_type": "binary/octet-stream",
+"downloaded_gem_name": "log-output-apm_metrics", "downloaded_gem_version": "2.0.1", "geo_city": "ashburn" , "geo_country_code": "US", "host":
+"rubygems.org", "is_h2": false, "is_ipv6": false, "is_tls": true, "log_resp_body_size": 3.<hex>, "log_time_elapsed": 3.141593230275788,
+"protocol":"HTTP/1.1" , "req_body_size": 0, "req_header_size": 174, "request": "GET", "request_accept_charset": "UTF-16",
+"request_accept_content": "text/html, image/gif, image/jpeg, *; q=.2, */*; q=.2", "request_accept_language": "*", "request_referer": "google.com",
+"request_user_agent": "Java/1.11.0_332", "resp_body_size": 9728, "resp_header_size": 755, "server_datacenter": "IAD", "service_id": "rubygems.org",
+"status": 200, "time_elapsed": 1386, "url": "/gems/log-output-apm_metrics-2.0.1.gem", "user_agent_name": "Java" }
+Copy to Clipboard
 What is an event when it comes to trace data?
+Traces are comprised of multiple spans. Each span in a trace is counted as one event by Honeycomb. Each SpanEvent and each Link (in
+OpenTelemetry
+) count as one event.
 How do I see how many events I’m currently sending to Honeycomb?
+From the Honeycomb web UI, find the Usage page under Team Settings. This page shows your team’s event volume for the last 60 days. In the table at the bottom of the page, you’ll also find the number of events received per dataset.
 When does the counter start on my monthly events limit?
+Team event limits are based on calendar months, regardless of the selected plan or when the team signed up. For example, if you started using Honeycomb with a billing day on the 10th of each month, all of your capacity management logic is still pinned to calendar month.
+The counter resets on the 1st of each month, even if your billing date is on the 10th. We use 30.4 days as the denominator for calculating daily ingest targets for events (eg. 100M EPM / 30.4 days = daily target of 3.29M events).
 What happens when I am over my monthly event limit?
+We send you a notification to let you know you have exceeded your monthly event limit. The goal of the notification is to give you time to either adjust your instrumentation down or upgrade to a bigger plan.
+If you have a second consecutive overage month, we send a notification that we’ll begin throttling your events to bring you down to your monthly event limit. You have 10 days from that notification to take remediation action before throttling begins.
 What happens if I unexpectedly have a spike in traffic?
+We’ve added
+Burst Protection
+as a measure to help account for unexpected spikes in traffic. Burst Protection automatically activates when you exceed your daily event target by at least 2X. With Burst Protection, any events in excess of the daily event target will not be counted against your team’s EPM limit. As an example, let’s say your team has a daily event target of 10 million events. One day, you see a spike in traffic and you send 30 million events to Honeycomb. Burst Protection automatically activates and the excess 20 million events sent that day will not be counted against your EPM limit. Burst protection can be triggered up to three times in a calendar month.
+You receive a notification when Burst Protection is triggered. The effect of burst protection will also be visible on the Usage tab of your Team Settings page. While excess events under Burst Protection are not counted against your team’s EPM limits, they are considered successful events and they still appear in your per-dataset breakdown.
 What happens if I don’t reach my monthly event limit? Can I “roll over” the unused events?
+Sorry, events cannot be rolled over. The counter resets on the 1st of each month, even if your billing date is on the 10th. We use 30.4 days as the denominator for calculating daily ingest targets for events (eg. 100M EPM / 30.4 days = daily target of 3.29M events).
 Are there limits on event size?
+Event size limits are generous. Events are limited to 1MB in size with a maximum of 2000 columns. Events over this size are rejected by Honeycomb with an error code in the API response. See our
+Events API documentation
+for more information.
 How do I estimate how many events my services will send before I pick a plan?
+Please see our guide on
+understanding your telemetry volume
+—it provides a way to estimate how many events your team may require.
+What are time series?
+A time series is a sequence of data points collected in chronological order at regular scrape intervals (10s, 30s, or 60s). Time series are best suited for telemetry that is not tied to a specific transaction, such as infrastructure and runtime health signals:
+Infrastructure: CPU, memory, disk, network — from Kubernetes, VMs, bare metal, clouds, Kafka, databases
+Runtime: Threads, Garbage Collector, application runtime metrics (Java, Go, .NET, etc.)
+Service-level rollups: latency p90, error rate
+Low-cardinality dimensions (cluster, region, service)
+Predictable, deterministic telemetry
+What is a data point?
+A data point is a single measurement within a time series — the individual value recorded at a specific point in time during a scrape. For example, if Honeycomb scrapes your CPU metric every 60 seconds, each of those individual CPU readings is one data point.
+Billing for Time Series Metrics is based on the total annual volume of data points ingested, regardless of scrape interval.
+What are scrape intervals? What's the minimum interval we support?
+A scrape interval is the frequency at which metrics data is collected and sent to Honeycomb. The shorter the interval, the more frequently data is collected, and therefore the more data points are generated.
+Honeycomb supports the following scrape intervals:
+60 seconds (1 minute) — Base rate, fewest data points
+30 seconds — 2x the data points of 60s intervals
+10 seconds — 6x the data points of 60s intervals (minimum supported)
+How do I see how many data points I’m currently sending to Honeycomb?
+From the Honeycomb web UI, find the Usage page under Team Settings. This page shows your team’s data point volume for the last 60 days. In the table at the bottom of the page, you’ll also find the number of data points received per dataset.
+When does the counter start on my monthly data points limit?
+Team data point limits are based on calendar months, regardless of the selected plan or when the team signed up. For example, if you started using Honeycomb with a billing day on the 10th of each month, all of your capacity management logic is still pinned to calendar month.
+The counter resets on the 1st of each month, even if your billing date is on the 10th. We use 30.4 days as the denominator for calculating daily ingest targets for data points (eg. 100M DPM / 30.4 days = daily target of 3.29M data points).
+What happens when I am over my monthly data point limit?
+We send you a notification to let you know you have exceeded your monthly data point limit. The goal of the notification is to give you time to either adjust your instrumentation down or upgrade to a bigger plan.
+If you have a second consecutive overage month, we send a notification that we’ll begin throttling your data points to bring you down to your monthly data point limit. You have 10 days from that notification to take remediation action before throttling begins.
+What happens if I unexpectedly have a spike in traffic?
+We’ve added Burst Protection as a measure to help account for unexpected spikes in traffic. Burst Protection automatically activates when you exceed your daily data point target by at least 2X. With Burst Protection, any data points in excess of the daily data point target will not be counted against your team’s DPM limit. As an example, let’s say your team has a daily data point target of 10 million data points. One day, you see a spike in traffic and you send 30 million data points to Honeycomb. Burst Protection automatically activates and the excess 20 million data points sent that day will not be counted against your DPM limit. Burst protection can be triggered up to three times in a calendar month.
+You receive a notification when Burst Protection is triggered. The effect of burst protection will also be visible on the Usage tab of your Team Settings page. While excess data points under Burst Protection are not counted against your team’s DPM limits, they are considered successful data points and they still appear in your per-dataset breakdown.
+What happens if I don’t reach my monthly data point limit? Can I “roll over” the unused data points?
+Sorry, data points cannot be rolled over. The counter resets on the 1st of each month, even if your billing date is on the 10th. We use 30.4 days as the denominator for calculating daily ingest targets for data points (eg. 100M DPM / 30.4 days = daily target of 3.29M data points).
+I backloaded some old data into Honeycomb to do analysis. How long will it be available?
+Our data retention logic is based on time of ingest, so it will be there for 60 days from the date you sent it to Honeycomb (regardless of what’s on the timestamp of the events).
+Is it possible to set my data retention period beyond 60 days for a dataset?
+If you have an Enterprise plan, extended data retention is available on a per-month or per-yearly basis as an add-on. Pricing available upon request.
+Can I graph and alert on OpenTelemetry metrics in Honeycomb? How long is metrics data retained?
+Yes. You can graph and alert on OpenTelemetry metrics alongside your traces using Honeycomb Triggers and SLOs, with metrics data retained for 60 days by default (extended retention is available on Enterprise plans).
+What does Honeycomb offer web and mobile teams?
+Honeycomb supports frontend observability for customers using OpenTelemetry’s software development kits (SDKs) for browser, iOS, and Android instrumentation. Use Canvas to understand your frontend, mobile, and backend together.
+Is Honeycomb for frontend observability the same as real user monitoring (RUM)?
+Unlike RUM tools that use a proprietary agent that produces data that is siloed from backend data and charge per session or per seat, Honeycomb accepts web, iOS, and Android telemetry using the official OpenTelemetry SDKs, which are already powering your backend traces, logs, and metrics. Observing frontend events is included in Enterprise subscriptions, simply consuming events from the subscription.
+Why do Enterprise plans have EPY instead of EPM and how is that different?
+Enterprise plans are annual subscriptions. Events Per Year (EPY) is a simple way to think about what is included for the duration of your plan. However, monthly targets for Enterprise plans are still calculated and set as EPM.
+How do Enterprise plans allow me to grow EPY to fit my needs?
+Enterprise plans start with a base allowance of 10 Billion Events Per Year. You can purchase additional capacity as needed with your annual subscription plan.
+What are event-based volume discounts?
+As your workload scales significantly, we offer volume discounts on additional EPY capacity to appropriately size an Enterprise plan that’s right for you.
+Do you offer increased security or an on-premises option for Enterprise plans?
+Our enterprise ready security features include SSO, AWS PrivateLink, a SOC 2 Type II report, encryption at rest and in transit, ability to sign a BAA, regular penetration testing by an independent security firm, a bug bounty program, and GDPR compliance.
+Read more here.
+What is Honeycomb’s approach to security and compliance certifications?
+Honeycomb is SOC 2 Type II certified and compliant. To learn more about our certifications and compliance, visit our
+Honeycomb Trust Center
+. To learn specifics about how we secure your data
+visit our documentation
+.
+Do you sign Data Processing Agreements (DPAs)?
+For Enterprise plans or Pro plans on annual subscriptions, Honeycomb signs customer-provided DPAs. For Pro plans on monthly subscriptions, customers sign Honeycomb’s DPA.
+Do you sign Business Associate Agreements (BAAs)?
+Honeycomb can sign BAAs for customers. Honeycomb encrypts all data in transit and at rest, managed by AWS. We also offer AWS PrivateLink for clients that want to keep telemetry data within AWS and simplify configuration of outbound firewalls. Finally, we can offer guidance for preprocessing and normalizing data so that PHI/PII never leaves your infrastructure.
+Do the prices listed include sales tax?
+No, additional sales tax will be added to the monthly/annual bill in compliance with state guidelines and Honeycomb will remit them on your behalf to the appropriate entity. Please contact sales@honeycomb.io for more information.
+What happens if I don’t reach my monthly event limit? Can I “roll over” the unused events?
+Events cannot be rolled over. The counter resets on the 1st of each month, even if your billing date is on the 10th. We use 30.4 days as the denominator for calculating daily ingest targets for events (eg. 100M EPM / 30.4 days = daily target of 3.29M events).
+How is event pricing calculated?
+Event pricing is calculated with this table:
+Free: Up to 20M events and 100M time series data points
+Pro: Starting at $150 / 50M events (up to 750M) and 250M time series data points (up to 3.75B)
+Enterprise: Volume discounts available
+Do you offer discounts, annual commitments, or startup pricing?
+Pro plans offer monthly or annual subscriptions, and Enterprise plans include volume discounts that grow with your event allowance (starting at a 10-billion-events-per-year base), and you can contact the Honeycomb sales team to discuss annual commitments or startup-specific options.
+How does event-based pricing compare to host-based or per-GB pricing?
+Honeycomb charges by event volume rather than by host or ingested GB, so your cost tracks the value of the telemetry you actually query, not the size of your infrastructure or the raw bytes you send, giving you predictable spend even as hosts, containers, and cardinality scale.
+Is Canvas included in the Free plan?
+Yes — Canvas AI Copilot is available on all plans, including Free.
+Is Honeycomb MCP included in the Free plan?
+Yes — the hosted MCP server is available to all Honeycomb users, including Free.
+Which AI coding assistants does Honeycomb MCP work with?
+One-click integrations with Claude Code, Cursor, and Amazon Q Developer.
+Which AI frameworks and SDKs does Honeycomb support, and how does LLM telemetry affect my bill?
+Honeycomb ingests LLM and agent telemetry through OpenTelemetry (including OpenTelemetry-based instrumentation for popular frameworks and SDKs like LangChain and LlamaIndex), and because that telemetry arrives as standard events, it counts toward your normal monthly event volume. No separate AI SKU or surprise line item.
+How does pricing work for Goal Agents?
+For Goal Agents, we charge only for a shared pool of agent runtime hours. We never charge per agent, per goal, or per seat. If Enterprise customers renew on the new Honeycomb Intelligence SKU, they receive an included pool of agent hours. In addition Goal Agent hours can be purchased separately to augment the included pool or to enable Goal Agents if working with legacy Honeycomb Intelligence. Pro Tier customers receive a monthly quota of agent hours depending on the tier of service. Pro Tier 2 receives 5 agent hours. Pro Tier 3 receives 10 agent hours and Pro Tier 4 receives 15 agent hours. Additional hours for Pro tiers require upgrade to a higher Pro tier or Enterprise. Goal Agents are unavailable on the Free and Pro Tier 1 plans.
+Is there a charge for Honeycomb Intelligence?
+The legacy SKU does not carry a charge. However, the new Honeycomb Intelligence SKU carries a platform fee to enable Enterprise customers to take advantage of included agent hours in the new SKU.
+To take advantage of Goal Agents right now, Enterprise customers have a few options:
+Stay on their current contract and purchase agent hours as a separate SKU. When these customers renew, they will automatically be moved to the new Honeycomb Intelligence SKU with a platform fee and get an included pool of hours.
+Renew now to the new Honeycomb Intelligence SKU with a platform fee and included agent hours.
 Find the right plan for you
 Talk to us about our different plans or get a personalized Enterprise quote.
 Talk to sales

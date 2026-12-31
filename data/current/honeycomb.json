@@ -6,9 +6,9 @@
   "url": "https://www.honeycomb.io/pricing",
   "final_url": "https://www.honeycomb.io/pricing",
   "parser_version": 4,
-  "content_hash": "18891684e50c66a8bc580e702b8fef46556b00ed70227acdc8856f3c559948bf",
-  "raw_hash": "e77ebdb8201aa426a7dcb6118102d74161e2fa8ddf1268b48913e94d4bc389cb",
-  "text_bytes": 4574,
+  "content_hash": "d194558af387005e349388f626b958552f08763782c12927522f0c2402a86f50",
+  "raw_hash": "ca8a5cbeafef99b1bb2c07f9ac3b377dbe869b52019856cbdf989d58864428c4",
+  "text_bytes": 22720,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -146,6 +146,99 @@
           "-",
           "2",
           "100+"
+        ],
+        [
+          "Service Map",
+          "-",
+          "-",
+          ""
+        ],
+        [
+          "Activity Logs",
+          "-",
+          "-",
+          ""
+        ],
+        [
+          "Honeycomb Intelligence AI-powered features"
+        ],
+        [
+          "Canvas Investigative Workspace",
+          "",
+          "",
+          "With Honeycomb Intelligence for Enterprise"
+        ],
+        [
+          "Honeycomb MCP",
+          "",
+          "",
+          "With Honeycomb Intelligence for Enterprise"
+        ],
+        [
+          "Anomaly Detection",
+          "5 signals per team",
+          "100 signals per team",
+          "With Honeycomb Intelligence for Enterprise"
+        ],
+        [
+          "Personal Agent",
+          "",
+          "",
+          "With Honeycomb Intelligence for Enterprise"
+        ],
+        [
+          "AI SRE Goal Agents",
+          "-",
+          "",
+          "With Honeycomb Intelligence for Enterprise"
+        ],
+        [
+          "Enterprise Add-ons"
+        ],
+        [
+          "Honeycomb Intelligence for Enterprise",
+          "-",
+          "-",
+          "Available as product add-on"
+        ],
+        [
+          "Honeycomb Telemetry Pipeline",
+          "-",
+          "-",
+          "Available as product add-on"
+        ],
+        [
+          "Refinery Dynamic Sampling",
+          "-",
+          "-",
+          "Enterprise support"
+        ],
+        [
+          "Honeycomb Private Cloud",
+          "-",
+          "-",
+          "Enterprise Support"
+        ],
+        [
+          "Honeycomb Professional Services",
+          "-",
+          "-",
+          "Services contract"
+        ],
+        [
+          "Integrations"
+        ],
+        [
+          "Slack Integration for Queries + Traces",
+          "",
+          "",
+          ""
+        ],
+        [
+          "OpenTelemetry",
+          "",
+          "",
+          ""
         ]
       ]
     }

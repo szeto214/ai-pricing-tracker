@@ -6,22 +6,13 @@
   "url": "https://openrouter.ai/models",
   "final_url": "https://openrouter.ai/models",
   "parser_version": 4,
-  "content_hash": "457c4d3acb5ea945e2f63fb485f774bc6cc146511343a4f327bcd1411b5a897d",
-  "raw_hash": "023525c5ee053d15592438399254dfd39350c6f02337850a0c4878de5438106c",
-  "text_bytes": 7048,
+  "content_hash": "f54a2c62e3fd4172973b4c383bb85ff0b952e9ef3bf4181c8521f4cb9bbd3da4",
+  "raw_hash": "ef87ca711127f356a00ac6eb986594247853a0fefb5cc5385a6c7df9a9adb8fe",
+  "text_bytes": 7043,
   "currency_hints": [],
   "extractor": "dom",
-  "confidence": "medium",
+  "confidence": "low",
   "plans": [
-    {
-      "name": "Free",
-      "price_raw": "Free",
-      "amount": 0.0,
-      "currency": null,
-      "period": null,
-      "features": [],
-      "slot_prices": []
-    },
     {
       "name": "ElevenLabs: Realtime v1 Max",
       "price_raw": "$0.08",

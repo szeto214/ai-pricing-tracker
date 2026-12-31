@@ -6,165 +6,165 @@
   "url": "https://betterstack.com/pricing",
   "final_url": "https://betterstack.com/pricing",
   "parser_version": 4,
-  "content_hash": "60f154dacf2c4887078b2b042e6aa03fe5c5d920234f1741f3b6e6b8a946338d",
-  "raw_hash": "e1af1f800d0e1b6bf22ef1608117be9dad0f4f56ab09393795905692f84bd59a",
-  "text_bytes": 29426,
+  "content_hash": "40ac12a985ca66489a2a972dd7a029f5f1943434e54312f3818cda28b0915e3d",
+  "raw_hash": "bc1017b8e237dfae7d0deb7bf1304dfb9b7917f8e3628553a45c70ab98f69611",
+  "text_bytes": 29488,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
   "plans": [
     {
       "name": "IS1",
-      "price_raw": "$6.05",
-      "amount": 6.05,
+      "price_raw": "$5.53",
+      "amount": 5.53,
       "currency": "USD",
       "period": "month",
       "features": [],
       "slot_prices": [
-        6.05
+        5.53
       ]
     },
     {
       "name": "AM1",
-      "price_raw": "$6.98",
-      "amount": 6.98,
+      "price_raw": "$6.38",
+      "amount": 6.38,
       "currency": "USD",
       "period": "month",
       "features": [],
       "slot_prices": [
-        6.98
+        6.38
       ]
     },
     {
       "name": "IS2",
-      "price_raw": "$12.09",
-      "amount": 12.09,
+      "price_raw": "$11.05",
+      "amount": 11.05,
       "currency": "USD",
       "period": "month",
       "features": [],
       "slot_prices": [
-        12.09
+        11.05
       ]
     },
     {
       "name": "AM2",
-      "price_raw": "$13.49",
-      "amount": 13.49,
+      "price_raw": "$12.33",
+      "amount": 12.33,
       "currency": "USD",
       "period": "month",
       "features": [],
       "slot_prices": [
-        13.49
+        12.33
       ]
     },
     {
       "name": "IS4",
-      "price_raw": "$24.18",
-      "amount": 24.18,
+      "price_raw": "$22.10",
+      "amount": 22.1,
       "currency": "USD",
       "period": "month",
       "features": [],
       "slot_prices": [
-        24.18
+        22.1
       ]
     },
     {
       "name": "AM4",
-      "price_raw": "$26.97",
-      "amount": 26.97,
+      "price_raw": "$24.65",
+      "amount": 24.65,
       "currency": "USD",
       "period": "month",
       "features": [],
       "slot_prices": [
-        26.97
+        24.65
       ]
     },
     {
       "name": "IS8",
-      "price_raw": "$48.83",
-      "amount": 48.83,
+      "price_raw": "$44.63",
+      "amount": 44.63,
       "currency": "USD",
       "period": "month",
       "features": [],
       "slot_prices": [
-        48.83
+        44.63
       ]
     },
     {
       "name": "AM8",
-      "price_raw": "$53.94",
-      "amount": 53.94,
+      "price_raw": "$49.30",
+      "amount": 49.3,
       "currency": "USD",
       "period": "month",
       "features": [],
       "slot_prices": [
-        53.94
+        49.3
       ]
     },
     {
       "name": "IS12",
-      "price_raw": "$73.47",
-      "amount": 73.47,
+      "price_raw": "$67.15",
+      "amount": 67.15,
       "currency": "USD",
       "period": "month",
       "features": [],
       "slot_prices": [
-        73.47
+        67.15
       ]
     },
     {
       "name": "AM12",
-      "price_raw": "$81.84",
-      "amount": 81.84,
+      "price_raw": "$74.80",
+      "amount": 74.8,
       "currency": "USD",
       "period": "month",
       "features": [],
       "slot_prices": [
-        81.84
+        74.8
       ]
     },
     {
       "name": "IS16",
-      "price_raw": "$99.05",
-      "amount": 99.05,
+      "price_raw": "$90.53",
+      "amount": 90.53,
       "currency": "USD",
       "period": "month",
       "features": [],
       "slot_prices": [
-        99.05
+        90.53
       ]
     },
     {
       "name": "AM16",
-      "price_raw": "$109.74",
-      "amount": 109.74,
+      "price_raw": "$100.30",
+      "amount": 100.3,
       "currency": "USD",
       "period": "month",
       "features": [],
       "slot_prices": [
-        109.74
+        100.3
       ]
     },
     {
       "name": "IS32",
-      "price_raw": "$199.49",
-      "amount": 199.49,
+      "price_raw": "$182.33",
+      "amount": 182.33,
       "currency": "USD",
       "period": "month",
       "features": [],
       "slot_prices": [
-        199.49
+        182.33
       ]
     },
     {
       "name": "AM32",
-      "price_raw": "$221.81",
-      "amount": 221.81,
+      "price_raw": "$202.73",
+      "amount": 202.73,
       "currency": "USD",
       "period": "month",
       "features": [],
       "slot_prices": [
-        221.81
+        202.73
       ]
     },
     {
@@ -179,58 +179,58 @@
       ]
     },
     {
-      "name": "PG1",
-      "price_raw": "$53.23",
-      "amount": 53.23,
+      "name": "Network",
+      "price_raw": "$0.005",
+      "amount": 0.005,
       "currency": "USD",
       "period": "month",
       "features": [],
       "slot_prices": [
-        53.23
+        0.005
       ]
     },
     {
-      "name": "PG2",
-      "price_raw": "$107.52",
-      "amount": 107.52,
+      "name": "LB1",
+      "price_raw": "$48.88",
+      "amount": 48.88,
       "currency": "USD",
       "period": "month",
       "features": [],
       "slot_prices": [
-        107.52
+        48.88
       ]
     },
     {
-      "name": "PG3",
-      "price_raw": "$309.91",
-      "amount": 309.91,
+      "name": "LB2",
+      "price_raw": "$98.46",
+      "amount": 98.46,
       "currency": "USD",
       "period": "month",
       "features": [],
       "slot_prices": [
-        309.91
+        98.46
       ]
     },
     {
-      "name": "PG4",
-      "price_raw": "$613.62",
-      "amount": 613.62,
+      "name": "LB3",
+      "price_raw": "$283.33",
+      "amount": 283.33,
       "currency": "USD",
       "period": "month",
       "features": [],
       "slot_prices": [
-        613.62
+        283.33
       ]
     },
     {
-      "name": "PG5",
-      "price_raw": "$1,214.96",
-      "amount": 1214.96,
+      "name": "LB4",
+      "price_raw": "$561.00",
+      "amount": 561.0,
       "currency": "USD",
       "period": "month",
       "features": [],
       "slot_prices": [
-        1214.96
+        561.0
       ]
     }
   ],

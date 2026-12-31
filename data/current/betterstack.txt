@@ -54,7 +54,7 @@ Spot servers
 GPU servers
 Mac minis
 Prices shown are for
-us-west-2
+eu-central-1
 ,
 paid annually
 .
@@ -72,8 +72,8 @@ IS1
 1
 1 GB
 20 GB
-$6.05/mo
-$0.0104/hr
+$5.53/mo
+$0.0095/hr
 1
 vCPU
 1 GB
@@ -84,8 +84,8 @@ AM1
 1
 1 GB
 20 GB
-$6.98/mo
-$0.0115/hr
+$6.38/mo
+$0.0105/hr
 1
 vCPU
 1 GB
@@ -96,8 +96,8 @@ IS2
 2
 2 GB
 40 GB
-$12.09/mo
-$0.0206/hr
+$11.05/mo
+$0.0189/hr
 2
 vCPU
 2 GB
@@ -108,8 +108,8 @@ AM2
 2
 2 GB
 40 GB
-$13.49/mo
-$0.0229/hr
+$12.33/mo
+$0.0210/hr
 2
 vCPU
 2 GB
@@ -120,8 +120,8 @@ IS4
 4
 4 GB
 80 GB
-$24.18/mo
-$0.0416/hr
+$22.10/mo
+$0.0381/hr
 4
 vCPU
 4 GB
@@ -132,8 +132,8 @@ AM4
 4
 4 GB
 80 GB
-$26.97/mo
-$0.0463/hr
+$24.65/mo
+$0.0423/hr
 4
 vCPU
 4 GB
@@ -144,8 +144,8 @@ IS8
 8
 8 GB
 160 GB
-$48.83/mo
-$0.0841/hr
+$44.63/mo
+$0.0768/hr
 8
 vCPU
 8 GB
@@ -156,8 +156,8 @@ AM8
 8
 8 GB
 160 GB
-$53.94/mo
-$0.0934/hr
+$49.30/mo
+$0.0854/hr
 8
 vCPU
 8 GB
@@ -168,8 +168,8 @@ IS12
 12
 12 GB
 240 GB
-$73.47/mo
-$0.1273/hr
+$67.15/mo
+$0.1164/hr
 12
 vCPU
 12 GB
@@ -180,8 +180,8 @@ AM12
 12
 12 GB
 240 GB
-$81.84/mo
-$0.1415/hr
+$74.80/mo
+$0.1293/hr
 12
 vCPU
 12 GB
@@ -192,8 +192,8 @@ IS16
 16
 16 GB
 320 GB
-$99.05/mo
-$0.1714/hr
+$90.53/mo
+$0.1567/hr
 16
 vCPU
 16 GB
@@ -204,8 +204,8 @@ AM16
 16
 16 GB
 320 GB
-$109.74/mo
-$0.1905/hr
+$100.30/mo
+$0.1741/hr
 16
 vCPU
 16 GB
@@ -216,8 +216,8 @@ IS32
 32
 32 GB
 640 GB
-$199.49/mo
-$0.3462/hr
+$182.33/mo
+$0.3165/hr
 32
 vCPU
 32 GB
@@ -228,8 +228,8 @@ AM32
 32
 32 GB
 640 GB
-$221.81/mo
-$0.3847/hr
+$202.73/mo
+$0.3516/hr
 32
 vCPU
 32 GB
@@ -239,121 +239,11 @@ NVMe SSD
 IPv4 address costs
 $2.50/month paid annually
 $3.00/month paid monthly
-, IPv6 is free. Ingress and intra-data center traffic is free. Egress is pooled. First 5,000 GB egress is free, then $0.005/GB in the US or $0.004/GB in EU.
-Databases
-us-west-2
-us-east-1
-eu-central-1
-Focus on building the application logic and leave the database scaling, tuning, maintenance, and backup to us. Priced per replica.
-PostgreSQL
-Comes with extensions such as pgvector, PostGIS, and hypopg
-MySQL
-Battle-tested relational database for high-traffic apps
-Valkey
-Redis-compatible in-memory database for caching and queues
-ClickHouse
-Analytical database for querying tens of billions of rows in seconds
-Kafka
-Distributed event log for data ingestion and streaming pipelines
-PostgreSQL
-Comes with extensions such as pgvector, PostGIS, and hypopg
-MySQL
-Battle-tested relational database for high-traffic apps
-Valkey
-Redis-compatible in-memory database for caching and queues
-ClickHouse
-Analytical database for querying tens of billions of rows in seconds
-Kafka
-Distributed event log for data ingestion and streaming pipelines
-PostgreSQL
-MySQL
-Valkey
-ClickHouse
-Kafka
-Prices shown are for
-us-west-2
-,
-paid annually
-.
-Type
-NVMe SSD
-Max connections
-Price
-Replicas are billed hourly up to a monthly cap
-PG1
-64 GB
-400
-$53.23/mo
-$0.0925/hr
-NVMe SSD
-64 GB
-Max connections
-400
-PG2
-128 GB
-800
-$107.52/mo
-$0.1867/hr
-NVMe SSD
-128 GB
-Max connections
-800
-PG3
-192 GB
-3,200
-$309.91/mo
-$0.5381/hr
-NVMe SSD
-192 GB
-Max connections
-3,200
-PG4
-256 GB
-6,400
-$613.62/mo
-$1.0654/hr
-NVMe SSD
-256 GB
-Max connections
-6,400
-PG5
-512 GB
-12,000
-$1,214.96/mo
-$2.1094/hr
-NVMe SSD
-512 GB
-Max connections
-12,000
-PG6
-768 GB
-16,000
-$1,804.22/mo
-$3.1324/hr
-NVMe SSD
-768 GB
-Max connections
-16,000
-PG7
-1,024 GB
-19,200
-$2,381.57/mo
-$4.1347/hr
-NVMe SSD
-1,024 GB
-Max connections
-19,200
-PG8
-1,536 GB
-48,000
-$4,715.51/mo
-$8.1867/hr
-NVMe SSD
-1,536 GB
-Max connections
-48,000
+, IPv6 is free. Ingress and intra-data center traffic is free. Egress is pooled. First 5,000 GB egress is free, then $0.005/GB in the US or $0.004/GB in EU. Up to 10 Gbps bandwidth.
 Network
 IP addresses, egress, DDoS protection, and load balancers.
+10 Gbps bandwidth
+Included
 Traffic
 5 TB per month included
 pooled across servers
@@ -431,7 +321,7 @@ us-east-1
 eu-central-1
 Spread TCP, UDP, and HTTP traffic across your servers.
 Prices shown are for
-us-west-2
+eu-central-1
 ,
 paid annually
 .
@@ -447,8 +337,8 @@ LB1
 5
 25
 10
-$53.48/mo
-$0.0929/hr
+$48.88/mo
+$0.0849/hr
 Concurrent connections
 10,000
 Services
@@ -462,8 +352,8 @@ LB2
 15
 75
 25
-$107.73/mo
-$0.1871/hr
+$98.46/mo
+$0.1710/hr
 Concurrent connections
 20,000
 Services
@@ -477,8 +367,8 @@ LB3
 30
 150
 50
-$310.00/mo
-$0.5382/hr
+$283.33/mo
+$0.4919/hr
 Concurrent connections
 40,000
 Services
@@ -492,8 +382,8 @@ LB4
 50
 300
 75
-$613.80/mo
-$1.0657/hr
+$561.00/mo
+$0.9740/hr
 Concurrent connections
 80,000
 Services
@@ -507,8 +397,8 @@ LB5
 100
 600
 100
-$1,215.20/mo
-$2.1098/hr
+$1,110.67/mo
+$1.9283/hr
 Concurrent connections
 160,000
 Services
@@ -517,6 +407,118 @@ Targets
 600
 Certificates
 100
+Databases
+us-west-2
+us-east-1
+eu-central-1
+Focus on building the application logic and leave the database scaling, tuning, maintenance, and backup to us. Priced per replica.
+PostgreSQL
+Comes with extensions such as pgvector, PostGIS, and hypopg
+MySQL
+Battle-tested relational database for high-traffic apps
+Valkey
+Redis-compatible in-memory database for caching and queues
+ClickHouse
+Analytical database for querying tens of billions of rows in seconds
+Kafka
+Distributed event log for data ingestion and streaming pipelines
+PostgreSQL
+Comes with extensions such as pgvector, PostGIS, and hypopg
+MySQL
+Battle-tested relational database for high-traffic apps
+Valkey
+Redis-compatible in-memory database for caching and queues
+ClickHouse
+Analytical database for querying tens of billions of rows in seconds
+Kafka
+Distributed event log for data ingestion and streaming pipelines
+PostgreSQL
+MySQL
+Valkey
+ClickHouse
+Kafka
+Prices shown are for
+eu-central-1
+,
+paid annually
+.
+Type
+NVMe SSD
+Max connections
+Price
+Replicas are billed hourly up to a monthly cap
+PG1
+64 GB
+400
+$48.65/mo
+$0.0845/hr
+NVMe SSD
+64 GB
+Max connections
+400
+PG2
+128 GB
+800
+$98.27/mo
+$0.1707/hr
+NVMe SSD
+128 GB
+Max connections
+800
+PG3
+192 GB
+3,200
+$283.25/mo
+$0.4918/hr
+NVMe SSD
+192 GB
+Max connections
+3,200
+PG4
+256 GB
+6,400
+$560.83/mo
+$0.9737/hr
+NVMe SSD
+256 GB
+Max connections
+6,400
+PG5
+512 GB
+12,000
+$1,110.45/mo
+$1.9279/hr
+NVMe SSD
+512 GB
+Max connections
+12,000
+PG6
+768 GB
+16,000
+$1,649.02/mo
+$2.8629/hr
+NVMe SSD
+768 GB
+Max connections
+16,000
+PG7
+1,024 GB
+19,200
+$2,176.70/mo
+$3.7791/hr
+NVMe SSD
+1,024 GB
+Max connections
+19,200
+PG8
+1,536 GB
+48,000
+$4,309.87/mo
+$7.4825/hr
+NVMe SSD
+1,536 GB
+Max connections
+48,000
 Additional cloud services
 Everything you need and nothing else.
 Kubernetes control plane
@@ -535,7 +537,7 @@ us-east-1
 eu-central-1
 Get a hot performance for frequently read files while saving egress fees.
 Prices shown are for
-us-west-2
+eu-central-1
 ,
 paid annually
 .
@@ -547,8 +549,8 @@ Object storage caches are billed hourly up to a monthly cap
 OP100
 100 GB
 2,000,000
-$15.50/mo
-$0.0270/hr
+$14.17/mo
+$0.0246/hr
 Cache size
 100 GB
 Entries
@@ -556,8 +558,8 @@ Entries
 OP500
 500 GB
 10,000,000
-$77.50/mo
-$0.1346/hr
+$70.83/mo
+$0.1230/hr
 Cache size
 500 GB
 Entries
@@ -565,8 +567,8 @@ Entries
 OP1000
 1,000 GB
 20,000,000
-$155.00/mo
-$0.2691/hr
+$141.67/mo
+$0.2460/hr
 Cache size
 1,000 GB
 Entries

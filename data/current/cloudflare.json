@@ -6,9 +6,9 @@
   "url": "https://www.cloudflare.com/plans/",
   "final_url": "https://www.cloudflare.com/plans/",
   "parser_version": 4,
-  "content_hash": "a39e4571f0085f9ace73f71596e7529d7d02020c43a296bcdf93e1c849cb603f",
-  "raw_hash": "fbcf1f1fab0de31d3b09209c8bcd23689a128b5a292a0ca585a9a74cfa3d77d7",
-  "text_bytes": 17485,
+  "content_hash": "67ffc39d0b9112809bab13653fdb93980c3deed380cc416f517b3a67f70e94c7",
+  "raw_hash": "a9ff73b4e301e4bec06d256d23751d74f4c34ec298e54525f89c4001daf278d8",
+  "text_bytes": 17487,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -358,7 +358,7 @@
         [
           "Standard Storage",
           "10 GB-month",
-          "$0.015 / GB-month"
+          "$0.0185 / GB-month"
         ],
         [
           "Standard Class A operations",

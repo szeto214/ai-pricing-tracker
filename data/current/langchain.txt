@@ -11,7 +11,6 @@ Start for free
 Up to 5k base traces / mo, then pay-as-you-go
 Community support
 1 seat
-Free for new users until 12/31
 Plus
 For teams building and deploying agents.
 $39 / seat per month
@@ -119,6 +118,13 @@ Custom
 Request access to data protection controls
 here
 .
+raven-1
+Pay-as-you-go usage.
+0.00075 LSU per request, plus 0.0025 LSU per 1 million input tokens for the first 200,000 input tokens in each request. Input tokens beyond 200,000 in the same request are metered at 0.0005 LSU per 1 million input tokens (80% discount).
+Pay-as-you-go usage.
+0.00075 LSU per request, plus 0.0025 LSU per 1 million input tokens for the first 200,000 input tokens in each request. Input tokens beyond 200,000 in the same request are metered at 0.0005 LSU per 1 million input tokens (80% discount).
+Custom
+i
 Tuned Evaluators
 N/A
 Pay-as-you-go usage.

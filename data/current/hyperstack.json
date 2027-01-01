@@ -6,9 +6,9 @@
   "url": "https://www.hyperstack.cloud/gpu-pricing",
   "final_url": "https://www.hyperstack.cloud/gpu-pricing",
   "parser_version": 4,
-  "content_hash": "d52b2590258f52865ff9d62733f414af2d7df3ed3b27f4246fa818777f1a74a2",
-  "raw_hash": "5c2ee50ca65ed276049c9162796c0abb3c30c560c90323ac8b24e9aa17a1bcef",
-  "text_bytes": 11795,
+  "content_hash": "16eeafaca9c938d89310dcc8e55d5e9a6e414ee1e2eeeac5f91992a74dd17fc7",
+  "raw_hash": "e337017c16d7ec7d1a37c47f6c1403b575e566231e5b05cde186bd798361b13f",
+  "text_bytes": 11710,
   "currency_hints": [],
   "extractor": "jsonld",
   "confidence": "medium",
@@ -60,24 +60,6 @@
     },
     {
       "name": "NVIDIA RTX Pro 6000 SE Spot GPU VM",
-      "price_raw": "1.48",
-      "amount": 1.48,
-      "currency": "USD",
-      "period": "per hour",
-      "features": [],
-      "slot_prices": []
-    },
-    {
-      "name": "NVIDIA L40 Spot GPU VM",
-      "price_raw": "0.80",
-      "amount": 0.8,
-      "currency": "USD",
-      "period": "per hour",
-      "features": [],
-      "slot_prices": []
-    },
-    {
-      "name": "NVIDIA H100 PCIe Spot GPU VM",
       "price_raw": "2.00",
       "amount": 2.0,
       "currency": "USD",
@@ -86,9 +68,27 @@
       "slot_prices": []
     },
     {
+      "name": "NVIDIA L40 Spot GPU VM",
+      "price_raw": "0.95",
+      "amount": 0.95,
+      "currency": "USD",
+      "period": "per hour",
+      "features": [],
+      "slot_prices": []
+    },
+    {
+      "name": "NVIDIA H100 PCIe Spot GPU VM",
+      "price_raw": "2.57",
+      "amount": 2.57,
+      "currency": "USD",
+      "period": "per hour",
+      "features": [],
+      "slot_prices": []
+    },
+    {
       "name": "NVIDIA A6000 Spot GPU VM",
-      "price_raw": "0.40",
-      "amount": 0.4,
+      "price_raw": "0.48",
+      "amount": 0.48,
       "currency": "USD",
       "period": "per hour",
       "features": [],
@@ -96,8 +96,8 @@
     },
     {
       "name": "NVIDIA A100 Spot GPU VM",
-      "price_raw": "1.08",
-      "amount": 1.08,
+      "price_raw": "1.33",
+      "amount": 1.33,
       "currency": "USD",
       "period": "per hour",
       "features": [],

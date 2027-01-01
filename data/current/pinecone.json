@@ -6,9 +6,9 @@
   "url": "https://www.pinecone.io/pricing/",
   "final_url": "https://www.pinecone.io/pricing/",
   "parser_version": 4,
-  "content_hash": "1ce676710fb00befe8bc27eb02a2ed29ab121d73b3e9fd7447d90f5bdb085239",
-  "raw_hash": "3040d3686b7f314548d4dd48b5dd012e68772f348d6aeb50b9dcc52781b5fd68",
-  "text_bytes": 14908,
+  "content_hash": "cd1827804da979728dc9fc20672fb6745cadfeb80db76578cd7dda143304578a",
+  "raw_hash": "5b77e46051f5464328a93d5bd7f2f143fae2d5c2f94a1edded90985062af2a19",
+  "text_bytes": 14179,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -462,42 +462,42 @@
         [
           "gemini-embedding-2",
           "",
-          "10M tokens/mo included Promo: Doubled to 20M through Dec 31, 2026",
+          "10M tokens/mo included",
           "Unlimited $0.20/M tokens",
           "Unlimited $0.20/M tokens"
         ],
         [
           "text-embedding-3-large",
-          "5M tokens/mo included Promo: Doubled to 10M through Dec 31, 2026",
-          "10M tokens/mo included Promo: Doubled to 20M through Dec 31, 2026",
+          "5M tokens/mo included",
+          "10M tokens/mo included",
           "Unlimited $0.13-$0.143/M tokens (varies by processing location)",
           "Unlimited $0.13-$0.143/M tokens (varies by processing location)"
         ],
         [
           "text-embedding-3-small",
-          "5M tokens/mo included Promo: Doubled to 10M through Dec 31, 2026",
-          "10M tokens/mo included Promo: Doubled to 20M through Dec 31, 2026",
+          "5M tokens/mo included",
+          "10M tokens/mo included",
           "Unlimited $0.02-$0.022/M tokens (varies by processing location)",
           "Unlimited $0.02-$0.022/M tokens (varies by processing location)"
         ],
         [
           "llama-text-embed-v2",
-          "5M tokens/mo included Promo: Doubled to 10M through Dec 31, 2026",
-          "10M tokens/mo included Promo: Doubled to 20M through Dec 31, 2026",
+          "5M tokens/mo included",
+          "10M tokens/mo included",
           "Unlimited $0.16/M tokens",
           "Unlimited $0.16/M tokens"
         ],
         [
           "multilingual-e5-large",
-          "5M tokens/mo included Promo: Doubled to 10M through Dec 31, 2026",
-          "10M tokens/mo included Promo: Doubled to 20M through Dec 31, 2026",
+          "5M tokens/mo included",
+          "10M tokens/mo included",
           "Unlimited $0.08/M tokens",
           "Unlimited $0.08/M tokens"
         ],
         [
           "pinecone-sparse-english-v0",
-          "5M tokens/mo included Promo: Doubled to 10M through Dec 31, 2026",
-          "10M tokens/mo included Promo: Doubled to 20M through Dec 31, 2026",
+          "5M tokens/mo included",
+          "10M tokens/mo included",
           "Unlimited $0.08/M tokens",
           "Unlimited $0.08/M tokens"
         ],

@@ -6,9 +6,9 @@
   "url": "https://deepinfra.com/pricing",
   "final_url": "https://deepinfra.com/pricing",
   "parser_version": 4,
-  "content_hash": "a2065cae7c9f589bb7cee77820cc7d1fd4a10a6bb815425987e9936bc9557fd9",
-  "raw_hash": "d851acff545a845e6ab9b87f2f1af94840a7196c943dbd11f73eabd09d5cabd2",
-  "text_bytes": 17846,
+  "content_hash": "cbb483036b95646c5d12607219a07419953327f982d25cbdb4746e7f0e663eab",
+  "raw_hash": "a2efca34f6688d178cf3eb4358fa8d472aabc9b0b408275a7b8f14112abb5930",
+  "text_bytes": 17572,
   "currency_hints": [],
   "extractor": "jsonld",
   "confidence": "medium",
@@ -70,8 +70,8 @@
   ],
   "models": [
     {
-      "key": "deepseek-v4.1-flash-1214",
-      "model": "DeepSeek-V4.1-Flash-1214",
+      "key": "deepseek-v4.1-flash-1017",
+      "model": "DeepSeek-V4.1-Flash-1017",
       "prices": {
         "$ per 1m input tokens": {
           "raw": "$0.098",
@@ -86,8 +86,8 @@
       "unit": "per 1m input tokens"
     },
     {
-      "key": "deepseek-v4.1-flash-1017",
-      "model": "DeepSeek-V4.1-Flash-1017",
+      "key": "deepseek-v4.1-flash-1214",
+      "model": "DeepSeek-V4.1-Flash-1214",
       "prices": {
         "$ per 1m input tokens": {
           "raw": "$0.098",
@@ -810,12 +810,12 @@
       "model": "gemini-3.7-flash",
       "prices": {
         "$ per 1m input tokens": {
-          "raw": "$0.75",
-          "amount": 0.75
+          "raw": "$1.50",
+          "amount": 1.5
         },
         "$ per 1m output tokens": {
-          "raw": "$3.75",
-          "amount": 3.75
+          "raw": "$7.50",
+          "amount": 7.5
         }
       },
       "currency": "USD",
@@ -1234,14 +1234,14 @@
           "Actions"
         ],
         [
-          "DeepSeek-V4.1-Flash-1214",
+          "DeepSeek-V4.1-Flash-1017",
           "1024k",
           "$0.098 / $0.0029 cached",
           "$0.294",
           "View more"
         ],
         [
-          "DeepSeek-V4.1-Flash-1017",
+          "DeepSeek-V4.1-Flash-1214",
           "1024k",
           "$0.098 / $0.0029 cached",
           "$0.294",
@@ -1330,14 +1330,14 @@
           "Actions"
         ],
         [
-          "DeepSeek-V4.1-Flash-1214",
+          "DeepSeek-V4.1-Flash-1017",
           "1024k",
           "$0.098 / $0.0029 cached",
           "$0.294",
           "View more"
         ],
         [
-          "DeepSeek-V4.1-Flash-1017",
+          "DeepSeek-V4.1-Flash-1214",
           "1024k",
           "$0.098 / $0.0029 cached",
           "$0.294",
@@ -2024,8 +2024,8 @@
         [
           "gemini-3.7-flash",
           "976k",
-          "$0.75",
-          "$3.75",
+          "$1.50",
+          "$7.50",
           "View more"
         ],
         [
@@ -2078,8 +2078,8 @@
         [
           "gemini-3.7-flash",
           "976k",
-          "$0.75",
-          "$3.75",
+          "$1.50",
+          "$7.50",
           "View more"
         ],
         [

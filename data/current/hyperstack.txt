@@ -259,8 +259,7 @@ Max pCPUs per GPU
 31
 Max RAM (GB) per GPU
 180
-On-Demand Accounts:
-On-demand accounts are designed for flexible, pay-as-you-go workloads with immediate access to resources. Billing is per minute of actual usage.
+On-demand pricing is designed for flexible, pay-as-you-go workloads with immediate access to resources.
 Reservation
 Pricing
 Cost savings for upfront commitments
@@ -316,29 +315,29 @@ NVIDIA
 RTX Pro 6000 SE
 $1.30
 Reserve
-Contract Accounts:
-Contract accounts are designed for long-term, predictable usage with reserved resources at discounted rates. They operate independently of on-demand accounts. Invoiced monthly.
+Contracts:
+Contracts are designed for long-term, predictable usage, with GPU capacity reserved for a fixed duration at discounted rates. A contract can be assigned to a prepaid or postpaid account.
 Spot VM
 Pricing
-Run GPU Workloads for 20% Less Cost
+Run GPU Workloads for Less Cost
 GPU MODEL
 Pricing
 Per Hour
 NVIDIA
 A100
-$1.08
+$1.33
 NVIDIA
 A6000
-$0.40
+$0.48
 NVIDIA
 H100 PCIe
-$2.00
+$2.57
 NVIDIA
 L40
-$0.80
+$0.95
 NVIDIA
 RTX Pro 6000 SE
-$1.48
+$2.00
 On-Demand CPU
 Pricing
 Billed per minute
@@ -445,15 +444,15 @@ Estimated cost shown at creation based on VM size + attached volumes
 Billing System
 for Every Usage Pattern
 Hyperstack billing is tailored to how your team works. Choose the model that's best suited:
-On-Demand Accounts
-Flexible, pay-as-you-go access to resources. Deploy instantly and get billed on a minute-by-minute basis, with no commitments or upfront costs.
-Pay per minute
-Contract Accounts
-Designed for long-term, predictable usage, offering reserved resources at discounted rates. Contract accounts operate independently of on-demand accounts and are invoiced monthly.
-Invoiced Monthly
 Prepaid Accounts
 Add funds to your account balance, deducted in real-time based on your usage. Stay informed with balance notifications at regular thresholds.
 Real-time deduction
+Postpaid Accounts
+Use resources without adding funds upfront. Your usage is added up and invoiced monthly. Contact our sales team to set up a postpaid account.
+Invoiced monthly
+Contracts
+Reserve GPU capacity for a fixed duration at discounted rates. Contracts can be assigned to prepaid or postpaid accounts.
+Reserved capacity
 Organisation Billing
 Multiple users collaborate within a single account with role-based access control (RBAC). Track usage and costs across your entire team with shared resources and detailed usage reports.
 Team-ready
@@ -605,14 +604,14 @@ Public cloud providers offer GPU-acceleration, but most of their hardware and in
 Their GPU solutions are built on legacy architecture, and with that comes hidden costs.
 We’ve built an ecosystem around enterprise-grade GPUs. Everything, from our platform to networking and hardware, is optimised to provide the highest efficiency and speed at the most competitive cost for GPU cloud workloads.
 02
-What is the difference between on-demand and contract accounts?
-On-demand accounts are for flexible, pay-as-you-go workloads, billed per minute with immediate resource access. Contract accounts are for long-term, predictable usage with reserved GPUs at discounted rates, invoiced monthly. If you need both, you must create separate accounts for each, as they operate as independent billing environments.
+What is the difference between on-demand and contract pricing?
+On-demand pricing is pay-as-you-go, with no long-term commitment. Contract pricing gives you discounted rates on GPU capacity reserved for a fixed duration. You don't need a separate account for a contract, as it can be assigned to your prepaid or postpaid account. Any usage not covered by your contract is billed at on-demand rates.
 03
 What account types does Hyperstack support?
-Hyperstack supports three main account types:
-Prepaid: Add funds upfront; balance deducted in real-time based on usage.
-Postpaid: Billed monthly based on usage, ideal for businesses with consolidated invoicing needs.
-Contract: Long-term pricing discounts for reserved resources, with predictable monthly invoicing
+Hyperstack supports two account types:
+Prepaid: Add funds upfront, and usage is deducted from your balance in real time.
+Postpaid: Pay for your usage through a monthly invoice.
+Contracts for reserved GPU capacity can be assigned to either account type.
 04
 How does VM state affect billing?
 ACTIVE: Fully billed for GPU, CPU, memory, and storage.
@@ -624,7 +623,7 @@ Do you charge for bandwidth or data transfer?
 No. Ingress and egress traffic are completely free. Hyperstack believes in transparent pricing with no hidden costs. All applicable charges are listed on the pricing page.
 06
 When will I be billed?
-On-demand accounts are billed per minute of usage. Contract accounts are invoiced monthly. Real-time usage metrics and accrued charges are always visible in the Hyperstack portal.
+On prepaid accounts, usage is charged per minute and deducted from your balance in real time. On postpaid accounts, usage is invoiced monthly. If you have a contract, billing for your reserved resources follows your contract terms. You can view your usage and accrued charges in the portal.
 07
 Can I set billing alerts or balance limits?
 Yes. Hyperstack sends email notifications when your account balance reaches 50%, 70%, 80%, 90%, and 100% depletion. After 100%, a short grace period allows prepaid users to recharge before resources are scheduled for termination.
@@ -636,7 +635,7 @@ How does organisation billing work?
 Organisation billing lets multiple team members collaborate under a single account. Role-based access control (RBAC) lets you assign billing, resource, and project management roles securely. All usage and costs across the organisation are consolidated and tracked in one place.
 10
 What forms of payment do you accept?
-Hyperstack processes all payments through Stripe using 3D Secure technology for safe, compliant transactions. Simply add your credit card details in the portal. For contract accounts, monthly invoicing is available.
+Hyperstack processes all payments through Stripe using 3D Secure technology for safe, compliant transactions. Simply add your credit card details in the portal. For postpaid accounts, monthly invoicing is available.
 Create Your Account
 From hardware to inference, one unified platform to scale your AI workloads.
 Get Started

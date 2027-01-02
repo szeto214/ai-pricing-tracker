@@ -2733,6 +2733,22 @@ def test_tahan_lonjakan_dan_riset_26_12() -> None:
           not b.counted(c, kunci)
           and not b.recent_rows([c], kunci, "2026-12-24"))
 
+    # 28/12/2026: run dari negara lain; Suno menulis "$" polos.
+    def pindah(slug, jenis="currency_changed", tgl="2026-12-28"):
+        return {"date": tgl, "slug": slug, "kind": "plan_detail_change",
+                "plan_events": [{"type": jenis, "plan": "P"}]}
+
+    suno = ubah("suno", 10, 14, tgl="2026-12-28")
+    lain = ubah("jira", 10, 12, tgl="2026-12-27")
+    ramai = [pindah("stripe"), pindah("monday", "locale_changed"), suno, lain]
+    check("hari wilayah lain: Suno $10 -> $14 ditahan, hari lain tidak",
+          b.ditahan(ramai, set(), set(), set())
+          == {("2026-12-28", "suno", "price_change")})
+    check("satu vendor saja berpindah mata uang -> tidak menahan yang lain",
+          not b.ditahan([pindah("stripe"), suno], set(), set(), set()))
+    check("hari wilayah lain: yang dikonfirmasi tetap dilepas",
+          not b.ditahan(ramai, set(), {("2026-12-28", "suno")}, set()))
+
     # confirmed.jsonl disunting tangan: baris rusak tidak boleh menjatuhkan.
     asli = storage.CONFIRMED_LOG
     try:

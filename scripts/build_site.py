@@ -148,6 +148,30 @@ def rasio_terbesar(entry: dict) -> float:
     return besar
 
 
+# Berapa vendor yang berpindah mata uang di hari yang sama sebelum hari itu
+# dianggap "run dari negara lain".
+BATAS_VENDOR_WILAYAH = 2
+
+
+def hari_wilayah_lain(changes: list[dict]) -> set[str]:
+    """Tanggal ketika run kita tampaknya disajikan halaman negara lain.
+
+    28/12/2026: Stripe, Shopify, Mailchimp, dan monday.com serempak menyajikan
+    harga lokal, dan penjaga per-halaman menahannya. Suno ikut berganti
+    ("$10" -> "$14") tetapi menulis "$" polos tanpa kode mata uang, jadi
+    lolos sebagai kenaikan 40%. Satu halaman tidak bisa membuktikan dirinya
+    sendiri; beberapa vendor yang berpindah serempak bisa. Diukur pada
+    seluruh arsip: 4 hari (29-30/09, 28-29/12), dan tidak ada satu pun
+    perubahan harga nyata di keempatnya.
+    """
+    per_hari: dict[str, set] = {}
+    for c in changes:
+        if any(e["type"] in ("currency_changed", "locale_changed")
+               for e in c.get("plan_events") or []):
+            per_hari.setdefault(c.get("date") or "", set()).add(c.get("slug"))
+    return {d for d, s in per_hari.items() if len(s) >= BATAS_VENDOR_WILAYAH}
+
+
 def ditahan(changes: list[dict], corrections: set, confirmed: set,
             gpu_slugs: set) -> set:
     """Kunci (tanggal, slug, "price_change") yang menunggu pemeriksaan.
@@ -157,13 +181,15 @@ def ditahan(changes: list[dict], corrections: set, confirmed: set,
     disentuh. Sewa GPU dikecualikan: harga pasar memang melompat.
     """
     out = set()
+    wilayah = hari_wilayah_lain(changes)
     for c in changes:
         kunci = (c.get("date"), c.get("slug"), "price_change")
         if (c.get("slug") in gpu_slugs or kunci[:2] in confirmed
                 or not counted(c, corrections)):
             continue
         # Toleransi kecil: 0.0045/0.0015 = 2.9999999999999996 di float.
-        if rasio_terbesar(c) >= BATAS_LONJAKAN - 1e-9:
+        if (rasio_terbesar(c) >= BATAS_LONJAKAN - 1e-9
+                or (c.get("date") in wilayah and moved_numbers(c))):
             out.add(kunci)
     return out
 
@@ -621,9 +647,9 @@ def build_html(*, tanggal: str, hari: int, halaman: int, angka: int,
     catatan_tahan = (
         f'<p class="sub">{menunggu} more '
         f'{"signal is" if menunggu == 1 else "signals are"} on hold: a jump of '
-        f'{BATAS_LONJAKAN:g}× or more is not shown until it has been checked '
-        f'against that day’s saved page. Most of them turn out to be layout '
-        f'changes.</p>' if menunggu else "")
+        f'{BATAS_LONJAKAN:g}× or more, or a move on a day when several vendors '
+        f'served us another country’s prices, is not shown until it has been '
+        f'checked against that day’s saved page.</p>' if menunggu else "")
 
     return f"""<!doctype html>
 <html lang="en">

@@ -7,7 +7,7 @@
   "final_url": "https://circleci.com/pricing/",
   "parser_version": 4,
   "content_hash": "94d57c14b4520183f1765e109edee9d2f8552b561c4ecb6c6d6b3a3abef86b56",
-  "raw_hash": "cdc6f3f4ea9586d98f755136bfdd5e544480ca8adaa74402ad898ae6f83bb41d",
+  "raw_hash": "7b3660b0aaa9505765299942499331dc7a008fafb0d20eb2835d2e64208f0c6f",
   "text_bytes": 16470,
   "currency_hints": [],
   "extractor": "dom",
@@ -20,7 +20,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Free",
@@ -31,7 +32,8 @@
       "features": [],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Performance",
@@ -42,7 +44,8 @@
       "features": [],
       "slot_prices": [
         15.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Small",
@@ -51,7 +54,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Medium",
@@ -60,7 +64,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "M4 Pro Medium",
@@ -69,7 +74,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Small Nvidia Tesla P4 GPU",
@@ -78,7 +84,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     }
   ],
   "models": [],

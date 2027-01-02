@@ -22,7 +22,8 @@
       "features": [],
       "slot_prices": [
         20.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Dedicated IPs",
@@ -33,7 +34,8 @@
       "features": [],
       "slot_prices": [
         30.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Single Sign-On",
@@ -44,7 +46,8 @@
       "features": [],
       "slot_prices": [
         150.0
-      ]
+      ],
+      "unit_near": "month"
     }
   ],
   "models": [],

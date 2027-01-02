@@ -7,7 +7,7 @@
   "final_url": "https://clickhouse.com/pricing?service=clickhouse&pg.plan=scale&pg.provider=aws&pg.profile=memory&pg.architecture=arm&pg.standby=0&pg.region=us-east-1&pg.computeSize=r6gd.medium&plan=scale&provider=aws&region=us-east-1&useCase=real-time-analytics&hours=24&storage=1TB&computeMinSize=8&computeMaxSize=8&replicas=3&storageCompressed=false&fullBackup=1TB",
   "parser_version": 4,
   "content_hash": "7f0f0da13b1099bebf158e0ab6b901dfc07989143a3b90171ba51af8f559b171",
-  "raw_hash": "d34446af66903777fdc48aeabf274a67e683d386be0c349694bbc4eb6d314025",
+  "raw_hash": "4cd2896a66584f763109b22d11a98f314e01e68d71813e13c0c6c28b38e6ea9a",
   "text_bytes": 8107,
   "currency_hints": [
     "USD"
@@ -35,7 +35,8 @@
       ],
       "slot_prices": [
         25.3
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Scale",
@@ -56,7 +57,8 @@
       ],
       "slot_prices": [
         25.3
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Enterprise",
@@ -77,7 +79,8 @@
       ],
       "slot_prices": [
         25.3
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "ClickHouse Managed Postgres",
@@ -88,7 +91,8 @@
       "features": [],
       "slot_prices": [
         0.056
-      ]
+      ],
+      "unit_near": "hour"
     }
   ],
   "models": [],

@@ -7,7 +7,7 @@
   "final_url": "https://airbyte.com/pricing",
   "parser_version": 4,
   "content_hash": "eb9551e62a302895ef4739019e8be4a64501f7aa28adf172763a227b482de174",
-  "raw_hash": "a43527d4347198711bc95d1d146f96b15a1b43179285c100ece3dcc2fddb32d0",
+  "raw_hash": "06b9d52f87d8b298aa29e8828975b96af2071e622ae0308f5134d552c823d3d0",
   "text_bytes": 7327,
   "currency_hints": [],
   "extractor": "jsonld",
@@ -20,7 +20,8 @@
       "currency": "USD",
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Airbyte Standard",
@@ -29,7 +30,8 @@
       "currency": "USD",
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Airbyte Core",
@@ -38,7 +40,8 @@
       "currency": "USD",
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     }
   ],
   "models": [],

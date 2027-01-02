@@ -7,7 +7,7 @@
   "final_url": "https://linear.app/pricing",
   "parser_version": 4,
   "content_hash": "d47fec53c4ee12673d94ee431dd77feeb837ade011fa65ba0d5617d1e03b79bc",
-  "raw_hash": "6687338f92ace5d6f6333fa8546c1a2d2d4309cc9ea7acd5dc74811108e897e0",
+  "raw_hash": "3125b6ab685b8325fad392e03b5906159f46215fc0921d58b5a33006f79fc5f8",
   "text_bytes": 4674,
   "currency_hints": [],
   "extractor": "jsonld",
@@ -20,7 +20,8 @@
       "currency": "USD",
       "period": "per user per month, billed yearly",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Basic",
@@ -29,7 +30,8 @@
       "currency": "USD",
       "period": "per user per month, billed yearly",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     }
   ],
   "models": [],

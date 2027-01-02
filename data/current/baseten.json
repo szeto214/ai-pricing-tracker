@@ -7,7 +7,7 @@
   "final_url": "https://www.baseten.co/pricing/",
   "parser_version": 4,
   "content_hash": "34e50589fe50ec49ea81981f02e883de45637deaffbcc13643e2c43cd0bc82af",
-  "raw_hash": "eba7a118d374eb4ac3f131b11a7cdcd6bf397a30a9936cc30fead25e6b92f4f8",
+  "raw_hash": "4a48c8b90e53c5fae7e1fdf33a724fd90920335fa894cc4ce09335cd999bdd8b",
   "text_bytes": 3764,
   "currency_hints": [],
   "extractor": "dom",
@@ -22,7 +22,8 @@
       "features": [],
       "slot_prices": [
         0.0655
-      ]
+      ],
+      "unit_near": "hour"
     }
   ],
   "models": [

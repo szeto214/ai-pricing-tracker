@@ -20,7 +20,8 @@
       "currency": "USD",
       "period": "p1m",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Pro",
@@ -29,7 +30,8 @@
       "currency": "USD",
       "period": "per credit",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     }
   ],
   "models": [],

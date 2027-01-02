@@ -8,12 +8,12 @@ Context
 $ per 1M input tokens
 $ per 1M output tokens
 Actions
-DeepSeek-V4.1-Flash-1017
+DeepSeek-V4.1-Flash-1214
 1024k
 $0.098 / $0.0029 cached
 $0.294
 View more
-DeepSeek-V4.1-Flash-1214
+DeepSeek-V4.1-Flash-1017
 1024k
 $0.098 / $0.0029 cached
 $0.294
@@ -73,12 +73,12 @@ Context
 $ per 1M input tokens
 $ per 1M output tokens
 Actions
-DeepSeek-V4.1-Flash-1017
+DeepSeek-V4.1-Flash-1214
 1024k
 $0.098 / $0.0029 cached
 $0.294
 View more
-DeepSeek-V4.1-Flash-1214
+DeepSeek-V4.1-Flash-1017
 1024k
 $0.098 / $0.0029 cached
 $0.294
@@ -1195,21 +1195,21 @@ zai-org
 /
 GLM-5.4
 Featured Models
+deepseek-ai
+/
+DeepSeek-V4.1-Flash-1017
 tencent
 /
-Hy4.1-flash
-black-forest-labs
+Hy4
+google
 /
-FLUX-2-klein-9b
-deepseek-ai
-/
-DeepSeek-V4.1-Flash
-deepseek-ai
-/
-DeepSeek-V4.1-Flash-1214
+gemma-4-31B-it-turbo
 moonshotai
 /
 Kimi-K3.1-Pro
+nvidia
+/
+NVIDIA-Nemotron-3-Ultra-550B-A55B
 © 2027 DeepInfra. All rights reserved.
 Privacy Policy
 Terms of Service

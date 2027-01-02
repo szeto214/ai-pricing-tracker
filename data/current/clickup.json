@@ -7,7 +7,7 @@
   "final_url": "https://clickup.com/pricing",
   "parser_version": 4,
   "content_hash": "a04cbfb2d925164873072fd7768572b9e0bccd55241d655a85854d40cbcb3692",
-  "raw_hash": "fcc761b2a6e51820982145f50b78e4b295b0c8c75918ee461f8b19fe5b1c13b0",
+  "raw_hash": "200e55ebaa25010333fd345ccee024a12f5d004ffe92a3d571633e041d43ec13",
   "text_bytes": 17419,
   "currency_hints": [],
   "extractor": "dom",
@@ -22,7 +22,8 @@
       "features": [],
       "slot_prices": [
         9.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Business",
@@ -33,7 +34,8 @@
       "features": [],
       "slot_prices": [
         17.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Enterprise",
@@ -44,7 +46,8 @@
       "features": [],
       "slot_prices": [
         1000.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "White Labeling",
@@ -55,7 +58,8 @@
       "features": [],
       "slot_prices": [
         1000.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Free",
@@ -66,7 +70,8 @@
       "features": [],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "AI Credits",
@@ -77,7 +82,8 @@
       "features": [],
       "slot_prices": [
         10.0
-      ]
+      ],
+      "unit_near": null
     }
   ],
   "models": [],

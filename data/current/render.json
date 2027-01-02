@@ -7,7 +7,7 @@
   "final_url": "https://render.com/pricing",
   "parser_version": 4,
   "content_hash": "d0b35b2273a20c8c398abe835020a6edd3b158e01e27235e0b9aa90b9d6cc709",
-  "raw_hash": "9ad615e6cf37a60ffc92f5c4a215c2e17e067067a7a8ffe05939418123c68bc3",
+  "raw_hash": "1db36268d65f33146a8350a0c7bea0d33adca9dc7b7baa1f54b097c9b56e8cf5",
   "text_bytes": 16994,
   "currency_hints": [
     "USD"
@@ -50,7 +50,8 @@
       ],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Private services",
@@ -68,7 +69,8 @@
       ],
       "slot_prices": [
         0.25
-      ]
+      ],
+      "unit_near": "GB"
     },
     {
       "name": "Free",
@@ -79,7 +81,8 @@
       "features": [],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Less than 1 CPU",
@@ -90,7 +93,8 @@
       "features": [],
       "slot_prices": [
         7.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Fully managed PostgreSQL",
@@ -108,7 +112,8 @@
       ],
       "slot_prices": [
         0.3
-      ]
+      ],
+      "unit_near": "GB"
     },
     {
       "name": "Less than 1 CPU",
@@ -119,7 +124,8 @@
       "features": [],
       "slot_prices": [
         6.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Less than 1 CPU",
@@ -130,7 +136,8 @@
       "features": [],
       "slot_prices": [
         19.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "1 CPU",
@@ -141,7 +148,8 @@
       "features": [],
       "slot_prices": [
         40.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "1 CPU",
@@ -152,7 +160,8 @@
       "features": [],
       "slot_prices": [
         55.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "2 CPU",
@@ -163,7 +172,8 @@
       "features": [],
       "slot_prices": [
         75.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "2 CPU",
@@ -174,7 +184,8 @@
       "features": [],
       "slot_prices": [
         100.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "2 CPU",
@@ -185,7 +196,8 @@
       "features": [],
       "slot_prices": [
         160.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "4 CPU",
@@ -196,7 +208,8 @@
       "features": [],
       "slot_prices": [
         200.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "4 CPU",
@@ -207,7 +220,8 @@
       "features": [],
       "slot_prices": [
         350.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "8 CPU",
@@ -218,7 +232,8 @@
       "features": [],
       "slot_prices": [
         400.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "8 CPU",
@@ -229,7 +244,8 @@
       "features": [],
       "slot_prices": [
         750.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "16 CPU",
@@ -240,7 +256,8 @@
       "features": [],
       "slot_prices": [
         800.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "16 CPU",
@@ -251,7 +268,8 @@
       "features": [],
       "slot_prices": [
         1500.0
-      ]
+      ],
+      "unit_near": "month"
     }
   ],
   "models": [],

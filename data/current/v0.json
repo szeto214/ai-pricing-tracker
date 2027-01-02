@@ -7,7 +7,7 @@
   "final_url": "https://v0.app/pricing",
   "parser_version": 4,
   "content_hash": "144c67836f6d7212a263382cbac990d7eb865b8d2b1f61835aa4314a40327f5c",
-  "raw_hash": "e7d2651f38744ef79f8d1d10d1d41f8f678ff4f0faf7409687cc62c9d18c3167",
+  "raw_hash": "3a71b75327929b4503e4e246705e6643f2c7cb185206e4d62ce45288462d54e3",
   "text_bytes": 2932,
   "currency_hints": [
     "USD"
@@ -24,7 +24,8 @@
       "features": [],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Plus",
@@ -36,7 +37,8 @@
       "slot_prices": [
         30.0,
         90.0
-      ]
+      ],
+      "unit_near": "user"
     },
     {
       "name": "Business",
@@ -47,7 +49,8 @@
       "features": [],
       "slot_prices": [
         100.0
-      ]
+      ],
+      "unit_near": "user"
     },
     {
       "name": "v 0 Mini",
@@ -58,7 +61,8 @@
       "features": [],
       "slot_prices": [
         0.1
-      ]
+      ],
+      "unit_near": null
     }
   ],
   "models": [

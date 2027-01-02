@@ -7,7 +7,7 @@
   "final_url": "https://www.qodo.ai/pricing/",
   "parser_version": 4,
   "content_hash": "6ecaca0b5367487303008c9be8a3deea476d92d218e60bda5f5ff60d78d9c274",
-  "raw_hash": "8194ef3133f3cd4e0aa2ed83872391e0dfcd52059cbc9ae35c5731551e64fea5",
+  "raw_hash": "baa8d6257f9516c317accb84cf1ce47c4698e0f759c3c3382524e955626a359c",
   "text_bytes": 6172,
   "currency_hints": [],
   "extractor": "dom",
@@ -27,7 +27,8 @@
       ],
       "slot_prices": [
         0.015
-      ]
+      ],
+      "unit_near": "credit"
     },
     {
       "name": "Free trial",
@@ -47,7 +48,8 @@
       ],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Pro team",
@@ -68,7 +70,8 @@
       ],
       "slot_prices": [
         30.0
-      ]
+      ],
+      "unit_near": "month"
     }
   ],
   "models": [],

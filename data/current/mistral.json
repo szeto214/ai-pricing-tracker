@@ -7,7 +7,7 @@
   "final_url": "https://mistral.ai/pricing/",
   "parser_version": 4,
   "content_hash": "fabdac163e4d2aaa171a1257d09046f1e84282fb5adedda5a21f5e710cc2a66c",
-  "raw_hash": "f26a0b32d112a9759674ff9edc917ebce7835fb4c276eb1c608ff24cb2b5d558",
+  "raw_hash": "8a189e3cfbe3f96db1c6e8c2795d90afdb99147de27d07001850d1dafde9a6f5",
   "text_bytes": 8444,
   "currency_hints": [
     "EUR",
@@ -24,7 +24,8 @@
       "currency": "USD",
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Vibe Education",
@@ -33,7 +34,8 @@
       "currency": "USD",
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Vibe Max",
@@ -42,7 +44,8 @@
       "currency": "USD",
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Vibe Pro",
@@ -51,7 +54,8 @@
       "currency": "USD",
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Vibe Free",
@@ -60,7 +64,8 @@
       "currency": "USD",
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     }
   ],
   "models": [],

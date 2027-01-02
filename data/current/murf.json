@@ -29,7 +29,8 @@
       ],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Creator",
@@ -49,7 +50,8 @@
       ],
       "slot_prices": [
         19.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Business",
@@ -71,7 +73,8 @@
       ],
       "slot_prices": [
         66.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Free",
@@ -85,7 +88,8 @@
         "Standard support",
         "2 projects at a time"
       ],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Pay as you go",
@@ -103,7 +107,8 @@
       ],
       "slot_prices": [
         0.01
-      ]
+      ],
+      "unit_near": null
     }
   ],
   "models": [],

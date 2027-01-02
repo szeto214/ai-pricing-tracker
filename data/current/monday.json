@@ -7,7 +7,7 @@
   "final_url": "https://monday.com/pricing",
   "parser_version": 4,
   "content_hash": "4376c67d12c7410fedb544b7d03e90244955dae8de953fb9e4b058e5e955ecb7",
-  "raw_hash": "588eeaca1ccf2fc9ee3aee6300c7d75885f2c9f8fa7c5cd538d7af722d6ff232",
+  "raw_hash": "44528050cff2a6763c0995890f5c4cd06905a7123d8b460697c2f6b694bb0f5a",
   "text_bytes": 50876,
   "currency_hints": [],
   "extractor": "dom",
@@ -22,7 +22,8 @@
       "features": [],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Basic",
@@ -37,7 +38,8 @@
       ],
       "slot_prices": [
         9.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Standard",
@@ -54,7 +56,8 @@
       ],
       "slot_prices": [
         12.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Pro",
@@ -72,7 +75,8 @@
       ],
       "slot_prices": [
         19.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Our customers achieve more",
@@ -83,7 +87,8 @@
       "features": [],
       "slot_prices": [
         250.0
-      ]
+      ],
+      "unit_near": null
     }
   ],
   "models": [],

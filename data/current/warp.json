@@ -7,7 +7,7 @@
   "final_url": "https://www.warp.dev/pricing",
   "parser_version": 4,
   "content_hash": "a8fae8fba6fb0a457e299eb1af8f9ce820a847957fcc5ef21e35d8b3eabd455b",
-  "raw_hash": "a7fc944347381aec97cb6a672d679333652be5edecbb60b1788efa0903fbc354",
+  "raw_hash": "c8973caaee87e605cbbcb1fc25ec24ad3ce91b24c833f9c39e71f9923e665519",
   "text_bytes": 7309,
   "currency_hints": [],
   "extractor": "jsonld",
@@ -20,7 +20,8 @@
       "currency": "USD",
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Start",
@@ -29,7 +30,8 @@
       "currency": "USD",
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     }
   ],
   "models": [],

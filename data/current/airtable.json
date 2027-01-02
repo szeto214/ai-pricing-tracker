@@ -7,7 +7,7 @@
   "final_url": "https://airtable.com/pricing",
   "parser_version": 4,
   "content_hash": "7ba902159e454431d97f222d2c7b7d545406085c521fa3793b04281da01ad59f",
-  "raw_hash": "81c6670054cefc8e310a5d8c4a1e5c74db5fdb1ce52bf1c4a02f779a6ad13494",
+  "raw_hash": "2eb990e8c5577a68c2288e318bff19a3afc5dba7561c8d4c29a271364b3d791c",
   "text_bytes": 11679,
   "currency_hints": [
     "USD"
@@ -22,7 +22,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Free",
@@ -31,7 +32,8 @@
       "currency": null,
       "period": "user",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Team",
@@ -42,7 +44,8 @@
       "features": [],
       "slot_prices": [
         20.0
-      ]
+      ],
+      "unit_near": "seat"
     },
     {
       "name": "Business",
@@ -53,7 +56,8 @@
       "features": [],
       "slot_prices": [
         45.0
-      ]
+      ],
+      "unit_near": "seat"
     }
   ],
   "models": [],

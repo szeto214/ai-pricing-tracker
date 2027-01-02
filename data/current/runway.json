@@ -3,11 +3,11 @@
   "name": "Runway",
   "vendor": "Runway",
   "category": "ai-media",
-  "url": "https://runwayml.com/pricing",
+  "url": "https://runway.com/pricing",
   "final_url": "https://runway.com/pricing",
   "parser_version": 4,
   "content_hash": "b8435db67f35d5523fff5f0127cab954700b6bb06d4a6b9566191e1df60f1a9d",
-  "raw_hash": "efb81654dc0087c05f07376c7a417c928578990a008f0b46869f951619d68931",
+  "raw_hash": "eb1bcc1c7b1aa7e71c34b311f31e3778fca642f72f9f3d850b77ee333c06fe15",
   "text_bytes": 5255,
   "currency_hints": [],
   "extractor": "jsonld",
@@ -20,7 +20,8 @@
       "currency": "USD",
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Runway Max, billed yearly",
@@ -29,7 +30,8 @@
       "currency": "USD",
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Runway Pro, billed monthly",
@@ -38,7 +40,8 @@
       "currency": "USD",
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Runway Pro, billed yearly",
@@ -47,7 +50,8 @@
       "currency": "USD",
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Runway Standard, billed monthly",
@@ -56,7 +60,8 @@
       "currency": "USD",
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Runway Standard, billed yearly",
@@ -65,7 +70,8 @@
       "currency": "USD",
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Runway Free",
@@ -74,7 +80,8 @@
       "currency": "USD",
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     }
   ],
   "models": [],

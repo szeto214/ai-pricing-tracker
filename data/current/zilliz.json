@@ -27,7 +27,8 @@
       ],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Standard",
@@ -43,7 +44,8 @@
       ],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Enterprise MOST POPULAR",
@@ -61,7 +63,8 @@
       ],
       "slot_prices": [
         197.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Performance-optimized",
@@ -72,7 +75,8 @@
       "features": [],
       "slot_prices": [
         63.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Capacity-optimized",
@@ -83,7 +87,8 @@
       "features": [],
       "slot_prices": [
         16.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Tiered-storage",
@@ -94,7 +99,8 @@
       "features": [],
       "slot_prices": [
         5.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Free",
@@ -103,7 +109,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     }
   ],
   "models": [],

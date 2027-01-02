@@ -7,7 +7,7 @@
   "final_url": "https://bubble.io/pricing",
   "parser_version": 4,
   "content_hash": "fc0be5854a6456382477f5dd15a94dfe215cb95bb7e067d79b7be52a319bf044",
-  "raw_hash": "9d144328e97d685af068514bf2fa8462fdf5df1c6530199b9619c46bc34833bd",
+  "raw_hash": "7377bf178a4ef2b75335358c73e216c8eb55a1043209877eae024ef6a733721d",
   "text_bytes": 9243,
   "currency_hints": [],
   "extractor": "dom",
@@ -22,7 +22,8 @@
       "features": [],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": "month"
     }
   ],
   "models": [],

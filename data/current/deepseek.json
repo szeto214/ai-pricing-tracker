@@ -23,7 +23,8 @@
       "slot_prices": [
         0.003,
         0.022
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "1M INPUT TOKENS",
@@ -35,7 +36,8 @@
       "slot_prices": [
         0.15,
         0.66
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Fetch API",
@@ -46,7 +48,8 @@
       "features": [],
       "slot_prices": [
         0.75
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "File parsing",
@@ -57,7 +60,8 @@
       "features": [],
       "slot_prices": [
         0.225
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Text to Speech (TTS)",
@@ -69,7 +73,8 @@
       "slot_prices": [
         0.45,
         0.225
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Speech to Text (ASR)",
@@ -81,7 +86,8 @@
       "slot_prices": [
         0.116,
         0.058
-      ]
+      ],
+      "unit_near": "hour"
     }
   ],
   "models": [

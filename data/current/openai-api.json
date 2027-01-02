@@ -3,11 +3,11 @@
   "name": "OpenAI API",
   "vendor": "OpenAI",
   "category": "ai-api",
-  "url": "https://platform.openai.com/docs/pricing",
+  "url": "https://developers.openai.com/api/docs/pricing",
   "final_url": "https://developers.openai.com/api/docs/pricing",
   "parser_version": 4,
   "content_hash": "5d9dbfe74900430e4b6c8acad76db83e2b1cf07a5ac5eafe677fb9030f1e4e10",
-  "raw_hash": "ca6586d616630d39d11e74cea5242164bc3e3925333fd238e314f88b854dc73c",
+  "raw_hash": "5bf85e705ae351a9e84ef43d7990947e3d263e0b07bd1378593f8298e74901ab",
   "text_bytes": 8379,
   "currency_hints": [],
   "extractor": "dom",
@@ -22,7 +22,8 @@
       "features": [],
       "slot_prices": [
         8.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "gpt-6.2-sol",
@@ -33,7 +34,8 @@
       "features": [],
       "slot_prices": [
         2.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "gpt-6.1-terra",
@@ -44,7 +46,8 @@
       "features": [],
       "slot_prices": [
         1.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "gpt-6-luna",
@@ -55,7 +58,8 @@
       "features": [],
       "slot_prices": [
         0.1
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "gpt-image-2.6-sunburst",
@@ -68,7 +72,8 @@
         8.0,
         30.0,
         2.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "gpt-image-2.6-flare",
@@ -81,7 +86,8 @@
         8.0,
         30.0,
         2.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "gpt-live-1.2",
@@ -92,7 +98,8 @@
       "features": [],
       "slot_prices": [
         0.05
-      ]
+      ],
+      "unit_near": "minute"
     },
     {
       "name": "gpt-realtime-2.1",
@@ -105,7 +112,8 @@
         32.0,
         64.0,
         0.4
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "gpt-realtime-2.1-mini",
@@ -118,7 +126,8 @@
         10.0,
         20.0,
         0.3
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "gpt-realtime-translate",
@@ -129,7 +138,8 @@
       "features": [],
       "slot_prices": [
         0.034
-      ]
+      ],
+      "unit_near": "minute"
     },
     {
       "name": "gpt-live-transcribe",
@@ -140,7 +150,8 @@
       "features": [],
       "slot_prices": [
         0.017
-      ]
+      ],
+      "unit_near": "minute"
     },
     {
       "name": "gpt-audio-1.5",
@@ -152,7 +163,8 @@
       "slot_prices": [
         32.0,
         64.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Model",
@@ -164,7 +176,8 @@
       "slot_prices": [
         8.0,
         0.4
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Trusted Access: Daybreak",
@@ -175,7 +188,8 @@
       "features": [],
       "slot_prices": [
         40.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "gpt-6-cyber",
@@ -186,7 +200,8 @@
       "features": [],
       "slot_prices": [
         20.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Trusted Access: Rosalind",
@@ -197,7 +212,8 @@
       "features": [],
       "slot_prices": [
         10.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Legal model configurations",
@@ -208,7 +224,8 @@
       "features": [],
       "slot_prices": [
         8.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Healthcare model configurations",
@@ -219,7 +236,8 @@
       "features": [],
       "slot_prices": [
         8.0
-      ]
+      ],
+      "unit_near": null
     }
   ],
   "models": [

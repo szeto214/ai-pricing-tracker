@@ -29,7 +29,8 @@
       ],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Plus",
@@ -45,7 +46,8 @@
       ],
       "slot_prices": [
         20.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Team",
@@ -63,7 +65,8 @@
       ],
       "slot_prices": [
         200.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Embed",
@@ -74,7 +77,8 @@
       "features": [],
       "slot_prices": [
         36.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Price",
@@ -89,7 +93,8 @@
       ],
       "slot_prices": [
         20.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Credits included",
@@ -104,7 +109,8 @@
       ],
       "slot_prices": [
         0.007
-      ]
+      ],
+      "unit_near": "credit"
     }
   ],
   "models": [],

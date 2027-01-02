@@ -7,7 +7,7 @@
   "final_url": "https://suno.com/pricing",
   "parser_version": 4,
   "content_hash": "db934e957cfd3887fa7ff96c53bfe0961c722f1d591729c1663f14a9889997b5",
-  "raw_hash": "f2e72a68294999e496dd3d69f313dd5f17f7a6c34340c6b3376893738b78a131",
+  "raw_hash": "9c924f2bc8f6b4a2145998e5b683934c9ffc43be8718cc75f1a816dfd320c453",
   "text_bytes": 6581,
   "currency_hints": [],
   "extractor": "dom",
@@ -32,7 +32,8 @@
       ],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Pro",
@@ -56,7 +57,8 @@
       "slot_prices": [
         10.0,
         8.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Premier",
@@ -83,7 +85,8 @@
       "slot_prices": [
         30.0,
         24.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Platinum",
@@ -111,7 +114,8 @@
       "slot_prices": [
         120.0,
         100.0
-      ]
+      ],
+      "unit_near": "month"
     }
   ],
   "models": [],

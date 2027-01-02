@@ -24,7 +24,8 @@
       "features": [],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Pro",
@@ -35,7 +36,8 @@
       "features": [],
       "slot_prices": [
         25.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Team",
@@ -46,7 +48,8 @@
       "features": [],
       "slot_prices": [
         599.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Starts from",
@@ -57,7 +60,8 @@
       "features": [],
       "slot_prices": [
         10.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Large",
@@ -68,7 +72,8 @@
       "features": [],
       "slot_prices": [
         110.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "XL",
@@ -79,7 +84,8 @@
       "features": [],
       "slot_prices": [
         210.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "2XL",
@@ -90,7 +96,8 @@
       "features": [],
       "slot_prices": [
         410.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "4XL",
@@ -101,7 +108,8 @@
       "features": [],
       "slot_prices": [
         960.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "8XL",
@@ -112,7 +120,8 @@
       "features": [],
       "slot_prices": [
         1870.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "12XL",
@@ -123,7 +132,8 @@
       "features": [],
       "slot_prices": [
         2800.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "16XL",
@@ -134,7 +144,8 @@
       "features": [],
       "slot_prices": [
         3730.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Compute Size",
@@ -145,7 +156,8 @@
       "features": [],
       "slot_prices": [
         10.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Custom Domain",
@@ -156,7 +168,8 @@
       "features": [],
       "slot_prices": [
         10.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Point in Time Recovery",
@@ -167,7 +180,8 @@
       "features": [],
       "slot_prices": [
         100.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Dedicated Postgres Database",
@@ -176,7 +190,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     }
   ],
   "models": [],

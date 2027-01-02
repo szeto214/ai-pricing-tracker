@@ -22,7 +22,8 @@
       "features": [],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Standard",
@@ -33,7 +34,8 @@
       "features": [],
       "slot_prices": [
         8.0
-      ]
+      ],
+      "unit_near": "user"
     },
     {
       "name": "Premium",
@@ -44,7 +46,8 @@
       "features": [],
       "slot_prices": [
         18.0
-      ]
+      ],
+      "unit_near": "user"
     },
     {
       "name": "Mullvad",
@@ -55,7 +58,8 @@
       "features": [],
       "slot_prices": [
         5.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Add more tagged resources",
@@ -66,7 +70,8 @@
       "features": [],
       "slot_prices": [
         1.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "You can choose Tailscale's generous",
@@ -75,7 +80,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     }
   ],
   "models": [],

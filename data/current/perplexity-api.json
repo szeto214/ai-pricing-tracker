@@ -7,7 +7,7 @@
   "final_url": "https://docs.perplexity.ai/docs/getting-started/pricing",
   "parser_version": 4,
   "content_hash": "6c548271deab2023ebbf1e81249a1d65495bb8d987cb75c8d90c11edc6399bed",
-  "raw_hash": "ef0ce1c020298b28d91158bed0617406ab13dc551aab22ae6b454d593f62e4e6",
+  "raw_hash": "bf60f48daa4dc5911ef67c5a485935b80f7fa058a743ffa11178957284e05ff6",
   "text_bytes": 13226,
   "currency_hints": [],
   "extractor": "dom",
@@ -22,7 +22,8 @@
       "features": [],
       "slot_prices": [
         0.0025
-      ]
+      ],
+      "unit_near": "invocation"
     },
     {
       "name": "Standard web search with",
@@ -33,7 +34,8 @@
       "features": [],
       "slot_prices": [
         2.5
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "web_search",
@@ -44,7 +46,8 @@
       "features": [],
       "slot_prices": [
         0.001
-      ]
+      ],
+      "unit_near": "invocation"
     },
     {
       "name": "The same tool with",
@@ -55,7 +58,8 @@
       "features": [],
       "slot_prices": [
         1.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "image_search",
@@ -66,7 +70,8 @@
       "features": [],
       "slot_prices": [
         0.0025
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "fetch_url",
@@ -77,7 +82,8 @@
       "features": [],
       "slot_prices": [
         0.0005
-      ]
+      ],
+      "unit_near": "invocation"
     },
     {
       "name": "people_search",
@@ -88,7 +94,8 @@
       "features": [],
       "slot_prices": [
         0.005
-      ]
+      ],
+      "unit_near": "invocation"
     },
     {
       "name": "finance_search",
@@ -99,7 +106,8 @@
       "features": [],
       "slot_prices": [
         0.005
-      ]
+      ],
+      "unit_near": "invocation"
     },
     {
       "name": "sandbox",
@@ -110,7 +118,8 @@
       "features": [],
       "slot_prices": [
         0.03
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "sandbox",
@@ -121,7 +130,8 @@
       "features": [],
       "slot_prices": [
         0.001
-      ]
+      ],
+      "unit_near": "invocation"
     },
     {
       "name": "Search API",
@@ -132,7 +142,8 @@
       "features": [],
       "slot_prices": [
         5.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Search API with",
@@ -143,7 +154,8 @@
       "features": [],
       "slot_prices": [
         1.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "One",
@@ -154,7 +166,8 @@
       "features": [],
       "slot_prices": [
         5.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "One",
@@ -165,7 +178,8 @@
       "features": [],
       "slot_prices": [
         1.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Search",
@@ -176,7 +190,8 @@
       "features": [],
       "slot_prices": [
         0.001
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Page",
@@ -187,7 +202,8 @@
       "features": [],
       "slot_prices": [
         0.001
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Context API cost without",
@@ -198,7 +214,8 @@
       "features": [],
       "slot_prices": [
         1.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "pplx-embed-v2-context-0.6b",
@@ -210,7 +227,8 @@
       "slot_prices": [
         0.02,
         0.4
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "pplx-embed-v2-context-9b",
@@ -222,7 +240,8 @@
       "slot_prices": [
         0.12,
         0.42
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "pplx-embed-v1-0.6b",
@@ -233,7 +252,8 @@
       "features": [],
       "slot_prices": [
         0.004
-      ]
+      ],
+      "unit_near": null
     }
   ],
   "models": [

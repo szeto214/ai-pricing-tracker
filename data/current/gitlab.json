@@ -20,7 +20,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Let’s talk",
@@ -31,7 +32,8 @@
       "features": [],
       "slot_prices": [
         29.0
-      ]
+      ],
+      "unit_near": "user"
     },
     {
       "name": "Ultimate",
@@ -42,7 +44,8 @@
       "features": [],
       "slot_prices": [
         16.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Premium",
@@ -53,7 +56,8 @@
       "features": [],
       "slot_prices": [
         29.0
-      ]
+      ],
+      "unit_near": "user"
     },
     {
       "name": "Enterprise Agile Planning Seats",
@@ -64,7 +68,8 @@
       "features": [],
       "slot_prices": [
         15.0
-      ]
+      ],
+      "unit_near": "user"
     },
     {
       "name": "Advanced Capacity",
@@ -79,7 +84,8 @@
       ],
       "slot_prices": [
         12000.0
-      ]
+      ],
+      "unit_near": "year"
     }
   ],
   "models": [],

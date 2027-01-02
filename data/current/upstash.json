@@ -22,7 +22,8 @@
       "features": [],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Pay as You Go",
@@ -33,7 +34,8 @@
       "features": [],
       "slot_prices": [
         0.2
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Fixed 250MB",
@@ -44,7 +46,8 @@
       "features": [],
       "slot_prices": [
         10.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Enterprise",
@@ -53,7 +56,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     }
   ],
   "models": [],

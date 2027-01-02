@@ -7,7 +7,7 @@
   "final_url": "https://www.jetbrains.com/store/ai/?section=personal&billing=yearly",
   "parser_version": 4,
   "content_hash": "3a2a4925d52afa2819f2c2444e57c1e75c951b83b34810decdd579a1cb313177",
-  "raw_hash": "4483aec3d20b44477096ce6d3773fb88d001c47999b1af12b068fbf845b053cc",
+  "raw_hash": "3ee528aad3606d5eb42b394d11a135582e2a34e95fdd387fc90f1c221001cd7e",
   "text_bytes": 5582,
   "currency_hints": [
     "USD"
@@ -22,7 +22,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "AI Pro",
@@ -33,7 +34,8 @@
       "features": [],
       "slot_prices": [
         100.0
-      ]
+      ],
+      "unit_near": "user"
     },
     {
       "name": "AI Ultimate",
@@ -44,7 +46,8 @@
       "features": [],
       "slot_prices": [
         300.0
-      ]
+      ],
+      "unit_near": "user"
     }
   ],
   "models": [],

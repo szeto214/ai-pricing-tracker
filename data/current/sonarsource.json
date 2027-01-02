@@ -7,7 +7,7 @@
   "final_url": "https://www.sonarsource.com/plans-and-pricing/",
   "parser_version": 4,
   "content_hash": "6714fed2244bb625246ec2ad0d8c2cf0f4a126b1dc4a776fd7a11cfcf291be59",
-  "raw_hash": "34a048228d15b3b4eec8b42bc7996536a5bfb0dddd8aaa8dd7997855503c25b2",
+  "raw_hash": "c6bcde1d0392ebd7e3dee4c0f402c8b8faa538386d9a8cba8e4f1a7d4ff826aa",
   "text_bytes": 9521,
   "currency_hints": [],
   "extractor": "dom",
@@ -26,7 +26,8 @@
       ],
       "slot_prices": [
         34.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Gitar AI Code Review",
@@ -39,7 +40,8 @@
       ],
       "slot_prices": [
         20.0
-      ]
+      ],
+      "unit_near": "user"
     }
   ],
   "models": [],

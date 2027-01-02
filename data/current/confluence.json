@@ -7,7 +7,7 @@
   "final_url": "https://www.atlassian.com/software/confluence/pricing",
   "parser_version": 4,
   "content_hash": "11a70c6061bd7a2a4de8942f92897eaa3d3c455164dcfab84f31763d14d1ceba",
-  "raw_hash": "0d24374b039e4e1fcfc1275e681812db25cb147533858baaba817c13d1abe4ea",
+  "raw_hash": "0ad74711614c7603d21e53c11c72d9c4c7a4738034ee78879f140f14744365f0",
   "text_bytes": 24955,
   "currency_hints": [],
   "extractor": "dom",
@@ -20,7 +20,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Standard",
@@ -31,7 +32,8 @@
       "features": [],
       "slot_prices": [
         5.78
-      ]
+      ],
+      "unit_near": "user"
     },
     {
       "name": "Premium",
@@ -42,7 +44,8 @@
       "features": [],
       "slot_prices": [
         11.16
-      ]
+      ],
+      "unit_near": "user"
     },
     {
       "name": "Free",
@@ -51,7 +54,8 @@
       "currency": null,
       "period": "month",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Apps and integrations",
@@ -60,7 +64,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Page insights",
@@ -69,7 +74,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Product requests",
@@ -78,7 +84,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "IP allowlisting",
@@ -87,7 +94,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Guaranteed uptime SLA",
@@ -96,7 +104,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     }
   ],
   "models": [],

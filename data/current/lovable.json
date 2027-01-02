@@ -7,7 +7,7 @@
   "final_url": "https://lovable.dev/pricing",
   "parser_version": 4,
   "content_hash": "51b4ca3435df5419f81ae6b4fb553854b1f793679ace039acfc3ccac2a206f3f",
-  "raw_hash": "daf019d85d50bf0ea7b0a5c5cb32e21c3e7e1bdd0e9283f9697edd9e23dd8beb",
+  "raw_hash": "14ff91cfe719e857a0fb29e73b8c8dab9a60e1f36d906fc776cbf90d0734b15d",
   "text_bytes": 2762,
   "currency_hints": [],
   "extractor": "jsonld",
@@ -20,7 +20,8 @@
       "currency": "USD",
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Pro",
@@ -29,7 +30,8 @@
       "currency": "USD",
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Free",
@@ -38,7 +40,8 @@
       "currency": "USD",
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     }
   ],
   "models": [],

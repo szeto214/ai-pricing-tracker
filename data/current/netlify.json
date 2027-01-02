@@ -20,7 +20,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Your estimate",
@@ -31,7 +32,8 @@
       "features": [],
       "slot_prices": [
         1.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Your estimate",
@@ -42,7 +44,8 @@
       "features": [],
       "slot_prices": [
         9.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Free to Personal",
@@ -51,7 +54,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Plan to compare",
@@ -60,7 +64,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Add-on credits",
@@ -71,7 +76,8 @@
       "features": [],
       "slot_prices": [
         5.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Build & deploy: what changes",
@@ -82,7 +88,8 @@
       "features": [],
       "slot_prices": [
         40.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Concurrent builds",
@@ -93,7 +100,8 @@
       "features": [],
       "slot_prices": [
         40.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Preview Servers",
@@ -104,7 +112,8 @@
       "features": [],
       "slot_prices": [
         15.0
-      ]
+      ],
+      "unit_near": null
     }
   ],
   "models": [],

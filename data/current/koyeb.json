@@ -7,7 +7,7 @@
   "final_url": "https://www.koyeb.com/pricing",
   "parser_version": 4,
   "content_hash": "ebd40c2b94764791b17e86764817ef010a489f31e8b59e3827439bc1982d2666",
-  "raw_hash": "1cecc63a1dd6926c57975ebb95589bf637ea3d58c1f9a329360cf2784989ff1e",
+  "raw_hash": "03cd448bc191fba8331f2a55622ef65c7ff61fe2592a169ce9b39f2c0ab3046a",
   "text_bytes": 9042,
   "currency_hints": [],
   "extractor": "dom",
@@ -42,7 +42,8 @@
       ],
       "slot_prices": [
         29.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Serverless Postgres",
@@ -53,7 +54,8 @@
       "features": [],
       "slot_prices": [
         0.5
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Custom",
@@ -64,7 +66,8 @@
       "features": [],
       "slot_prices": [
         29.0
-      ]
+      ],
+      "unit_near": "month"
     }
   ],
   "models": [],

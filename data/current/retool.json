@@ -7,7 +7,7 @@
   "final_url": "https://retool.com/pricing",
   "parser_version": 4,
   "content_hash": "a7b8015c625fa769455b5555e87e3ffb72e2d2b9f73895d92463251b0c5d5cb2",
-  "raw_hash": "578a4fd93d1c3f42b439e42b58fdf6b99ce812162921923045e9df7de20633af",
+  "raw_hash": "7adcec1cb1f5961bcee150527c0d80c26fdc275bb39d6f661ef494e1cab287a6",
   "text_bytes": 22448,
   "currency_hints": [],
   "extractor": "dom",
@@ -20,7 +20,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Builder",
@@ -31,7 +32,8 @@
       "features": [],
       "slot_prices": [
         10.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Internal user",
@@ -42,7 +44,8 @@
       "features": [],
       "slot_prices": [
         5.0
-      ]
+      ],
+      "unit_near": "month"
     }
   ],
   "models": [],

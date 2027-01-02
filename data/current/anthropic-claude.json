@@ -3,11 +3,11 @@
   "name": "Claude",
   "vendor": "Anthropic",
   "category": "ai-assistant",
-  "url": "https://www.anthropic.com/pricing",
+  "url": "https://claude.com/pricing",
   "final_url": "https://claude.com/pricing",
   "parser_version": 4,
   "content_hash": "5f6aee04ade82c91890b00206a002c82ca29fff47c8d51f8493b2d28aa76540b",
-  "raw_hash": "995f26076fda0174662c5947fe94492c9638890ff67cfabf3fb0eae8ff16e3a4",
+  "raw_hash": "82a2ccca8b2963f8364405a3eedc78bc958b1c7aefed87ec01c6595567e9e4b8",
   "text_bytes": 8005,
   "currency_hints": [],
   "extractor": "dom",
@@ -20,7 +20,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Pro",
@@ -42,7 +43,8 @@
       ],
       "slot_prices": [
         17.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Max",
@@ -59,7 +61,8 @@
       ],
       "slot_prices": [
         100.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Ultra",
@@ -74,7 +77,8 @@
       ],
       "slot_prices": [
         200.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Hand off and schedule tasks",
@@ -83,7 +87,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Limit every 5 hours",
@@ -94,7 +99,8 @@
       "features": [],
       "slot_prices": [
         100.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "New Monthly API credits †",
@@ -105,7 +111,8 @@
       "features": [],
       "slot_prices": [
         100.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Role-based access More information",
@@ -114,7 +121,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Credit card",
@@ -123,7 +131,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     }
   ],
   "models": [],

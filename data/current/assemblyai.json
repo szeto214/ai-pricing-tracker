@@ -22,7 +22,8 @@
       "features": [],
       "slot_prices": [
         50.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "AssemblyAI-STT-3.7",
@@ -33,7 +34,8 @@
       "features": [],
       "slot_prices": [
         0.21
-      ]
+      ],
+      "unit_near": "hour"
     },
     {
       "name": "Universal-2",
@@ -44,7 +46,8 @@
       "features": [],
       "slot_prices": [
         0.15
-      ]
+      ],
+      "unit_near": "hour"
     }
   ],
   "models": [],

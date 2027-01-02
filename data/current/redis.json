@@ -7,7 +7,7 @@
   "final_url": "https://redis.io/pricing/",
   "parser_version": 4,
   "content_hash": "51cc11ced68e4f3ae7a5b261150a29380f7138a437d01484e002364b7f2ed9df",
-  "raw_hash": "5ed751c562eb2389e792eea777b79f7132c085a3c64c218ce410130cf355b8d7",
+  "raw_hash": "34a3c010b86267088d69239dac369e5fbf1717d603662eaa37e3c3d73740972d",
   "text_bytes": 4639,
   "currency_hints": [],
   "extractor": "dom",
@@ -22,7 +22,8 @@
       "features": [],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "General",
@@ -33,7 +34,8 @@
       "features": [],
       "slot_prices": [
         0.007
-      ]
+      ],
+      "unit_near": "hour"
     },
     {
       "name": "Essentials",
@@ -44,7 +46,8 @@
       "features": [],
       "slot_prices": [
         0.007
-      ]
+      ],
+      "unit_near": "hour"
     }
   ],
   "models": [],

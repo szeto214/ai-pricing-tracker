@@ -27,7 +27,8 @@
         "1 project, 1-year data retention",
         "Community support"
       ],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Pay-as-you-go",
@@ -43,7 +44,8 @@
       ],
       "slot_prices": [
         2.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Book an onboarding call",
@@ -54,7 +56,8 @@
       "features": [],
       "slot_prices": [
         80.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Analytics",
@@ -73,7 +76,8 @@
       ],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Eco-friendly",
@@ -89,7 +93,8 @@
       ],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": null
     }
   ],
   "models": [],

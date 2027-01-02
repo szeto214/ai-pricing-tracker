@@ -22,7 +22,8 @@
       "features": [],
       "slot_prices": [
         0.13
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Other services",
@@ -31,7 +32,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Questions and answers about payments",
@@ -42,7 +44,8 @@
       "features": [],
       "slot_prices": [
         25.0
-      ]
+      ],
+      "unit_near": null
     }
   ],
   "models": [],

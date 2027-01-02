@@ -7,7 +7,7 @@
   "final_url": "https://www.shopify.com/pricing",
   "parser_version": 4,
   "content_hash": "8f5848cb39f4a6c724764998d482f4fb5bc1cf0a90863f43e66e9db48bde6ac5",
-  "raw_hash": "24c5207ce449d9856d83c02f589db03322303d13056c00afa188ac136ec1e2df",
+  "raw_hash": "04691436a7569c6e2757f6dce9d5f012498e60b64cf4cd4cc067612e78e37d13",
   "text_bytes": 17388,
   "currency_hints": [
     "US$",
@@ -25,7 +25,8 @@
       "features": [],
       "slot_prices": [
         1.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Basic",
@@ -36,7 +37,8 @@
       "features": [],
       "slot_prices": [
         29.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Grow",
@@ -47,7 +49,8 @@
       "features": [],
       "slot_prices": [
         79.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Advanced",
@@ -58,7 +61,8 @@
       "features": [],
       "slot_prices": [
         299.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Plus",
@@ -69,7 +73,8 @@
       "features": [],
       "slot_prices": [
         2300.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Sidekick, your built-in commerce AI",
@@ -80,7 +85,8 @@
       "features": [],
       "slot_prices": [
         48.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Level up your stores with",
@@ -95,7 +101,8 @@
       ],
       "slot_prices": [
         89.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Word on the street",
@@ -106,7 +113,8 @@
       "features": [],
       "slot_prices": [
         1.1
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Over 50 synced marketplace orders",
@@ -117,7 +125,8 @@
       "features": [],
       "slot_prices": [
         99.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Pay monthly",
@@ -128,7 +137,8 @@
       "features": [],
       "slot_prices": [
         39.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Pay yearly",
@@ -139,7 +149,8 @@
       "features": [],
       "slot_prices": [
         29.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "POS Pro",
@@ -150,7 +161,8 @@
       "features": [],
       "slot_prices": [
         89.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Turn plans into progress",
@@ -161,7 +173,8 @@
       "features": [],
       "slot_prices": [
         1.0
-      ]
+      ],
+      "unit_near": null
     }
   ],
   "models": [],

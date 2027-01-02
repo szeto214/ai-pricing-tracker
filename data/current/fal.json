@@ -7,7 +7,7 @@
   "final_url": "https://fal.ai/pricing",
   "parser_version": 4,
   "content_hash": "618a3abc283a6b31887e08d633d7d4da7fb4ea7b02d09319ae29934036936261",
-  "raw_hash": "a62a5f4350e0a051f182b24b950526ad4e0a0d30c0402a6ce8633b7d8239928d",
+  "raw_hash": "cfe127971ce1bd834a30b2d142ea9102b029e243971b959c8542217eecd6f553",
   "text_bytes": 6480,
   "currency_hints": [],
   "extractor": "jsonld",
@@ -20,7 +20,8 @@
       "currency": "USD",
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "B300 (288GB)",
@@ -29,7 +30,8 @@
       "currency": "USD",
       "period": "hour",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "GB200 (192GB)",
@@ -38,7 +40,8 @@
       "currency": "USD",
       "period": "hour",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "B200 (192GB)",
@@ -47,7 +50,8 @@
       "currency": "USD",
       "period": "hour",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "H200 (141GB)",
@@ -56,7 +60,8 @@
       "currency": "USD",
       "period": "hour",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "H100 (80GB)",
@@ -65,7 +70,8 @@
       "currency": "USD",
       "period": "hour",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "RTX PRO 6000 (96GB)",
@@ -74,7 +80,8 @@
       "currency": "USD",
       "period": "hour",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     }
   ],
   "models": [],

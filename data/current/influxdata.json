@@ -7,7 +7,7 @@
   "final_url": "https://www.influxdata.com/influxdb-cloud-pricing/",
   "parser_version": 4,
   "content_hash": "d6aa537cb74973c3484a29243ed55699b8db933bb91b8660888d131d1fa6d7ef",
-  "raw_hash": "5a70db601b2ccff5bdd0ef77e1cf3253a2598cc9769a62bc91c9476abebe807f",
+  "raw_hash": "6ce4a3c07dc453581d4411804a5b44f8c4dfcf31864845b59c71f2f4f433062f",
   "text_bytes": 3728,
   "currency_hints": [],
   "extractor": "dom",
@@ -22,7 +22,8 @@
       "features": [],
       "slot_prices": [
         250.0
-      ]
+      ],
+      "unit_near": null
     }
   ],
   "models": [],

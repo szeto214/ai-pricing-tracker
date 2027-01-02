@@ -28,7 +28,8 @@
       ],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Flex",
@@ -46,7 +47,8 @@
       ],
       "slot_prices": [
         45.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Weaviate Embeddings",
@@ -61,7 +63,8 @@
       ],
       "slot_prices": [
         0.025
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Weaviate Query Agent",
@@ -77,7 +80,8 @@
       ],
       "slot_prices": [
         30.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Database pricing FAQ",
@@ -88,7 +92,8 @@
       "features": [],
       "slot_prices": [
         45.0
-      ]
+      ],
+      "unit_near": "month"
     }
   ],
   "models": [],

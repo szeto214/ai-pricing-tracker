@@ -7,7 +7,7 @@
   "final_url": "https://www.intercom.com/pricing",
   "parser_version": 4,
   "content_hash": "685ea0391e5d9052b0d00a10947020236a39ce010c4df0be178f33b53c79a213",
-  "raw_hash": "4435f24fa06c6b4a8f1c624bf2c88d390e7dc400f294014639fea1ab38c1cc78",
+  "raw_hash": "57913f7fa5341c65f374d979bfdadf4e3644da0ce651eda7db6c8b0e1162c053",
   "text_bytes": 7595,
   "currency_hints": [],
   "extractor": "dom",
@@ -23,7 +23,8 @@
       "slot_prices": [
         29.0,
         19.0
-      ]
+      ],
+      "unit_near": "seat"
     },
     {
       "name": "Advanced",
@@ -34,7 +35,8 @@
       "features": [],
       "slot_prices": [
         85.0
-      ]
+      ],
+      "unit_near": "seat"
     },
     {
       "name": "Expert",
@@ -45,7 +47,8 @@
       "features": [],
       "slot_prices": [
         132.0
-      ]
+      ],
+      "unit_near": "seat"
     },
     {
       "name": "Fin AI Agent",
@@ -56,7 +59,8 @@
       "features": [],
       "slot_prices": [
         0.99
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Your estimate",
@@ -67,7 +71,8 @@
       "features": [],
       "slot_prices": [
         90.09
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "One outcome per conversation, max",
@@ -78,7 +83,8 @@
       "features": [],
       "slot_prices": [
         0.99
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Pro",
@@ -89,7 +95,8 @@
       "features": [],
       "slot_prices": [
         100.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Copilot",
@@ -100,7 +107,8 @@
       "features": [],
       "slot_prices": [
         29.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Proactive Support Plus",
@@ -111,7 +119,8 @@
       "features": [],
       "slot_prices": [
         99.0
-      ]
+      ],
+      "unit_near": "month"
     }
   ],
   "models": [],

@@ -3,11 +3,11 @@
   "name": "Gemini API",
   "vendor": "Google",
   "category": "ai-api",
-  "url": "https://ai.google.dev/pricing",
+  "url": "https://aistudio.google.com/docs/pricing",
   "final_url": "https://aistudio.google.com/docs/pricing",
   "parser_version": 4,
   "content_hash": "18b063d4a05e1cbe62e1da0a4a2f84eabb1f3162360e96aaefa26837dc7b07f4",
-  "raw_hash": "2843ea44bf6d2b544a35c997755da5c9e6e91e14967d824da4888a1f0557d9da",
+  "raw_hash": "bb3a53d466e94c89bf32699b3ba75cb93d86397965f82329f091a42d6649e3af",
   "text_bytes": 52087,
   "currency_hints": [
     "USD"
@@ -27,7 +27,8 @@
         "Google AI Studio access",
         "Content used to improve our products *"
       ],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Input price",
@@ -38,7 +39,8 @@
       "features": [],
       "slot_prices": [
         4.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Output price (including thinking tokens)",
@@ -49,7 +51,8 @@
       "features": [],
       "slot_prices": [
         20.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Input price",
@@ -60,7 +63,8 @@
       "features": [],
       "slot_prices": [
         3.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Output price (including thinking tokens)",
@@ -71,7 +75,8 @@
       "features": [],
       "slot_prices": [
         15.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Input price",
@@ -82,7 +87,8 @@
       "features": [],
       "slot_prices": [
         1.5
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Output price (including thinking tokens)",
@@ -93,7 +99,8 @@
       "features": [],
       "slot_prices": [
         7.5
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Session time: audio",
@@ -104,7 +111,8 @@
       "features": [],
       "slot_prices": [
         0.09
-      ]
+      ],
+      "unit_near": "minute"
     },
     {
       "name": "Session time: standby",
@@ -115,7 +123,8 @@
       "features": [],
       "slot_prices": [
         0.02
-      ]
+      ],
+      "unit_near": "minute"
     },
     {
       "name": "Thinking input (text)",
@@ -126,7 +135,8 @@
       "features": [],
       "slot_prices": [
         1.5
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Ended (",
@@ -137,7 +147,8 @@
       "features": [],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Example",
@@ -148,7 +159,8 @@
       "features": [],
       "slot_prices": [
         0.9
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Input price",
@@ -159,7 +171,8 @@
       "features": [],
       "slot_prices": [
         3.5
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Output price",
@@ -170,7 +183,8 @@
       "features": [],
       "slot_prices": [
         21.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Input price",
@@ -181,7 +195,8 @@
       "features": [],
       "slot_prices": [
         1.25
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Output price",
@@ -192,7 +207,8 @@
       "features": [],
       "slot_prices": [
         7.5
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Input price",
@@ -203,7 +219,8 @@
       "features": [],
       "slot_prices": [
         2.5
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Output price",
@@ -214,7 +231,8 @@
       "features": [],
       "slot_prices": [
         15.0
-      ]
+      ],
+      "unit_near": null
     }
   ],
   "models": [],

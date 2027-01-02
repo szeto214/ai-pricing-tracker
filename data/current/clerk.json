@@ -7,7 +7,7 @@
   "final_url": "https://clerk.com/pricing",
   "parser_version": 4,
   "content_hash": "ed9e3ca4aa534326c240ca5ec6aa72d5e210bf36fa7f58fee595efdc614d8f2e",
-  "raw_hash": "323df85cf3243c2aa9a4ab945bf6db7deb72201671fc9461fb0e7b90e9b3662a",
+  "raw_hash": "02680a85846c3ce757dc9a5ca650006eb209695226171a4b3e283a4eec3d0b9d",
   "text_bytes": 14628,
   "currency_hints": [],
   "extractor": "jsonld",
@@ -20,7 +20,8 @@
       "currency": "USD",
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Pro",
@@ -29,7 +30,8 @@
       "currency": "USD",
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Business",
@@ -38,7 +40,8 @@
       "currency": "USD",
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     }
   ],
   "models": [],

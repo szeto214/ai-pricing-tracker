@@ -7,7 +7,7 @@
   "final_url": "https://planetscale.com/pricing",
   "parser_version": 4,
   "content_hash": "571cd0b354f208cbe4bb30143abc50676d7d7fc543a5262bd544c084ccb62054",
-  "raw_hash": "c0c63c7bfacf593955d771e2185a9ce2d9aac1ab20cc861e70bb7307f2ce9063",
+  "raw_hash": "a62abeba296181160eb91d696f904fa08e1663ca7f7e1fb2bd5ecbcd1dfae5f6",
   "text_bytes": 5785,
   "currency_hints": [],
   "extractor": "dom",
@@ -25,7 +25,8 @@
       ],
       "slot_prices": [
         39.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Base Plan",
@@ -45,7 +46,8 @@
       ],
       "slot_prices": [
         39.0
-      ]
+      ],
+      "unit_near": "month"
     }
   ],
   "models": [],

@@ -7,7 +7,7 @@
   "final_url": "https://www.heygen.com/pricing",
   "parser_version": 4,
   "content_hash": "9d8a0e834fabf41cdefe97d62bdb659724ffcf7636ca829d3c90fd348e95bdfa",
-  "raw_hash": "3e382b3dfe7dab93a6e54329e2be14b164206870d4f58488b44928fb9c72c0a8",
+  "raw_hash": "ed71388b1d5d82be5fd639e07c2f0fa26812da49f57c9b775a51c14033a4868f",
   "text_bytes": 20284,
   "currency_hints": [],
   "extractor": "dom",
@@ -48,7 +48,8 @@
       ],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Creator",
@@ -71,7 +72,8 @@
       ],
       "slot_prices": [
         29.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Pro",
@@ -97,7 +99,8 @@
       ],
       "slot_prices": [
         49.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Pro only features",
@@ -113,7 +116,8 @@
       ],
       "slot_prices": [
         29.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Business",
@@ -135,7 +139,8 @@
       ],
       "slot_prices": [
         149.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Free",
@@ -144,7 +149,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Video templates",
@@ -153,7 +159,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "PowerPoint & PDF Imports",
@@ -162,7 +169,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "AI Studio Editor",
@@ -171,7 +179,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Watermark removal",
@@ -180,7 +189,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Stock Video Avatars",
@@ -189,7 +199,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     }
   ],
   "models": [],

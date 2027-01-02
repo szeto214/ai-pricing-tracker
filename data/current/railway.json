@@ -7,7 +7,7 @@
   "final_url": "https://railway.com/pricing",
   "parser_version": 4,
   "content_hash": "f00581f2c6810d566660cb09626e725be06055ea47b45116c6c4c18224040762",
-  "raw_hash": "12e532e840aa08bcf0366d489455f029d8e1f77beec9f04b7501d7b53044d18c",
+  "raw_hash": "fa6255ec8bc72f710b3034124427b1b46a36da0663b222ff9b57d48559d23d4c",
   "text_bytes": 8629,
   "currency_hints": [],
   "extractor": "jsonld",
@@ -20,7 +20,8 @@
       "currency": "USD",
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Free Trial",
@@ -29,7 +30,8 @@
       "currency": "USD",
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Hobby",
@@ -38,7 +40,8 @@
       "currency": "USD",
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Pro",
@@ -47,7 +50,8 @@
       "currency": "USD",
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Enterprise",
@@ -56,7 +60,8 @@
       "currency": "USD",
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     }
   ],
   "models": [],

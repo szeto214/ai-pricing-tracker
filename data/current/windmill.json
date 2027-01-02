@@ -7,7 +7,7 @@
   "final_url": "https://www.windmill.dev/pricing",
   "parser_version": 4,
   "content_hash": "2f04eb5034fe2bb8967f6dc978a5aef54c68da652205a404beb2b5fd8614ae6b",
-  "raw_hash": "0cb407f2e6d68687a4b67e9969ac66cb0680e427f939a8db85ad5030537fc19c",
+  "raw_hash": "83b1d469c42427589dddd57542aff8f310f1773aaaeb24dc32bca65a7ad805d8",
   "text_bytes": 18632,
   "currency_hints": [],
   "extractor": "dom",
@@ -22,7 +22,8 @@
       "features": [],
       "slot_prices": [
         170.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Worker group 1",
@@ -36,7 +37,8 @@
       ],
       "slot_prices": [
         20.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Our pricing explained",
@@ -47,7 +49,8 @@
       "features": [],
       "slot_prices": [
         170.0
-      ]
+      ],
+      "unit_near": "month"
     }
   ],
   "models": [],

@@ -7,7 +7,7 @@
   "final_url": "https://www.cloudflare.com/plans/",
   "parser_version": 4,
   "content_hash": "67ffc39d0b9112809bab13653fdb93980c3deed380cc416f517b3a67f70e94c7",
-  "raw_hash": "a9ff73b4e301e4bec06d256d23751d74f4c34ec298e54525f89c4001daf278d8",
+  "raw_hash": "f227927c0b8858954fc210e48a5627232232328c9172cfcaea0174110e40ed60",
   "text_bytes": 17487,
   "currency_hints": [],
   "extractor": "dom",
@@ -20,7 +20,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Free",
@@ -31,7 +32,8 @@
       "features": [],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Pro",
@@ -42,7 +44,8 @@
       "features": [],
       "slot_prices": [
         20.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Business",
@@ -53,7 +56,8 @@
       "features": [],
       "slot_prices": [
         200.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Fast, Easy-to-use DNS",
@@ -62,7 +66,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Unmetered DDoS Protection",
@@ -71,7 +76,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Universal SSL Certificate",
@@ -80,7 +86,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Free Managed Ruleset",
@@ -89,7 +96,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Web Application Firewall (WAF)",
@@ -98,7 +106,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Lossless Image Optimization",
@@ -107,7 +116,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Accelerated Mobile Pages (AMP)",
@@ -116,7 +126,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "PCI DSS 4.0 Compliance",
@@ -125,7 +136,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Single-Sign-On (SSO) Support",
@@ -134,7 +146,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Network Prioritization",
@@ -143,7 +156,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Role-based Account Control",
@@ -152,7 +166,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     }
   ],
   "models": [],

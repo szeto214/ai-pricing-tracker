@@ -7,7 +7,7 @@
   "final_url": "https://vercel.com/pricing",
   "parser_version": 4,
   "content_hash": "e5888bfcffd0a25aa78b00e8485ce01effdd877bc4aa2b21b25d73e48540b8a5",
-  "raw_hash": "c5b95903216ffef8ba618af7d4717f61ff570e0ccf885fd6822d47c8bdff619e",
+  "raw_hash": "c61e1df58df6f00009d58c33106a3bec61cdf9eae731c0e86f6b8cb38dd7a6df",
   "text_bytes": 15615,
   "currency_hints": [
     "USD"
@@ -24,7 +24,8 @@
       "features": [],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "All Hobby features, plus",
@@ -35,7 +36,8 @@
       "features": [],
       "slot_prices": [
         5.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Token Pass",
@@ -53,7 +55,8 @@
       ],
       "slot_prices": [
         5.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Bot Management",
@@ -64,7 +67,8 @@
       "features": [],
       "slot_prices": [
         1.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Priority Projects",
@@ -75,7 +79,8 @@
       "features": [],
       "slot_prices": [
         200.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Incremental Static Regeneration (ISR)",
@@ -86,7 +91,8 @@
       "features": [],
       "slot_prices": [
         0.4
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "1K included per project",
@@ -97,7 +103,8 @@
       "features": [],
       "slot_prices": [
         50.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Blob",
@@ -108,7 +115,8 @@
       "features": [],
       "slot_prices": [
         0.023
-      ]
+      ],
+      "unit_near": "GB"
     },
     {
       "name": "Image Optimization",
@@ -119,7 +127,8 @@
       "features": [],
       "slot_prices": [
         0.05
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Global Config",
@@ -130,7 +139,8 @@
       "features": [],
       "slot_prices": [
         3.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "2 included projects",
@@ -141,7 +151,8 @@
       "features": [],
       "slot_prices": [
         250.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Microfrontends Support",
@@ -152,7 +163,8 @@
       "features": [],
       "slot_prices": [
         250.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Vercel Functions",
@@ -163,7 +175,8 @@
       "features": [],
       "slot_prices": [
         0.128
-      ]
+      ],
+      "unit_near": "hour"
     },
     {
       "name": "Service Requests",
@@ -174,7 +187,8 @@
       "features": [],
       "slot_prices": [
         0.5
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Vercel Sandbox",
@@ -185,7 +199,8 @@
       "features": [],
       "slot_prices": [
         0.128
-      ]
+      ],
+      "unit_near": "hour"
     },
     {
       "name": "Vercel Drives",
@@ -196,7 +211,8 @@
       "features": [],
       "slot_prices": [
         0.05
-      ]
+      ],
+      "unit_near": "GB"
     },
     {
       "name": "Vercel Daemons",
@@ -207,7 +223,8 @@
       "features": [],
       "slot_prices": [
         0.128
-      ]
+      ],
+      "unit_near": "hour"
     },
     {
       "name": "Vercel Container Registry Image Storage",
@@ -218,7 +235,8 @@
       "features": [],
       "slot_prices": [
         0.1
-      ]
+      ],
+      "unit_near": "GB"
     },
     {
       "name": "Fast Origin Transfer",
@@ -229,7 +247,8 @@
       "features": [],
       "slot_prices": [
         0.06
-      ]
+      ],
+      "unit_near": "GB"
     },
     {
       "name": "Vercel Workflows",
@@ -240,7 +259,8 @@
       "features": [],
       "slot_prices": [
         20.0
-      ]
+      ],
+      "unit_near": null
     }
   ],
   "models": [],

@@ -7,7 +7,7 @@
   "final_url": "https://elevenlabs.io/pricing",
   "parser_version": 4,
   "content_hash": "a06d8bee1bbb62ac59cb42383fc15ed87c017ffba437192ea11c20fc1f8dbab2",
-  "raw_hash": "e4866292a2bd783a6cc3e0fb8fed224a62bb6914a25530bec70ace7d703845f4",
+  "raw_hash": "d140507193bdb5b1c9b4b94d110288fe241fed554f28c6d39c8c52a02646480c",
   "text_bytes": 4068,
   "currency_hints": [],
   "extractor": "dom",
@@ -32,7 +32,8 @@
       ],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Starter",
@@ -43,7 +44,8 @@
       "features": [],
       "slot_prices": [
         1.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Creator",
@@ -54,7 +56,8 @@
       "features": [],
       "slot_prices": [
         11.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Pro",
@@ -65,7 +68,8 @@
       "features": [],
       "slot_prices": [
         99.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Scale",
@@ -76,7 +80,8 @@
       "features": [],
       "slot_prices": [
         299.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Business",
@@ -87,7 +92,8 @@
       "features": [],
       "slot_prices": [
         990.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Free",
@@ -96,7 +102,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Limited use",
@@ -107,7 +114,8 @@
       "features": [],
       "slot_prices": [
         0.36
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Minutes included",
@@ -118,7 +126,8 @@
       "features": [],
       "slot_prices": [
         0.36
-      ]
+      ],
+      "unit_near": null
     }
   ],
   "models": [],

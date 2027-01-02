@@ -24,7 +24,8 @@
       "features": [],
       "slot_prices": [
         3.5
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Tests",
@@ -35,7 +36,8 @@
       "features": [],
       "slot_prices": [
         15.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Tests",
@@ -46,7 +48,8 @@
       "features": [],
       "slot_prices": [
         0.5
-      ]
+      ],
+      "unit_near": "GB"
     }
   ],
   "models": [],

@@ -7,7 +7,7 @@
   "final_url": "https://sentry.io/pricing/",
   "parser_version": 4,
   "content_hash": "929ac2e23622f5732bd0125973f7aab05e1f69a45555d55fd40a63188c76eef5",
-  "raw_hash": "877d1e263cd7569c2ba2a5af3f7372a58ad8825097d75be365c1f4c44bdf8053",
+  "raw_hash": "ab0f5f39368755423e7c186bccd1c2d975c5183e23f7fdd115df311c703f300e",
   "text_bytes": 5881,
   "currency_hints": [],
   "extractor": "dom",
@@ -20,7 +20,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Team",
@@ -37,7 +38,8 @@
       ],
       "slot_prices": [
         29.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Business",
@@ -48,7 +50,8 @@
       "features": [],
       "slot_prices": [
         89.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Seer",
@@ -59,7 +62,8 @@
       "features": [],
       "slot_prices": [
         5.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Errors",
@@ -82,7 +86,8 @@
       ],
       "slot_prices": [
         26.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Errors",
@@ -93,7 +98,8 @@
       "features": [],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": null
     }
   ],
   "models": [

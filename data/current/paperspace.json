@@ -22,7 +22,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "T0",
@@ -40,7 +41,8 @@
       ],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "T1",
@@ -58,7 +60,8 @@
       ],
       "slot_prices": [
         12.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Multi GPU",
@@ -76,7 +79,8 @@
       ],
       "slot_prices": [
         2.24
-      ]
+      ],
+      "unit_near": "hour"
     },
     {
       "name": "GPU+",
@@ -91,7 +95,8 @@
       ],
       "slot_prices": [
         298.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "P5000",
@@ -106,7 +111,8 @@
       ],
       "slot_prices": [
         456.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "P6000",
@@ -121,7 +127,8 @@
       ],
       "slot_prices": [
         642.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "V100",
@@ -136,7 +143,8 @@
       ],
       "slot_prices": [
         1343.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Air",
@@ -151,7 +159,8 @@
       ],
       "slot_prices": [
         22.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Standard",
@@ -166,7 +175,8 @@
       ],
       "slot_prices": [
         35.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Advanced",
@@ -181,7 +191,8 @@
       ],
       "slot_prices": [
         65.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Pro",
@@ -196,7 +207,8 @@
       ],
       "slot_prices": [
         120.0
-      ]
+      ],
+      "unit_near": "month"
     }
   ],
   "models": [],

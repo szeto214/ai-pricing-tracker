@@ -7,7 +7,7 @@
   "final_url": "https://www.descript.com/pricing",
   "parser_version": 4,
   "content_hash": "3d5c5c7d3f51314718cbe4a89991ddea0b8e3c28dbc94aa6f8c07fd937ce1991",
-  "raw_hash": "30f7f15b2f01f95362de674751f79a1e3a21cd1f45d6ebf83203bed2c5ffe0b1",
+  "raw_hash": "d9768146b974ce9b5f751c688cde1a0c86133b07c160849b6a811250c9622615",
   "text_bytes": 14573,
   "currency_hints": [],
   "extractor": "dom",
@@ -48,7 +48,8 @@
       ],
       "slot_prices": [
         16.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Free",
@@ -57,7 +58,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     }
   ],
   "models": [],

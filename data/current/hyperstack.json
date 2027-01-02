@@ -20,7 +20,8 @@
       "currency": "USD",
       "period": "per hour",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "CPU VM n1-cpu-xlarge",
@@ -29,7 +30,8 @@
       "currency": "USD",
       "period": "per hour",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "CPU VM n1-cpu-large",
@@ -38,7 +40,8 @@
       "currency": "USD",
       "period": "per hour",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "CPU VM n1-cpu-medium",
@@ -47,7 +50,8 @@
       "currency": "USD",
       "period": "per hour",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "CPU VM n1-cpu-small",
@@ -56,7 +60,8 @@
       "currency": "USD",
       "period": "per hour",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "NVIDIA RTX Pro 6000 SE Spot GPU VM",
@@ -65,7 +70,8 @@
       "currency": "USD",
       "period": "per hour",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "NVIDIA L40 Spot GPU VM",
@@ -74,7 +80,8 @@
       "currency": "USD",
       "period": "per hour",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "NVIDIA H100 PCIe Spot GPU VM",
@@ -83,7 +90,8 @@
       "currency": "USD",
       "period": "per hour",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "NVIDIA A6000 Spot GPU VM",
@@ -92,7 +100,8 @@
       "currency": "USD",
       "period": "per hour",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "NVIDIA A100 Spot GPU VM",
@@ -101,7 +110,8 @@
       "currency": "USD",
       "period": "per hour",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "NVIDIA RTX Pro 6000 SE Reserved GPU VM",
@@ -110,7 +120,8 @@
       "currency": "USD",
       "period": "per hour",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "NVIDIA L40 Reserved GPU VM",
@@ -119,7 +130,8 @@
       "currency": "USD",
       "period": "per hour",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "NVIDIA H200 SXM Reserved GPU VM",
@@ -128,7 +140,8 @@
       "currency": "USD",
       "period": "per hour",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "NVIDIA H100 SXM Reserved GPU VM",
@@ -137,7 +150,8 @@
       "currency": "USD",
       "period": "per hour",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "NVIDIA H100 NVLink Reserved GPU VM",
@@ -146,7 +160,8 @@
       "currency": "USD",
       "period": "per hour",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "NVIDIA H100 Reserved GPU VM",
@@ -155,7 +170,8 @@
       "currency": "USD",
       "period": "per hour",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "NVIDIA B200 Reserved GPU VM",
@@ -164,7 +180,8 @@
       "currency": "USD",
       "period": "per hour",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "NVIDIA A6000 Reserved GPU VM",
@@ -173,7 +190,8 @@
       "currency": "USD",
       "period": "per hour",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "NVIDIA A4000 Reserved GPU VM",
@@ -182,7 +200,8 @@
       "currency": "USD",
       "period": "per hour",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "NVIDIA A100 SXM Reserved GPU VM",
@@ -191,7 +210,8 @@
       "currency": "USD",
       "period": "per hour",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "NVIDIA A100 NVLink Reserved GPU VM",
@@ -200,7 +220,8 @@
       "currency": "USD",
       "period": "per hour",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "NVIDIA A100 Reserved GPU VM",
@@ -209,7 +230,8 @@
       "currency": "USD",
       "period": "per hour",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "NVIDIA RTX Pro 6000 SE On-Demand GPU VM",
@@ -218,7 +240,8 @@
       "currency": "USD",
       "period": "per hour",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "NVIDIA L40 On-Demand GPU VM",
@@ -227,7 +250,8 @@
       "currency": "USD",
       "period": "per hour",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "NVIDIA H200 SXM On-Demand GPU VM",
@@ -236,7 +260,8 @@
       "currency": "USD",
       "period": "per hour",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "NVIDIA H100 SXM On-Demand GPU VM",
@@ -245,7 +270,8 @@
       "currency": "USD",
       "period": "per hour",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "NVIDIA H100 NVLink On-Demand GPU VM",
@@ -254,7 +280,8 @@
       "currency": "USD",
       "period": "per hour",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "NVIDIA H100 On-Demand GPU VM",
@@ -263,7 +290,8 @@
       "currency": "USD",
       "period": "per hour",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "NVIDIA B300 On-Demand GPU VM",
@@ -272,7 +300,8 @@
       "currency": "USD",
       "period": "per hour",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "NVIDIA B200 On-Demand GPU VM",
@@ -281,7 +310,8 @@
       "currency": "USD",
       "period": "per hour",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "NVIDIA A6000 On-Demand GPU VM",
@@ -290,7 +320,8 @@
       "currency": "USD",
       "period": "per hour",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "NVIDIA A4000 On-Demand GPU VM",
@@ -299,7 +330,8 @@
       "currency": "USD",
       "period": "per hour",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "NVIDIA A100 SXM On-Demand GPU VM",
@@ -308,7 +340,8 @@
       "currency": "USD",
       "period": "per hour",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "NVIDIA A100 NVLink On-Demand GPU VM",
@@ -317,7 +350,8 @@
       "currency": "USD",
       "period": "per hour",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "NVIDIA A100 On-Demand GPU VM",
@@ -326,7 +360,8 @@
       "currency": "USD",
       "period": "per hour",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     }
   ],
   "models": [],

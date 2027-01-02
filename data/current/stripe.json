@@ -7,7 +7,7 @@
   "final_url": "https://stripe.com/pricing",
   "parser_version": 4,
   "content_hash": "85b92b81313fb9e462e219ceb159d5e4ec2f03456cfb01b344a9aa91f66ff11c",
-  "raw_hash": "995f6e92794b3303440d1dbd314f3bdcd72c08dc69faf8d159bba5e0ec99aa76",
+  "raw_hash": "eb730e3b536cd8cc22e773946691c60de86caf475100d55859c4a4286ba6b168",
   "text_bytes": 12963,
   "currency_hints": [
     "USD"
@@ -24,7 +24,8 @@
       "features": [],
       "slot_prices": [
         0.3
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Connect",
@@ -35,7 +36,8 @@
       "features": [],
       "slot_prices": [
         2.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Cards and wallets",
@@ -46,7 +48,8 @@
       "features": [],
       "slot_prices": [
         0.3
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Payment methods",
@@ -57,7 +60,8 @@
       "features": [],
       "slot_prices": [
         5.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Link",
@@ -68,7 +72,8 @@
       "features": [],
       "slot_prices": [
         0.3
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Terminal",
@@ -79,7 +84,8 @@
       "features": [],
       "slot_prices": [
         0.05
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Financial Connections",
@@ -90,7 +96,8 @@
       "features": [],
       "slot_prices": [
         1.5
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Radar",
@@ -101,7 +108,8 @@
       "features": [],
       "slot_prices": [
         0.05
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Identity",
@@ -112,7 +120,8 @@
       "features": [],
       "slot_prices": [
         1.5
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Subscriptions",
@@ -123,7 +132,8 @@
       "features": [],
       "slot_prices": [
         620.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Metronome",
@@ -134,7 +144,8 @@
       "features": [],
       "slot_prices": [
         0.04
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Tax",
@@ -145,7 +156,8 @@
       "features": [],
       "slot_prices": [
         90.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Revenue Recognition",
@@ -156,7 +168,8 @@
       "features": [],
       "slot_prices": [
         25.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Data Pipeline",
@@ -167,7 +180,8 @@
       "features": [],
       "slot_prices": [
         0.0025
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Stripe Sigma",
@@ -178,7 +192,8 @@
       "features": [],
       "slot_prices": [
         15.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Global Payouts",
@@ -189,7 +204,8 @@
       "features": [],
       "slot_prices": [
         0.5
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Atlas",
@@ -200,7 +216,8 @@
       "features": [],
       "slot_prices": [
         500.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Issuing",
@@ -211,7 +228,8 @@
       "features": [],
       "slot_prices": [
         0.1
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Instant Payouts for platforms",
@@ -222,7 +240,8 @@
       "features": [],
       "slot_prices": [
         0.5
-      ]
+      ],
+      "unit_near": null
     }
   ],
   "models": [],

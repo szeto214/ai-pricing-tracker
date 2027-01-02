@@ -7,7 +7,7 @@
   "final_url": "https://huggingface.co/pricing",
   "parser_version": 4,
   "content_hash": "8e464a53ffa55989d04bda86e50e712677287c38e10b0d38643dcf3daba80467",
-  "raw_hash": "3e1e1eaf1d1ed2aae695e555a7a612e49ad4141c85ee6f679f4e39884d75b111",
+  "raw_hash": "51785a875bd8dfce1a336b8ac9710c0b839ccb37d6810f81dc666986509e40d5",
   "text_bytes": 22596,
   "currency_hints": [],
   "extractor": "dom",
@@ -32,7 +32,8 @@
       ],
       "slot_prices": [
         9.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Team",
@@ -43,7 +44,8 @@
       "features": [],
       "slot_prices": [
         20.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Enterprise",
@@ -54,7 +56,8 @@
       "features": [],
       "slot_prices": [
         500.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Storage",
@@ -65,7 +68,8 @@
       "features": [],
       "slot_prices": [
         23.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Storage",
@@ -76,7 +80,8 @@
       "features": [],
       "slot_prices": [
         23.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Spaces and Jobs Hardware",
@@ -87,7 +92,8 @@
       "features": [],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Inference Endpoints",
@@ -98,7 +104,8 @@
       "features": [],
       "slot_prices": [
         0.033
-      ]
+      ],
+      "unit_near": "hour"
     },
     {
       "name": "Intel Sapphire Rapids",
@@ -110,7 +117,8 @@
       "slot_prices": [
         0.03,
         24.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Inf2 Neuron",
@@ -122,7 +130,8 @@
       "slot_prices": [
         1.95,
         1404.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "NVIDIA T4",
@@ -134,7 +143,8 @@
       "slot_prices": [
         0.5,
         360.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "PRO",
@@ -145,7 +155,8 @@
       "features": [],
       "slot_prices": [
         9.0
-      ]
+      ],
+      "unit_near": "month"
     }
   ],
   "models": [

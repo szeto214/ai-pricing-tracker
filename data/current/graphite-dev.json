@@ -3,7 +3,7 @@
   "name": "Graphite",
   "vendor": "Graphite",
   "category": "ai-coding",
-  "url": "https://graphite.dev/pricing",
+  "url": "https://graphite.com/pricing",
   "final_url": "https://graphite.com/pricing",
   "parser_version": 4,
   "content_hash": "f7bb37cee988dc2276ed819a0f646d50298ceb0bce1d791b96887e3f6959af04",
@@ -28,7 +28,8 @@
         "Limited access to Graphite Chat",
         "Limited AI Reviews"
       ],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     }
   ],
   "models": [],

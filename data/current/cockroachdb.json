@@ -7,7 +7,7 @@
   "final_url": "https://www.cockroachlabs.com/pricing/",
   "parser_version": 4,
   "content_hash": "54ef7f87f4b069b4dc9147cbfb91979e8eca4039e04ead42b7d76a89b6a962a7",
-  "raw_hash": "3d34774752317bf8aee587b6768a67ec0277086b41c16605234cacce4d1dfe92",
+  "raw_hash": "a7143742805627ae2af8299d20cc87f546617b1570538010610daa5d985d266a",
   "text_bytes": 9150,
   "currency_hints": [],
   "extractor": "dom",
@@ -22,7 +22,8 @@
       "features": [],
       "slot_prices": [
         400.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Standard",
@@ -33,7 +34,8 @@
       "features": [],
       "slot_prices": [
         400.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "per vCPU-hour*",
@@ -44,7 +46,8 @@
       "features": [],
       "slot_prices": [
         203.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Mission Critical",
@@ -55,7 +58,8 @@
       "features": [],
       "slot_prices": [
         400.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "per vCPU-hour*",
@@ -66,7 +70,8 @@
       "features": [],
       "slot_prices": [
         1528.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Data Synchronization (CDC)",
@@ -77,7 +82,8 @@
       "features": [],
       "slot_prices": [
         0.023
-      ]
+      ],
+      "unit_near": "vcpu-hour"
     },
     {
       "name": "Data Replication (PCR)",
@@ -88,7 +94,8 @@
       "features": [],
       "slot_prices": [
         0.023
-      ]
+      ],
+      "unit_near": "vcpu-hour"
     },
     {
       "name": "Cluster Virtualization",
@@ -99,7 +106,8 @@
       "features": [],
       "slot_prices": [
         0.023
-      ]
+      ],
+      "unit_near": "vcpu-hour"
     },
     {
       "name": "Standard",
@@ -110,7 +118,8 @@
       "features": [],
       "slot_prices": [
         0.057
-      ]
+      ],
+      "unit_near": "vcpu-hour"
     },
     {
       "name": "Mission Critical",
@@ -121,7 +130,8 @@
       "features": [],
       "slot_prices": [
         0.162
-      ]
+      ],
+      "unit_near": "vcpu-hour"
     },
     {
       "name": "Change data capture",
@@ -132,7 +142,8 @@
       "features": [],
       "slot_prices": [
         0.006
-      ]
+      ],
+      "unit_near": "vcpu-hour"
     },
     {
       "name": "Physical cluster replication",
@@ -143,7 +154,8 @@
       "features": [],
       "slot_prices": [
         0.023
-      ]
+      ],
+      "unit_near": "vcpu-hour"
     }
   ],
   "models": [],

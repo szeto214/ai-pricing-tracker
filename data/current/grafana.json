@@ -6,9 +6,9 @@
   "url": "https://grafana.com/pricing/",
   "final_url": "https://grafana.com/pricing/",
   "parser_version": 4,
-  "content_hash": "bd18b583f9453ae2f12f6c83dca1875a1a92105bc324f01a145fac7ec7d33003",
-  "raw_hash": "f6df285510329270b2f520ff2c3ae94690147977af48e3497d92bb98353747cb",
-  "text_bytes": 21705,
+  "content_hash": "1891c13f0a1f1ffdef045c8c34bf6b1b7fdfc7d43df653e391c3769c327f4154",
+  "raw_hash": "26ea8b17b060f94d54e28286bc929c4719681d776894872a13a62f81c4de092a",
+  "text_bytes": 21650,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "medium",
@@ -27,7 +27,8 @@
       ],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "pro Self-serve",
@@ -43,7 +44,8 @@
       ],
       "slot_prices": [
         19.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "enterprise Full service",
@@ -58,7 +60,8 @@
       ],
       "slot_prices": [
         25000.0
-      ]
+      ],
+      "unit_near": "year"
     },
     {
       "name": "Metrics",
@@ -79,7 +82,8 @@
       ],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Logs",
@@ -100,7 +104,8 @@
       ],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Traces",
@@ -121,7 +126,8 @@
       ],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Profiles",
@@ -142,7 +148,8 @@
       ],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Kubernetes Monitoring",
@@ -160,7 +167,8 @@
       ],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Application Observability",
@@ -179,7 +187,8 @@
       ],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Frontend Observability",
@@ -199,7 +208,8 @@
       ],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Database Observability",
@@ -219,7 +229,8 @@
       ],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Grafana Assistant",
@@ -237,7 +248,8 @@
       ],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Investigations",
@@ -257,7 +269,8 @@
       ],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Watchers",
@@ -275,7 +288,8 @@
       ],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Agent Observability",
@@ -295,7 +309,8 @@
       ],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Synthetics API Testing",
@@ -313,7 +328,8 @@
       ],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Synthetics Browser Testing",
@@ -331,7 +347,8 @@
       ],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Performance Testing (k6)",
@@ -351,7 +368,8 @@
       ],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Grafana Visualization",
@@ -369,7 +387,8 @@
       ],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Grafana Visualization with Enterprise Plugins",
@@ -387,7 +406,8 @@
       ],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": null
     }
   ],
   "models": [],

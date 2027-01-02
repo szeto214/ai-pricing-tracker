@@ -7,7 +7,7 @@
   "final_url": "https://asana.com/pricing",
   "parser_version": 4,
   "content_hash": "c50cd6e189203390d9242a652f149e8919797f9d23b4beea12e3de0de139230c",
-  "raw_hash": "040c8fca89c9ef3583a409920b2bd2d29fdc9f5a70bea0ee971e6986bfbcc406",
+  "raw_hash": "7e8afc9f22f1b340e07111c9abc29c706e310c6f291c2ee1aa8de4746536b43f",
   "text_bytes": 13314,
   "currency_hints": [],
   "extractor": "jsonld",
@@ -20,7 +20,8 @@
       "currency": "USD",
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Advanced",
@@ -29,7 +30,8 @@
       "currency": "USD",
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     }
   ],
   "models": [],

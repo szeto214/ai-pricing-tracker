@@ -7,7 +7,7 @@
   "final_url": "https://www.heroku.com/pricing/",
   "parser_version": 4,
   "content_hash": "d26b7f01395043a11ea57b5ee52c16b768e296104163dbe32eb0dcc6a54ea87b",
-  "raw_hash": "cc12a5c1975d8a4660b6540f1ee8492496a36058aa03b8a8895dd1f916f7afa7",
+  "raw_hash": "9145edde0d14186b2491356af01b5a5de89822d4dc37f502d8ea858882f7a2f1",
   "text_bytes": 51852,
   "currency_hints": [],
   "extractor": "dom",
@@ -32,7 +32,8 @@
       ],
       "slot_prices": [
         5.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Basic",
@@ -49,7 +50,8 @@
       ],
       "slot_prices": [
         7.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Standard-1X",
@@ -69,7 +71,8 @@
       ],
       "slot_prices": [
         25.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Standard-2X",
@@ -89,7 +92,8 @@
       ],
       "slot_prices": [
         50.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Performance-M",
@@ -107,7 +111,8 @@
       ],
       "slot_prices": [
         250.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Performance-L",
@@ -125,7 +130,8 @@
       ],
       "slot_prices": [
         500.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Performance-L-RAM",
@@ -143,7 +149,8 @@
       ],
       "slot_prices": [
         500.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Performance-XL",
@@ -161,7 +168,8 @@
       ],
       "slot_prices": [
         750.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Performance-2XL",
@@ -179,7 +187,8 @@
       ],
       "slot_prices": [
         1500.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Private-S",
@@ -198,7 +207,8 @@
       ],
       "slot_prices": [
         125.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Private-M",
@@ -217,7 +227,8 @@
       ],
       "slot_prices": [
         250.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Private-L",
@@ -236,7 +247,8 @@
       ],
       "slot_prices": [
         500.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Private-L-RAM",
@@ -255,7 +267,8 @@
       ],
       "slot_prices": [
         500.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Private-XL",
@@ -274,7 +287,8 @@
       ],
       "slot_prices": [
         750.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Private-2XL",
@@ -293,7 +307,8 @@
       ],
       "slot_prices": [
         1500.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Shield-S",
@@ -314,7 +329,8 @@
       ],
       "slot_prices": [
         150.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Shield-M",
@@ -335,7 +351,8 @@
       ],
       "slot_prices": [
         300.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Shield-L",
@@ -356,7 +373,8 @@
       ],
       "slot_prices": [
         600.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Shield-L-RAM",
@@ -377,7 +395,8 @@
       ],
       "slot_prices": [
         600.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Shield-XL",
@@ -398,7 +417,8 @@
       ],
       "slot_prices": [
         900.0
-      ]
+      ],
+      "unit_near": null
     }
   ],
   "models": [],

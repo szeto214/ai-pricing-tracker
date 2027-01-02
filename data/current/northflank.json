@@ -7,7 +7,7 @@
   "final_url": "https://northflank.com/pricing",
   "parser_version": 4,
   "content_hash": "d771934aebf1b777900d278659f60c998c5753c816b4421a238be267534f9659",
-  "raw_hash": "b599256129d6db2284f06368afdf194317a9511bcfdbaea27922464de64e028c",
+  "raw_hash": "3b01ccca7547273ab763c6d3a5d0f752ec37671aa482eabf78e82dc9ed914168",
   "text_bytes": 16224,
   "currency_hints": [],
   "extractor": "dom",
@@ -20,7 +20,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Sandbox",
@@ -36,7 +37,8 @@
       ],
       "slot_prices": [
         20.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Pay as you go",
@@ -47,7 +49,8 @@
       "features": [],
       "slot_prices": [
         0.01667
-      ]
+      ],
+      "unit_near": "vcpu-hour"
     },
     {
       "name": "CPU",
@@ -58,7 +61,8 @@
       "features": [],
       "slot_prices": [
         0.01667
-      ]
+      ],
+      "unit_near": "hour"
     },
     {
       "name": "Compute",
@@ -69,7 +73,8 @@
       "features": [],
       "slot_prices": [
         0.01667
-      ]
+      ],
+      "unit_near": "hour"
     },
     {
       "name": "Ephemeral storage",
@@ -78,7 +83,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Persistent disk",
@@ -89,7 +95,8 @@
       "features": [],
       "slot_prices": [
         0.11657
-      ]
+      ],
+      "unit_near": "GB"
     },
     {
       "name": "Additional IOPS",
@@ -100,7 +107,8 @@
       "features": [],
       "slot_prices": [
         7.37
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Additional throughput",
@@ -111,7 +119,8 @@
       "features": [],
       "slot_prices": [
         5.85
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Network egress",
@@ -122,7 +131,8 @@
       "features": [],
       "slot_prices": [
         0.06
-      ]
+      ],
+      "unit_near": "GB"
     },
     {
       "name": "Egress gateway",
@@ -133,7 +143,8 @@
       "features": [],
       "slot_prices": [
         15.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "GPUs on Northflank BYOC",
@@ -144,7 +155,8 @@
       "features": [],
       "slot_prices": [
         1.0
-      ]
+      ],
+      "unit_near": "GB"
     }
   ],
   "models": [

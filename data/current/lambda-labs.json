@@ -3,11 +3,11 @@
   "name": "Lambda",
   "vendor": "Lambda",
   "category": "gpu-rental",
-  "url": "https://lambda.ai/pricing",
+  "url": "https://lambda.com/pricing",
   "final_url": "https://lambda.com/pricing",
   "parser_version": 4,
   "content_hash": "ebfa96be07184449194dcd4fbfc09bc8f941bef7d26e6f911af7bb034339d006",
-  "raw_hash": "f3fefbf6997f1d0e13b0288f53e42dce597e5906499705db31cbd080767a8ec5",
+  "raw_hash": "56f11e0ad589e167a0b0fb04ca237b4b5b761d97c7bde3d3c6efdc110b65c20d",
   "text_bytes": 1391,
   "currency_hints": [],
   "extractor": "dom",
@@ -22,7 +22,8 @@
       "features": [],
       "slot_prices": [
         9.5
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "NVIDIA HGX B200",
@@ -33,7 +34,8 @@
       "features": [],
       "slot_prices": [
         7.69
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "NVIDIA HGX H100",
@@ -44,7 +46,8 @@
       "features": [],
       "slot_prices": [
         4.59
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "NVIDIA HGX A100",
@@ -55,7 +58,8 @@
       "features": [],
       "slot_prices": [
         3.19
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "NVIDIA HGX A100",
@@ -66,7 +70,8 @@
       "features": [],
       "slot_prices": [
         1.99
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "NVIDIA Tesla V100",
@@ -77,7 +82,8 @@
       "features": [],
       "slot_prices": [
         0.79
-      ]
+      ],
+      "unit_near": null
     }
   ],
   "models": [],

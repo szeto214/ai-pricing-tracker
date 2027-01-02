@@ -6,9 +6,9 @@
   "url": "https://deepinfra.com/pricing",
   "final_url": "https://deepinfra.com/pricing",
   "parser_version": 4,
-  "content_hash": "cbb483036b95646c5d12607219a07419953327f982d25cbdb4746e7f0e663eab",
-  "raw_hash": "a2efca34f6688d178cf3eb4358fa8d472aabc9b0b408275a7b8f14112abb5930",
-  "text_bytes": 17572,
+  "content_hash": "d13a4f0240a960c1ba47cd1174e8971a1506d1902cedacdd73b23b6151ce57fa",
+  "raw_hash": "08c1bbf646780efcc830b7c025ead36906191193add36caf349d3f6a737fa17e",
+  "text_bytes": 17567,
   "currency_hints": [],
   "extractor": "jsonld",
   "confidence": "medium",
@@ -20,7 +20,8 @@
       "currency": "USD",
       "period": "gpu-hour",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "NVIDIA B200 (180GB)",
@@ -29,7 +30,8 @@
       "currency": "USD",
       "period": "gpu-hour",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "NVIDIA H200 (141GB)",
@@ -38,7 +40,8 @@
       "currency": "USD",
       "period": "gpu-hour",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "NVIDIA H100 (80GB)",
@@ -47,7 +50,8 @@
       "currency": "USD",
       "period": "gpu-hour",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "NVIDIA A100 (80GB)",
@@ -56,7 +60,8 @@
       "currency": "USD",
       "period": "gpu-hour",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "DeepInfra Serverless AI Inference API",
@@ -65,13 +70,14 @@
       "currency": "USD",
       "period": "1m input tokens",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     }
   ],
   "models": [
     {
-      "key": "deepseek-v4.1-flash-1017",
-      "model": "DeepSeek-V4.1-Flash-1017",
+      "key": "deepseek-v4.1-flash-1214",
+      "model": "DeepSeek-V4.1-Flash-1214",
       "prices": {
         "$ per 1m input tokens": {
           "raw": "$0.098",
@@ -86,8 +92,8 @@
       "unit": "per 1m input tokens"
     },
     {
-      "key": "deepseek-v4.1-flash-1214",
-      "model": "DeepSeek-V4.1-Flash-1214",
+      "key": "deepseek-v4.1-flash-1017",
+      "model": "DeepSeek-V4.1-Flash-1017",
       "prices": {
         "$ per 1m input tokens": {
           "raw": "$0.098",
@@ -1234,14 +1240,14 @@
           "Actions"
         ],
         [
-          "DeepSeek-V4.1-Flash-1017",
+          "DeepSeek-V4.1-Flash-1214",
           "1024k",
           "$0.098 / $0.0029 cached",
           "$0.294",
           "View more"
         ],
         [
-          "DeepSeek-V4.1-Flash-1214",
+          "DeepSeek-V4.1-Flash-1017",
           "1024k",
           "$0.098 / $0.0029 cached",
           "$0.294",
@@ -1330,14 +1336,14 @@
           "Actions"
         ],
         [
-          "DeepSeek-V4.1-Flash-1017",
+          "DeepSeek-V4.1-Flash-1214",
           "1024k",
           "$0.098 / $0.0029 cached",
           "$0.294",
           "View more"
         ],
         [
-          "DeepSeek-V4.1-Flash-1214",
+          "DeepSeek-V4.1-Flash-1017",
           "1024k",
           "$0.098 / $0.0029 cached",
           "$0.294",

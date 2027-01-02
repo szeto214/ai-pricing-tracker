@@ -7,7 +7,7 @@
   "final_url": "https://github.com/features/copilot/plans",
   "parser_version": 4,
   "content_hash": "1326ab611d6bec3dfde76bbf972abb7da114fc79c080ea99cb6e4bb01c994fcb",
-  "raw_hash": "68b08b9a68861188faaf1a523ca83e5a0aa85a9bf278ca39f108a77e3b5dc268",
+  "raw_hash": "557fd252946ce8ab168baeeae33cd454f3ff69d25c0766cb3bc96d2c463ab42f",
   "text_bytes": 27256,
   "currency_hints": [
     "USD"
@@ -29,7 +29,8 @@
       ],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Free plan",
@@ -38,7 +39,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     }
   ],
   "models": [],

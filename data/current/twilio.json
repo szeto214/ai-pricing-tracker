@@ -22,7 +22,8 @@
       "features": [],
       "slot_prices": [
         0.0002
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Communications",
@@ -33,7 +34,8 @@
       "features": [],
       "slot_prices": [
         0.0093
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Authentication",
@@ -44,7 +46,8 @@
       "features": [],
       "slot_prices": [
         0.05
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Customer Data",
@@ -55,7 +58,8 @@
       "features": [],
       "slot_prices": [
         120.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Builder tools",
@@ -66,7 +70,8 @@
       "features": [],
       "slot_prices": [
         0.0025
-      ]
+      ],
+      "unit_near": null
     }
   ],
   "models": [],

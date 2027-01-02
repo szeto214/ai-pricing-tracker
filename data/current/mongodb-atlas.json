@@ -7,7 +7,7 @@
   "final_url": "https://www.mongodb.com/pricing",
   "parser_version": 4,
   "content_hash": "8b3248e6da27ebd1355e0f60d7a1e22c93d930e0352e093a39c0e2540261a813",
-  "raw_hash": "c3b5992e3f88eb5f2e7ad82eb2fe1f93beea1d922d67bfd96f6de392fe63cedb",
+  "raw_hash": "19553acff65b2f1738acd007516eb70ed383265d1eee1674c1f335454c12c559",
   "text_bytes": 16470,
   "currency_hints": [],
   "extractor": "jsonld",
@@ -20,7 +20,8 @@
       "currency": "USD",
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Realm Applications",
@@ -29,7 +30,8 @@
       "currency": "USD",
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     }
   ],
   "models": [],

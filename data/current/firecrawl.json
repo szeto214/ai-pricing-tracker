@@ -7,7 +7,7 @@
   "final_url": "https://www.firecrawl.dev/pricing",
   "parser_version": 4,
   "content_hash": "534b2732ef9307fa1784dc56379fb673da559abc3dd20e07542199a93a770766",
-  "raw_hash": "ebedc3a26e6366252cd0912a29434c4920f4f577030063b824798fe458fa08b1",
+  "raw_hash": "580ab6c2e89bdee6e6331a3d55ff235ffcc2adcfed7173d2bd93aa27bc9268f1",
   "text_bytes": 16695,
   "currency_hints": [
     "USD"
@@ -22,7 +22,8 @@
       "currency": "USD",
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Growth",
@@ -31,7 +32,8 @@
       "currency": "USD",
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Standard",
@@ -40,7 +42,8 @@
       "currency": "USD",
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Hobby",
@@ -49,7 +52,8 @@
       "currency": "USD",
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     }
   ],
   "models": [],

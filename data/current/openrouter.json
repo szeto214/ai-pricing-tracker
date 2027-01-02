@@ -6,9 +6,9 @@
   "url": "https://openrouter.ai/models",
   "final_url": "https://openrouter.ai/models",
   "parser_version": 4,
-  "content_hash": "7fd98970e13453a4742f12373a0fd3f65d6f64444cc3b08de5787da931303c25",
-  "raw_hash": "94534a09930bdfb0ba8fbcce952345aefb8395a353b651041428bba0b1210bed",
-  "text_bytes": 6988,
+  "content_hash": "a8f8b508a56106abee422461aa92bb35b4743d92b5d91cb62039e4c4003b28df",
+  "raw_hash": "5594d71198ab7e5743bdfb11f919df4a3bb1eb139a8a40128864550690b6bc41",
+  "text_bytes": 7551,
   "currency_hints": [],
   "extractor": "dom",
   "confidence": "low",
@@ -22,7 +22,8 @@
       "features": [],
       "slot_prices": [
         0.08
-      ]
+      ],
+      "unit_near": "minute"
     }
   ],
   "models": [],

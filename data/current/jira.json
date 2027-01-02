@@ -7,7 +7,7 @@
   "final_url": "https://www.atlassian.com/software/jira/pricing",
   "parser_version": 4,
   "content_hash": "a70803512d5902a13733c63a65dc6e7d24f00b68a1a20a6c65f6d933bd45b151",
-  "raw_hash": "13436fb84e9b45fd1505d7539f6264c2e7d6058e7953d86677013d5b89d0de93",
+  "raw_hash": "c3ac74ee98a814a9ddbe14988dd8a25124d3e9d0e1847494d5bc52e8b369b606",
   "text_bytes": 28156,
   "currency_hints": [],
   "extractor": "dom",
@@ -20,7 +20,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Standard",
@@ -31,7 +32,8 @@
       "features": [],
       "slot_prices": [
         8.48
-      ]
+      ],
+      "unit_near": "user"
     },
     {
       "name": "Premium",
@@ -42,7 +44,8 @@
       "features": [],
       "slot_prices": [
         15.56
-      ]
+      ],
+      "unit_near": "user"
     },
     {
       "name": "Unlimited goals",
@@ -51,7 +54,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Free",
@@ -60,7 +64,8 @@
       "currency": null,
       "period": "month",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "iOS and Android apps",
@@ -69,7 +74,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Email notifications",
@@ -78,7 +84,8 @@
       "currency": null,
       "period": "day",
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Free guest access",
@@ -87,7 +94,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Product requests",
@@ -96,7 +104,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "IP allowlisting",
@@ -105,7 +114,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Guaranteed uptime SLA",
@@ -114,7 +124,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     }
   ],
   "models": [],

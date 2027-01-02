@@ -7,7 +7,7 @@
   "final_url": "https://www.digitalocean.com/pricing",
   "parser_version": 4,
   "content_hash": "f6eab4bc9598e3ec443db11b8945de21710e5407d1bde9057ec0169b6fa15642",
-  "raw_hash": "4ff3492c040a532a097dc573b146f025eb70fe70a14ef72d6ea5cf533ac316cc",
+  "raw_hash": "6fc0a64465dea9deabc482834195e821866c067fde38afb79ffc8bdd7f351b23",
   "text_bytes": 13000,
   "currency_hints": [],
   "extractor": "dom",
@@ -28,7 +28,8 @@
       ],
       "slot_prices": [
         0.05
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "GPU Droplets",
@@ -43,7 +44,8 @@
       ],
       "slot_prices": [
         1.91
-      ]
+      ],
+      "unit_near": "hour"
     },
     {
       "name": "App Platform",
@@ -58,7 +60,8 @@
       ],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Droplets",
@@ -74,7 +77,8 @@
       ],
       "slot_prices": [
         4.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Kubernetes",
@@ -89,7 +93,8 @@
       ],
       "slot_prices": [
         12.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Functions",
@@ -104,7 +109,8 @@
       ],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Cloudways Managed Hosting",
@@ -119,7 +125,8 @@
       ],
       "slot_prices": [
         11.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Databases",
@@ -134,7 +141,8 @@
       ],
       "slot_prices": [
         15.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Spaces",
@@ -149,7 +157,8 @@
       ],
       "slot_prices": [
         5.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Network File Storage",
@@ -165,7 +174,8 @@
       ],
       "slot_prices": [
         0.15
-      ]
+      ],
+      "unit_near": "GB"
     },
     {
       "name": "Volumes",
@@ -180,7 +190,8 @@
       ],
       "slot_prices": [
         10.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Container Registry",
@@ -194,7 +205,8 @@
       ],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Load Balancers",
@@ -210,7 +222,8 @@
       ],
       "slot_prices": [
         12.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Support Plans",
@@ -224,7 +237,8 @@
       ],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Virtual Private Cloud",
@@ -240,7 +254,8 @@
       ],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Uptime",
@@ -255,7 +270,8 @@
       ],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Cloud Security Posture Management (CSPM)",
@@ -271,7 +287,8 @@
       ],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Platform benefits",
@@ -294,7 +311,8 @@
       ],
       "slot_prices": [
         0.01
-      ]
+      ],
+      "unit_near": "GB"
     }
   ],
   "models": [],

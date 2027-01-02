@@ -7,7 +7,7 @@
   "final_url": "https://fireworks.ai/pricing",
   "parser_version": 4,
   "content_hash": "74f6aaace3771c62722444606fca50468651cd06e3bf17feb810748372aa16a2",
-  "raw_hash": "7096328fac97b6c9076a031310111a915660330881ae7142ee477b4c23169f33",
+  "raw_hash": "98d1ccc835ed3d2db62c28ec70468ea2f74a6017271d154c0e111661f356a56c",
   "text_bytes": 10777,
   "currency_hints": [
     "USD"
@@ -28,7 +28,8 @@
       ],
       "slot_prices": [
         0.05
-      ]
+      ],
+      "unit_near": "token"
     },
     {
       "name": "Kimi K3.2 Flash",
@@ -41,7 +42,8 @@
         0.3,
         0.006,
         1.2
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Kimi K3.2 Flash",
@@ -54,7 +56,8 @@
         0.45,
         0.009,
         1.8
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Kimi K3.1 Pro",
@@ -67,7 +70,8 @@
         2.0,
         0.2,
         10.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Kimi K3.1 Pro",
@@ -80,7 +84,8 @@
         3.0,
         0.3,
         15.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Qwen 3.8 Max",
@@ -93,7 +98,8 @@
         3.0,
         0.375,
         9.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "GLM 5.3 Flash",
@@ -106,7 +112,8 @@
         0.15,
         0.03,
         0.5
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "GLM 5.3 Flash",
@@ -119,7 +126,8 @@
         0.1875,
         0.0375,
         0.625
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Muse Spark Open",
@@ -132,7 +140,8 @@
         1.25,
         0.15,
         4.25
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Muse Spark Open",
@@ -145,7 +154,8 @@
         1.875,
         0.225,
         6.375
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "NVIDIA Nemotron 3 Ultra",
@@ -158,7 +168,8 @@
         0.6,
         0.12,
         2.4
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "NVIDIA Nemotron 3 Ultra",
@@ -171,7 +182,8 @@
         0.75,
         0.15,
         3.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "DeepSeek V4.1 Flash 1214",
@@ -184,7 +196,8 @@
         0.15,
         0.003,
         0.6
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "DeepSeek V4.1 Flash 1214",
@@ -197,7 +210,8 @@
         0.1875,
         0.00375,
         0.75
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "DeepSeek V4.1 Flash 1017",
@@ -210,7 +224,8 @@
         0.3,
         0.006,
         1.2
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "DeepSeek V4.1 Flash 1017",
@@ -223,7 +238,8 @@
         0.375,
         0.0075,
         1.5
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "DeepSeek V4.1 Flash",
@@ -236,7 +252,8 @@
         0.3,
         0.006,
         1.2
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "DeepSeek V4.1 Flash",
@@ -249,7 +266,8 @@
         0.375,
         0.0075,
         1.5
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "OpenAI GPT OSS 120B",
@@ -262,7 +280,8 @@
         0.15,
         0.015,
         0.6
-      ]
+      ],
+      "unit_near": null
     }
   ],
   "models": [

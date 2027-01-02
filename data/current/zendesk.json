@@ -7,7 +7,7 @@
   "final_url": "https://www.zendesk.com/pricing/",
   "parser_version": 4,
   "content_hash": "cf2fb0259addacb666df9ed17d7e905ab07f9d73cc684a73c9a1ec8a203ed13f",
-  "raw_hash": "50fd35226f4f344f2a3e4f3a0d78a5359eab861cf6917e3c3f1cc95ca80756a4",
+  "raw_hash": "46ce550f83ff9e192ee2fb5c7440a38d6a722d5d301e7ae07765730e8bf47848",
   "text_bytes": 64278,
   "currency_hints": [
     "BRL",
@@ -34,7 +34,8 @@
       ],
       "slot_prices": [
         19.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Suite Team",
@@ -52,7 +53,8 @@
       ],
       "slot_prices": [
         55.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Suite Professional",
@@ -70,7 +72,8 @@
       ],
       "slot_prices": [
         115.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Copilot",
@@ -81,7 +84,8 @@
       "features": [],
       "slot_prices": [
         50.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Workforce Engagement Bundle",
@@ -92,7 +96,8 @@
       "features": [],
       "slot_prices": [
         50.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Annual subscription (per agent/month)",
@@ -105,7 +110,8 @@
         19.0,
         55.0,
         115.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Monthly subscription (per agent/month)",
@@ -118,7 +124,8 @@
         25.0,
         69.0,
         149.0
-      ]
+      ],
+      "unit_near": "month"
     }
   ],
   "models": [],

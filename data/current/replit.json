@@ -7,7 +7,7 @@
   "final_url": "https://replit.com/pricing",
   "parser_version": 4,
   "content_hash": "c7286e91bddfaa468d9ff91cffdf8bd77a7d99fd52b14a9875a0915e331f2c62",
-  "raw_hash": "52214a42870995101f6b33b578fbe47cb0e8988f43f38a0df3b7c3c4da4fcb45",
+  "raw_hash": "2907b040d4c090abb52f9055ec1983a8c812bd0a4c179e9327d982d0c0b35802",
   "text_bytes": 1773,
   "currency_hints": [],
   "extractor": "dom",
@@ -23,7 +23,8 @@
       "slot_prices": [
         20.0,
         18.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Pro",
@@ -35,7 +36,8 @@
       "slot_prices": [
         100.0,
         90.0
-      ]
+      ],
+      "unit_near": "month"
     }
   ],
   "models": [],

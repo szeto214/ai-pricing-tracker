@@ -7,7 +7,7 @@
   "final_url": "https://grok.com/pricing",
   "parser_version": 4,
   "content_hash": "26bacd846bcac44f41e2eea8b5c7d9f25167604170aab28b81aba0f43fd22cf0",
-  "raw_hash": "75c47362eb06724ec7a08f2dba3c00af2a142b70acd91b8341231543ee34f710",
+  "raw_hash": "027c3a790fe0c25368e972082b5670e6bc74dbbdf4f152cd696375bf822fc2bc",
   "text_bytes": 3322,
   "currency_hints": [],
   "extractor": "dom",
@@ -22,7 +22,8 @@
       "features": [],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": "month"
     }
   ],
   "models": [],

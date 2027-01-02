@@ -6,9 +6,9 @@
   "url": "https://mailchimp.com/pricing/",
   "final_url": "https://mailchimp.com/pricing/marketing/",
   "parser_version": 4,
-  "content_hash": "9a73b0404cb5803d5fc8b5f2d0d69eef8a05a2763f2eb348d9e7d4071451d885",
-  "raw_hash": "9c786ea65403e6780c5171036e873b12142b7a472e46c25aa5441a0a82c31c2e",
-  "text_bytes": 23641,
+  "content_hash": "c3d00232cf70c3c4632d12cc59205a16bd113aaf317212cb328beee005884730",
+  "raw_hash": "61a282d638902b74c476d5307976b7840b54861ecc9a5415bc321342c301b8f4",
+  "text_bytes": 23608,
   "currency_hints": [
     "AUD",
     "BRL",
@@ -40,7 +40,8 @@
       "currency": "USD",
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Mailchimp Premium",
@@ -49,7 +50,8 @@
       "currency": "USD",
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Mailchimp Free",
@@ -58,7 +60,8 @@
       "currency": "USD",
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Mailchimp Essentials",
@@ -67,7 +70,8 @@
       "currency": "USD",
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     }
   ],
   "models": [],

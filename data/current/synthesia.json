@@ -24,7 +24,8 @@
       "features": [],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Starter",
@@ -35,7 +36,8 @@
       "features": [],
       "slot_prices": [
         9.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Pro",
@@ -46,7 +48,8 @@
       "features": [],
       "slot_prices": [
         49.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Studio Avatars",
@@ -57,7 +60,8 @@
       "features": [],
       "slot_prices": [
         1000.0
-      ]
+      ],
+      "unit_near": "year"
     },
     {
       "name": "Each team member added is",
@@ -68,7 +72,8 @@
       "features": [],
       "slot_prices": [
         20.0
-      ]
+      ],
+      "unit_near": "month"
     }
   ],
   "models": [],

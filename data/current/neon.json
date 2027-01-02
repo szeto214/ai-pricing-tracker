@@ -7,7 +7,7 @@
   "final_url": "https://neon.com/pricing",
   "parser_version": 4,
   "content_hash": "139712e0318b5294f07f2ce8aef2453016a12194ce5a3bd514826a89bd964285",
-  "raw_hash": "aba81328f83b83134689becfc403afdba999205fb4a57ddfb57e59b2dc5d5f86",
+  "raw_hash": "3c92cf33e3e4948328bc02d84ee82fcb42cff7a9c56d09935519b7f2a8479711",
   "text_bytes": 36901,
   "currency_hints": [],
   "extractor": "dom",
@@ -22,7 +22,8 @@
       "features": [],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Launch",
@@ -45,7 +46,8 @@
       ],
       "slot_prices": [
         16.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Scale",
@@ -68,7 +70,8 @@
       ],
       "slot_prices": [
         932.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Early-stage startups",
@@ -79,7 +82,8 @@
       "features": [],
       "slot_prices": [
         100.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Side project or MVP",
@@ -90,7 +94,8 @@
       "features": [],
       "slot_prices": [
         16.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "SaaS with paying users",
@@ -101,7 +106,8 @@
       "features": [],
       "slot_prices": [
         26.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Medium load",
@@ -112,7 +118,8 @@
       "features": [],
       "slot_prices": [
         94.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Production SaaS at scale",
@@ -123,7 +130,8 @@
       "features": [],
       "slot_prices": [
         577.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "High-traffic platform",
@@ -134,7 +142,8 @@
       "features": [],
       "slot_prices": [
         2024.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Lakebase Postgres",
@@ -149,7 +158,8 @@
         79.82,
         493.0,
         1682.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Lakebase Postgres",
@@ -164,7 +174,8 @@
         79.82,
         493.0,
         1682.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Object Storage",
@@ -179,7 +190,8 @@
         1.15,
         23.0,
         69.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Functions",
@@ -194,7 +206,8 @@
         12.96,
         38.99,
         227.92
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Egress beyond 500 GB",
@@ -207,7 +220,8 @@
         0.0,
         22.5,
         45.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Total on Launch",
@@ -218,7 +232,8 @@
       "features": [],
       "slot_prices": [
         16.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Total on Scale",
@@ -229,7 +244,8 @@
       "features": [],
       "slot_prices": [
         180.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Free",
@@ -240,7 +256,8 @@
       "features": [],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Launch",
@@ -271,7 +288,8 @@
       ],
       "slot_prices": [
         0.002
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Scale",
@@ -306,7 +324,8 @@
       ],
       "slot_prices": [
         0.002
-      ]
+      ],
+      "unit_near": null
     }
   ],
   "models": [

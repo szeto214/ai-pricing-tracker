@@ -22,7 +22,8 @@
       "features": [],
       "slot_prices": [
         50.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "CodeRabbit Reviews",
@@ -33,7 +34,8 @@
       "features": [],
       "slot_prices": [
         1.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "CodeRabbit Agent",
@@ -44,7 +46,8 @@
       "features": [],
       "slot_prices": [
         1.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "CodeRabbit Verify",
@@ -55,7 +58,8 @@
       "features": [],
       "slot_prices": [
         80.0
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "CodeRabbit Review",
@@ -66,7 +70,8 @@
       "features": [],
       "slot_prices": [
         50.0
-      ]
+      ],
+      "unit_near": null
     }
   ],
   "models": [],

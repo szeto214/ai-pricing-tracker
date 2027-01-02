@@ -6,9 +6,9 @@
   "url": "https://zapier.com/pricing",
   "final_url": "https://zapier.com/pricing",
   "parser_version": 4,
-  "content_hash": "ff39e9bc7946909b5931c33b5af1e9d21fae488113071e34c5d73c367b0c6e70",
-  "raw_hash": "54f81b5ecda0be718de2d916e2b52081592e59c6e5b756859099eb5de95fd1c0",
-  "text_bytes": 13750,
+  "content_hash": "053f82445588b04940e9ef64e3d423bd65a710815718558baa9a8fd20dfb97a4",
+  "raw_hash": "6b5f732005c654966079c1f14a15c9959d71ab4ee39a758d66ce96184b25d492",
+  "text_bytes": 13629,
   "currency_hints": [
     "AUD",
     "BRL",
@@ -42,7 +42,8 @@
       ],
       "slot_prices": [
         0.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Professional",
@@ -59,7 +60,8 @@
       ],
       "slot_prices": [
         19.99
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Team",
@@ -76,7 +78,8 @@
       ],
       "slot_prices": [
         69.0
-      ]
+      ],
+      "unit_near": "month"
     }
   ],
   "models": [],

@@ -20,7 +20,8 @@
       "currency": null,
       "period": null,
       "features": [],
-      "slot_prices": []
+      "slot_prices": [],
+      "unit_near": null
     },
     {
       "name": "Solo",
@@ -39,7 +40,8 @@
       ],
       "slot_prices": [
         9.0
-      ]
+      ],
+      "unit_near": "month"
     },
     {
       "name": "Team",
@@ -57,7 +59,8 @@
       ],
       "slot_prices": [
         19.0
-      ]
+      ],
+      "unit_near": "user"
     },
     {
       "name": "Postman AI overages (Pay-as-you-go)",
@@ -68,7 +71,8 @@
       "features": [],
       "slot_prices": [
         0.05
-      ]
+      ],
+      "unit_near": "credit"
     },
     {
       "name": "Context Graph API queries",
@@ -79,7 +83,8 @@
       "features": [],
       "slot_prices": [
         0.01
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Cloud performance testing",
@@ -90,7 +95,8 @@
       "features": [],
       "slot_prices": [
         0.04
-      ]
+      ],
+      "unit_near": null
     },
     {
       "name": "Postman AI",
@@ -101,7 +107,8 @@
       "features": [],
       "slot_prices": [
         0.05
-      ]
+      ],
+      "unit_near": "credit"
     },
     {
       "name": "Postman AI overages (Pay-as-you-go)",
@@ -112,7 +119,8 @@
       "features": [],
       "slot_prices": [
         0.04
-      ]
+      ],
+      "unit_near": "credit"
     },
     {
       "name": "Postman AI",
@@ -123,7 +131,8 @@
       "features": [],
       "slot_prices": [
         0.04
-      ]
+      ],
+      "unit_near": "credit"
     },
     {
       "name": "Simple Security",
@@ -138,7 +147,8 @@
       ],
       "slot_prices": [
         6.0
-      ]
+      ],
+      "unit_near": "user"
     },
     {
       "name": "Postman Credit Units (PCU)",
@@ -154,7 +164,8 @@
       ],
       "slot_prices": [
         1.0
-      ]
+      ],
+      "unit_near": null
     }
   ],
   "models": [],

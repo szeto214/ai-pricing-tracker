@@ -229,9 +229,69 @@ class Plan:
     # hanyalah angka mana yang kebetulan berdiri paling depan. Lihat
     # diff.diff_plans dan §30 SERAH-TERIMA.
     slot_prices: list[float] = field(default_factory=list)
+    # Satuan yang tertulis TEPAT SETELAH harga ("$0.023 per GB"), atau None.
+    # `period` di atas diambil dari seluruh kartu, jadi "/month" yang jauh di
+    # bawah ("1 GB / month included") bisa menempel ke harga per-GB. Audit
+    # 02/01/2027: Vercel "Blob $0.023 per month", Twilio "SMS $0.0093 per
+    # month", Stripe "Radar $0.05 per month" tayang begitu di halaman publik.
+    # Field ini HANYA untuk ditampilkan. `period` tidak diubah sedikit pun:
+    # pembanding, penjaga satuan, dan kunci dedupe tetap memakai yang lama,
+    # jadi tidak ada satu peristiwa pun yang lahir dari penambahan ini
+    # (sama seperti `slot_prices` 28/09).
+    unit_near: str | None = None
 
 
 SLOT_JANGKAUAN = 40
+# Seberapa jauh setelah harga sebuah satuan masih dianggap milik harga itu.
+SATUAN_JANGKAUAN = 32
+# Seberapa jauh SEBELUM harga sebuah label satuan masih dianggap miliknya
+# ("Per hour of audio $0.116", "(per agent/month) $19").
+SATUAN_JANGKAUAN_DEPAN = 48
+
+
+def satuan_dekat(text: str) -> str | None:
+    """Satuan yang menempel pada harga PERTAMA di teks kartu, atau None.
+
+    Harga lain yang berdiri di slot yang sama dilewati ("$29 $19 per seat"),
+    lalu dicari satuan di awal sisa teksnya. Pencarian berhenti di harga
+    berikutnya yang sudah dipisah kata lain: satuan di belakangnya milik
+    harga itu, bukan milik harga pertama. Kalau sesudah harga tidak ada
+    satuan, label tepat SEBELUM harga dipakai (lihat di bawah).
+    """
+    teks = text or ""
+    m = PRICE_RE.search(teks)
+    if not m:
+        return None
+    ujung = m.end()
+    for lain in PRICE_RE.finditer(teks, ujung):
+        if re.search(r"[A-Za-z0-9]", teks[ujung:lain.start()]):
+            break
+        ujung = lain.end()
+    sisa = teks[ujung:ujung + SATUAN_JANGKAUAN]
+    # Berhenti di ANGKA berikutnya, harga ataupun bukan: pada "$0.40 per 1M
+    # writes, 200k / month included" kata "month" milik kuota, bukan milik
+    # harganya. Lebih baik "not stated" daripada satuan pinjaman.
+    berikut = re.search(r"\d", sisa)
+    if berikut:
+        sisa = sisa[:berikut.start()]
+    cocok = [x for x in (PERIOD_RE.search(sisa), PERIOD_UNIT_RE.search(sisa))
+             if x]
+    if cocok:
+        return _canon_period(min(cocok, key=lambda x: x.start()).group(1))
+    # Tidak ada satuan sesudah harga. Baris tabel sering menulis satuannya
+    # sebagai LABEL tepat sebelum harga: "Per hour of audio $0.116",
+    # "Annual subscription (per agent/month) $19". Diterima hanya bila di
+    # antara label dan harga TIDAK ada angka sama sekali — "1M / month
+    # included Starting at $0.40" adalah kuota, bukan satuan harganya.
+    depan = teks[max(0, m.start() - SATUAN_JANGKAUAN_DEPAN):m.start()]
+    if re.search(r"\d", depan):
+        return None
+    terdekat = None
+    for pola in (PERIOD_RE, PERIOD_UNIT_RE):
+        for x in pola.finditer(depan):
+            if terdekat is None or x.end() > terdekat.end():
+                terdekat = x
+    return _canon_period(terdekat.group(1)) if terdekat else None
 
 
 def harga_satu_slot(text: str) -> list[float]:
@@ -615,6 +675,7 @@ def extract_dom(soup: BeautifulSoup) -> list[Plan]:
             period=parse_period(card_text),
             features=_features(card),
             slot_prices=harga_satu_slot(card_text),
+            unit_near=satuan_dekat(card_text),
         ))
         terpakai += 1
         if terpakai >= 20:

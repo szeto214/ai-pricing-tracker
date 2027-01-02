@@ -118,7 +118,12 @@ targets:
     name: Claude
     vendor: Anthropic
     category: ai-assistant
-    url: https://www.anthropic.com/pricing
+    # 02/01/2027: anthropic.com/pricing dialihkan ke claude.com/pricing.
+    # Alamat ditulis langsung ke tujuan akhirnya supaya robots.txt yang
+    # diperiksa adalah milik host yang benar-benar diambil (sama untuk
+    # openai-api, google-gemini-api, runway, lambda-labs, graphite-dev,
+    # timescale di bawah).
+    url: https://claude.com/pricing
 
   - slug: perplexity
     name: Perplexity
@@ -139,7 +144,7 @@ targets:
     name: OpenAI API
     vendor: OpenAI
     category: ai-api
-    url: https://platform.openai.com/docs/pricing
+    url: https://developers.openai.com/api/docs/pricing
     notes: "validasi 27/08: openai.com/api/pricing HTTP 403; coba halaman docs"
 
   - slug: anthropic-api
@@ -157,7 +162,7 @@ targets:
     name: Gemini API
     vendor: Google
     category: ai-api
-    url: https://ai.google.dev/pricing
+    url: https://aistudio.google.com/docs/pricing
     render: js
     notes: >-
       03/11/2026: ai.google.dev/pricing kini dialihkan ke
@@ -244,7 +249,7 @@ targets:
     name: Runway
     vendor: Runway
     category: ai-media
-    url: https://runwayml.com/pricing
+    url: https://runway.com/pricing
 
   # ---------- Dev infrastructure ----------
   - slug: vercel
@@ -548,7 +553,7 @@ targets:
   - {slug: fal,          name: fal.ai,            vendor: fal,          category: ai-api, url: "https://fal.ai/pricing"}
 
   # ----- sewa GPU (paling sering bergerak) -----
-  - {slug: lambda-labs,  name: Lambda,            vendor: Lambda,       category: gpu-rental, url: "https://lambda.ai/pricing"}
+  - {slug: lambda-labs,  name: Lambda,            vendor: Lambda,       category: gpu-rental, url: "https://lambda.com/pricing"}
   - {slug: vast-ai,      name: Vast.ai,           vendor: Vast.ai,      category: gpu-rental, url: "https://vast.ai/pricing", render: js}
   - {slug: hyperstack,   name: Hyperstack,        vendor: NexGen Cloud, category: gpu-rental, url: "https://www.hyperstack.cloud/gpu-pricing"}
   - {slug: paperspace,   name: Paperspace,        vendor: DigitalOcean, category: gpu-rental, url: "https://www.paperspace.com/pricing"}
@@ -571,7 +576,7 @@ targets:
   - {slug: qodo,         name: Qodo,              vendor: Qodo,         category: ai-coding, url: "https://www.qodo.ai/pricing/", render: js}
   - {slug: coderabbit,   name: CodeRabbit,        vendor: CodeRabbit,   category: ai-coding, url: "https://www.coderabbit.ai/pricing"}
   - {slug: greptile,     name: Greptile,          vendor: Greptile,     category: ai-coding, url: "https://www.greptile.com/pricing"}
-  - {slug: graphite-dev, name: Graphite,          vendor: Graphite,     category: ai-coding, url: "https://graphite.dev/pricing"}
+  - {slug: graphite-dev, name: Graphite,          vendor: Graphite,     category: ai-coding, url: "https://graphite.com/pricing"}
   - {slug: warp,         name: Warp,              vendor: Warp,         category: ai-coding, url: "https://www.warp.dev/pricing"}
 
   # ----- infrastruktur & PaaS -----
@@ -593,7 +598,7 @@ targets:
   - {slug: cockroachdb,  name: CockroachDB,       vendor: Cockroach Labs, category: database, url: "https://www.cockroachlabs.com/pricing/"}
   - {slug: redis,        name: Redis Cloud,       vendor: Redis,        category: database, url: "https://redis.io/pricing/", render: js}
   - {slug: clickhouse,   name: ClickHouse Cloud,  vendor: ClickHouse,   category: database, url: "https://clickhouse.com/pricing", render: js}
-  - {slug: timescale,    name: TigerData,         vendor: Timescale,    category: database, url: "https://www.timescale.com/pricing"}
+  - {slug: timescale,    name: TigerData,         vendor: Timescale,    category: database, url: "https://www.tigerdata.com/pricing"}
   - {slug: weaviate,     name: Weaviate,          vendor: Weaviate,     category: database, url: "https://weaviate.io/pricing"}
   - {slug: zilliz,       name: Zilliz Cloud,      vendor: Zilliz,       category: database, url: "https://zilliz.com/pricing"}
   - {slug: turso,        name: Turso,             vendor: Turso,        category: database, url: "https://turso.tech/pricing"}

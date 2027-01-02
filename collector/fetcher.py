@@ -106,6 +106,81 @@ class RobotsCache:
         return rp, "robots.txt terbaca"
 
 
+# Batas lompatan pengalihan. Lebih dari ini hampir pasti lingkaran.
+MAX_ALIH = 5
+# Awalan alasan "pengalihan ditolak robots.txt". run.py memakainya untuk
+# TIDAK mengulang target itu di slot berikutnya: setiap ulangan berarti satu
+# permintaan lagi ke alamat awalnya, hanya untuk ditolak di tempat yang sama.
+AWALAN_ALIH_DITOLAK = "dialihkan ke "
+AWALAN_ALIH_PUTAR = "pengalihan tanpa ujung"
+
+
+def final_hari_ini(entry: dict) -> bool:
+    """Kegagalan pengalihan yang TIDAK boleh diulang slot berikutnya."""
+    alasan = str(entry.get("reason") or "")
+    return alasan.startswith((AWALAN_ALIH_DITOLAK, AWALAN_ALIH_PUTAR))
+
+
+def _diizinkan(rp: RobotFileParser | None, url: str) -> bool:
+    return (rp is not None and rp.can_fetch(UA_TOKEN, url)
+            and rp.can_fetch("*", url))
+
+
+async def _ambil_dengan_izin(client: httpx.AsyncClient, robots: RobotsCache,
+                             gate: HostGate, url: str):
+    """GET yang mengikuti pengalihan SATU LOMPATAN SEKALI, dan memeriksa
+    robots.txt tujuan sebelum setiap lompatan.
+
+    Audit 02/01/2027: robots.txt hanya diperiksa untuk alamat di
+    targets.yaml, lalu httpx mengikuti pengalihan sendiri. Tujuh target aktif
+    ternyata berakhir di host LAIN (anthropic.com -> claude.com,
+    platform.openai.com -> developers.openai.com, runwayml.com -> runway.com,
+    dst.), dan robots.txt host akhir itu tidak pernah dibaca. Janji di halaman
+    publik — "robots.txt is respected" — harus berlaku untuk halaman yang
+    BENAR-BENAR diambil, bukan hanya alamat yang kita ketik.
+
+    Mengembalikan (response, "", "") atau (None, alasan, status). Galat
+    jaringan dibiarkan naik supaya pemanggil mengulangnya seperti biasa.
+    Kunci host dipegang hanya selama satu permintaan, tidak pernah dua
+    sekaligus.
+    """
+    saat_ini = url
+    for _ in range(MAX_ALIH + 1):
+        host = urlsplit(saat_ini).netloc.lower()
+        async with gate.lock(host):
+            await gate.wait(host)
+            resp = await client.get(saat_ini, follow_redirects=False)
+        berikut = resp.next_request
+        if not resp.is_redirect or berikut is None:
+            return resp, "", ""
+        tujuan = str(berikut.url)
+        rp, catatan = await robots.get(tujuan)
+        if rp is None:
+            # robots.txt tujuan TIDAK TERBACA (bukan melarang): gangguan
+            # sementara. Tanpa izin halamannya tidak diminta, tetapi alasannya
+            # sengaja tidak memakai awalan "final", supaya slot berikutnya
+            # boleh mencoba lagi — sama seperti robots.txt alamat awal.
+            return None, (f"setelah pengalihan ke "
+                          f"{urlsplit(tujuan).netloc.lower()}: {catatan}"
+                          ), "robots_denied"
+        if not _diizinkan(rp, tujuan):
+            return None, (f"{AWALAN_ALIH_DITOLAK}"
+                          f"{urlsplit(tujuan).netloc.lower()}, "
+                          f"dan robots.txt di sana tidak mengizinkan"
+                          ), "robots_denied"
+        jeda = None
+        try:
+            jeda = rp.crawl_delay(UA_TOKEN) or rp.crawl_delay("*")
+        except Exception:  # noqa: BLE001
+            jeda = None
+        gate.set_delay(urlsplit(tujuan).netloc.lower(),
+                       float(jeda) if jeda else config.DEFAULT_CRAWL_DELAY)
+        saat_ini = tujuan
+    # Lingkaran pengalihan adalah salah konfigurasi di sisi server, bukan
+    # gangguan sementara: mengulangnya hanya menambah enam permintaan lagi.
+    return None, f"{AWALAN_ALIH_PUTAR} ({MAX_ALIH} lompatan)", "http_error"
+
+
 async def fetch(
     url: str,
     *,
@@ -121,7 +196,7 @@ async def fetch(
     rp, note = await robots.get(url)
     if rp is None:
         return FetchResult(False, "robots_denied", reason=note, robots_note=note)
-    if not rp.can_fetch(UA_TOKEN, url) or not rp.can_fetch("*", url):
+    if not _diizinkan(rp, url):
         msg = "robots.txt melarang URL ini"
         return FetchResult(False, "robots_denied", reason=msg, robots_note=note)
 
@@ -134,17 +209,23 @@ async def fetch(
 
     if render == "js":
         return await _fetch_js(url, gate=gate, host=host, started=started,
-                               note=note, settle_ms=settle_ms)
+                               note=note, settle_ms=settle_ms, robots=robots)
 
     last_reason = ""
     for attempt in range(config.MAX_RETRIES + 1):
-        async with gate.lock(host):
-            await gate.wait(host)
-            try:
-                resp = await client.get(url)
-            except Exception as exc:  # noqa: BLE001
-                last_reason = f"{type(exc).__name__}: {exc}"
-                resp = None
+        ditolak = status_tolak = ""
+        try:
+            resp, ditolak, status_tolak = await _ambil_dengan_izin(
+                client, robots, gate, url)
+        except Exception as exc:  # noqa: BLE001
+            last_reason = f"{type(exc).__name__}: {exc}"
+            resp = None
+
+        if ditolak:
+            # Bukan galat sementara: tidak diulang, sama seperti larangan
+            # robots.txt pada alamat awalnya.
+            return FetchResult(False, status_tolak, reason=ditolak,
+                               elapsed_ms=_ms(started), robots_note=note)
 
         if resp is None:
             if attempt < config.MAX_RETRIES:
@@ -219,7 +300,8 @@ def _settle(settle_ms: int | None) -> int:
 
 
 async def _fetch_js(url: str, *, gate: HostGate, host: str, started: float,
-                    note: str, settle_ms: int | None = None) -> FetchResult:
+                    note: str, settle_ms: int | None = None,
+                    robots: RobotsCache | None = None) -> FetchResult:
     try:
         from playwright.async_api import async_playwright
     except Exception:  # noqa: BLE001
@@ -262,6 +344,27 @@ async def _fetch_js(url: str, *, gate: HostGate, host: str, started: float,
                 False, "network_error", reason=f"{type(exc).__name__}: {exc}",
                 elapsed_ms=_ms(started), robots_note=note,
             )
+
+    # Peramban mengikuti pengalihan sendiri, jadi izinnya baru bisa diperiksa
+    # SESUDAH halaman dimuat. Kalau robots.txt host akhirnya melarang, isinya
+    # dibuang: tidak dibaca, tidak dibandingkan, tidak diarsipkan. Supaya
+    # permintaannya sendiri tidak terulang besok, perbaiki alamat di
+    # targets.yaml ke host akhirnya (robots.txt-nya lalu diperiksa DI MUKA).
+    if robots is not None and urlsplit(final).netloc.lower() != host:
+        rp, catatan = await robots.get(final)
+        if rp is None:
+            return FetchResult(
+                False, "robots_denied",
+                reason=(f"setelah pengalihan ke "
+                        f"{urlsplit(final).netloc.lower()}: {catatan}"),
+                elapsed_ms=_ms(started), robots_note=note)
+        if not _diizinkan(rp, final):
+            return FetchResult(
+                False, "robots_denied",
+                reason=(f"{AWALAN_ALIH_DITOLAK}"
+                        f"{urlsplit(final).netloc.lower()}, "
+                        f"dan robots.txt di sana tidak mengizinkan"),
+                elapsed_ms=_ms(started), robots_note=note)
 
     return FetchResult(True, "ok", http_status=200, html=html, final_url=final,
                        elapsed_ms=_ms(started), robots_note=note)

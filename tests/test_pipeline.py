@@ -1303,7 +1303,7 @@ def test_empat_digit_tanpa_koma() -> None:
     """Harga >= 4 digit tanpa koma pernah terpotong di digit ke-3 (15/09/2026).
 
     Gejala: `$1500` terbaca 150, `$ 1121` terbaca 112, `$1343` terbaca 134.
-    Sebabnya alternatif pertama PRICE_RE memakai `(?:,\d{3})*` — cocok TANPA
+    Sebabnya alternatif pertama PRICE_RE memakai `(?:,\\d{3})*` — cocok TANPA
     koma sama sekali — dan regex mengambil alternatif pertama yang cocok.
     Tiga angka salah ikut terbit di halaman publik: Xata 8xlarge $112 (padahal
     $1121, sesuai $1,536/jam x 730), Paperspace V100 $134 (padahal $1343),
@@ -2575,6 +2575,326 @@ def test_brotli_dan_arsip_14_12() -> None:
     check("harga di arsip mentah tetap utuh", "$39" in arsip)
 
 
+class _HandlerAlih(http.server.BaseHTTPRequestHandler):
+    """Dua server kecil untuk menguji pengalihan antar-host. `peta` dikunci
+    per port: {port: {jalur: (status, lokasi_atau_None, isi)}}."""
+    peta: dict = {}
+    hits: dict = {}
+
+    def log_message(self, *a):  # senyapkan
+        pass
+
+    def do_GET(self):  # noqa: N802
+        port = self.server.server_address[1]
+        kunci = (port, self.path)
+        type(self).hits[kunci] = type(self).hits.get(kunci, 0) + 1
+        status, lokasi, isi = type(self).peta.get(port, {}).get(
+            self.path, (404, None, "tidak ada"))
+        body = isi.encode("utf-8")
+        self.send_response(status)
+        if lokasi:
+            self.send_header("Location", lokasi)
+        self.send_header("Content-Type", "text/html; charset=utf-8")
+        self.send_header("Content-Length", str(len(body)))
+        self.end_headers()
+        self.wfile.write(body)
+
+
+def test_audit_menyeluruh_02_01_2027() -> None:
+    """Temuan audit menyeluruh 02/01/2027, satu per satu.
+
+    1. robots.txt hanya diperiksa untuk alamat di targets.yaml; tujuh target
+       aktif dialihkan ke host lain yang robots.txt-nya tidak pernah dibaca.
+    2. Satuan dibaca dari SELURUH kartu: Vercel "Blob $0.023 per GB ... 1 GB /
+       month included" tampil "per month" di halaman publik.
+    3. Hyperstack menulis satuannya "per hour", sehingga tarif per jamnya masuk
+       tabel "unit not stated".
+    4. brotli 1.2.0 (dipasang 14/12) punya celah kritis di dekodernya
+       (PYSEC-2026-4322); kolektor membuka jawaban dari 130 situs pihak ketiga.
+    5. Klaim halaman publik yang tidak bisa dibuktikan atau tidak benar.
+    """
+    import asyncio
+
+    from collector import fetcher
+    from collector.run import _refused_today, build_parser, main_async
+
+    print("\n38. audit menyeluruh 02/01/2027")
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import build_site as b
+
+    if not hasattr(fetcher, "_ambil_dengan_izin"):
+        check("fetcher memeriksa robots.txt tujuan pengalihan", False,
+              "-> kode lama")
+        return
+
+    # --- 1. pengalihan ---------------------------------------------------
+    socketserver.TCPServer.allow_reuse_address = True
+    sa = socketserver.TCPServer(("127.0.0.1", 0), _HandlerAlih)
+    sb = socketserver.TCPServer(("127.0.0.1", 0), _HandlerAlih)
+    for srv in (sa, sb):
+        threading.Thread(target=srv.serve_forever, daemon=True).start()
+    pa, pb = sa.server_address[1], sb.server_address[1]
+    hal = render("cards.html")
+    _HandlerAlih.hits = {}
+    _HandlerAlih.peta = {
+        pa: {"/robots.txt": (200, None, "User-agent: *\nDisallow: /rahasia/\n"),
+             "/ke-b": (302, f"http://127.0.0.1:{pb}/pricing", ""),
+             "/ke-b-terlarang": (301, f"http://127.0.0.1:{pb}/tutup/harga", ""),
+             "/ke-rahasia": (302, "/rahasia/harga", ""),
+             "/rahasia/harga": (200, None, hal),
+             "/putar": (302, "/putar", "")},
+        pb: {"/robots.txt": (200, None, "User-agent: *\nDisallow: /tutup/\n"),
+             "/pricing": (200, None, hal),
+             "/tutup/harga": (200, None, hal)},
+    }
+    tf = _TMP / "targets-alih.yaml"
+    tf.write_text(
+        "defaults:\n  render: static\n  currency: USD\n  enabled: true\n"
+        "targets:\n" + "".join(
+            f"  - slug: {slug}\n    name: {slug}\n    vendor: X\n"
+            f"    category: dev-infra\n"
+            f"    url: http://127.0.0.1:{pa}{jalur}\n"
+            for slug, jalur in (("alih-boleh", "/ke-b"),
+                                ("alih-larang", "/ke-b-terlarang"),
+                                ("alih-rahasia", "/ke-rahasia"),
+                                ("alih-putar", "/putar"))),
+        encoding="utf-8")
+
+    def jalan(paksa: bool) -> dict:
+        argv = ["--targets", str(tf), "--date", "2027-01-02",
+                "--concurrency", "2"] + (["--force"] if paksa else [])
+        asyncio.run(main_async(build_parser().parse_args(argv)))
+        log = storage.load_run_log("2027-01-02") or {}
+        return {e["slug"]: e for e in log.get("targets", [])}
+
+    asli_retry, asli_backoff = config.MAX_RETRIES, config.RETRY_BACKOFF
+    config.MAX_RETRIES, config.RETRY_BACKOFF = 0, 0.0
+    try:
+        e = jalan(True)
+        boleh = e.get("alih-boleh", {})
+        check("pengalihan ke host yang mengizinkan: tetap diambil",
+              boleh.get("status") == "ok" and (boleh.get("plans_count") or 0) >= 3,
+              f"-> {boleh.get('status')} {boleh.get('reason')}")
+        check("robots.txt host TUJUAN dibaca sebelum halamannya diminta",
+              _HandlerAlih.hits.get((pb, "/robots.txt"), 0) >= 1)
+        larang = e.get("alih-larang", {})
+        check("pengalihan ke host yang robots.txt-nya melarang: ditolak",
+              larang.get("status") == "robots_denied",
+              f"-> {larang.get('status')}")
+        check("halaman terlarang di host tujuan TIDAK pernah diminta",
+              _HandlerAlih.hits.get((pb, "/tutup/harga"), 0) == 0,
+              f"-> {_HandlerAlih.hits.get((pb, '/tutup/harga'))} permintaan")
+        rahasia = e.get("alih-rahasia", {})
+        check("pengalihan di host yang sama ke jalur terlarang: ditolak",
+              rahasia.get("status") == "robots_denied"
+              and _HandlerAlih.hits.get((pa, "/rahasia/harga"), 0) == 0,
+              f"-> {rahasia.get('status')}")
+        putar = e.get("alih-putar", {})
+        check("lingkaran pengalihan berhenti, tidak menggantung run",
+              putar.get("status") == "http_error"
+              and _HandlerAlih.hits.get((pa, "/putar"), 0) <= fetcher.MAX_ALIH + 1,
+              f"-> {putar.get('status')} {_HandlerAlih.hits.get((pa, '/putar'))}x")
+        check("pengalihan yang ditolak / berputar tidak diulang slot berikutnya",
+              _refused_today(larang) and _refused_today(rahasia)
+              and _refused_today(putar))
+        sebelum = dict(_HandlerAlih.hits)
+        jalan(False)
+        check("run cadangan: nol permintaan tambahan",
+              _HandlerAlih.hits == sebelum,
+              f"-> {sum(_HandlerAlih.hits.values()) - sum(sebelum.values())} tambahan")
+        check("robots.txt yang gagal dibaca TETAP boleh dicoba lagi",
+              not _refused_today({"status": "robots_denied",
+                                  "reason": "robots.txt HTTP 503 -> tidak diambil"}))
+
+        # robots.txt host TUJUAN sedang galat (503): halamannya tidak boleh
+        # diminta, tetapi itu gangguan sementara — bukan larangan — jadi
+        # tidak boleh mengunci target itu seharian.
+        sc = socketserver.TCPServer(("127.0.0.1", 0), _HandlerAlih)
+        threading.Thread(target=sc.serve_forever, daemon=True).start()
+        pc = sc.server_address[1]
+        _HandlerAlih.peta[pc] = {"/robots.txt": (503, None, ""),
+                                 "/pricing": (200, None, hal)}
+        _HandlerAlih.peta[pa]["/ke-c"] = (
+            302, f"http://127.0.0.1:{pc}/pricing", "")
+
+        async def satu() -> object:
+            async with fetcher.make_client() as klien:
+                gerbang = fetcher.HostGate()
+                return await fetcher.fetch(
+                    f"http://127.0.0.1:{pa}/ke-c", client=klien,
+                    robots=fetcher.RobotsCache(klien, gerbang), gate=gerbang)
+
+        try:
+            hasil = asyncio.run(satu())
+        finally:
+            sc.shutdown()
+            sc.server_close()
+        check("robots.txt tujuan galat: halaman tidak diminta, boleh dicoba lagi",
+              hasil.status == "robots_denied"
+              and _HandlerAlih.hits.get((pc, "/pricing"), 0) == 0
+              and not _refused_today({"status": hasil.status,
+                                      "reason": hasil.reason}),
+              f"-> {hasil.status} | {hasil.reason}")
+    finally:
+        config.MAX_RETRIES, config.RETRY_BACKOFF = asli_retry, asli_backoff
+        for srv in (sa, sb):
+            srv.shutdown()
+            srv.server_close()
+
+    # --- 2. satuan yang menempel pada harga ------------------------------
+    dekat = extract.satuan_dekat
+    for teks, harap in (
+            ("Blob $0.023 per GB Custom 1 GB / month included", "GB"),
+            ("ISR $0.40 per 1M Custom 200k / month included", None),
+            ("SMS Starts at $0.0093 to send a message. Billed per month", None),
+            ("Pro $20 /month billed annually", "month"),
+            ("Team $29 $19 per seat/mo New customers save 35%", "seat"),
+            ("Creator $11 first month Then $22 per month", None),
+            ("CPU $0.128 / hour Memory $0.0106 per GB", "hour"),
+            ("Enterprise Custom pricing", None),
+            # Label satuan tepat SEBELUM harga (baris tabel).
+            ("Speech to Text (ASR) Per hour of audio $0.116 $0.058", "hour"),
+            ("Annual subscription (per agent/month) $19 $55 $115", "month"),
+            # Kuota sebelum harga BUKAN satuan harganya: ada angka di antaranya.
+            ("ISR Reads 1M / month included Starting at $0.40 per 1M", None),
+            ("Basic $7 0.5 GB 1x-4x Always on 0.28 Dyno Units / Month", None),
+            # Satuan sesudah harga tetap menang atas label di depannya.
+            ("Storage per month $0.09 / GiB", "GB")):
+        check(f"satuan dekat: {teks[:34]!r} -> {harap}", dekat(teks) == harap,
+              f"-> {dekat(teks)}")
+
+    kartu = ('<div class="plan-card" data-id="x"><h3 class="plan-title">Blob'
+             '</h3><p class="price">$0.023 per GB</p><ul><li>1 GB / month '
+             'included</li><li>Simple operations</li></ul></div>')
+    html = render("cards.html").replace("</section>", kartu + "</section>", 1)
+    proc = normalize.process(html)
+    hasil = extract.extract("acme", proc["soup"], html)
+    blob = [p for p in hasil["plans"] if p["name"] == "Blob"]
+    check("kartu Blob: unit_near = GB",
+          bool(blob) and blob[0].get("unit_near") == "GB",
+          f"-> {blob[0].get('unit_near') if blob else 'kartu tak terbaca'}")
+    rec = {"extractor": hasil["extractor"], "plans": hasil["plans"],
+           "models": []}
+    tampil = {r["item"]: r["satuan"] for r in b.harga_sekarang(rec)}
+    check("halaman tool: Blob tampil 'per GB', bukan 'per month'",
+          tampil.get("Blob") == "per GB", f"-> {tampil.get('Blob')}")
+    check("paket bulanan biasa tetap 'per month'",
+          tampil.get("Pro") == "per month", f"-> {tampil.get('Pro')}")
+    lama = {"extractor": "dom", "models": [], "plans": [
+        {"name": "Pro", "price_raw": "$20", "amount": 20.0, "period": "month"}]}
+    check("rekaman lama tanpa unit_near tetap memakai period",
+          b.harga_sekarang(lama)[0]["satuan"] == "per month")
+    polos = [dict(p, unit_near=None) for p in hasil["plans"]]
+    from collector.diff import _structured_key
+    check("unit_near TIDAK ikut sidik jari pembanding (nol peristiwa baru)",
+          _structured_key({"plans": hasil["plans"], "models": []})
+          == _structured_key({"plans": polos, "models": []}))
+
+    # --- 3. satuan data terstruktur -------------------------------------
+    check("'per hour' / 'P1M' / 'p1y' dibakukan untuk tampilan",
+          (b.kanon_satuan("per hour"), b.kanon_satuan("P1M"),
+           b.kanon_satuan("p1y"), b.kanon_satuan("hour"),
+           b.kanon_satuan(None)) == ("hour", "month", "year", "hour", None))
+    check("satuan yang tidak dikenal ditampilkan apa adanya",
+          b.periode_label(b.kanon_satuan("1,000 characters"))
+          == "1,000 characters")
+    ld = {"extractor": "jsonld", "models": [], "plans": [
+        {"name": "H100", "price_raw": "2.70", "amount": 2.7,
+         "currency": "USD", "period": "per hour", "unit_near": None}]}
+    check("paket JSON-LD 'per hour' -> 'per hour' (bukan kosong)",
+          b.harga_sekarang(ld)[0]["satuan"] == "per hour")
+
+    class _T:
+        slug, name, url, category, enabled = ("gpux", "GPU X", "https://x.test",
+                                              b.GPU_CATEGORY, True)
+    asli_muat = b.load_current
+    try:
+        b.load_current = lambda slug: {
+            "extractor": "jsonld", "plans": [
+                {"name": "NVIDIA H100", "price_raw": "2.70", "amount": 2.7,
+                 "currency": "USD", "period": "per hour"},
+                {"name": "NVIDIA L40", "price_raw": "0.95", "amount": 0.95,
+                 "currency": "USD", "period": "per hour"}]}
+        gerak = {("gpux", "nvidia h100"): {"date": "2026-12-10", "from": "3.00",
+                                           "to": "2.50", "pct": -16.67,
+                                           "to_amount": 2.5},
+                 ("gpux", "nvidia l40"): {"date": "2027-01-01", "from": "0.80",
+                                          "to": "0.95", "pct": 18.75,
+                                          "to_amount": 0.95}}
+        baris = {r["item"]: r for r in b.gpu_rows({"gpux": _T()}, gerak)}
+    finally:
+        b.load_current = asli_muat
+    check("tarif 'per hour' masuk tabel per jam",
+          all(r["periode"] == "hour" for r in baris.values()),
+          f"-> {[r['periode'] for r in baris.values()]}")
+    banyak = ([{"vendor": "Alfa", "item": f"a{i}"} for i in range(30)]
+              + [{"vendor": "Zeta", "item": f"z{i}"} for i in range(5)])
+    tampil_gpu, sisa_gpu = b.potong_per_penyedia(banyak, 20)
+    check("satu penyedia tidak menghabiskan tabel GPU halaman utama",
+          {r["vendor"] for r in tampil_gpu} == {"Alfa", "Zeta"}
+          and len(tampil_gpu) + sisa_gpu == 35,
+          f"-> {sorted({r['vendor'] for r in tampil_gpu})}")
+    check("tabel tarif terkini tidak menyebut dirinya 'most recent'",
+          "most recent" not in b.catatan_sisa(3, 10, terbaru=False)
+          and "most recent" in b.catatan_sisa(3, 10))
+    check("'last change' yang tidak berakhir di harga sekarang disembunyikan",
+          baris["NVIDIA H100"]["gerak"] is None
+          and baris["NVIDIA L40"]["gerak"] is not None)
+
+    # --- 4. dependensi ----------------------------------------------------
+    import re as _re
+    req = (ROOT / "requirements.txt").read_text(encoding="utf-8")
+    m = _re.search(r"^brotli==(\d+)\.(\d+)\.(\d+)\s*$", req, _re.M)
+    check("requirements: brotli >= 1.2.1 (PYSEC-2026-4322)",
+          bool(m) and tuple(map(int, m.groups())) >= (1, 2, 1),
+          f"-> {m.group(0).strip() if m else 'tidak ada'}")
+    try:
+        import brotli
+        terpasang = tuple(int(x) for x in brotli.__version__.split(".")[:3])
+    except Exception:  # noqa: BLE001
+        terpasang = (0, 0, 0)
+    check("brotli TERPASANG >= 1.2.1 — jalankan: pip install -r requirements.txt",
+          terpasang >= (1, 2, 1), f"-> terpasang {terpasang}")
+
+    # --- 5. klaim publik ---------------------------------------------------
+    hal_utama = " ".join(b.build_html(
+        tanggal="2027-01-01", hari=1, halaman=1, angka=0, gpu=[], gpu_lain=[],
+        model=[], lain=[], terbaru=[], terbaru_gpu=[],
+        repo="https://github.com/a/b", parser_version=4).split())
+    check("tidak lagi mengklaim 'never more' / 'each site’s terms' / "
+          "'not logged anywhere'",
+          not any(k in hal_utama for k in (
+              "never more", "each site’s terms", "not logged")))
+    check("menyebut GitHub Pages menyimpan log servernya sendiri",
+          "GitHub Pages, which keeps its own server logs" in hal_utama)
+    check("pratinjau tautan (og:title) ada di halaman utama",
+          'property="og:title"' in hal_utama)
+    readme = (ROOT / "README.md").read_text(encoding="utf-8").lower()
+    check("README tidak lagi menyebut monetisasi lewat tautan afiliasi",
+          "monetisasinya" not in readme and "lewat tautan afiliasi" not in readme)
+    lis = (ROOT / "data" / "LICENSE").read_text(encoding="utf-8")
+    check("data/LICENSE mengecualikan salinan halaman vendor (data/raw)",
+          "data/raw" in lis and "TIDAK" in lis)
+
+    class _Tool:
+        slug, name, url, category, enabled = ("acme", "Acme", "https://a.test",
+                                              "dev-infra", True)
+    asli_muat = b.load_current
+    try:
+        b.load_current = lambda slug: lama
+        halaman = b.build_pages(
+            {"acme": _Tool()},
+            [{"date": "2026-08-29", "slug": "acme", "kind": "first_seen"},
+             {"date": "2026-08-27", "slug": "lain", "kind": "first_seen"}],
+            set(), "2026-08-27", "2027-01-01")
+    finally:
+        b.load_current = asli_muat
+    check("halaman tool menyebut tanggal mulai tool ITU (29/08), bukan arsip",
+          "since we started tracking on 2026-08-29" in " ".join(
+              halaman["t/acme.html"].split()),
+          "-> masih tanggal mulai arsip")
+
+
 class _HandlerBiner(http.server.BaseHTTPRequestHandler):
     """Menyajikan byte apa adanya — untuk meniru jawaban grafana yang rusak."""
     isi: bytes = b""
@@ -3342,6 +3662,7 @@ def main() -> int:
     test_judul_kalkulator_07_12()
     test_brotli_dan_arsip_14_12()
     test_tahan_lonjakan_dan_riset_26_12()
+    test_audit_menyeluruh_02_01_2027()
     test_skrip_cadangan()
 
     print("\n" + "=" * 60)

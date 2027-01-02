@@ -83,6 +83,7 @@ sebelum sempat tumbuh. Aturan berikut ditegakkan di kode, bukan cuma di dokumen:
 | Aturan | Ditegakkan di |
 | --- | --- |
 | `robots.txt` dihormati; yang melarang dilewati | `fetcher.fetch` |
+| Pengalihan diikuti satu lompatan sekali; `robots.txt` host tujuan diperiksa dulu | `fetcher._ambil_dengan_izin` |
 | robots.txt 5xx/gagal → **tidak** diambil (RFC 9309) | `RobotsCache._load` |
 | `Crawl-delay` dipatuhi, minimum 6 detik per host | `HostGate` |
 | Maksimum satu permintaan per halaman per hari (juga untuk halaman yang sama dengan slug berbeda) | `run.main_async`, `run.dedupe_by_url` |
@@ -193,6 +194,5 @@ Kode: MIT (`LICENSE`). Data di `data/`: CC BY 4.0 (`DATA-LICENSE`) — silakan
 dipakai, termasuk untuk keperluan komersial, dengan atribusi. Arsip HTML
 mentah vendor di `data/raw/` TIDAK ikut dilisensikan: itu milik pemiliknya
 masing-masing, disimpan hanya supaya tiap angka bisa diperiksa ulang.
-Menjaga datanya terbuka justru yang membuatnya jadi rujukan; monetisasinya
-lewat tautan afiliasi dan penjualan akses terstruktur, bukan lewat mengunci
-angkanya.
+Menjaga datanya terbuka justru yang membuatnya jadi rujukan. Situs publiknya
+tanpa iklan, tanpa tautan afiliasi, dan tanpa pelacakan.

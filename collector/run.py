@@ -174,6 +174,12 @@ def _refused_today(entry: dict) -> bool:
     di sisi mana pun, bukan penolakan; menyerah di sana berarti kehilangan
     satu hari arsip tanpa alasan.
     """
+    # Pengalihan ke host yang robots.txt-nya melarang: permintaan ke alamat
+    # awal SUDAH terkirim hari ini, dan mengulangnya hanya akan berakhir di
+    # larangan yang sama. (robots.txt yang gagal dibaca tetap boleh dicoba
+    # lagi — itu gangguan sementara, dan tidak ada halaman yang diminta.)
+    if fetcher.final_hari_ini(entry):
+        return True
     code = entry.get("http_status")
     return (entry.get("status") == "http_error"
             and isinstance(code, int) and 400 <= code < 500)

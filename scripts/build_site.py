@@ -240,6 +240,7 @@ def last_moves(changes: list[dict], corrections: set) -> dict[tuple, dict]:
             out[(c["slug"], (e.get("plan") or "").lower())] = {
                 "date": c["date"], "from": e["from"].get("raw"),
                 "to": e["to"].get("raw"), "pct": e.get("pct_change"),
+                "to_amount": e["to"].get("amount"),
             }
         for e in c.get("model_events") or []:
             if e["type"] != "model_price_changed":
@@ -295,7 +296,8 @@ def fmt_pct(pct) -> str:
 
 _PERIODE_LABEL = {
     "hour": "per hour", "month": "per month", "year": "per year",
-    "day": "per day", "seat": "per seat", "user": "per user",
+    "day": "per day", "week": "per week", "seat": "per seat",
+    "user": "per user",
     "credit": "per credit", "request": "per request",
     # Ditambah 05/10/2026 bersama perluasan kosakata satuan di extract.py.
     # Tanpa label ini pembaca melihat kata mentah ("vcpu-hour") alih-alih
@@ -308,6 +310,55 @@ _PERIODE_LABEL = {
     "invocation": "per invocation", "invoice": "per invoice",
     "authorization": "per authorization",
 }
+
+
+# Lama tagihan gaya ISO 8601 yang dipakai sebagian halaman di data
+# terstrukturnya ("P1M"). Sampai 02/01/2027 tampil mentah di halaman publik
+# sebagai "p1m" dan "p1y".
+_DURASI_ISO = {"p1d": "day", "p1w": "week", "p1m": "month", "p1y": "year"}
+
+
+def kanon_satuan(periode) -> str | None:
+    """Satuan rekaman -> kunci baku untuk ditampilkan. Arsip tidak disentuh.
+
+    Data terstruktur vendor menulis satuannya sesuka mereka: "per hour",
+    "P1M", "hour". Hyperstack menulis "per hour", sehingga 35 tarif per jamnya
+    masuk tabel "other units, or unit not stated" di halaman utama — padahal
+    satuannya jelas-jelas per jam.
+    """
+    if not periode:
+        return None
+    teks = str(periode).strip()
+    kecil = teks.lower()
+    if kecil in _DURASI_ISO:
+        return _DURASI_ISO[kecil]
+    if kecil.startswith("per "):
+        kecil = kecil[4:].strip()
+    for kunci in _PERIODE_LABEL:
+        if kunci.lower() == kecil:
+            return kunci
+    return teks
+
+
+def satuan_paket(p: dict, rec: dict | None) -> str | None:
+    """Satuan satu baris paket, untuk DITAMPILKAN.
+
+    Paket yang dibaca dari kartu halaman memakai `unit_near` — satuan yang
+    tertulis tepat setelah harganya. `period` dibaca dari seluruh kartu dan
+    sering milik angka lain: Vercel "Blob $0.023 per GB ... 1 GB / month
+    included" tampil "per month" sampai 02/01/2027. Rekaman yang belum punya
+    `unit_near` (dibuat sebelum field itu ada) tetap memakai `period`.
+    """
+    if (rec or {}).get("extractor") == "dom" and "unit_near" in p:
+        return kanon_satuan(p.get("unit_near"))
+    return kanon_satuan(p.get("period"))
+
+
+def _sama_angka(a, b) -> bool:
+    try:
+        return abs(float(a) - float(b)) < 1e-9
+    except (TypeError, ValueError):
+        return False
 
 
 def periode_label(periode) -> str:
@@ -347,13 +398,23 @@ def gpu_rows(targets: dict, moves: dict) -> list[dict]:
                 continue
             if not _plausible_plan_name(p.get("name") or ""):
                 continue
+            satuan = satuan_paket(p, rec)
+            # "Last change" hanya ditampilkan kalau memang berakhir di harga
+            # yang tertera di sebelahnya. Barang yang sempat hilang lalu muncul
+            # lagi dengan harga lain tidak punya pergerakan tercatat di
+            # antaranya, dan baris seperti "Latest price $0.13 — last change
+            # $0.15 → $0.11" hanya membingungkan.
+            gerak = moves.get((t.slug, (p.get("name") or "").lower()))
+            if gerak and not _sama_angka(gerak.get("to_amount"),
+                                         p.get("amount")):
+                gerak = None
             rows.append({
                 "vendor": t.name, "url": t.url, "item": p.get("name"),
                 "harga": uang(p.get("price_raw"), p.get("currency")),
                 "amount": p.get("amount"),
-                "periode": p.get("period"),
-                "satuan": periode_label(p.get("period")),
-                "gerak": moves.get((t.slug, (p.get("name") or "").lower())),
+                "periode": satuan,
+                "satuan": periode_label(satuan),
+                "gerak": gerak,
             })
     rows.sort(key=lambda r: (r["vendor"], -(r["amount"] or 0)))
     return rows
@@ -623,11 +684,51 @@ def potong(rows: list, batas: int) -> tuple:
     return rows[:batas], len(rows) - batas
 
 
-def catatan_sisa(sisa: int, total: int) -> str:
+def catatan_sisa(sisa: int, total: int, terbaru: bool = True) -> str:
+    """`terbaru=False` untuk tabel yang TIDAK diurutkan menurut waktu (tarif
+    terkini per penyedia): menyebutnya "most recent" tidak benar."""
     if not sisa:
         return ""
-    return (f'<p class="dim">Showing the {total - sisa} most recent of {total}. '
+    tampil = (f"the {total - sisa} most recent of {total}" if terbaru
+              else f"{total - sisa} of {total} rows")
+    return (f'<p class="dim">Showing {tampil}. '
             f'The rest is on each tool’s own page below.</p>')
+
+
+# Jatah baris per penyedia di tabel tarif GPU halaman utama.
+MAX_BARIS_PER_PENYEDIA = 8
+
+
+def potong_per_penyedia(rows: list[dict], batas: int,
+                        per_penyedia: int = MAX_BARIS_PER_PENYEDIA) -> tuple:
+    """Seperti `potong`, tetapi tidak membiarkan satu penyedia menghabiskan
+    seluruh jatah. Barisnya sudah terurut per penyedia (abjad), jadi tanpa
+    ini penyedia berawalan huruf depan mengisi semua baris dan yang lain
+    hilang dari halaman utama — Hyperstack (35 baris) akan menggusur Vast.ai
+    begitu tarif per jamnya masuk tabel yang benar."""
+    tampil: list[dict] = []
+    jatah: dict[str, int] = {}
+    for r in rows:
+        v = r.get("vendor") or ""
+        if jatah.get(v, 0) >= per_penyedia or len(tampil) >= batas:
+            continue
+        jatah[v] = jatah.get(v, 0) + 1
+        tampil.append(r)
+    return tampil, len(rows) - len(tampil)
+
+
+def meta_sosial(judul: str, deskripsi: str, url: str) -> str:
+    """Judul dan ringkasan untuk pratinjau tautan (Open Graph).
+
+    Tanpa ini, tautan yang dibagikan di forum atau obrolan tampil sebagai
+    alamat telanjang. Tidak ada gambar dan tidak ada skrip: hanya teks yang
+    memang sudah ada di halaman.
+    """
+    return (f'<meta property="og:type" content="website">\n'
+            f'<meta property="og:title" content="{esc(judul)}">\n'
+            f'<meta property="og:description" content="{esc(deskripsi)}">\n'
+            f'<meta property="og:url" content="{esc(url)}">\n'
+            f'<meta name="twitter:card" content="summary">')
 
 
 def build_html(*, tanggal: str, hari: int, halaman: int, angka: int,
@@ -660,8 +761,9 @@ def build_html(*, tanggal: str, hari: int, halaman: int, angka: int,
                  fmt_pct(r["pct"])] for r in rows]
 
     gpu_tampil, gpu_sisa = potong(terbaru_gpu, MAX_BARIS_INDEKS)
-    sewa_tampil, sewa_sisa = potong(gpu, MAX_BARIS_INDEKS)
-    sewa_lain_tampil, sewa_lain_sisa = potong(gpu_lain, MAX_BARIS_INDEKS)
+    sewa_tampil, sewa_sisa = potong_per_penyedia(gpu, MAX_BARIS_INDEKS)
+    sewa_lain_tampil, sewa_lain_sisa = potong_per_penyedia(
+        gpu_lain, MAX_BARIS_INDEKS)
 
     kol_ubah = ["Date (UTC)", "Source", "Item", "From", "To", "Change"]
     kol_sewa = ["Provider", "Item", "Latest price", "Unit", "Last change"]
@@ -681,6 +783,7 @@ def build_html(*, tanggal: str, hari: int, halaman: int, angka: int,
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AI &amp; Software Pricing Change Archive</title>
 <meta name="description" content="A daily archive of price changes across AI tools, model APIs and GPU rentals. Collected once a day; every number links back to the vendor's official pricing page.">
+{meta_sosial("AI & Software Pricing Change Archive", "A daily archive of price changes across AI tools, model APIs and GPU rentals. Every number links back to the vendor's official pricing page.", base_url())}
 <link rel="stylesheet" href="style.css">
 <link rel="canonical" href="{esc(base_url())}">
 <link rel="alternate" type="application/rss+xml" title="AI &amp; software price changes" href="feed.xml">
@@ -729,14 +832,13 @@ def build_html(*, tanggal: str, hari: int, halaman: int, angka: int,
    price per card type, others per service (storage, CPU) — both are shown as
    written on the original page.</p>
 {table(kol_sewa, baris_sewa(sewa_tampil))}
-{catatan_sisa(sewa_sisa, len(gpu))}
+{catatan_sisa(sewa_sisa, len(gpu), terbaru=False)}
 
 <h2>GPU &amp; infrastructure — other units, or unit not stated</h2>
-<p class="sub">Rows whose source page bills per month, or does not state a
-   unit at all. Kept separate so they are never read as hourly rates. When a
-   page states no unit, we say so rather than guess.</p>
+<p class="sub">Rows whose source page bills per month, or prints no unit right
+   after the price. Kept separate so they are never read as hourly rates.</p>
 {table(kol_sewa, baris_sewa(sewa_lain_tampil))}
-{catatan_sisa(sewa_lain_sisa, len(gpu_lain))}
+{catatan_sisa(sewa_lain_sisa, len(gpu_lain), terbaru=False)}
 
 <h2>API model &amp; per-unit prices</h2>
 <p class="sub">We track {len(model)} API model prices and {len(lain)} other
@@ -759,9 +861,11 @@ def build_html(*, tanggal: str, hari: int, halaman: int, angka: int,
 <footer>
   <p><b>How this data is collected</b></p>
   <ul>
-    <li>One request per page per day, never more.</li>
-    <li><code>robots.txt</code> and each site’s terms are respected; pages
-        that disallow it are not fetched.</li>
+    <li>Each page is fetched once a day. Only a failed attempt (a network or
+        server error) is tried again; a refusal is never retried the same
+        day.</li>
+    <li><code>robots.txt</code> is respected, including after a redirect;
+        pages that disallow it are not fetched.</li>
     <li>Never anything behind a login or a paywall.</li>
     <li>The bot identifies itself and publishes a contact URL.</li>
   </ul>
@@ -784,8 +888,10 @@ def build_html(*, tanggal: str, hari: int, halaman: int, angka: int,
      Archived vendor pages themselves are not covered: they belong to their
      owners.</p>
   <p>This page is rebuilt automatically whenever the archive grows.
-     No ads, no affiliate links, no tracking — your visit is not logged
-     anywhere. Dates in UTC · parser version: {parser_version}.</p>
+     No ads, no affiliate links, no tracking: no cookies and no analytics
+     scripts. The site is hosted on GitHub Pages, which keeps its own server
+     logs. Dates in UTC ·
+     parser version: {parser_version}.</p>
 </footer>
 </div>
 </body>
@@ -883,7 +989,7 @@ def harga_sekarang(rec: dict) -> list[dict]:
             continue
         rows.append({"item": p.get("name"),
                      "harga": uang(p.get("price_raw"), p.get("currency")),
-                     "satuan": periode_label(p.get("period"))})
+                     "satuan": periode_label(satuan_paket(p, rec))})
     for m in rec.get("models") or []:
         harga = m.get("prices") or {}
         if not harga:
@@ -962,9 +1068,10 @@ def tool_page(t, rec: dict, riwayat: list[dict], awal: str, repo: str,
 {catatan_riwayat}
 
 <h2>Latest prices we recorded</h2>
-<p class="sub">Read automatically from the vendor’s official pricing page.
-   Units are shown exactly as stated there; when the page states no unit, we
-   say so rather than guess.</p>
+<p class="sub">Read automatically from the vendor’s official pricing page, so
+   a name or a number can be misread. A unit is shown only when the page prints
+   it right after the price; otherwise the row says “not stated” and the unit
+   is on the source page.</p>
 {table(["Item", "Price", "Unit"], baris_harga)}
 
 <footer>
@@ -1312,6 +1419,12 @@ def build_pages(targets: dict, changes: list[dict], corrections: set,
     sitemap. Tidak menulis apa pun — supaya bisa diuji tanpa menyentuh disk."""
     riwayat = riwayat_per_slug(changes, corrections)
     repo = f"https://github.com/{_repo_slug()}"
+    # Tanggal mulai dipantau PER TOOL. 75 dari 140 target baru masuk 29/08,
+    # tetapi halamannya menulis "since 2026-08-27" (tanggal mulai arsip).
+    mulai: dict[str, str] = {}
+    for c in changes:
+        if c.get("slug") and c.get("date"):
+            mulai[c["slug"]] = min(mulai.get(c["slug"], c["date"]), c["date"])
     keluaran: dict[str, str] = {}
     url_sitemap = [(base_url(), akhir)]
     for slug in sorted(targets):
@@ -1323,7 +1436,7 @@ def build_pages(targets: dict, changes: list[dict], corrections: set,
             continue
         r = riwayat.get(slug, [])
         keluaran[f"t/{slug}.html"] = tool_page(
-            t, rec, r, awal, repo, config.PARSER_VERSION)
+            t, rec, r, mulai.get(slug, awal), repo, config.PARSER_VERSION)
         url_sitemap.append((f"{base_url()}t/{slug}.html",
                             r[0]["date"] if r else awal))
     url_sitemap.extend(url_tambahan or [])
@@ -1482,6 +1595,7 @@ def halaman_riset(*, repo: str) -> str:
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>We checked every price change we detected. {pct}% never happened.</title>
 <meta name="description" content="We read about 130 AI and software pricing pages every day for 121 days, then checked all {n} detected price changes one by one against the saved pages. {p} were false. Causes, examples and the full dataset.">
+{meta_sosial(f"We checked every price change we detected. {pct}% never happened.", f"121 days, about 130 AI and software pricing pages, {n} detected price changes checked against the saved pages. {p} were false.", base_url() + JALUR_RISET)}
 <link rel="canonical" href="{esc(base_url() + JALUR_RISET)}">
 <link rel="stylesheet" href="../style.css">
 </head>

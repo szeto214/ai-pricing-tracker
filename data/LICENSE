@@ -1,5 +1,11 @@
-Data di direktori ini dilisensikan Creative Commons Attribution 4.0
+Data terstruktur di direktori ini (rekaman harga, log perubahan, catatan
+koreksi, dan log eksekusi) dilisensikan Creative Commons Attribution 4.0
 International (CC BY 4.0).  https://creativecommons.org/licenses/by/4.0/
+
+PENGECUALIAN: salinan halaman vendor di `data/raw/` TIDAK termasuk. Halaman itu
+tetap milik pemiliknya masing-masing dan disimpan hanya supaya setiap angka
+bisa diperiksa ulang ke sumbernya. Ketentuan lengkap: lihat `DATA-LICENSE` di
+akar repositori; bila ada perbedaan, berkas itulah yang berlaku.
 
 Atribusi: sebutkan nama proyek dan tautkan ke repositorinya.
 

@@ -2749,6 +2749,20 @@ def test_tahan_lonjakan_dan_riset_26_12() -> None:
     check("hari wilayah lain: yang dikonfirmasi tetap dilepas",
           not b.ditahan(ramai, set(), {("2026-12-28", "suno")}, set()))
 
+    # 31/12/2026: Better Stack membuka halaman di pusat data Eropa.
+    def daftar(persen):
+        c = ubah("betterstack", 100, 91.4, tgl="2026-12-31")
+        dasar = c["plan_events"][0]
+        c["plan_events"] = [dict(dasar, plan=f"S{i}", pct_change=p)
+                            for i, p in enumerate(persen)]
+        return c
+
+    check("14 angka turun tepat 8,6% -> ditahan", tahan(daftar([-8.6] * 14)))
+    check("banyak angka dengan persentase berbeda TIDAK ditahan (fal 02/10)",
+          not tahan(daftar([33.3, 33.8, 52.8, 33.8, 57.3, 27.8])))
+    check("tiga angka turun 10% TIDAK ditahan (Together 10/12)",
+          not tahan(daftar([-10, -10, -10])))
+
     # confirmed.jsonl disunting tangan: baris rusak tidak boleh menjatuhkan.
     asli = storage.CONFIRMED_LOG
     try:

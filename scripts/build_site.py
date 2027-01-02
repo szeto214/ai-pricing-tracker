@@ -148,6 +148,27 @@ def rasio_terbesar(entry: dict) -> float:
     return besar
 
 
+def serempak(entry: dict) -> bool:
+    """Minimal 5 angka, dan hampir semuanya bergerak dengan persentase SAMA.
+
+    Better Stack 31/12/2026: 14 ukuran server turun tepat 8,6%. Yang berganti
+    lokasi pusat data bawaannya (us-west-2 -> eu-central-1), bukan tarifnya.
+    Daftar harga yang bergeser seragam berarti DASARNYA yang berganti —
+    lokasi, mata uang, atau masa tagihan. Kenaikan serempak yang sungguhan
+    bisa terjadi; karena itu ditahan sampai diperiksa, bukan dibuang. Diukur
+    pada seluruh arsip: hanya mengenai kasus itu, nol perubahan nyata.
+    """
+    pct = [e.get("pct_change") for e in entry.get("plan_events") or []
+           if e["type"] == "price_changed"]
+    pct += [ch.get("pct_change") for e in entry.get("model_events") or []
+            if e["type"] == "model_price_changed" for ch in e["changes"]]
+    pct = [p for p in pct if isinstance(p, (int, float))]
+    if len(pct) < 5:
+        return False
+    sama = max(sum(abs(p - q) <= 0.5 for q in pct) for p in pct)
+    return sama >= 0.9 * len(pct)
+
+
 # Berapa vendor yang berpindah mata uang di hari yang sama sebelum hari itu
 # dianggap "run dari negara lain".
 BATAS_VENDOR_WILAYAH = 2
@@ -189,6 +210,7 @@ def ditahan(changes: list[dict], corrections: set, confirmed: set,
             continue
         # Toleransi kecil: 0.0045/0.0015 = 2.9999999999999996 di float.
         if (rasio_terbesar(c) >= BATAS_LONJAKAN - 1e-9
+                or serempak(c)
                 or (c.get("date") in wilayah and moved_numbers(c))):
             out.add(kunci)
     return out
@@ -647,9 +669,10 @@ def build_html(*, tanggal: str, hari: int, halaman: int, angka: int,
     catatan_tahan = (
         f'<p class="sub">{menunggu} more '
         f'{"signal is" if menunggu == 1 else "signals are"} on hold: a jump of '
-        f'{BATAS_LONJAKAN:g}× or more, or a move on a day when several vendors '
-        f'served us another country’s prices, is not shown until it has been '
-        f'checked against that day’s saved page.</p>' if menunggu else "")
+        f'{BATAS_LONJAKAN:g}× or more, a whole price list moving by the same '
+        f'percentage, or a move on a day when several vendors served us another '
+        f'country’s prices is not shown until it has been checked against that '
+        f'day’s saved page.</p>' if menunggu else "")
 
     return f"""<!doctype html>
 <html lang="en">
